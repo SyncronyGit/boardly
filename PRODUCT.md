@@ -16,7 +16,7 @@ Class 10 CBSE students preparing for board exams on phones, tablets and computer
 
 ## Product Purpose
 
-Make daily board preparation free and easy to resume. Students should be able to write an answer, get specific feedback, record marks and revisit mistakes without creating a platform account.
+Make daily board preparation free and easy to resume. Keep all practice grouped by chapter from the dashboard to the results screen. Students should be able to write an answer, get specific feedback, record marks and revisit mistakes without creating a platform account.
 
 ## Positioning
 
