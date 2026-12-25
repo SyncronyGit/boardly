@@ -1,0 +1,414 @@
+{
+  "subject": "Social Science",
+  "book": "Contemporary India – II",
+  "chapter": "Resources and Development",
+  "source": "NCERT Class X Geography, 2026–27 reprint, chapter 1",
+  "origin": "Original practice",
+  "topics": [
+    "Types of resources",
+    "Resource planning",
+    "Land resources",
+    "Soils of India",
+    "Soil erosion and conservation"
+  ],
+  "questions": [
+    {
+      "id": "R1",
+      "topic": 0,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "A village manages a grazing ground that all its households can use. How is this resource classified by ownership?",
+      "options": ["Individual", "Community", "National", "International"],
+      "correct": 1,
+      "reference": "The grazing ground is a community resource because local households share access."
+    },
+    {
+      "id": "R2",
+      "topic": 0,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "Which pair contains only abiotic resources?",
+      "options": [
+        "Fish and timber",
+        "Trees and rocks",
+        "Copper and sunlight",
+        "Cattle and water"
+      ],
+      "correct": 2,
+      "reference": "Abiotic resources come from non-living things. Copper and sunlight both fit."
+    },
+    {
+      "id": "R3",
+      "topic": 0,
+      "difficulty": "Moderate",
+      "marks": 2,
+      "text": "A windy coast has no turbines yet. Explain why the wind is a potential resource and how it could become a developed resource.",
+      "reference": "The wind is present but remains unused for power. A survey to measure its capacity followed by the installation and use of turbines would develop it.",
+      "points": [
+        "1 for unused potential in the region",
+        "1 for assessing capacity and harnessing it with technology"
+      ]
+    },
+    {
+      "id": "R4",
+      "topic": 0,
+      "difficulty": "Moderate",
+      "marks": 1,
+      "text": "Which classification puts coal and sunlight into different groups according to how quickly they can be replaced?",
+      "options": [
+        "Ownership",
+        "Origin",
+        "Status of development",
+        "Exhaustibility"
+      ],
+      "correct": 3,
+      "reference": "Exhaustibility separates renewable resources like sunlight from non-renewable ones like coal."
+    },
+    {
+      "id": "R5",
+      "topic": 0,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "An island has a large mineral deposit. Explain three conditions that must be met for the deposit to count as a resource for the community.",
+      "reference": "People must be able to access the mineral with available technology, afford extraction at a viable cost and accept its use within their culture.",
+      "points": [
+        "1 for technological accessibility",
+        "1 for economic feasibility",
+        "1 for cultural acceptability"
+      ]
+    },
+    {
+      "id": "R6",
+      "topic": 0,
+      "difficulty": "Challenging",
+      "marks": 2,
+      "text": "A town pumps groundwater faster than rain can replenish it. Why can this renewable resource still become scarce? Give one remedy.",
+      "reference": "Withdrawal exceeds natural recharge so the water table falls. The town could limit pumping or replenish aquifers through rainwater harvesting.",
+      "points": [
+        "1 for linking overuse to slow recharge",
+        "1 for a practical response"
+      ]
+    },
+
+    {
+      "id": "P1",
+      "topic": 1,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "A state is starting a resource plan. Which step comes first?",
+      "options": [
+        "Identify and inventory available resources",
+        "Approve industrial sites",
+        "Export surplus minerals",
+        "Align completed projects with the national plan"
+      ],
+      "correct": 0,
+      "reference": "Planning starts with surveys, mapping and estimates of the quality and quantity of resources."
+    },
+    {
+      "id": "P2",
+      "topic": 1,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "Which international meeting adopted Agenda 21?",
+      "options": [
+        "Stockholm Conference, 1972",
+        "Kyoto Conference, 1997",
+        "Rio Earth Summit, 1992",
+        "Paris Conference, 2015"
+      ],
+      "correct": 2,
+      "reference": "The 1992 Earth Summit in Rio de Janeiro adopted Agenda 21 to promote sustainable development."
+    },
+    {
+      "id": "P3",
+      "topic": 1,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "Outline the three stages of resource planning in India, in order.",
+      "reference": "Identify and survey resources. Set up a planning structure with skills, technology and institutions. Match resource development plans to national development plans.",
+      "points": [
+        "1 for identification and inventory",
+        "1 for a suitable planning structure",
+        "1 for alignment with national plans"
+      ]
+    },
+    {
+      "id": "P4",
+      "topic": 1,
+      "difficulty": "Moderate",
+      "marks": 1,
+      "text": "Which proposal best demonstrates sustainable development?",
+      "options": [
+        "Extract a forest’s timber in one season",
+        "Harvest timber within the rate of forest regeneration",
+        "Move logging to an unprotected forest after depletion",
+        "Divide all timber profits equally while clearing the forest"
+      ],
+      "correct": 1,
+      "reference": "Limiting use to the rate of renewal supports present livelihoods and future access."
+    },
+    {
+      "id": "P5",
+      "topic": 1,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "Two districts have similar iron ore deposits. Only one has a thriving steel industry. Give three reasons for the difference beyond the amount of ore.",
+      "reference": "One district may have better processing technology, workers trained to operate steel plants and institutions that finance transport and production.",
+      "points": [
+        "1 each for three distinct, explained factors such as technology, skills, transport, capital, energy or institutions"
+      ]
+    },
+    {
+      "id": "P6",
+      "topic": 1,
+      "difficulty": "Challenging",
+      "marks": 5,
+      "context": "One company controls most wells in a dry village. It supplies a nearby factory while household wells run dry and the water table falls.",
+      "text": "Explain two problems caused by this pattern of resource use. Propose three measures that balance present and future needs.",
+      "reference": "Concentrated control limits fair access and excessive extraction depletes groundwater. Set community water quotas, monitor withdrawals against recharge and build recharge pits to replenish the aquifer.",
+      "points": [
+        "1 each for explaining inequity and depletion",
+        "1 each for three distinct, relevant measures with a clear purpose"
+      ]
+    },
+
+    {
+      "id": "L1",
+      "topic": 2,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "A farmer leaves a plot uncultivated for one agricultural year. Which category applies?",
+      "options": [
+        "Permanent pasture",
+        "Current fallow",
+        "Barren land",
+        "Culturable waste"
+      ],
+      "correct": 1,
+      "reference": "Current fallow is land left without cultivation for one agricultural year or less."
+    },
+    {
+      "id": "L2",
+      "topic": 2,
+      "difficulty": "Moderate",
+      "marks": 1,
+      "text": "A farm sows 80 hectares in July and sows 30 of those hectares again in November. What is its gross cropped area?",
+      "options": ["30 hectares", "50 hectares", "80 hectares", "110 hectares"],
+      "correct": 3,
+      "reference": "Gross cropped area counts each sowing. Add 80 and 30 hectares. Net sown area remains 80 hectares."
+    },
+    {
+      "id": "L3",
+      "topic": 2,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "context": "A fictional district has 1,000 hectares of land. Forest cover fell from 300 to 220 hectares over ten years, while built-up land rose from 100 to 180 hectares.",
+      "text": "Calculate the fall in forest cover in percentage points. State one possible ecological effect and suggest one planning response.",
+      "reference": "Forest cover fell from 30% to 22%, a drop of 8 percentage points. Less cover can increase erosion. Replanting native trees on degraded land could stabilise the soil.",
+      "points": [
+        "1 for 8 percentage points with valid calculation",
+        "1 for a plausible ecological effect",
+        "1 for a practical planning response"
+      ]
+    },
+    {
+      "id": "L4",
+      "topic": 2,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "A heavily irrigated field in Punjab develops a white crust and waterlogging. Which process is most likely?",
+      "options": [
+        "Salt accumulation due to over-irrigation",
+        "Gully formation due to grazing",
+        "Leaching caused by monsoon forests",
+        "Wind erosion of topsoil"
+      ],
+      "correct": 0,
+      "reference": "Excess irrigation can raise the water table and cause salinity and alkalinity."
+    },
+    {
+      "id": "L5",
+      "topic": 2,
+      "difficulty": "Moderate",
+      "marks": 2,
+      "text": "Explain one physical and one human factor that influence how land is used. Give an example of each.",
+      "reference": "Flat terrain favours cultivation because machinery moves easily. High population density increases demand for land for housing.",
+      "points": [
+        "1 for a physical factor linked to a use",
+        "1 for a human factor linked to a use"
+      ]
+    },
+    {
+      "id": "L6",
+      "topic": 2,
+      "difficulty": "Challenging",
+      "marks": 3,
+      "text": "A mining district has open pits, heaps of waste rock and dusty fields. Explain how these damage the land and suggest a way to reclaim it.",
+      "reference": "Abandoned pits scar the surface and spoil heaps cover productive soil. Dust can clog pores and reduce infiltration. Backfill and grade pits, then restore topsoil and vegetation.",
+      "points": [
+        "1 for surface damage or buried soil",
+        "1 for dust reducing infiltration",
+        "1 for appropriate reclamation"
+      ]
+    },
+
+    {
+      "id": "S1",
+      "topic": 3,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "A farmer in the Deccan notices deep cracks in dry soil that becomes sticky in the rains. Which soil is this?",
+      "options": ["Arid soil", "Laterite soil", "Black soil", "Forest soil"],
+      "correct": 2,
+      "reference": "Clay-rich black soil retains moisture and develops cracks in hot weather. It is also called regur."
+    },
+    {
+      "id": "S2",
+      "topic": 3,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "Which name is given to newer alluvium deposited on floodplains?",
+      "options": ["Khadar", "Bangar", "Regur", "Laterite"],
+      "correct": 0,
+      "reference": "Khadar is newer, finer alluvium. Older bangar contains more kankar nodules."
+    },
+    {
+      "id": "S3",
+      "topic": 3,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "Explain how laterite soil forms, why it can be poor in nutrients and how farmers can improve it.",
+      "reference": "High temperatures and heavy rainfall promote intense leaching. Water carries soluble nutrients down through the soil. Manure and suitable fertilisers can restore fertility.",
+      "points": [
+        "1 for hot, wet conditions",
+        "1 for leaching and nutrient loss",
+        "1 for a suitable improvement"
+      ]
+    },
+    {
+      "id": "S4",
+      "topic": 3,
+      "difficulty": "Moderate",
+      "marks": 1,
+      "text": "Why can the same iron-bearing soil appear red in one place and yellow in another?",
+      "options": [
+        "A difference in salt deposits",
+        "A change in the hydration of iron compounds",
+        "A difference in humus alone",
+        "A change in the age of alluvium"
+      ],
+      "correct": 1,
+      "reference": "Iron gives these soils a reddish colour. Hydrated iron compounds give a yellow appearance."
+    },
+    {
+      "id": "S5",
+      "topic": 3,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "Identify the dominant soil in each region for a soil map exercise. Give your answers in order for the Ganga plain, the basalt plateau of Maharashtra and western Rajasthan.",
+      "reference": "The Ganga plain has alluvial soil, the basalt plateau has black soil and western Rajasthan has arid soil.",
+      "points": [
+        "1 for alluvial in the Ganga plain",
+        "1 for black or regur in Maharashtra",
+        "1 for arid or desert soil in western Rajasthan"
+      ]
+    },
+    {
+      "id": "S6",
+      "topic": 3,
+      "difficulty": "Challenging",
+      "marks": 2,
+      "text": "Contrast the texture of forest soils on upper mountain slopes and in valleys. Why do soils on lower river terraces generally support farming better?",
+      "reference": "Upper slopes have coarse soil while valley soils are loamy and silty. Lower terraces accumulate finer, fertile deposits that support crops.",
+      "points": [
+        "1 for contrasting both textures",
+        "1 for linking lower terraces to fertile deposited material"
+      ]
+    },
+
+    {
+      "id": "E1",
+      "topic": 4,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "After a storm, a thin layer of soil disappears evenly across a field. Which type of erosion occurred?",
+      "options": [
+        "Gully erosion",
+        "Wind erosion",
+        "Sheet erosion",
+        "Glacial erosion"
+      ],
+      "correct": 2,
+      "reference": "Water spreading over a wide surface can remove a uniform layer of topsoil. This is sheet erosion."
+    },
+    {
+      "id": "E2",
+      "topic": 4,
+      "difficulty": "Easy",
+      "marks": 1,
+      "text": "Which method directly reduces wind speed across fields in an arid district?",
+      "options": [
+        "Digging canals",
+        "Growing shelter belts",
+        "Ploughing downhill",
+        "Increasing grazing"
+      ],
+      "correct": 1,
+      "reference": "Rows of trees act as windbreaks and protect loose soil from being blown away."
+    },
+    {
+      "id": "E3",
+      "topic": 4,
+      "difficulty": "Moderate",
+      "marks": 2,
+      "text": "Why does ploughing along contour lines reduce erosion compared with ploughing down a slope?",
+      "reference": "Furrows along lines of equal height interrupt the downhill flow of water. Slower runoff carries away less soil.",
+      "points": [
+        "1 for explaining how furrows cross the slope",
+        "1 for slower runoff reducing soil loss"
+      ]
+    },
+    {
+      "id": "E4",
+      "topic": 4,
+      "difficulty": "Moderate",
+      "marks": 1,
+      "text": "Deep channels cut through a field, leaving ravines like those in the Chambal basin. What caused them?",
+      "options": [
+        "Running water cutting gullies",
+        "Salt rising through the soil",
+        "Wind depositing sand",
+        "Leaching under forest cover"
+      ],
+      "correct": 0,
+      "reference": "Concentrated runoff cuts deep gullies, creating ravines that can make cultivation difficult."
+    },
+    {
+      "id": "E5",
+      "topic": 4,
+      "difficulty": "Moderate",
+      "marks": 3,
+      "text": "Recommend a different soil conservation technique for each site and explain how it works. The sites are a steep hillside, a windy plain and an overgrazed pasture.",
+      "reference": "Terraces shorten the steep slope and slow runoff. Grass strips break wind force across the plain. Controlled grazing lets protective plant cover recover.",
+      "points": [
+        "1 each for a suitable technique with its mechanism at each of the three sites"
+      ]
+    },
+    {
+      "id": "E6",
+      "topic": 4,
+      "difficulty": "Challenging",
+      "marks": 5,
+      "context": "A hillside village removed trees for fuel. After two monsoons, streams carried more sediment and crop yields fell.",
+      "text": "Explain the link between tree loss, erosion and lower yields. Recommend two ways to protect the remaining farmland and explain each.",
+      "reference": "Tree loss exposes the ground and removes binding roots. Rainwater washes away loose topsoil. Loss of nutrient-rich soil reduces yields. Replant trees to bind slopes and terrace fields to slow runoff.",
+      "points": [
+        "1 for loss of protective vegetation or roots",
+        "1 for increased runoff or topsoil removal",
+        "1 for loss of fertility affecting yields",
+        "1 each for two explained conservation measures"
+      ]
+    }
+  ]
+}

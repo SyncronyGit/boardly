@@ -3,17 +3,32 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
-concurrency:
-  group: boardly-pages
-  cancel-in-progress: false
+
 jobs:
+  # The Pages environment accepts deployments from gh-pages only.
+  # Dispatch the same workflow there so GitHub issues the correct OIDC ref.
+  request:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Start Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref gh-pages --repo "$GITHUB_REPOSITORY"
+
   build:
+    if: github.ref == 'refs/heads/gh-pages'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -27,7 +42,7 @@ jobs:
           path: dist
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main'
+    concurrency: boardly-pages
     permissions:
       pages: write
       id-token: write

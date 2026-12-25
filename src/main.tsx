@@ -1,0 +1,445 @@
+declare const __VERSION__: string;
+import { useEffect, useState } from "react";
+import { createRoot } from "react-dom/client";
+import { MotionConfig } from "motion/react";
+import {
+  BookOpen,
+  Bookmark,
+  ChartNoAxesColumn,
+  ChevronRight,
+  CircleHelp,
+  Flame,
+  GraduationCap,
+  LayoutDashboard,
+  Menu,
+  Moon,
+  Settings,
+  Sun,
+  Zap,
+  X,
+  Dumbbell,
+} from "lucide-react";
+import { Dashboard } from "./Dashboard";
+import { Bookmarks, Subjects, Practice, type Start } from "./Topics";
+import { Study } from "./Study";
+import { Results, ImportCode } from "./Results";
+import { Progress } from "./Progress";
+import { newAttempt, type Attempt } from "./engine";
+import { details } from "./stats";
+import { all, clearData, save, receive } from "./store";
+import { asset, go, toggle, Modal, Back } from "./ui";
+import "./style.css";
+const nav = [
+  ["", "Dashboard", LayoutDashboard],
+  ["subjects", "Subjects", BookOpen],
+  ["practice", "Practice", Dumbbell],
+  ["bookmarks", "Bookmarks", Bookmark],
+  ["progress", "Progress", ChartNoAxesColumn],
+  ["settings", "Settings", Settings],
+  ["help", "Help & info", CircleHelp],
+] as const;
+const defaults = {
+  goal: 10,
+  saved: [] as string[],
+  theme: "System",
+  font: 16,
+  reduce: false,
+};
+function read() {
+  try {
+    return {
+      ...defaults,
+      ...JSON.parse(localStorage.getItem("boardly-prefs") || "{}"),
+    } as typeof defaults;
+  } catch {
+    return defaults;
+  }
+}
+const media = matchMedia("(prefers-color-scheme: dark)");
+function App() {
+  const [hash, route] = useState(location.hash);
+  const [page = "", id] = decodeURIPath(hash.split("?")[0]).split("/");
+  const [prefs, set] = useState(read);
+  const [system, dark] = useState(media.matches);
+  const night = prefs.theme === "Dark" || (prefs.theme === "System" && system);
+  const [attempts, load] = useState<Attempt[]>();
+  const [menu, open] = useState(false);
+  const [confirm, reset] = useState(false);
+  const [failure, fail] = useState("");
+  const [invalid, problem] = useState("");
+  const [importing, wait] = useState(false);
+  const [starting, lock] = useState(false);
+  const today = details(attempts || []);
+  const current = attempts?.find((a) => a.id === id);
+  const isStudy = page === "study" && current && !current.submitted;
+  const title =
+    nav.find(([p]) => page === p)?.[1] ||
+    (
+      { chapter: "Geography", results: "Results", study: "Practice" } as Record<
+        string,
+        string
+      >
+    )[page] ||
+    "Dashboard";
+  const refresh = async () => load(await all());
+  function update(p: Partial<typeof prefs>) {
+    const next = { ...prefs, ...p };
+    try {
+      localStorage.setItem("boardly-prefs", JSON.stringify(next));
+      set(next);
+    } catch {
+      fail("Unable to save settings. Check browser storage.");
+    }
+  }
+  function mark(key: string) {
+    update({ saved: toggle(prefs.saved, key) });
+  }
+  useEffect(() => {
+    document.documentElement.dataset.size = String(prefs.font);
+    document.documentElement.dataset.theme = night ? "dark" : "light";
+    document.documentElement.style.fontSize = prefs.font + "px";
+    document.documentElement.classList.toggle("reduce", prefs.reduce);
+  }, [prefs, night]);
+  useEffect(() => {
+    function change() {
+      route(location.hash);
+      open(false);
+    }
+    function updateMedia() {
+      dark(media.matches);
+    }
+    function sync() {
+      set(read());
+      refresh().catch(() =>
+        fail("Storage unavailable. Enable site data and reload."),
+      );
+    }
+    window.addEventListener("hashchange", change);
+    function wide() {
+      if (innerWidth > 1060) open(false);
+    }
+    window.addEventListener("resize", wide);
+    window.addEventListener("focus", sync);
+    media.addEventListener("change", updateMedia);
+    sync();
+    return () => {
+      window.removeEventListener("resize", wide);
+      window.removeEventListener("hashchange", change);
+      window.removeEventListener("focus", sync);
+      media.removeEventListener("change", updateMedia);
+    };
+  }, []);
+  useEffect(() => {
+    document.title = title + " · Boardly";
+    window.scrollTo(0, 0);
+    problem("");
+    if (page === "results" && hash.includes("?")) {
+      wait(true);
+      receive(hash)
+        .then(async (a) => {
+          await refresh();
+          location.replace("#/results/" + a.id);
+        })
+        .catch((e) => problem(e.message))
+        .finally(() => wait(false));
+    }
+  }, [hash]);
+  const start: Start = async (name, items, mode, minutes) => {
+    if (starting) return;
+    lock(true);
+    try {
+      const a = newAttempt(name, items, mode, minutes);
+      await save(a);
+      await refresh();
+      go("study/" + a.id);
+    } catch {
+      fail("Unable to start. Allow browser storage and try again.");
+    } finally {
+      lock(false);
+    }
+  };
+  const dash = {
+    attempts: attempts || [],
+    start,
+    goal: prefs.goal,
+    setGoal: (goal: number) => update({ goal }),
+  };
+  const common = { mark, saved: prefs.saved, refresh };
+  function screen() {
+    if (!attempts || importing)
+      return (
+        <p role="status">
+          {importing ? "Checking marks…" : "Loading your practice…"}
+        </p>
+      );
+    switch (page) {
+      case "chapter":
+        return <Dashboard {...dash} chapterPage />;
+      case "subjects":
+        return <Subjects section={id} />;
+      case "practice":
+        return <Practice start={start} preset={id} />;
+      case "bookmarks":
+        return <Bookmarks {...common} start={start} />;
+      case "progress":
+        return <Progress attempts={attempts} refresh={refresh} start={start} />;
+      case "study":
+      case "results":
+        if (current?.submitted)
+          return <Results key={id} a={current} start={start} {...common} />;
+        if (current) return <Study key={id} attempt={current} {...common} />;
+        return (
+          <div className="panel pad stack">
+            <Back path="progress" title="Progress" />
+            <p role="alert">
+              {invalid || "This attempt is unavailable in this browser."}
+            </p>
+            <ImportCode refresh={refresh} />
+          </div>
+        );
+      case "settings":
+        return (
+          <div className="panel pad stack">
+            <h2>Study preferences</h2>
+            <div className="formgrid">
+              <label>
+                Theme
+                <select
+                  value={prefs.theme}
+                  onChange={(e) => update({ theme: e.target.value })}
+                >
+                  {["System", "Light", "Dark"].map((x) => (
+                    <option key={x}>{x}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Text size
+                <select
+                  value={prefs.font}
+                  onChange={(e) => update({ font: Number(e.target.value) })}
+                >
+                  <option value="16">Default</option>
+                  <option value="18">Large</option>
+                  <option value="20">Extra large</option>
+                </select>
+              </label>
+              <label>
+                Reduce motion
+                <input
+                  type="checkbox"
+                  checked={prefs.reduce}
+                  onChange={(e) => update({ reduce: e.target.checked })}
+                />
+              </label>
+            </div>
+            <h2>Local data</h2>
+            <p>
+              Drafts, marks and bookmarks live in this browser. Clearing site
+              data removes them. Your download includes written answers. Keep it
+              private.
+            </p>
+            <div className="flex gap-3 flex-wrap">
+              <a
+                className="button ghost"
+                download="boardly-progress.json"
+                href={
+                  "data:application/json;charset=utf-8," +
+                  encodeURIComponent(JSON.stringify({ attempts, prefs }))
+                }
+              >
+                Export progress
+              </a>
+              <button className="button ghost" onClick={() => reset(true)}>
+                Clear local data
+              </button>
+            </div>
+            {confirm && (
+              <Modal title="Clear all Boardly data?" close={() => reset(false)}>
+                <p>
+                  All attempts, scores, bookmarks and preferences in this
+                  browser will be permanently deleted.
+                </p>
+                <button
+                  className="button primary mt-5"
+                  onClick={async () => {
+                    await clearData();
+                    localStorage.removeItem("boardly-prefs");
+                    set(defaults);
+                    await refresh();
+                    reset(false);
+                    go("");
+                  }}
+                >
+                  Delete everything
+                </button>
+              </Modal>
+            )}
+          </div>
+        );
+      case "help":
+        return (
+          <div className="panel pad stack">
+            <h2>Boardly · Class 10 CBSE</h2>
+            <p>
+              Start with Quick quiz for a three-question introduction, or use
+              Practice to choose a timer, difficulty and topics. Resume any
+              draft from Progress.
+            </p>
+            <h3>How do I mark written work?</h3>
+            <p>
+              Submit a set, preview the evaluation prompt and choose Evaluate
+              with ChatGPT. If the prompt does not load, copy it and press Send
+              in ChatGPT. You may need an account and usage limits apply. Never
+              include personal details. Read the feedback there and follow the
+              return link in the original browser. If it fails, paste the B1
+              code under Progress. You can also mark your work yourself using
+              Answer review.
+            </p>
+            <h3>What counts toward progress?</h3>
+            <p>
+              Topic bars count distinct questions answered in submitted sets.
+              Study on consecutive days to build a streak. Each day counts once
+              and every new question earns 10 XP, regardless of marks.
+            </p>
+            <h3>Content and privacy</h3>
+            <p>
+              Version {__VERSION__} covers Resources and Development with
+              original practice questions based on NCERT Contemporary India –
+              II. Boardly is independent of CBSE and NCERT. Marks are estimates
+              for revision. Your attempts stay in this browser unless you share
+              or export them.
+            </p>
+            <a
+              className="textLink"
+              href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf"
+            >
+              Official CBSE syllabus ↗
+            </a>
+          </div>
+        );
+      default:
+        return <Dashboard {...dash} />;
+    }
+  }
+  const links = nav.map(([path, label, Icon]) => (
+    <a
+      key={path}
+      onClick={() => open(false)}
+      href={"#/" + path}
+      aria-current={
+        (page === "chapter" ? "subjects" : page) === path ? "page" : undefined
+      }
+    >
+      <Icon size={21} />
+      {label}
+    </a>
+  ));
+  return (
+    <MotionConfig reducedMotion={prefs.reduce ? "always" : "user"}>
+      {failure && <div role="alert">{failure}</div>}
+      {isStudy ? (
+        screen()
+      ) : (
+        <>
+          {menu && (
+            <button
+              className="scrim"
+              autoFocus
+              onKeyDown={(e) => {
+                if (e.key === "Escape") open(false);
+              }}
+              aria-label="Close navigation"
+              onClick={() => open(false)}
+            />
+          )}
+          <aside
+            aria-label="Boardly menu"
+            className={"sidebar " + (menu ? "open" : "")}
+            onKeyDown={(e) => {
+              if (e.key === "Escape") open(false);
+            }}
+          >
+            <a className="brand" href="#/" onClick={() => open(false)}>
+              <img src={asset("book.svg")} alt="" />
+              Boardly
+            </a>
+            <a
+              href="#/subjects"
+              className="classLink"
+              onClick={() => open(false)}
+            >
+              <GraduationCap size={21} />
+              Class 10 · CBSE
+              <ChevronRight size={15} />
+            </a>
+            <nav aria-label="Study">{links.slice(0, 5)}</nav>
+            <nav aria-label="Support" className="lower">
+              {links.slice(5)}
+              <small>Boardly v{__VERSION__}</small>
+            </nav>
+          </aside>
+          <main inert={menu}>
+            <div className="content">
+              <header>
+                <button
+                  className="mobile icon"
+                  aria-label="Menu"
+                  onClick={() => open(!menu)}
+                >
+                  {menu ? <X /> : <Menu />}
+                </button>
+                <h1>{title}</h1>
+                <a
+                  href="#/progress"
+                  className="metric"
+                  aria-label={today.streak + " day streak"}
+                >
+                  <Flame
+                    size={25}
+                    fill="#ff8640"
+                    stroke="#e95821"
+                    strokeWidth={1.8}
+                  />
+                  {today.streak} <span>day streak</span>
+                </a>
+                <a className="metric" href="#/progress">
+                  <Zap
+                    size={24}
+                    fill="#ffd039"
+                    stroke="#eda20e"
+                    strokeWidth={1.8}
+                  />
+                  {today.xp} XP
+                </a>
+                <button
+                  className="icon theme"
+                  aria-label={night ? "Light mode" : "Dark mode"}
+                  onClick={() => update({ theme: night ? "Light" : "Dark" })}
+                >
+                  {night ? <Sun size={21} /> : <Moon size={21} />}
+                </button>
+                <a
+                  href="#/settings"
+                  className="avatar"
+                  aria-label="Preferences"
+                >
+                  <img src={asset("tiger.svg")} alt="" />
+                </a>
+              </header>
+              {screen()}
+            </div>
+          </main>
+        </>
+      )}
+    </MotionConfig>
+  );
+}
+function decodeURIPath(hash: string) {
+  try {
+    return decodeURIComponent(hash.replace(/^#\/?/, ""));
+  } catch {
+    return "";
+  }
+}
+createRoot(document.getElementById("root")!).render(<App />);
