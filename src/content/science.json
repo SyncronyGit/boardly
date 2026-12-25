@@ -142,6 +142,75 @@
           "schemeFile": "Revised MS X_086_31.4 ALL ENGLISH.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-s-10",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "10",
+          "file": "Science"
+        },
+        "marks": 2,
+        "text": "Unlike animals, plants do not have any excretory products as they do not eat food. Comment upon the statement with justification."
+      },
+      {
+        "id": "SP26-s-11A",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "11A",
+          "file": "Science"
+        },
+        "marks": 2,
+        "text": "How many chambers are there in the heart of the following organisms? How is mixing of oxygenated and deoxygenated blood prevented in their body? (i) Fishes (ii) Humans"
+      },
+      {
+        "id": "SP26-s-11B",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "11B",
+          "file": "Science"
+        },
+        "marks": 2,
+        "text": "Explain the mechanism by which the water is transported in plants?"
+      },
+      {
+        "id": "SP26-s-1",
+        "source": {
+          "kind": "sample",
+          "page": 1,
+          "number": "1",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Cuscuta, yeast, legumes, leeches and tapeworm",
+          "Cactus, ticks, lice, leeches and cow",
+          "Cuscuta, ticks, lice, leeches and tapeworm",
+          "Cactus, grass, lice, lion and tapeworm"
+        ],
+        "correct": 2,
+        "text": "Select the group in which all organisms have the same mode of nutrition."
+      },
+      {
+        "id": "SP26-s-2",
+        "source": {
+          "kind": "sample",
+          "page": 1,
+          "number": "2",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Ethanol + carbon dioxide + Energy",
+          "Lactic acid + Energy",
+          "Lactic acid + carbon monoxide + Energy",
+          "Carbon dioxide + Water + Energy"
+        ],
+        "correct": 1,
+        "text": "Which of the following options indicates the products formed after breakdown of the glucose in our muscle cells when there is lack of oxygen?"
       }
     ]
   },
@@ -163,6 +232,53 @@
           "schemeFile": "Revised MS X_086_31.4 ALL ENGLISH.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-s-13",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "13",
+          "file": "Science"
+        },
+        "marks": 3,
+        "text": "Draw and explain how the nerve cells help in transmission of impulses?"
+      },
+      {
+        "id": "SP26-s-3",
+        "source": {
+          "kind": "sample",
+          "page": 1,
+          "number": "3",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Posture and balance: Cerebrum",
+          "Salivation: Medulla in midbrain",
+          "Hunger: Pons in hindbrain",
+          "Blood pressure: Medulla in hindbrain"
+        ],
+        "correct": 3,
+        "text": "Which of the following is a correct combination of function and part of the brain?"
+      },
+      {
+        "id": "SP26-s-4",
+        "source": {
+          "kind": "sample",
+          "page": 1,
+          "number": "4",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "growth hormone from pituitary gland",
+          "oestrogen from ovary",
+          "insulin from pituitary gland",
+          "insulin from pancreas"
+        ],
+        "correct": 3,
+        "text": "The blood glucose level in a patient was very high. It may be due to inadequate secretion of:"
       }
     ]
   },
@@ -232,6 +348,72 @@
           "file": "Science/31-2-1.pdf",
           "schemeFile": "X_086_Set-.2(31.2.1 to 31.2.3) in  ENGLISH.pdf"
         }
+      },
+      {
+        "id": "SP26-s-14",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "14",
+          "file": "Science"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "In a genetic experiment, plants with pure round green seeds (RRyy) were crossed with plants with wrinkled yellow seeds (rrYY). (i) Show the gametes formed when F1 was self-pollinated. (ii) A total of 144 seeds were produced which developed into saplings. Show the ratio in which these traits are independently inherited in these144 sapling."
+      },
+      {
+        "id": "SP26-s-5",
+        "source": {
+          "kind": "sample",
+          "page": 1,
+          "number": "5",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "BB X bb",
+          "Bb X Bb",
+          "Bb X bb",
+          "bb X bb"
+        ],
+        "correct": 0,
+        "text": "In a cross between black furred rabbit (B) and white furred rabbit (b), all offspring were found to have black fur. What can be inferred about the genetic makeup of the parent rabbits?"
+      },
+      {
+        "id": "SP26-s-8",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "8",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Both A and R are true, and R is the correct explanation of",
+          "B. Both A and R are true, and R is not the correct explanation of",
+          "C. A is true but R is false.",
+          "A is false but R is true."
+        ],
+        "correct": 0,
+        "challenge": true,
+        "text": "Assertion (A): Tallness of a pea plant is controlled by an enzyme. Reason (R): The gene for that enzyme makes proteins which help the plant to be tall."
+      },
+      {
+        "id": "BL-S8-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "In pea plants, round (R) and yellow (Y) are dominant and assort independently. An RrYy plant is crossed with rrYy. Of the offspring expected to have round yellow seeds, what fraction would produce only yellow seeds when self-pollinated?",
+        "reference": "Round yellow offspring are RrYY or RrYy in a 1 : 2 ratio. Only RrYY breeds true for yellow, so one of the three shares qualifies.",
+        "options": [
+          "1/8",
+          "1/4",
+          "1/3",
+          "1/2"
+        ],
+        "correct": 2
       }
     ]
   },
@@ -253,6 +435,23 @@
           "schemeFile": "X_086_Set-5 (31.5.1 to 31.5.3)  in ENGLISH.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "BL-S9-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "An object forms a real image twice its height in a concave mirror. Moving the object 30 cm farther from the mirror makes the real image half the object’s height. How far does the image move, and in which direction?",
+        "reference": "Using magnitudes, v = 2u gives u = 1.5f and v = 3f. With v = u/2, u = 3f and v = 1.5f. The object moves 1.5f = 30 cm, so the image moves the same distance towards the mirror.",
+        "options": [
+          "15 cm towards the mirror",
+          "30 cm towards the mirror",
+          "30 cm away from the mirror",
+          "45 cm towards the mirror"
+        ],
+        "correct": 1
       }
     ]
   },
@@ -297,6 +496,16 @@
     "note": "See CBSE Unit IV and teacher note",
     "questions": [
       {
+        "id": "BL-S11-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "Two fixed resistors connected in series across an ideal 12 V supply dissipate 8 W in total. In parallel across the same supply they dissipate 36 W in total. Find their resistances. Each resistor is rated at 18 W. Determine which connections are safe and find the largest voltage that can safely be applied to the parallel pair.",
+        "reference": "The series resistance is 144/8 = 18 Ω and the parallel resistance is 144/36 = 4 Ω. Their product is 72 Ω², giving 6 Ω and 12 Ω. Series is safe since total power is 8 W. In parallel the powers are 24 W and 12 W, so the 6 Ω resistor would overload. The limit is √(18 × 6) = 6√3 V."
+      },
+      {
         "id": "CB26-31-5-1-37",
         "text": "(a) Why does an electric bulb become dim when an electric heater in parallel circuit is switched ON ?\n(b) How to connect three resistors each of resistance 8 Ω, so that the equivalent resistance of the combination is 12 Ω ? Draw diagram of the combination and justify your answer.",
         "marks": 3,
@@ -309,6 +518,18 @@
           "schemeFile": "X_086_Set-5 (31.5.1 to 31.5.3)  in ENGLISH.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-s-36",
+        "source": {
+          "kind": "sample",
+          "page": 13,
+          "number": "36",
+          "file": "Science"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "A student needs to make a 0.12 Ω resistor. She has some copper wire of 0.80 mm diameter. Resistivity of copper is 1.8 × 10⁻⁸ Ωm (i) Determine the cross-sectional area of the wire. (ii) Calculate the length of wire required for the 0.12 Ω resistor."
       }
     ]
   },
@@ -365,6 +586,61 @@
           "schemeFile": "X_086_Set-5 (31.5.1 to 31.5.3)  in ENGLISH.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-s-6",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "6",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "(i), (ii), (iii)",
+          "(ii), (iii), (iv)",
+          "(iii), (iv), (v)",
+          "(i), (iv), (v)"
+        ],
+        "correct": 1,
+        "text": "Which are the correct statements related to ozone? (i) Ozone layer helps in increasing the UV radiations reaching earth. (ii) Ozone is a deadly poison. (iii) Ozone layer shields the earth from UV radiations. (iv) Ozone layer prevents UV rays which cause skin cancer. (v) Ozone is formed with the help of Chloroflurocarbons."
+      },
+      {
+        "id": "SP26-s-7",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "7",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Organic farming",
+          "Increase in tree plantation",
+          "Use of plastic as packaging material",
+          "Composting of kitchen waste"
+        ],
+        "correct": 2,
+        "text": "Which of the following human activities has resulted in an increase of non-biodegradable substances?"
+      },
+      {
+        "id": "SP26-s-9",
+        "source": {
+          "kind": "sample",
+          "page": 2,
+          "number": "9",
+          "file": "Science"
+        },
+        "marks": 1,
+        "options": [
+          "Both A and R are true, and R is the correct explanation of",
+          "B. Both A and R are true, and R is not the correct explanation of",
+          "C. A is true but R is false.",
+          "A is false but R is true."
+        ],
+        "correct": 3,
+        "challenge": true,
+        "text": "Assertion (A): Vulture will always have the least amount of pesticides in a food chain. Reason (R): Vulture occupies the last trophic level and it gets only 10% of energy of the previous trophic level."
       }
     ]
   },

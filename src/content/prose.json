@@ -31,6 +31,18 @@
           "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "QB-F1-12i",
+        "source": {
+          "kind": "bank",
+          "page": 7,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "The people at the post-office contribute to put together whatever they can manage, for Lencho. (a) What do you think was the main reason behind their help? Would you have done the same if you were one of the employees? (b) As an employee, write about your perspective and reason(s) for contributing to the fund. The fact that you don’t want to say ‘no’ to a cause initiated by your boss, can also be an equally compelling reason!"
       }
     ]
   },
@@ -39,6 +51,18 @@
     "title": "Nelson Mandela – Long Walk to Freedom",
     "note": "",
     "questions": [
+      {
+        "id": "QB-F2-12i",
+        "source": {
+          "kind": "bank",
+          "page": 15,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Freedom is inconsequential if it is behind bars of prejudice and narrow mindedness. How would you explain this statement? Support your answer with suitable examples from the real world."
+      },
       {
         "id": "CB26-2-4-1-8v",
         "text": "What is the vision of freedom that comes through the speech of Nelson Mandela ?",
@@ -77,6 +101,18 @@
           "file": "English_Language_Literature/1160-3_2-4-3 English (Lang. & Lit.) (1).pdf",
           "schemeFile": "184_2_4_3 English (Lang & Lit).pdf"
         }
+      },
+      {
+        "id": "SP26-e-8III",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "8III",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "How can Nelson Mandela’s vision of ‘liberating both the oppressed and the oppressor’ be applied in modern-day societies to address issues of inequality and discrimination? (Nelson Mandela – Long Walk to Freedom)"
       }
     ]
   },
@@ -85,6 +121,18 @@
     "title": "Stories About Flying",
     "note": "",
     "questions": [
+      {
+        "id": "QB-F3-12i",
+        "source": {
+          "kind": "bank",
+          "page": 28,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Imagine that the narrator shared his story with friends and family once he got home. One of them, a spiritual leader, decided to incorporate the story as part of his weekly sermon to the congregation. Another friend, a psychologist, worked the story into his next lecture on survival instinct and crisis management. Do you think the two interpretations of the story would be different? If so, how? What insights might the narrator get about his mysterious experience, if he were to attend both the sessions?"
+      },
       {
         "id": "CB26-2-4-1-8ii",
         "text": "Bring out the literal and metaphorical meaning of the word “plunge” with reference to the young seagull who failed to muster up the courage to the plunge. (Stories About Flying)",
@@ -149,6 +197,18 @@
     "note": "",
     "questions": [
       {
+        "id": "QB-F4-12i",
+        "source": {
+          "kind": "bank",
+          "page": 42,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Your teacher has organised a debate and you have been asked to speak on: ‘Consequences and Positive Reinforcements Have a Great Impact on Student Behaviour’. Write the debate script with three-four points to supplement your stand, either as a proposition speaker or as an opposition one."
+      },
+      {
         "id": "CB26-2-5-2-8i",
         "text": "In ‘From the Diary of Anne Frank’, how does Anne’s relationship with her diary help her cope with isolation and the fear of hiding ?",
         "marks": 3,
@@ -196,6 +256,18 @@
     "title": "Glimpses of India",
     "note": "",
     "questions": [
+      {
+        "id": "SP26-e-10A",
+        "source": {
+          "kind": "sample",
+          "page": 12,
+          "number": "10A",
+          "file": "EnglishL"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "How does literature like ‘The Baker from Goa,’ ‘Coorg,’ and ‘Tea from Assam’ contribute to promoting tourism and raising awareness about regional cultures and traditions?"
+      },
       {
         "id": "CB26-2-4-1-8i",
         "text": "How are the cultural and social fabric of Goa closely knit together with the traditional baker and his bread ? (Glimpses of India)",
@@ -284,6 +356,17 @@
           "file": "English_Language_Literature/1160-2_2-4-2 English (Lang. & Lit.) (1).pdf",
           "schemeFile": "184_2_4_2 English (Lang & Lit).pdf"
         }
+      },
+      {
+        "id": "SP26-e-8I",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "8I",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "text": "Otters are known for their peculiar behavioural traits. Support this statement with reference to any two traits mentioned in ‘Mijbil the Otter.’"
       }
     ]
   },
@@ -385,6 +468,18 @@
           "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
           "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
         }
+      },
+      {
+        "id": "SP26-e-8V",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "8V",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "How does Chubukov’s reaction to Lomov’s marriage proposal reflect his priorities and values? (The Proposal)"
       }
     ]
   }

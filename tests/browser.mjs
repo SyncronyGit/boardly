@@ -142,7 +142,7 @@ try {
     assert.equal(await p.locator(".chapterRow").count(), 14);
     await p.locator(".chapterRow").filter({ hasText: "Probability" }).click();
     await click("Start practice");
-    await p.getByText("Question 1 of 1", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 3", { exact: true }).waitFor();
     await click("Bookmark");
     await click("Save and exit");
     await p.waitForURL("**/#/");
@@ -166,6 +166,7 @@ try {
     await select("Subject", "Science");
     await select("Chapter", "S11");
     await p.getByText(/See CBSE Unit IV/).waitFor();
+    await select("Source", "Board exams");
     await click("Start 1 question");
     await p.locator("textarea").waitFor();
     await p.getByRole("heading", { name: "Electricity" }).waitFor();
@@ -179,14 +180,14 @@ try {
       .click();
     await p.getByText(/First Flight · Prose · Chapter 5/).waitFor();
     await click("Start practice");
-    await p.getByText("Question 1 of 4", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 5", { exact: true }).waitFor();
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await click("Search all chapters");
     await p.getByRole("searchbox").fill("AI project cycle");
     await p.locator(".chapterRow").filter({ hasText: "Revisiting AI" }).click();
     await click("Start practice");
-    await p.getByText("Question 1 of 2", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 4", { exact: true }).waitFor();
     await check(p, "longChapter");
     await click("Save and exit");
     await p.waitForURL("**/#/");
@@ -244,6 +245,23 @@ try {
     assert.equal(await p.locator("table tbody tr").count(), 7);
     assert.equal(await p.locator("table tbody td").last().textContent(), "10");
     await check(p, "statistics");
+    await p.goto(root + "#/chapter/M14");
+    await select("Source", "Boardly originals");
+    await select("Question type", "MCQ");
+    await click("Start 1 question");
+    await p.getByText(/Boardly original · Challenge/).waitFor();
+    await p.getByRole("button", { name: /5\/18/ }).click();
+    await click("Check answer");
+    await p.getByText("Correct!", { exact: true }).waitFor();
+    await check(p, "mcq");
+    await click("Submit");
+    await click("Submit answers");
+    await p.getByText(/1 \/ 1 · 100%/).waitFor();
+    await p.goto(root + "#/chapter/S8");
+    await select("Source", "Sample papers");
+    await select("Question type", "MCQ");
+    await click("Start 2 questions");
+    await p.getByText(/CBSE sample paper 2025/).waitFor();
     await ctx.close();
     console.log("Passed practice, persistence, import and review at", width);
   }

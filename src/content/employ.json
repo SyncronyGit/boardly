@@ -3,35 +3,97 @@
     "id": "U1",
     "title": "Communication Skills – II",
     "note": "",
-    "questions": [],
+    "questions": [
+      {
+        "id": "SP26-a-6",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "6",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "What is a pronoun? Give an example."
+      }
+    ],
     "unit": 1
   },
   {
     "id": "U2",
     "title": "Self-Management Skills – II",
     "note": "",
-    "questions": [],
+    "questions": [
+      {
+        "id": "SP26-a-7",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "7",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "List four steps to build self-motivation."
+      }
+    ],
     "unit": 2
   },
   {
     "id": "U3",
     "title": "ICT Skills – II",
     "note": "",
-    "questions": [],
+    "questions": [
+      {
+        "id": "SP26-a-8",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "8",
+          "file": "AI"
+        },
+        "marks": 2,
+        "challenge": true,
+        "text": "“Security break is leakage of information stored in a computer”. Explain two ways in which personal information can be lost or leaked."
+      }
+    ],
     "unit": 3
   },
   {
     "id": "U4",
     "title": "Entrepreneurial Skills – II",
     "note": "",
-    "questions": [],
+    "questions": [
+      {
+        "id": "SP26-a-9",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "9",
+          "file": "AI"
+        },
+        "marks": 2,
+        "challenge": true,
+        "text": "Reema runs a small handmade soap business. Every morning, she decides what products to make, how many soaps to produce, and where to sell them. She also arranges raw materials and assigns tasks to her staff. From the paragraph, identify and write the two functions of an entrepreneur that are being described."
+      }
+    ],
     "unit": 4
   },
   {
     "id": "U5",
     "title": "Green Skills – II",
     "note": "",
-    "questions": [],
+    "questions": [
+      {
+        "id": "SP26-a-10",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "10",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "What is organic farming? Mention any two benefits of practising organic farming."
+      }
+    ],
     "unit": 5
   }
 ]

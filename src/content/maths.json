@@ -44,6 +44,17 @@
           "file": "Mathematics_Standard/1171-1_30-4-1  (Mathematics Standard).pdf",
           "schemeFile": "MS_X_041_Mathematics_30-4-1_2025-26 (1).pdf"
         }
+      },
+      {
+        "id": "SP26-m-27",
+        "source": {
+          "kind": "sample",
+          "page": 5,
+          "number": "27",
+          "file": "MathsStandard"
+        },
+        "marks": 3,
+        "text": "In a workshop, the number of teachers of English, Hindi and Science are 36, 60 and 84 respectively. Find the minimum number of rooms required, if in each room the same number of teachers are to be seated and all of them being of the same subject."
       }
     ]
   },
@@ -65,6 +76,23 @@
           "schemeFile": "MS_X_041_Mathematics_30-4-1_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "BL-M2-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "The non-zero roots α and β of x² − 11x + k satisfy α² + β² = 77. Without finding either root, determine (α/β)² + (β/α)².",
+        "reference": "αβ = (121 − 77)/2 = 22. Hence α/β + β/α = 77/22 = 7/2. Squaring and subtracting 2 gives 41/4.",
+        "options": [
+          "7/2",
+          "49/4",
+          "41/4",
+          "33/4"
+        ],
+        "correct": 2
       }
     ]
   },
@@ -112,6 +140,17 @@
           "file": "Mathematics_Standard/1172-1_30-5-1  (Mathematics Standard).pdf",
           "schemeFile": "MS_X_041_Mathematics_30-5-1_2025-26 (1).pdf"
         }
+      },
+      {
+        "id": "SP26-m-31A",
+        "source": {
+          "kind": "sample",
+          "page": 5,
+          "number": "31A",
+          "file": "MathsStandard"
+        },
+        "marks": 3,
+        "text": "The monthly income of Aryan and Babban are in the ratio 3:4 and their monthly expenditures are in ratio 5:7. If each saves ₹ 15,000 per month, find their monthly incomes."
       }
     ]
   },
@@ -175,6 +214,28 @@
           "schemeFile": "MS_X_041_Mathematics_30-5-2_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-m-32",
+        "source": {
+          "kind": "sample",
+          "page": 6,
+          "number": "32",
+          "file": "MathsStandard"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "A train travels at a certain average speed for a distance of 63km and then travels at a distance of 72km at an average speed of 6km/hr more than its original speed. If it takes 3 hours to complete the total journey, what is the original average speed?"
+      },
+      {
+        "id": "BL-M4-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "Two taps together fill an empty tank in 6 hours. The slower tap alone takes 5 hours longer than the faster one. Both run for 2 hours, then the faster tap is closed and a drain that empties a full tank in 30 hours is opened. Find each tap’s individual filling time and the total time from the start until the tank is full. Justify the root you select.",
+        "reference": "Let the faster time be x. Then 1/x + 1/(x + 5) = 1/6, giving (x − 10)(x + 3) = 0. Reject −3 hours. The times are 10 and 15 hours. After two hours 2/3 remains. The net rate is 1/15 − 1/30 = 1/30 tank per hour. Total time is 2 + 20 = 22 hours."
       }
     ]
   },
@@ -210,6 +271,23 @@
           "schemeFile": "MS_X_041_Mathematics_30-5-1_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "BL-M5-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "The first 10 terms of an AP sum to 175 and the first 20 sum to 650. What is the sum of the terms among the first 20 that are divisible by 5 and occupy odd-numbered positions?",
+        "reference": "The difference between the two blocks of ten is 300 = 100d. Thus d = 3 and a = 4. Multiples of 5 occur at positions 3, 8, 13 and 18. Positions 3 and 13 contribute 10 + 40.",
+        "options": [
+          "50",
+          "80",
+          "130",
+          "65"
+        ],
+        "correct": 0
       }
     ]
   },
@@ -231,6 +309,16 @@
           "schemeFile": "MS_X_041_Mathematics_30-5-1_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "BL-M6-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "In triangle ABC, D lies on AB and E lies on AC with DE parallel to BC. BE and CD meet at P. The areas of triangles PDE and PBC are 16 cm² and 81 cm². Prove that triangles PDB and PEC have equal areas, then find the area of triangle ADE. Show why the answer is unique.",
+        "reference": "PDE and PCB are similar, so DE/BC = PD/PC = PE/PB = 4/9. PDB and PEC each have area 36 cm² by comparing bases on the diagonals with equal altitudes. The trapezium has area 169 cm². ADE and ABC are similar with area ratio 16/81. Thus 65/81 of ABC is 169 and ADE is uniquely 169 × 16/65 = 41.6 cm²."
       }
     ]
   },
@@ -435,6 +523,16 @@
           "schemeFile": "MS_X_041_Mathematics_30-5-1_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "BL-M13-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "The class intervals are 0–10, 10–20, 20–30, 30–40 and 40–50. Their frequencies are 5, p, 20, q and 5 respectively. The total frequency is 60 and the median is 27.5. Recover p and q and calculate the mean. If five observations are then moved from 30–40 to 10–20, find the new median and explain whether it changes by the same amount as the grouped mean.",
+        "reference": "p + q = 30. Using 27.5 = 20 + (30 − 5 − p) × 10/20 gives p = 10, q = 20. The mean is 1600/60 = 26⅔. After transfer the median is 20 + (30 − 20) × 10/20 = 25. The median drops by 2.5 but the grouped mean drops by 100/60 = 1⅔."
       }
     ]
   },
@@ -456,6 +554,35 @@
           "schemeFile": "MS_X_041_Mathematics_30-4-1_2025-26 (1).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-m-30",
+        "source": {
+          "kind": "sample",
+          "page": 5,
+          "number": "30",
+          "file": "MathsStandard"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "On a particular day, Vidhi and Unnati couldn’t decide on who would get to drive the car. They had one coin each and flipped their coin exactly three times. The following was agreed upon: 1. If Vidhi gets two heads in a row, she would drive the car 2. If Unnati gets a head immediately followed by a tail, she would drive the car. Who has greater probability to drive the car that day? Justify your answer."
+      },
+      {
+        "id": "BL-M14-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "Two fair dice are rolled together. What is the probability that the product is divisible by 6 and the sum is odd?",
+        "reference": "One die must be even. For an even result of 6 the other die can show 1, 3 or 5. For an even result of 2 or 4 the other die must show 3. Both orders count, giving 10 outcomes out of 36.",
+        "options": [
+          "1/6",
+          "1/4",
+          "1/3",
+          "5/18"
+        ],
+        "correct": 3
       }
     ]
   }

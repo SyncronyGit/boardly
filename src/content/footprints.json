@@ -19,6 +19,18 @@
         "challenge": true
       },
       {
+        "id": "SP26-e-11B",
+        "source": {
+          "kind": "sample",
+          "page": 12,
+          "number": "11B",
+          "file": "EnglishL"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Comment critically on the role of the Surgery in the ‘The Triumph of Surgery’."
+      },
+      {
         "id": "CB26-2-5-1-9iii",
         "text": "In ‘A Triumph of Surgery’, how does Tricki’s condition reflect the consequences of pampering pets excessively ? What does this suggest about human attachment ?",
         "marks": 3,
@@ -92,6 +104,18 @@
           "file": "English_Language_Literature/1160-2_2-4-2 English (Lang. & Lit.) (1).pdf",
           "schemeFile": "184_2_4_2 English (Lang & Lit).pdf"
         }
+      },
+      {
+        "id": "SP26-e-9II",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "9II",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "Briefly evaluate the validity of the adage ‘Values are caught, not taught’, in the context of the relationship between Anil and Hari Singh in ‘The Thief’s Story’."
       }
     ]
   },
@@ -100,6 +124,18 @@
     "title": "The Midnight Visitor",
     "note": "",
     "questions": [
+      {
+        "id": "SP26-e-11A",
+        "source": {
+          "kind": "sample",
+          "page": 12,
+          "number": "11A",
+          "file": "EnglishL"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "How does the author use the narrative technique of misdirection in 'The Midnight Visitor', to enhance the suspense and the story’s unexpected ending?"
+      },
       {
         "id": "CB26-2-5-3-9ii",
         "text": "How does the setting of the hotel room become a tool in Ausable’s plan to defeat Max ? (The Midnight Visitor)",
@@ -291,6 +327,18 @@
           "schemeFile": "184 2_3_1 English (Lang & Lit).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-e-9I",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "9I",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "How does ‘The Necklace’ illustrate the significance of honesty as the key element for leading a happy and stress-free life?"
       }
     ]
   },

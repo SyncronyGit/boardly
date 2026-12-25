@@ -54,11 +54,19 @@ export async function questions(c: Chapter): Promise<Question[]> {
   return list.default.map((q: Question) => ({
     ...q,
     context:
-      c.subject === "English" && [3, 6].includes(q.marks)
-        ? q.marks === 6
-          ? "100–120 words"
-          : "40–50 words"
-        : undefined,
+      q.source.kind === "sample" &&
+      c.subject === "English" &&
+      q.source.number.startsWith("8")
+        ? "About 50 words"
+        : q.source.kind === "sample" && c.subject === "AI (417)"
+          ? q.marks === 4
+            ? "50–80 words"
+            : "20–30 words"
+          : c.subject === "English" && [3, 6].includes(q.marks)
+            ? q.marks === 6
+              ? "100–120 words"
+              : "40–50 words"
+            : undefined,
     chapterId: c.id,
     chapter: c.title,
     book: c.book,
@@ -131,6 +139,7 @@ const schemes: Record<number, Record<string, string>> = {
   },
 };
 export function archives(q: Question) {
+  if (q.source.kind) throw Error("Expected an exam paper");
   const { year } = q.source;
   const paper = papers.find(
     (p) =>
@@ -154,7 +163,19 @@ export function archives(q: Question) {
   };
 }
 export function citation(q: Question) {
-  const { year, paper, number, page } = q.source;
+  const s = q.source;
+  if (s.kind === "original") return "Boardly original · Challenge";
+  if (s.kind)
+    return (
+      (s.kind === "sample"
+        ? "CBSE sample paper 2025–26"
+        : "CBSE English question bank") +
+      " · Q" +
+      s.number +
+      " · p. " +
+      s.page
+    );
+  const { year, paper, number, page } = s;
   return (
     "CBSE " +
     year +
@@ -167,4 +188,21 @@ export function citation(q: Question) {
     " · p. " +
     page
   );
+}
+
+export function supplement(q: Question) {
+  const root = "https://cbseacademic.nic.in/web_material/";
+  const s = q.source;
+  if (!s.kind || s.kind === "original") return;
+  if (s.kind === "bank")
+    return {
+      pdf: root + "QuestionBank/ClassX/EnglishX.pdf#page=" + s.page,
+      scheme: undefined,
+    };
+  const base =
+    root +
+    (s.file === "AI"
+      ? "Curriculum26/SQP_MS_X/417_AI_"
+      : "SQP/ClassX_2025_26/" + s.file + "-");
+  return { pdf: base + "SQP.pdf#page=" + s.page, scheme: base + "MS.pdf" };
 }

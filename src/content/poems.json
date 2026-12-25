@@ -5,6 +5,30 @@
     "note": "",
     "questions": [
       {
+        "id": "QB-V1-12i",
+        "source": {
+          "kind": "bank",
+          "page": 11,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "As a crow you feel highly injured by the incorrect perception humans have about your species. Imagine yourself to be a crow and write your opinion about this prejudice. Make a case for breaking stereotypes."
+      },
+      {
+        "id": "QB-V1-12ii",
+        "source": {
+          "kind": "bank",
+          "page": 11,
+          "number": "12ii",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Imagine that Frost is of present day and has been invited to write for an e- zine - “Teen Talk”. He chooses to draw upon his experience with the crow and the dusting of snow to share his thoughts on ‘Every cloud has a silver lining’. As Frost, express your thoughts for the e-zine."
+      },
+      {
         "id": "CB26-2-4-1-8iv",
         "text": "“Dust of Snow” presents the polar opposites black and white in a colour pallet. Justify, that ‘black’ and ‘white’ signify something deeper than the superficial meaning in the poem.",
         "marks": 3,
@@ -121,6 +145,18 @@
     "note": "",
     "questions": [
       {
+        "id": "QB-V4-12i",
+        "source": {
+          "kind": "bank",
+          "page": 33,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Imagine the poet meets Mijbil, the otter. Write a detailed account of the characteristics the poet could use for her poem, if she were to write about telling an otter."
+      },
+      {
         "id": "CB26-2-5-1-8i",
         "text": "What lesson does the poet convey about nature in ‘How to Tell Wild Animals’ ?",
         "marks": 3,
@@ -140,6 +176,30 @@
     "title": "The Ball Poem",
     "note": "",
     "questions": [
+      {
+        "id": "QB-V5-12i",
+        "source": {
+          "kind": "bank",
+          "page": 37,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "The poem deals with a child understanding loss for the first time. Matches and championships too, deal with a different sense of loss. Explain how games and sports are a good way to train children to take losses in their stride"
+      },
+      {
+        "id": "QB-V5-12ii",
+        "source": {
+          "kind": "bank",
+          "page": 37,
+          "number": "12ii",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "If the Buddha were to summarise the life lesson of “The Ball Poem’, what would that sermon be? Think and create this address for people of your age."
+      },
       {
         "id": "CB25-2-2-1-8ii",
         "text": "How does “The Ball Poem” by John Berryman explore the theme of loss and its profound impact on an individual’s emotional state and perception of the world ? (The Ball Poem)",
@@ -188,6 +248,18 @@
           "schemeFile": "184_2_4_3 English (Lang & Lit).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-e-8II",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "8II",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "How does the use of repetition in the poem ‘Amanda!’ highlight the speaker's expectations and Amanda's responses?"
       }
     ]
   },
@@ -196,6 +268,18 @@
     "title": "The Trees",
     "note": "",
     "questions": [
+      {
+        "id": "SP26-e-10B",
+        "source": {
+          "kind": "sample",
+          "page": 12,
+          "number": "10B",
+          "file": "EnglishL"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "The poems, ‘The Trees’ and ‘A Tiger in the Zoo’ resonate the theme of importance of freedom and the desire to break free from any kind of dominance. Examine."
+      },
       {
         "id": "CB25-2-2-2-8iv",
         "text": "Describe how the poem ‘The Trees’ brings out the conflict between man and nature.",
@@ -218,6 +302,30 @@
     "note": "",
     "questions": [
       {
+        "id": "QB-V8-12i",
+        "source": {
+          "kind": "bank",
+          "page": 81,
+          "number": "12i",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "In the poem “Fog”, the poet features the fog as animated. If you had to write a similar poem for one other natural phenomenon, which animal would you use to convey the characteristics of that particular phenomena? Justify, in detail, your choice of animal corresponding to it by bringing out similarities."
+      },
+      {
+        "id": "QB-V8-12ii",
+        "source": {
+          "kind": "bank",
+          "page": 81,
+          "number": "12ii",
+          "file": "bank"
+        },
+        "marks": 6,
+        "challenge": true,
+        "text": "Do you agree with the poet’s comparison of fog to a cat or do you feel some other image would have done justice to the poem? Justify your answer by substantiating your claims with examples."
+      },
+      {
         "id": "CB26-2-3-1-7b",
         "text": "The fog comes\non little cat feet.\nIt sits looking\nover harbour and city\non silent haunches\nand then moves on.\n(Fog)\n(i) Examine the strategic use of imagery in the above lines. 1\n(ii) How does the poet portray the relationship between nature and the urban environment ? 2\n(iii) On the basis of the extract, select the correct option.\nThe image of a cat moving “on little cat feet” evokes : 1\n(A) softness\n(B) roughness\n(C) wilderness\n(D) hardness\n(iv) Fill in the blank with the appropriate option from the brackets : 1\nIn the given extract, the tone of the poet is __________ (playful and mysterious/cold and rough/pessimistic and aggressive).",
         "marks": 5,
@@ -230,6 +338,18 @@
           "schemeFile": "184 2_3_1 English (Lang & Lit).pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-e-8IV",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "8IV",
+          "file": "EnglishL"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "How does the line ‘and then moves on’ reflect the transient nature of the fog thereby contributing to the poem's deeper message about life's impermanence? (Fog)"
       }
     ]
   },

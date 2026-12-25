@@ -170,7 +170,9 @@ export function Study({
         <div className="line">
           <span className="flex-1">
             {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
-            {q.challenge && <small className="block">Boardly challenge</small>}
+            {q.challenge && q.source.kind !== "original" && (
+              <small className="block">Boardly challenge</small>
+            )}
           </span>
           <button
             aria-label="Flag for review"

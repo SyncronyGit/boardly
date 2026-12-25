@@ -91,6 +91,17 @@
           "file": "087_Social_Science/32-3-3_Social Science.pdf",
           "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-24",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "24",
+          "file": "SocialScience"
+        },
+        "marks": 2,
+        "text": "Highlight any two key features of federalism."
       }
     ]
   },
@@ -124,6 +135,17 @@
           "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
           "schemeFile": "087_32_4_2_E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-25",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "25",
+          "file": "SocialScience"
+        },
+        "marks": 2,
+        "text": "‘Women in India face discrimination, disadvantages and oppression in many ways.’ Highlight any two aspects of life where you witness this inequality."
       }
     ]
   },
@@ -295,6 +317,30 @@
         }
       },
       {
+        "id": "SP26-g-27A",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "27A",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "‘Political parties play a significant role in the effective working of a democracy.’ Explain."
+      },
+      {
+        "id": "SP26-g-27B",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "27B",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "Analyse how the issue of leadership succession poses a challenge to political parties in India."
+      },
+      {
         "id": "CB25-32-1-1-28b",
         "text": "Why did India adopt the multiparty system ? Explain with suitable arguments.",
         "marks": 3,
@@ -395,6 +441,18 @@
           "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-g-26",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "26",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "‘Democracy leads to peaceful and harmonious life among citizens in every sphere.’ Support this statement with suitable arguments."
       }
     ]
   }

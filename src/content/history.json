@@ -235,6 +235,30 @@
           "file": "Social_Science/1183-3_32-5-3_Social Sc..pdf",
           "schemeFile": "32-5-3-E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-7A",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "7A",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "‘In Britain the formation of the nation-state was not the result of a sudden upheaval or revolution but was the result of a long-drawn-out process.’ Analyse this statement with suitable reasons."
+      },
+      {
+        "id": "SP26-g-7B",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "7B",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "‘The Treaty of Vienna was drawn up in 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars.’ Highlight the significant provisions of this treaty."
       }
     ]
   },
@@ -312,6 +336,30 @@
           "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-g-6A",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "6A",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "‘A variety of cultural processes played an important role in developing a sense of nationalism in India’. Support the statement with suitable examples."
+      },
+      {
+        "id": "SP26-g-6B",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "6B",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "Salt March 'became an effective tool of resistance against colonialism.’ Analyse the statement with suitable reasons."
       }
     ]
   },
@@ -345,6 +393,28 @@
           "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
           "schemeFile": "32-5-1-E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-5A",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "5A",
+          "file": "SocialScience"
+        },
+        "marks": 2,
+        "text": "“The Silk route was a good example of vibrant pre-modern trade and cultural links between distant parts of the world.” Explain the statement with any two examples."
+      },
+      {
+        "id": "SP26-g-5B",
+        "source": {
+          "kind": "sample",
+          "page": 3,
+          "number": "5B",
+          "file": "SocialScience"
+        },
+        "marks": 2,
+        "text": "‘Sometimes the new crops could make the difference between life and death.’. Explain the statement with any two examples."
       }
     ]
   },

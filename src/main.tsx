@@ -262,8 +262,8 @@ function App() {
             <h2>Local data</h2>
             <p>
               Drafts, marks and bookmarks live in this browser. Clearing site
-              data removes them. Only board attempts count toward progress. Your
-              download includes written answers and archived attempts from
+              data removes them. Only active questions count toward progress.
+              Your download includes written answers and archived attempts from
               earlier versions. Keep it private.
             </p>
             <div className="flex gap-3 flex-wrap">
@@ -332,8 +332,8 @@ function App() {
               include personal details. Read the feedback there and follow the
               return link in the original browser. If it fails, paste the B1
               code under Progress. You can also mark your work yourself using
-              the CBSE marking scheme linked in Answer review. Find the paper
-              code and question number in the downloaded archive.
+              Answer review and the linked marking scheme where available. Find
+              the paper code and question number in the downloaded archive.
             </p>
             <h3>What counts toward progress?</h3>
             <p>
@@ -344,14 +344,16 @@ function App() {
             <h3>Content and privacy</h3>
             <p>
               Version {__VERSION__} includes selected questions from CBSE Class
-              10 board papers from 2025 and 2026. Only chapters with sourced
-              questions appear in practice. Each side of a printed choice can be
-              practised separately. Higher marks come first by default. Choose
-              Challenge set where available for questions selected by Boardly
-              for analysis, application or multi-step work. CBSE does not assign
-              these labels. Boardly is independent of CBSE and NCERT. Marks are
-              estimates for revision. Your attempts stay in this browser unless
-              you share or export them.
+              10 board papers from 2025 and 2026, sample papers, the CBSE
+              English question bank and labelled Boardly originals. Select Board
+              exams under Source for past papers only. Only chapters with
+              available questions appear in practice. Each side of a printed
+              choice can be practised separately. Higher marks come first by
+              default. Choose Challenge set where available for questions
+              selected by Boardly for analysis, application or multi-step work.
+              CBSE does not assign these labels. Boardly is independent of CBSE
+              and NCERT. Marks are estimates for revision. Your attempts stay in
+              this browser unless you share or export them.
             </p>
             <h3>What should I revise for Science?</h3>
             <p>

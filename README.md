@@ -1,29 +1,34 @@
 # Boardly
 
-[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.3.0
+[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.4.0
 
-Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Each question comes from a [CBSE board exam](https://www.cbse.gov.in/cbsenew/question-paper.html) in 2025 or 2026. The question links to the paper archive. Use its paper code, set, question number and page to find the source. Answer review links to [CBSE marking schemes](https://www.cbse.gov.in/cbsenew/marking-scheme.html) and names the matching PDF.
+Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select **Board exams** under Source for past papers only, or choose from the other sources available in your chapter. Choose **MCQ** under Question type for automatically scored questions.
 
-## Board paper selection
+## Question library
 
 | Subject | Available chapters and units | Questions |
 | --- | ---: | ---: |
-| Social Science | 19 | 122 |
-| Mathematics Standard | 14 | 26 |
-| Science | 13 | 20 |
-| English Language and Literature | 29 | 65 |
-| Artificial Intelligence (417) | 5 | 7 |
-| **Total** | **80** | **240** |
+| Social Science | 19 | 146 |
+| Mathematics Standard | 14 | 36 |
+| Science | 13 | 38 |
+| English Language and Literature | 29 | 87 |
+| Artificial Intelligence (417) | 10 | 24 |
+| **Total** | **85** | **331** |
 
-The library contains selected written questions from 35 papers. A separately offered alternative or literature subquestion counts as one item. Some multi-part questions retain an internal choice. Line breaks, symbols, tables and spacing are formatted for the screen. Comparisons between two texts stay intact under one chapter. Subjects lists 22 further chapters and units without questions. This selection does not cover every board question or guarantee current assessment scope. Check the [2026–27 syllabus links](https://syncronygit.github.io/boardly/#/help).
+- 240 questions from 35 [CBSE board papers](https://www.cbse.gov.in/cbsenew/question-paper.html) with [marking schemes](https://www.cbse.gov.in/cbsenew/marking-scheme.html).
+- 70 questions from the official 2025–26 [Class X sample papers](https://cbseacademic.nic.in/SQP_CLASSX_2025-26.html) and [AI sample paper](https://cbseacademic.nic.in/skill-education-sqp.html). Each has a link to the corresponding marking scheme.
+- 11 extended responses from the [Class X English question bank](https://cbseacademic.nic.in/qbclass10.html). Boardly assigns six practice marks each.
+- 10 Boardly originals with worked solutions, including six MCQs and four five-mark problems.
+
+A separately offered alternative or literature subquestion counts as one item. Some multi-part questions retain an internal choice. Line breaks, symbols, tables and spacing are formatted for the screen. Comparisons between two texts stay intact under one chapter. Subjects lists 17 further chapters and units without questions. This selection does not cover every board question or guarantee current assessment scope. Check the [2026–27 syllabus links](https://syncronygit.github.io/boardly/#/help).
 
 ## Practise
 
-- Choose **Challenge set** for the 152 questions selected across 70 chapters for analysis, application or multi-step work. Boardly makes these selections. Marks come from CBSE.
+- Choose **Challenge set** for the 214 questions selected across 74 chapters for analysis, application or multi-step work. Boardly makes these selections. Practice marks on bank and original items are assigned by Boardly.
 - Use **Quick quiz** for up to three questions, prioritising less recently answered items. Customise the length, exam year, marks, timer and shuffle for a single chapter. Higher marks come first by default.
 - Bookmark questions, flag answers, pause, or pick up a draft from Progress. Alt + Left and Alt + Right move between questions.
 - Submitted answers count towards the daily goal. Only the first answer to a distinct question earns XP. Scores do not grant rewards.
-- Review the official marking scheme and retry missed questions or the whole set. Earlier generated sets are excluded from practice, results, XP and bookmarks. Settings exports the saved archive along with current progress.
+- Review the answer or linked marking scheme where available and retry missed questions or the whole set. Earlier generated sets are excluded from practice, results, XP and bookmarks. Settings exports the saved archive along with current progress.
 
 ## Written answers
 
@@ -51,7 +56,7 @@ The default base is /boardly/. Set VITE_BASE=/ for a root deployment. Navigation
 
 [books.json](src/content/books.json) maps subjects and books to JSON files in src/content. Each file holds an ordered chapter array. Use a stable chapter ID, title, assessment note and questions. Supply a numeric unit for a workbook or AI unit to retain its published numbering. See [geography.json](src/content/geography.json) for examples.
 
-Use only genuine exam items. Exclude sample, adapted, generated and textbook-only material. Check the printed page, including symbols, diagrams, subparts, choices and marks. Copy the wording and preserve original numbers. Use the stable ID pattern in the existing JSON and provide source.year, paper, number, page, file and schemeFile. Match both archive members on CBSE’s website. Register any new year and subject links in src/content/index.ts and update the catalogue checks. Set challenge to true only after reviewing the reasoning required. Keep empty chapters in the subject file. Restart the dev server after edits.
+Reserve CB IDs for genuine exams. Identify other sources with source.kind set to sample, bank or original. Include the source file, page and number for published items, or a worked solution for originals. MCQs require four options and a zero-based correct index. For board items, use the following process. Check the printed page, including symbols, diagrams, subparts, choices and marks. Copy the wording and preserve original numbers. Use the stable ID pattern in the existing JSON and provide source.year, paper, number, page, file and schemeFile. Match both archive members on CBSE’s website. Register any new year and subject links in src/content/index.ts and update the catalogue checks. Set challenge to true only after reviewing the reasoning required. Keep empty chapters in the subject file. Restart the dev server after edits.
 
 Keep official papers and textbooks outside the repository. See [PROJECT.md](PROJECT.md) for decisions and [CHANGELOG.md](CHANGELOG.md) for release notes.
 

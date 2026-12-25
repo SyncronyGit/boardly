@@ -34,6 +34,68 @@ for (const [subject, books] of Object.entries(read("books"))) {
       }
       const prompts = new Set();
       for (const q of questions) {
+        if (q.source?.kind) {
+          const { kind, page, file, number } = q.source;
+          assert(
+            !ids.has(q.id) &&
+              /^[a-zA-Z0-9-]+$/.test(q.id) &&
+              hasText(q.text) &&
+              !prompts.has(q.text),
+            q.id,
+          );
+          ids.add(q.id);
+          prompts.add(q.text);
+          assert(
+            Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= 6,
+            q.id,
+          );
+          if (kind === "original")
+            assert(
+              q.id.startsWith("BL-") && hasText(q.reference) && q.challenge,
+              q.id,
+            );
+          else {
+            assert(
+              Number.isInteger(page) &&
+                page > 0 &&
+                hasText(number) &&
+                !q.reference,
+              q.id,
+            );
+            if (kind === "bank")
+              assert(
+                file === "bank" &&
+                  subject === "English" &&
+                  q.id.startsWith("QB-"),
+                q.id,
+              );
+            else
+              assert(
+                kind === "sample" &&
+                  q.id.startsWith("SP26-") &&
+                  file ===
+                    {
+                      "Social Science": "SocialScience",
+                      Mathematics: "MathsStandard",
+                      English: "EnglishL",
+                      Science: "Science",
+                      "AI (417)": "AI",
+                    }[subject],
+                q.id,
+              );
+          }
+          if (q.options)
+            assert(
+              q.marks === 1 &&
+                q.options.length === 4 &&
+                new Set(q.options).size === 4 &&
+                q.options.every(hasText) &&
+                Number.isInteger(q.correct) &&
+                q.options[q.correct],
+              q.id,
+            );
+          continue;
+        }
         const { year, paper, number, page, file, schemeFile } = q.source ?? {};
         const expected = {
           "Social Science": "32",
@@ -100,6 +162,7 @@ for (const [subject, books] of Object.entries(read("books"))) {
         number: unit ?? i + 1,
         title,
         note,
+        mcqs: questions.filter((q) => q.options).length,
         challenges: questions.filter((q) => q.challenge).length,
         ids: questions.map((q) => q.id),
       };

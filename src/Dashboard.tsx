@@ -206,7 +206,7 @@ export function Dashboard({
           </h2>
           <div className="meta">
             <BookOpen />
-            {current.ids.length} board question
+            {current.ids.length} question
             {current.ids.length === 1 ? "" : "s"} <i />
             <Layers />
             {count} done

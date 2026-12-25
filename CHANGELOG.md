@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+- Added 70 CBSE sample items, 11 English question bank prompts and 10 original challenges. All 240 past exam questions remain available.
+- Added source and format filters for chapter practice. The 20 MCQs support local marking and review.
+- Added five employability units, bringing coverage to 85 chapters and units.
+
 ## 0.3.0
 
 - Replaced generated practice with 240 written items from 35 CBSE board papers across 80 chapters and units. Listed 22 gaps in Subjects.

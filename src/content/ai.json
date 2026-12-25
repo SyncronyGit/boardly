@@ -19,6 +19,18 @@
         "challenge": true
       },
       {
+        "id": "SP26-a-17",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "17",
+          "file": "AI"
+        },
+        "marks": 4,
+        "challenge": true,
+        "text": "Read the case study below and answer the following questions: A school develops an AI system to shortlist students for a competitive scholarship. The algorithm is trained to prioritize students who complete online application forms quickly — assuming that faster completion reflects confidence, competence, and tech-savviness. However, students who are not fluent in English, or who do not have access to a computer at home, take longer to fill out the form. As a result, many deserving students are unfairly rejected by the algorithm. a) Identify two reasons why the algorithm gave biased results. b) Mention two bioethics principles that can help solve such a problem and explain how they apply."
+      },
+      {
         "id": "CB26-104-11",
         "text": "Explain the difference between sector-based and value-based ethical frameworks with one example of each.",
         "marks": 2,
@@ -30,6 +42,17 @@
           "file": "Artificial_Intelleigence.pdf",
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         }
+      },
+      {
+        "id": "SP26-a-11",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "11",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "What do you do in the second and third stages of an AI Project cycle?"
       }
     ],
     "unit": 1
@@ -52,6 +75,52 @@
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-a-18",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "18",
+          "file": "AI"
+        },
+        "marks": 4,
+        "challenge": true,
+        "text": "a) What is the name of the learning model that works with unlabeled data to identify hidden patterns or structures in the data? b) Name the two main categories of this learning model. c) Explain each category briefly and provide one example for each."
+      },
+      {
+        "id": "SP26-a-19",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "19",
+          "file": "AI"
+        },
+        "marks": 4,
+        "challenge": true,
+        "text": "Identify the name of the application of Machine Learning (ML) or Deep Learning (DL) being used in the following scenarios. a) A fitness tracker uses AI to monitor your heart rate and learn what is normal for you. One evening, while you're relaxing and watching a horror movie, the tracker suddenly flags a spike in your heart rate as an anomaly — thinking something might be wrong. b) A wildlife camera is equipped with AI to monitor animals in a forest. It not only records movement of animals, but also identifies and classifies them into categories like “bird”, “mammal”, “insect”, etc., c) A smart refrigerator is equipped with an internal camera and an AI system. One of its door features a display screen that shows a real-time image of the inside, capturing all the food items on various shelves. For each item, the system not only shows its actual image but also places an AI-generated label on top of it, such as: “Milk Carton”, “Apple”, “Ice Cream”. d) Imagine an app that helps you unlock your bike. Instead of typing a password, you simply scribble a numerical code like “5281” on your phone screen using your finger — even if your handwriting is a bit messy after a tough workout."
+      },
+      {
+        "id": "SP26-a-12",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "12",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "Identify the type of deep learning model. a) This deep learning model processes input images by learning to assign importance (weights and biases) to various features in the image, allowing it to distinguish one object from another. b) This deep learning model is inspired by the structure of the human brain. It can automatically extract features from large datasets without explicit programming. Each node in the network acts like a small machine learning algorithm."
+      },
+      {
+        "id": "SP26-a-13",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "13",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "How is reinforcement learning different from supervised and unsupervised learning?"
       }
     ],
     "unit": 2
@@ -74,6 +143,47 @@
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-a-20",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "20",
+          "file": "AI"
+        },
+        "marks": 4,
+        "challenge": true,
+        "text": "Read the following paragraph and answer the questions that follow: A school recently tested an AI model designed to predict whether students would pass or fail their final exams. Out of 100 students, the model correctly predicted that 40 students would pass and they actually did. It also correctly identified 30 students who were going to fail. However, the model predicted that 20 students would pass, but they ended up failing. Additionally, it predicted that 10 students would fail, but they actually passed. a) Draw the confusion matrix based on the above information. (2) b) Calculate the accuracy of this classification model. Show your working. (1) c) Write the total number of wrong predictions made by the model. (1)"
+      },
+      {
+        "id": "SP26-a-14",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "14",
+          "file": "AI"
+        },
+        "marks": 2,
+        "challenge": true,
+        "text": "What is model evaluation in machine learning, and how does it help improve an AI model?"
+      },
+      {
+        "id": "BL-A3-01",
+        "source": {
+          "kind": "original"
+        },
+        "marks": 1,
+        "challenge": true,
+        "text": "A classifier tests 200 items, 60 of which are actually positive. Its recall is 80% and its precision is 75%. A revised threshold switches 12 positive predictions to negative. Only 3 of those 12 were actually positive. What is the new accuracy?",
+        "reference": "Initially TP = 48, FP = 16 and TN = 124. After the change TP = 45 and TN = 133. Accuracy is 178/200.",
+        "options": [
+          "86%",
+          "87.5%",
+          "89%",
+          "92%"
+        ],
+        "correct": 2
       }
     ],
     "unit": 3
@@ -102,6 +212,17 @@
           "file": "Artificial_Intelleigence.pdf",
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         }
+      },
+      {
+        "id": "SP26-a-15",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "15",
+          "file": "AI"
+        },
+        "marks": 2,
+        "text": "What is a \"byte image\" format in the context of digital images?"
       }
     ],
     "unit": 5
@@ -126,6 +247,18 @@
         "challenge": true
       },
       {
+        "id": "SP26-a-21",
+        "source": {
+          "kind": "sample",
+          "page": 10,
+          "number": "21",
+          "file": "AI"
+        },
+        "marks": 4,
+        "challenge": true,
+        "text": "Read the following three documents and answer the questions that follow: ● Document 1: \"Students love studying AI\" ● Document 2: \"AI is transforming education\" ● Document 3: \"Teachers and students explore AI tools\" After performing basic text pre-processing (removing punctuation, converting to lowercase, and tokenizing), the documents become: ● Document 1: [students, love, studying, ai] ● Document 2: [ai, is, transforming, education] ● Document 3: [teachers, and, students, explore, ai, tools] Questions: a) Create the dictionary (vocabulary) of unique words from all three documents. b) Construct the document vector for Document 3 using the dictionary. c) Explain how Bag of Words help in feature extraction. d) Why is the order of words not considered important in Bag of Words?"
+      },
+      {
         "id": "CB26-104-16",
         "text": "How is Stemming different from Lemmatization ? Explain how the word “Wolves” would be processed by stemming and lemmatization.",
         "marks": 2,
@@ -138,6 +271,18 @@
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-a-16",
+        "source": {
+          "kind": "sample",
+          "page": 8,
+          "number": "16",
+          "file": "AI"
+        },
+        "marks": 2,
+        "challenge": true,
+        "text": "Identify the stage of NLP and explain. We are to the zoo going tomorrow. We are going to the zoo tomorrow."
       }
     ],
     "unit": 6

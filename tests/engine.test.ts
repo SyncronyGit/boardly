@@ -95,8 +95,13 @@ import {
   findChapters,
   total,
 } from "../src/content/index.ts";
-import { archives, citation, subjects } from "../src/content/index.ts";
-test("every active question cites a board paper and supports marking", async () => {
+import {
+  archives,
+  citation,
+  subjects,
+  supplement,
+} from "../src/content/index.ts";
+test("each source type supports review and grading", async () => {
   assert.equal(subjects.length, 5);
   assert.equal(new Set(chapters.flatMap((c) => c.ids)).size, total);
   assert(findChapters("maths probability").length === 1);
@@ -111,6 +116,25 @@ test("every active question cites a board paper and supports marking", async () 
     const draft = newAttempt(c.title, bank);
     for (const [i, q] of bank.entries()) {
       assert.equal(q.chapterId, c.id);
+      if (q.source.kind) {
+        assert(citation(q).length);
+        const links = supplement(q);
+        if (q.source.kind === "original") {
+          assert.equal(links, undefined);
+          assert(q.reference && q.challenge);
+        } else {
+          assert(links);
+          assert.equal(new URL(links.pdf).hostname, "cbseacademic.nic.in");
+          assert.equal(new URL(links.pdf).hash, "#page=" + q.source.page);
+          assert.equal(!!links.scheme, q.source.kind === "sample");
+        }
+        if (q.options) {
+          draft.answers[q.id] = q.options[q.correct!];
+          continue;
+        }
+        draft.answers[q.id] = "Attempt";
+        continue;
+      }
       assert(!q.points && !q.reference && !q.options);
       assert.match(citation(q), /^CBSE 202[56] · /);
       const { paper, scheme } = archives(q);
@@ -124,6 +148,8 @@ test("every active question cites a board paper and supports marking", async () 
       draft.answers[q.id] = "Attempt";
     }
     let a = submit(draft, base);
+    for (const q of bank)
+      if (q.options) assert.equal(a.scores[q.id].value, q.marks);
     for (const [i, ids] of a.batches.entries()) {
       const prompt = promptFor(a, i, base);
       assert.match(prompt, /official marking scheme is not included/);

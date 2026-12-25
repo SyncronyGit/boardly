@@ -8,14 +8,18 @@ export type Question = {
   marks: number;
   options?: string[];
   correct?: number;
-  source: {
-    year: number;
-    paper: string;
-    number: string;
-    page: number;
-    file: string;
-    schemeFile: string;
-  };
+  source:
+    | { kind: "original" }
+    | { kind: "sample" | "bank"; page: number; number: string; file: string }
+    | {
+        kind?: undefined;
+        year: number;
+        paper: string;
+        number: string;
+        page: number;
+        file: string;
+        schemeFile: string;
+      };
   figure?: string;
   challenge?: boolean;
   reference?: string;
@@ -126,6 +130,7 @@ export function promptFor(a: Attempt, i: number, base: string) {
       context: q.context,
       max: q.marks,
       source: q.source,
+      boardlySolution: q.reference,
       diagram: q.figure
         ? "Diagram in the paper, unavailable in this prompt. Ask for the figure if needed."
         : undefined,

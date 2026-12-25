@@ -164,6 +164,8 @@ export function ChapterList({
                 <small>
                   {active ? c.book + " · " : ""}
                   {c.ids.length} question{c.ids.length === 1 ? "" : "s"}
+                  {c.mcqs > 0 &&
+                    " · " + c.mcqs + " MCQ" + (c.mcqs === 1 ? "" : "s")}
                 </small>
                 {c.note && <small className="note">{c.note}</small>}
               </span>
@@ -212,8 +214,8 @@ export function Subjects({
   return (
     <div className="stack directory">
       <p>
-        Selected CBSE board papers · 2025 and 2026. Chapters without board
-        questions are listed separately.
+        CBSE exams, sample papers, question banks and Boardly originals.
+        Chapters without questions are listed separately.
       </p>
       {subjects.map((s) => {
         const list = chapters.filter((c) => c.subject === s);
@@ -251,7 +253,7 @@ export function Subjects({
             </div>
             {!!missing.length && (
               <details className="mt-3">
-                <summary>Without board questions ({missing.length})</summary>
+                <summary>Without questions ({missing.length})</summary>
                 <ul className="stack mt-3">
                   {missing.map((c) => (
                     <li key={c.id}>

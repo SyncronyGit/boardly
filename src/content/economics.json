@@ -31,6 +31,36 @@
           "schemeFile": "32-5-1-E.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-g-35",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "35",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "text": "Evaluate the utility of public services in contributing to the overall well-being of individuals and society."
+      },
+      {
+        "id": "SP26-g-30",
+        "source": {
+          "kind": "sample",
+          "page": 10,
+          "number": "30",
+          "file": "SocialScience"
+        },
+        "marks": 1,
+        "options": [
+          "It shows how equally or unequally income is distributed among the people in a country.",
+          "The only measure needed to understand a country’s development is Per capita income.",
+          "It gives a basic idea of economic well-being but hides the income inequality.",
+          "It only reflects the industrial growth of a country and does not consider other important factors."
+        ],
+        "correct": 2,
+        "challenge": true,
+        "text": "What can be inferred about the limitations of using per capita income (average income) to compare well-being across countries? Choose the correct option as the answer."
       }
     ]
   },
@@ -230,6 +260,30 @@
         }
       },
       {
+        "id": "SP26-g-38A",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "38A",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "A research student spoke with two people, M and N to learn about their work-related differences. On the basis of the interview conducted with both of them, the student concludes that while person M was working in an organized sector, person N was an employee of a workplace that was functioning in an unorganised way. Analyse the key differences between the two sectors that must have enabled the research student to come to this conclusion."
+      },
+      {
+        "id": "SP26-g-38B",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "38B",
+          "file": "SocialScience"
+        },
+        "marks": 5,
+        "challenge": true,
+        "text": "Privatisation can have both positive and negative effects on the economy. Support the statement with argument."
+      },
+      {
         "id": "CB25-32-2-1-29",
         "text": "Analyse the problem of underemployment in agriculture sector in India.",
         "marks": 3,
@@ -281,6 +335,43 @@
           "file": "087_Social_Science/32-2-2_Social Science.pdf",
           "schemeFile": "X_087_Social Science_MS 32-2-2 E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-29",
+        "source": {
+          "kind": "sample",
+          "page": 9,
+          "number": "29",
+          "file": "SocialScience"
+        },
+        "marks": 1,
+        "options": [
+          "More workers are employed than actually required",
+          "Fewer workers are employed than actually required",
+          "Workers are paid more than their actual output",
+          "Jobs are given only to highly educated workers"
+        ],
+        "correct": 0,
+        "text": "Underemployment is caused when -"
+      },
+      {
+        "id": "SP26-g-31",
+        "source": {
+          "kind": "sample",
+          "page": 10,
+          "number": "31",
+          "file": "SocialScience"
+        },
+        "marks": 1,
+        "options": [
+          "Farmers grow vegetables and sell them directly to consumers, with no transportation or storage involved.",
+          "A factory makes shoes and uses raw materials like leather to create the product, relying on transport and retail stores to distribute the shoes.",
+          "A bakery bakes bread and uses delivery services to send the bread to local shops for sale, without any direct involvement of raw materials.",
+          "A company produces furniture from wood, but does not require any transport or retail services to sell the product."
+        ],
+        "correct": 1,
+        "challenge": true,
+        "text": "Which of the following examples best demonstrates how the tertiary sector supports both the primary and secondary sectors?"
       }
     ]
   },
@@ -381,6 +472,55 @@
           "file": "087_Social_Science/32-3-3_Social Science.pdf",
           "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
         }
+      },
+      {
+        "id": "SP26-g-36",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "36",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "challenge": true,
+        "text": "‘Expanding access to loans in the formal sector is important, yet it is equally critical that these loans are accessible to all people for national development.’ Justify the statement."
+      },
+      {
+        "id": "SP26-g-32",
+        "source": {
+          "kind": "sample",
+          "page": 10,
+          "number": "32",
+          "file": "SocialScience"
+        },
+        "marks": 1,
+        "options": [
+          "Finance Ministry.",
+          "Reserve Bank of India.",
+          "State Bank of India.",
+          "Central Bank of India."
+        ],
+        "correct": 1,
+        "text": "Which one of the following issues currency notes in India?"
+      },
+      {
+        "id": "SP26-g-33",
+        "source": {
+          "kind": "sample",
+          "page": 10,
+          "number": "33",
+          "file": "SocialScience"
+        },
+        "marks": 1,
+        "options": [
+          "It makes trade more complicated, as each person must have what the other person wants, limiting the pool of potential trade partners.",
+          "The barter system allows trade to be conducted more efficiently since both parties already know what they need from the transaction.",
+          "It increases the number of exchanges because each person can trade for exactly what they want.",
+          "The system creates value for goods by ensuring that both parties have a direct need for each other’s goods."
+        ],
+        "correct": 0,
+        "challenge": true,
+        "text": "Person Z tries to explain how the requirement of a double coincidence of wants in a barter system limits trade and exchange. Which of the following justification do you think will be used by him/her?"
       }
     ]
   },
@@ -416,6 +556,17 @@
           "schemeFile": "32-5-1-E.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "SP26-g-37",
+        "source": {
+          "kind": "sample",
+          "page": 11,
+          "number": "37",
+          "file": "SocialScience"
+        },
+        "marks": 3,
+        "text": "Highlight the significant three factors that have contributed to the growth of globalisation."
       }
     ]
   },

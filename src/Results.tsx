@@ -232,7 +232,7 @@ export function Results({
     <div className="stack">
       <Back />
       <div className="panel pad stack resultHead">
-        <small>{a.items[0].book} · CBSE board papers</small>
+        <small>{a.items[0].book} · Chapter practice</small>
         <h2>{a.items[0].chapter}</h2>
         <motion.div
           className="score"
@@ -347,7 +347,7 @@ export function Results({
         </article>
       ))}
       <small>
-        CBSE board papers · {a.items[0].book} · {a.items[0].chapter}
+        Chapter practice · {a.items[0].book} · {a.items[0].chapter}
       </small>
     </div>
   );

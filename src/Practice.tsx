@@ -36,7 +36,17 @@ export function Practice({
     };
   }, [current]);
   const bank = poolData.filter((q) => q.chapterId === current.id);
+  const [source, changeSource] = useState("All");
+  const [format, changeFormat] = useState("All");
   const [year, setYear] = useState("All");
+  const label = (q: Question) =>
+    q.source.kind === "sample"
+      ? "Sample papers"
+      : q.source.kind === "bank"
+        ? "Question banks"
+        : q.source.kind === "original"
+          ? "Boardly originals"
+          : "Board exams";
   const [count, amount] = useState(full ? "all" : "5");
   const [mode, setMode] = useState<Attempt["mode"]>("Practice");
   const [time, timer] = useState("0");
@@ -47,7 +57,12 @@ export function Practice({
   const [shuffle, mix] = useState(false);
   const eligible = bank
     .filter((q) => !challenge || q.challenge)
-    .filter((q) => year === "All" || String(q.source.year) === year);
+    .filter((q) => source === "All" || label(q) === source)
+    .filter((q) => format === "All" || (format === "MCQ") === !!q.options)
+    .filter(
+      (q) =>
+        year === "All" || (!q.source.kind && String(q.source.year) === year),
+    );
   const values = [...new Set(eligible.map((q) => q.marks))].sort(
     (a, b) => b - a,
   );
@@ -76,6 +91,8 @@ export function Practice({
           current={current}
           choose={(c) => {
             choose(c);
+            changeSource("All");
+            changeFormat("All");
             harder(preset === "challenge" && c.challenges > 0);
             setYear("All");
             level(preset === "high" ? "Highest" : "Any");
@@ -85,7 +102,7 @@ export function Practice({
       )}
       <section className="panel pad stack">
         <small>
-          {subtitle(current)} · {current.ids.length} CBSE board question
+          {subtitle(current)} · {current.ids.length} question
           {current.ids.length === 1 ? "" : "s"}
         </small>
         <h2>{current.title}</h2>
@@ -117,26 +134,63 @@ export function Practice({
         )}
         <div className="formgrid">
           <label>
-            <Layers3 /> Exam year
+            <Layers3 /> Source
             <select
-              value={year}
+              value={source}
               onChange={(e) => {
-                setYear(e.target.value);
-                if (marks !== "Highest") level("Any");
+                changeSource(e.target.value);
+                changeFormat("All");
+                setYear("All");
+                level("Any");
+              }}
+            >
+              {["All", ...new Set(bank.map(label))].map((x) => (
+                <option key={x}>{x}</option>
+              ))}
+            </select>
+          </label>
+          <label>
+            Question type
+            <select
+              value={format}
+              onChange={(e) => {
+                changeFormat(e.target.value);
+                level("Any");
               }}
             >
               {[
                 "All",
                 ...new Set(
                   bank
-                    .filter((q) => !challenge || q.challenge)
-                    .map((q) => q.source.year),
+                    .filter((q) => source === "All" || label(q) === source)
+                    .map((q) => (q.options ? "MCQ" : "Written")),
                 ),
               ].map((x) => (
                 <option key={x}>{x}</option>
               ))}
             </select>
           </label>
+          {source === "Board exams" && (
+            <label>
+              Exam year
+              <select
+                value={year}
+                onChange={(e) => {
+                  setYear(e.target.value);
+                  level("Any");
+                }}
+              >
+                {[
+                  "All",
+                  ...new Set(
+                    bank.flatMap((q) => (q.source.kind ? [] : [q.source.year])),
+                  ),
+                ].map((x) => (
+                  <option key={x}>{x}</option>
+                ))}
+              </select>
+            </label>
+          )}
           <label>
             <ListChecks /> Questions
             <select
@@ -192,8 +246,8 @@ export function Practice({
         </div>
         <p>
           {mode === "Practice"
-            ? "Higher marks come first unless you shuffle."
-            : "Review the official marking scheme after submission."}{" "}
+            ? "Check MCQs as you go. Higher marks come first unless you shuffle."
+            : "Review your work after submission."}{" "}
           {bank.length > 0 &&
             (pool.length === 1
               ? "1 question matches your choices."

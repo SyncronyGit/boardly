@@ -1,4 +1,4 @@
-import { archives, citation } from "./content";
+import { archives, citation, supplement } from "./content";
 import type { Question } from "./engine";
 import { asset } from "./ui";
 
@@ -9,6 +9,32 @@ export function Paper({
   q: Question;
   review?: boolean;
 }) {
+  if (q.source.kind) {
+    const links = supplement(q);
+    return (
+      <div className="paperInfo">
+        {links ? (
+          <a target="_blank" rel="noopener noreferrer" href={links.pdf}>
+            {citation(q)}
+          </a>
+        ) : (
+          <strong>{citation(q)}</strong>
+        )}
+        {q.source.kind === "bank" && (
+          <small>Boardly practice marks · No official rubric included</small>
+        )}
+        {review && links?.scheme && (
+          <a target="_blank" rel="noopener noreferrer" href={links.scheme}>
+            CBSE sample marking scheme · PDF
+          </a>
+        )}
+        {review && q.options && (
+          <strong>Correct answer · {q.options[q.correct!]}</strong>
+        )}
+        {review && q.reference && <p>{q.reference}</p>}
+      </div>
+    );
+  }
   const { paper, scheme } = archives(q);
   return (
     <div className="paperInfo">
