@@ -1,14 +1,26 @@
 # Class 10 CBSE study platform
 
-## Phase 0 · Planning
+## Phase 1 · v0.1.0
 
-SyncronyGit/boardly is confirmed. The initial commit db00356 contains the README, Node ignore rules and Syncrony's MIT licence. Preserve all three. Mapsy remains separate. Impeccable 4.13.20 is installed locally for Codex. No application or release exists yet.
+SyncronyGit/boardly is confirmed. The initial commit db00356 contains the README, Node ignore rules and Syncrony's MIT licence. Preserve all three. Mapsy remains separate. Impeccable 4.13.20 is installed locally for Codex. The selected brand is Boardly, Direction C (Rally). The first playable chapter is Resources and Development. The student prefers autonomous implementation followed by review.
+
+### Current implementation
+
+React, TypeScript, Vite and Tailwind serve a static app at https://syncronygit.github.io/boardly/. The main source tree is on main. GitHub Pages uses the gh-pages branch as its deployment environment. A main push dispatches the build on gh-pages, which checks out main, tests and builds it, and publishes the artifact. Keep the dispatch workflow on both branches. No credentials are needed in the repository.
+
+The question bank lives in src/content. The original 30 prompts include 15 objective and 15 written questions, with no claimed previous-year items. The app stores snapshots in IndexedDB and preferences in localStorage. src/engine.ts owns grading and the B1 code format. src/store.ts saves marks in a read-write transaction to prevent duplicate imports. The UI uses hash routes, local fonts, Lucide and Motion.
+
+### Test record and open limitations
+
+Desktop and mobile Chromium tests cover reload, pause, bookmark, objective feedback, written submission, valid and invalid simulated returns, missing attempts, duplicate imports and manual marking. Test data stays in temporary browser contexts. No ChatGPT session was accessed. Live prompt prefill, real model grading and generated link reliability still need hands-on evaluation. The 5,200 character URL budget is a heuristic. Full feedback remains in ChatGPT.
+
+Next, validate live evaluation across devices with non-personal answers, add safe progress restoration, expand content and improve analytics. Settings currently exports a private JSON record only. All later subjects are explicitly planned. Avoid deploying large archives or implying original questions are verified PYQs.
 
 ## What matters first
 
 A student should be able to finish a written question, see why they lost a mark, and try again. Start on the next useful action. Offer a first practice session when there is no history, resume a draft when one exists and surface pending evaluations after submission. Keep detailed analytics in review.
 
-## Proposed architecture
+## Architecture decisions
 
 - Use React and TypeScript with Vite, Tailwind, Lucide and selective Motion. Use KaTeX when needed. Respect the system theme, reduced motion and keyboard navigation.
 - Deploy the static build to GitHub Pages through Actions after checks pass. Configure the Vite base for /boardly/ and use hash routes so refreshing a nested screen still loads the app. Build return links from the running app's origin and base path. Test the subpath and a root deployment.
@@ -16,7 +28,7 @@ A student should be able to finish a written question, see why they lost a mark,
 - Use IndexedDB for drafts, attempts and progress. Keep small preferences in localStorage. Offer export and restore before students depend on long-term history. Clearing browser data can erase work. Keep storage behind a small interface so a future Supabase sync layer can be added.
 - No login, paid API or backend for the prototype. Public static files expose answer keys, so scores are for practice.
 
-## First experiment before dashboard work
+## Evaluation acceptance criteria
 
 1. Use one original objective item and two written items with different maximum marks. Save a unique attempt, timestamp, ordered item IDs, maximum marks, answers, local objective score and pending status before leaving the app.
 2. Preview the outgoing content. Explain browser history exposure and omit account details. Only open ChatGPT after an explicit click. Use an encoded q parameter for short prompts. Allow manual Send. Offer prompt copy, text download and smaller batches for long prompts. Never scrape or automate ChatGPT.
