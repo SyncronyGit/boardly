@@ -12,7 +12,7 @@ import {
   Play,
   X,
 } from "lucide-react";
-import { answered, submit, type Attempt } from "./engine";
+import { answered, explanation, submit, type Attempt } from "./engine";
 import { duration } from "./stats";
 import { Bar, Modal, go, toggle } from "./ui";
 import { save } from "./store";
@@ -128,7 +128,7 @@ export function Study({
         <button className="icon" aria-label="Save and exit" onClick={leave}>
           <X />
         </button>
-        <h1 className="studytitle">{a.name}</h1>
+        <h1 className="studytitle">{a.items[0].chapter}</h1>
         <span className="clock">
           <Clock size={18} />
           {duration(a.limit ? a.limit - a.elapsed : a.elapsed)}
@@ -168,7 +168,7 @@ export function Study({
       <article className="panel pad stack">
         <div className="line">
           <span className="flex-1">
-            {q.topic} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
+            {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
           </span>
           <button
             aria-label="Flag for review"
@@ -236,7 +236,7 @@ export function Study({
             <b>
               {answer === correct ? "Correct!" : "Correct answer · " + correct}
             </b>
-            <p>{q.reference}</p>
+            {explanation(q) && <p>{explanation(q).replace(/^— /, "")}</p>}
           </div>
         )}
         <div className="line flex-wrap">

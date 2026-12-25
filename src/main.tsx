@@ -20,7 +20,9 @@ import {
   Dumbbell,
 } from "lucide-react";
 import { Dashboard } from "./Dashboard";
-import { Bookmarks, Subjects, Practice, type Start } from "./Topics";
+import { Bookmarks, Subjects, type Start } from "./Chapters";
+import { Practice } from "./Practice";
+import { byId, curriculum, papers, type Chapter } from "./content";
 import { Study } from "./Study";
 import { Results, ImportCode } from "./Results";
 import { Progress } from "./Progress";
@@ -40,6 +42,7 @@ const nav = [
 ] as const;
 const defaults = {
   goal: 10,
+  chapterId: "G1",
   saved: [] as string[],
   theme: "System",
   font: 16,
@@ -75,7 +78,7 @@ function App() {
   const title =
     nav.find(([p]) => page === p)?.[1] ||
     (
-      { chapter: "Geography", results: "Results", study: "Practice" } as Record<
+      { chapter: "Chapter", results: "Results", study: "Practice" } as Record<
         string,
         string
       >
@@ -149,6 +152,7 @@ function App() {
     lock(true);
     try {
       const a = newAttempt(name, items, mode, minutes);
+      update({ chapterId: items[0].chapterId });
       await save(a);
       await refresh();
       go("study/" + a.id);
@@ -158,7 +162,13 @@ function App() {
       lock(false);
     }
   };
+  const currentChapter = byId(page === "chapter" ? id : prefs.chapterId);
+  const selection = {
+    current: currentChapter,
+    choose: (c: Chapter) => update({ chapterId: c.id }),
+  };
   const dash = {
+    ...selection,
     attempts: attempts || [],
     start,
     goal: prefs.goal,
@@ -174,11 +184,27 @@ function App() {
       );
     switch (page) {
       case "chapter":
-        return <Dashboard {...dash} chapterPage />;
+        if (currentChapter.id !== id)
+          return (
+            <div className="stack">
+              <Back />
+              <p role="alert">
+                This chapter is unavailable. Choose another chapter from the
+                dashboard.
+              </p>
+            </div>
+          );
+        return <Practice key={hash} {...selection} start={start} full />;
       case "subjects":
-        return <Subjects section={id} />;
+        return (
+          <Subjects
+            section={id}
+            choose={selection.choose}
+            covered={today.covered}
+          />
+        );
       case "practice":
-        return <Practice start={start} preset={id} />;
+        return <Practice key={hash} {...selection} start={start} preset={id} />;
       case "bookmarks":
         return <Bookmarks {...common} start={start} />;
       case "progress":
@@ -283,7 +309,7 @@ function App() {
             <h2>Boardly · Class 10 CBSE</h2>
             <p>
               Start with Quick quiz for a three-question introduction, or use
-              Practice to choose a timer, difficulty and topics. Resume any
+              Practice to choose a chapter, timer and difficulty. Resume any
               draft from Progress.
             </p>
             <h3>How do I mark written work?</h3>
@@ -298,24 +324,63 @@ function App() {
             </p>
             <h3>What counts toward progress?</h3>
             <p>
-              Topic bars count distinct questions answered in submitted sets.
+              Chapter bars count distinct questions answered in submitted sets.
               Study on consecutive days to build a streak. Each day counts once
               and every new question earns 10 XP, regardless of marks.
             </p>
             <h3>Content and privacy</h3>
             <p>
-              Version {__VERSION__} covers Resources and Development with
-              original practice questions based on NCERT Contemporary India –
-              II. Boardly is independent of CBSE and NCERT. Marks are estimates
-              for revision. Your attempts stay in this browser unless you share
-              or export them.
+              Version {__VERSION__} offers original practice questions for CBSE
+              Class 10 (2026–27). Boardly is independent of CBSE and NCERT.
+              Marks are estimates for revision. Your attempts stay in this
+              browser unless you share or export them.
             </p>
-            <a
-              className="textLink"
-              href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf"
-            >
-              Official CBSE syllabus ↗
-            </a>
+            <h3>What should I revise for Science?</h3>
+            <p>
+              CBSE lists heredity in Unit II and gives Unit IV (Effects of
+              Current) 13 marks. The teacher note also excludes “Heredity and
+              Evolution” and “Electric Effects of Electric Current” from
+              year-end assessment. Check with your teacher for the latest
+              clarification. Periodic classification, evolution, motors,
+              induction and generators are marked for formative assessment.
+            </p>
+            <h3>CBSE 2026–27 syllabuses</h3>
+            {curriculum.map(({ name, url }) => (
+              <a
+                key={name}
+                className="textLink"
+                target="_blank"
+                rel="noreferrer"
+                href={url}
+              >
+                {name} ↗
+              </a>
+            ))}
+            <h3>Official CBSE question papers</h3>
+            <p>
+              These are complete papers hosted by CBSE. Earlier exams may
+              include material outside the current assessment scope.
+            </p>
+            {["2026", "2025"].map((year) => (
+              <details key={year}>
+                <summary>Class 10 papers · {year}</summary>
+                <div className="stack mt-4">
+                  {papers
+                    .filter((p) => p.year === year)
+                    .map((p) => (
+                      <a
+                        key={p.url}
+                        href={p.url}
+                        className="textLink"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {p.subject} · {p.format} · {p.size}
+                      </a>
+                    ))}
+                </div>
+              </details>
+            ))}
           </div>
         );
       default:

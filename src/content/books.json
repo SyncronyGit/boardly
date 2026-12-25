@@ -1,0 +1,25 @@
+{
+  "Social Science": {
+    "Geography": "geography",
+    "History": "history",
+    "Political Science": "civics",
+    "Economics": "economics"
+  },
+  "Mathematics": {
+    "Mathematics": "maths"
+  },
+  "Science": {
+    "Science": "science"
+  },
+  "English": {
+    "First Flight · Prose": "prose",
+    "First Flight · Poetry": "poems",
+    "Footprints Without Feet": "footprints",
+    "Words and Expressions II": "workbook",
+    "Language Skills": "language"
+  },
+  "AI (417)": {
+    "Part A · Employability Skills": "employ",
+    "Part B · AI Skills": "ai"
+  }
+}

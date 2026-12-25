@@ -1,10 +1,10 @@
 import { ChevronRight } from "lucide-react";
-import { bank, topics } from "./content";
+import { chapters, total as questionCount } from "./content";
 import { tally, type Attempt } from "./engine";
 import { details, duration } from "./stats";
 import { Bar, Empty } from "./ui";
 import { ImportCode } from "./Results";
-import type { Start } from "./Topics";
+import type { Start } from "./Chapters";
 export function Progress({
   attempts,
   refresh,
@@ -15,30 +15,31 @@ export function Progress({
   start: Start;
 }) {
   const s = details(attempts);
-  const data = topics.map((t) => {
-    const items = s.done.flatMap((a) =>
-      a.items
-        .filter((q) => q.topic === t && a.scores[q.id])
-        .map((q) => ({ max: q.marks, value: a.scores[q.id].value })),
-    );
-    const total = items.reduce((sum, i) => sum + i.max, 0);
-    return {
-      t,
-      pct: total
-        ? Math.round((items.reduce((sum, i) => sum + i.value, 0) * 100) / total)
-        : null,
-    };
+  const scores = new Map<string, { earned: number; maximum: number }>();
+  for (const a of s.done) {
+    if (tally(a).pending) continue;
+    const id = a.items[0].chapterId;
+    const marks = scores.get(id) ?? { earned: 0, maximum: 0 };
+    for (const q of a.items) {
+      marks.earned += a.scores[q.id].value;
+      marks.maximum += q.marks;
+    }
+    scores.set(id, marks);
+  }
+  const data = chapters.flatMap((c) => {
+    const marks = scores.get(c.id);
+    return marks
+      ? [{ c, pct: Math.round((100 * marks.earned) / marks.maximum) }]
+      : [];
   });
-  const weak = data
-    .filter((x) => x.pct !== null && x.pct < 80)
-    .sort((a, b) => a.pct! - b.pct!)[0];
+  const weak = data.filter((x) => x.pct < 80).sort((a, b) => a.pct - b.pct)[0];
   return (
     <div className="stack">
       <section className="panel pad stack">
-        <h2>Resources and Development</h2>
+        <h2>Your study progress</h2>
         <div className="line flex-wrap">
           {[
-            [s.covered.size + " / " + bank.length, "Answered"],
+            [s.covered.size + " / " + questionCount, "Answered"],
             [s.average, "Score"],
             [s.xp, "XP"],
             [Math.floor(s.xp / 100) + 1, "Level"],
@@ -49,18 +50,21 @@ export function Progress({
             </div>
           ))}
         </div>
-        <Bar value={(100 * s.covered.size) / bank.length} />
+        <Bar value={(100 * s.covered.size) / questionCount} />
         <small>
           Each new question answered earns 10 XP once. Every 100 XP adds a
           level. Score includes fully marked sets, including unverified marks.
         </small>
-        {s.done.length > 0 && (
+        {data.length > 0 && (
           <details>
-            <summary>Marks by topic</summary>
+            <summary>Marks by chapter</summary>
             {data.map((x) => (
-              <p className="line" key={x.t}>
-                {x.t}
-                <strong>{x.pct === null ? "—" : x.pct + "%"}</strong>
+              <p className="line" key={x.c.id}>
+                <span>
+                  {x.c.title}
+                  <small>{x.c.book}</small>
+                </span>
+                <strong>{x.pct + "%"}</strong>
               </p>
             ))}
           </details>
@@ -68,14 +72,11 @@ export function Progress({
         {weak && (
           <button
             className="notice"
-            onClick={() =>
-              start(
-                weak.t,
-                bank.filter((q) => q.topic === weak.t),
-              )
-            }
+            onClick={() => {
+              location.hash = "/chapter/" + weak.c.id;
+            }}
           >
-            Review {weak.t} · {weak.pct}% <ChevronRight />
+            Review {weak.c.title} · {weak.pct}% <ChevronRight />
           </button>
         )}
       </section>
@@ -85,7 +86,7 @@ export function Progress({
       </details>
       <h2>Attempt history</h2>
       {attempts.length ? (
-        <div className="panel rows">
+        <div className="panel rows history">
           {attempts.map((a) => {
             const t = tally(a);
             return (
@@ -94,8 +95,9 @@ export function Progress({
                 key={a.id}
               >
                 <div>
-                  {a.name}
+                  {a.items[0].chapter}
                   <small>
+                    {a.items[0].book} ·{" "}
                     {new Date(a.submitted || a.created).toLocaleString()} ·{" "}
                     {duration(a.elapsed)}
                   </small>

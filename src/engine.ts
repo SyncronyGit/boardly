@@ -1,6 +1,9 @@
 export type Question = {
   id: string;
-  topic: string;
+  chapterId: string;
+  subject: string;
+  book: string;
+  chapter: string;
   text: string;
   marks: number;
   options?: string[];
@@ -10,6 +13,14 @@ export type Question = {
   context?: string;
   difficulty: string;
 };
+export function explanation(q: Question) {
+  const answer = q.options?.[q.correct!];
+  if (!answer) return q.reference;
+  if (q.reference === answer || q.reference === answer + ".") return "";
+  if (q.reference.startsWith(answer + " — "))
+    return q.reference.slice(answer.length);
+  return q.reference;
+}
 export type Score = { via: "Local" | "Manual" | "AI-assisted"; value: number };
 export type Attempt = {
   id: string;
@@ -33,6 +44,8 @@ export function newAttempt(
   mode: Attempt["mode"] = "Practice",
   minutes = 0,
 ): Attempt {
+  if (!items.length || items.some((q) => q.chapterId !== items[0].chapterId))
+    throw Error("Select one chapter per attempt.");
   return {
     id: crypto.randomUUID(),
     name,
@@ -113,7 +126,7 @@ export function promptFor(a: Attempt, i: number, base: string) {
   url.search = "";
   url.hash = "/results?code=" + code;
   return [
-    "Act as a fair CBSE Class 10 Social Science examiner. Geography, Resources and Development. Attempt " +
+    `Act as a fair CBSE Class 10 ${a.items[0].subject} examiner. Book or section: ${a.items[0].book}. Chapter: ${a.items[0].chapter}. Attempt ` +
       a.id +
       ", batch " +
       (i + 1) +

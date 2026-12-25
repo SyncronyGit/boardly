@@ -12,10 +12,10 @@ import {
   Zap,
 } from "lucide-react";
 import { motion } from "motion/react";
-import { bank, topics, chapter } from "./content";
+import { questions, subtitle } from "./content";
 import { tally, type Attempt } from "./engine";
 import { details, date } from "./stats";
-import { TopicList, type Start } from "./Topics";
+import { ChapterList, type Start, type Selection } from "./Chapters";
 import { asset, go, Modal } from "./ui";
 
 function Goal({
@@ -145,77 +145,111 @@ export function Dashboard({
   start,
   goal,
   setGoal,
-  chapterPage = false,
-}: {
+  current,
+  choose,
+}: Selection & {
   attempts: Attempt[];
   start: Start;
   goal: number;
   setGoal: (n: number) => void;
-  chapterPage?: boolean;
 }) {
   const stats = details(attempts);
-  const draft = attempts.find((a) => !a.submitted);
+  const resume = attempts.find(
+    (a) => !a.submitted && a.items[0].chapterId === current.id,
+  );
   const pending = stats.done.find((a) => tally(a).pending);
-  const resume = !chapterPage && draft;
+  const [loading, busy] = useState(false);
+  const [error, fail] = useState(false);
+  const count = current.ids.filter((id) => stats.covered.has(id)).length;
+  async function launch(short = false) {
+    if (loading) return;
+    if (!short && resume) {
+      go("study/" + resume.id);
+      return;
+    }
+    busy(true);
+    fail(false);
+    try {
+      const all = await questions(current);
+      if (!short) return await start(current.title, all);
+      // Give less recently answered questions priority within this chapter.
+      const lastSeen = new Map<string, number>();
+      for (const a of stats.done) {
+        if (a.items[0].chapterId !== current.id) continue;
+        for (const q of a.items)
+          if (a.answers[q.id]?.trim() && !lastSeen.has(q.id))
+            lastSeen.set(q.id, a.submitted!);
+      }
+      const order = all
+        .slice()
+        .sort((a, b) => (lastSeen.get(a.id) ?? 0) - (lastSeen.get(b.id) ?? 0));
+      const quiz = [
+        order.find((q) => q.options)!,
+        ...order.filter((q) => !q.options).slice(0, 2),
+      ];
+      await start(current.title, quiz);
+    } catch {
+      fail(true);
+    } finally {
+      busy(false);
+    }
+  }
   return (
     <>
       <div className="hero">
         <img className="valley" src={asset("valley.svg")} alt="" />
         <img className="tiger" src={asset("tiger.svg")} alt="" />
         <div className="heroCopy">
-          <a href="#/subjects/Geography">
-            <Globe2 size={18} /> Geography <span>•</span> Chapter 1
+          <a href={"#/chapter/" + current.id}>
+            <Globe2 size={18} />
+            {subtitle(current)}
           </a>
-          <h2>
-            Resources and
-            <br /> Development
+          <h2 className={current.title.length > 36 ? "longTitle" : ""}>
+            {current.title}
           </h2>
           <div className="meta">
-            <Layers />
-            {topics.length} topics <i />
             <BookOpen />
-            {bank.length} questions
+            {current.ids.length} questions <i />
+            <Layers />
+            {count} done
           </div>
+          {current.note && <div className="assessment">{current.note}</div>}
           <button
+            disabled={loading}
             className="button primary"
-            onClick={() =>
-              resume ? go("study/" + resume.id) : start(chapter, bank)
-            }
+            onClick={() => launch()}
           >
-            {resume ? "Resume practice" : "Start practice"}{" "}
+            {loading
+              ? "Loading…"
+              : resume
+                ? "Resume practice"
+                : "Start practice"}
             <ArrowRight size={20} />
           </button>
         </div>
       </div>
-      {pending && !chapterPage && (
+      {error && (
+        <p role="alert">
+          Questions couldn’t load. Check your connection and retry.
+        </p>
+      )}
+      {pending && (
         <a href={"#/results/" + pending.id} className="notice">
-          <ClipboardCheck /> Finish marking · {pending.name}
+          <ClipboardCheck /> Finish marking · {pending.items[0].chapter}
           <ChevronRight className="ml-auto" />
         </a>
       )}
       <div className="dashgrid">
-        <section>
-          <div className="line topicHead">
-            <h2>Practice by topic</h2>
-            <a href="#/practice">
-              Custom practice <ChevronRight size={16} />
-            </a>
-          </div>
-          <TopicList covered={stats.covered} start={start} />
-          {chapterPage && (
-            <p className="mt-5">
-              Original practice based on NCERT Contemporary India – II, 2026–27.
-              Chapter progress tracks distinct questions answered.
-            </p>
-          )}
-        </section>
+        <ChapterList
+          current={current}
+          choose={choose}
+          covered={stats.covered}
+        />
         <aside aria-label="Daily practice" className="stack">
           <Goal stats={stats} goal={goal} setGoal={setGoal} />
           <section className="panel quick">
             <h2>Quick practice</h2>
-            <button
-              onClick={() => start("Quick quiz", [bank[0], bank[2], bank[4]])}
-            >
+            <button disabled={loading} onClick={() => launch(true)}>
               <span>
                 <Zap size={20} />
               </span>
@@ -231,7 +265,7 @@ export function Dashboard({
               <span>
                 <Shuffle size={19} />
               </span>
-              Mixed practice <ChevronRight />
+              Custom practice <ChevronRight />
             </a>
           </section>
         </aside>

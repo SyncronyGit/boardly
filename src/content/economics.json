@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "E1",
+    "title": "Development",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which indicator measures total income divided by population?",
+        "marks": 1,
+        "options": [
+          "Per capita income",
+          "Net attendance ratio",
+          "Literacy rate",
+          "Infant mortality rate"
+        ],
+        "correct": 0,
+        "reference": "Per capita income — total income divided by population.",
+        "difficulty": "Easy",
+        "id": "E1-1"
+      },
+      {
+        "text": "Which goal is most directly served by a guaranteed number of paid workdays?",
+        "marks": 1,
+        "options": [
+          "Income security",
+          "Access to public services",
+          "Environmental protection",
+          "Equal treatment"
+        ],
+        "correct": 0,
+        "reference": "Income security — a guaranteed number of paid workdays.",
+        "difficulty": "Easy",
+        "id": "E1-2"
+      },
+      {
+        "text": "Why might a new dam represent development for one group and loss for another?",
+        "marks": 2,
+        "points": [
+          "1 mark · Irrigated farmers may gain reliable water.",
+          "1 mark · Displaced households can lose land and livelihoods."
+        ],
+        "reference": "Irrigated farmers may gain reliable water. Displaced households can lose land and livelihoods.",
+        "difficulty": "Moderate",
+        "id": "E1-3"
+      },
+      {
+        "text": "Which resource is being depleted by pumping faster than aquifer recharge?",
+        "marks": 1,
+        "options": [
+          "Fossil fuels",
+          "Topsoil",
+          "Groundwater",
+          "Forest cover"
+        ],
+        "correct": 2,
+        "reference": "Groundwater — pumping faster than aquifer recharge.",
+        "difficulty": "Easy",
+        "id": "E1-4"
+      },
+      {
+        "text": "Which comparison best examines whether high earners may be pulling up average pay?",
+        "marks": 1,
+        "options": [
+          "Share of households with safe water",
+          "Life expectancy",
+          "Years of schooling",
+          "Median and average earnings"
+        ],
+        "correct": 3,
+        "reference": "Median and average earnings — whether high earners may be pulling up average pay.",
+        "difficulty": "Moderate",
+        "id": "E1-5"
+      },
+      {
+        "text": "Why compare average income rather than total income across states?",
+        "marks": 2,
+        "points": [
+          "1 mark · Populations differ across states.",
+          "1 mark · Dividing by population provides a common per-person scale."
+        ],
+        "reference": "Populations differ across states. Dividing by population provides a common per-person scale.",
+        "difficulty": "Moderate",
+        "id": "E1-6"
+      },
+      {
+        "text": "Find the annual income per person for a group of 20 earning ₹2 lakh in total.",
+        "marks": 1,
+        "options": [
+          "₹50,000",
+          "₹40,000",
+          "₹20,000",
+          "₹10,000"
+        ],
+        "correct": 3,
+        "reference": "₹10,000 — a group of 20 earning ₹2 lakh in total.",
+        "difficulty": "Easy",
+        "id": "E1-7"
+      },
+      {
+        "text": "Which indicator measures deaths before age one per thousand live births?",
+        "marks": 1,
+        "options": [
+          "Per capita income",
+          "Literacy rate",
+          "Infant mortality rate",
+          "Net attendance ratio"
+        ],
+        "correct": 2,
+        "reference": "Infant mortality rate — deaths before age one per thousand live births.",
+        "difficulty": "Easy",
+        "id": "E1-8"
+      },
+      {
+        "text": "Three households earn ₹10,000, ₹10,000 and ₹70,000 monthly. Find the average and explain its limitation.",
+        "marks": 2,
+        "points": [
+          "1 mark · The average is ₹90,000 divided by three or ₹30,000.",
+          "1 mark · Two households earn much less than this, so it hides inequality."
+        ],
+        "reference": "The average is ₹90,000 divided by three or ₹30,000. Two households earn much less than this, so it hides inequality.",
+        "difficulty": "Moderate",
+        "id": "E1-9"
+      },
+      {
+        "text": "Which goal is most directly served by the same wage for equally productive work irrespective of gender?",
+        "marks": 1,
+        "options": [
+          "Income security",
+          "Equal treatment",
+          "Access to public services",
+          "Environmental protection"
+        ],
+        "correct": 1,
+        "reference": "Equal treatment — the same wage for equally productive work irrespective of gender.",
+        "difficulty": "Moderate",
+        "id": "E1-10"
+      },
+      {
+        "text": "Which resource is being depleted by uncontrolled removal of surface earth by runoff?",
+        "marks": 1,
+        "options": [
+          "Forest cover",
+          "Groundwater",
+          "Topsoil",
+          "Fossil fuels"
+        ],
+        "correct": 2,
+        "reference": "Topsoil — uncontrolled removal of surface earth by runoff.",
+        "difficulty": "Moderate",
+        "id": "E1-11"
+      },
+      {
+        "text": "Give two non-income benefits that may influence a worker’s job choice.",
+        "marks": 2,
+        "points": [
+          "1 mark · A secure contract reduces uncertainty.",
+          "1 mark · Safe working conditions protect health."
+        ],
+        "reference": "A secure contract reduces uncertainty. Safe working conditions protect health.",
+        "difficulty": "Moderate",
+        "id": "E1-12"
+      },
+      {
+        "text": "Which comparison best examines how long people can expect to live at birth?",
+        "marks": 1,
+        "options": [
+          "Share of households with safe water",
+          "Life expectancy",
+          "Median and average earnings",
+          "Years of schooling"
+        ],
+        "correct": 1,
+        "reference": "Life expectancy — how long people can expect to live at birth.",
+        "difficulty": "Easy",
+        "id": "E1-13"
+      },
+      {
+        "text": "Find the annual income per person for a group of 10 earning ₹2 lakh in total.",
+        "marks": 1,
+        "options": [
+          "₹20,000",
+          "₹40,000",
+          "₹50,000",
+          "₹10,000"
+        ],
+        "correct": 0,
+        "reference": "₹20,000 — a group of 10 earning ₹2 lakh in total.",
+        "difficulty": "Easy",
+        "id": "E1-14"
+      },
+      {
+        "text": "How can public sanitation improve the welfare of rich and poor households together?",
+        "marks": 2,
+        "points": [
+          "1 mark · Shared drains and waste removal reduce exposure to contamination.",
+          "1 mark · The benefit extends beyond individual property boundaries."
+        ],
+        "reference": "Shared drains and waste removal reduce exposure to contamination. The benefit extends beyond individual property boundaries.",
+        "difficulty": "Moderate",
+        "id": "E1-15"
+      },
+      {
+        "text": "Which indicator measures the percentage aged seven and above who can read and write with understanding in India?",
+        "marks": 1,
+        "options": [
+          "Per capita income",
+          "Literacy rate",
+          "Infant mortality rate",
+          "Net attendance ratio"
+        ],
+        "correct": 1,
+        "reference": "Literacy rate — the percentage aged seven and above who can read and write with understanding in India.",
+        "difficulty": "Moderate",
+        "id": "E1-16"
+      },
+      {
+        "text": "Which goal is most directly served by limits on discharge into a river?",
+        "marks": 1,
+        "options": [
+          "Equal treatment",
+          "Income security",
+          "Environmental protection",
+          "Access to public services"
+        ],
+        "correct": 2,
+        "reference": "Environmental protection — limits on discharge into a river.",
+        "difficulty": "Easy",
+        "id": "E1-17"
+      },
+      {
+        "text": "Explain why being renewable does not guarantee groundwater sustainability.",
+        "marks": 2,
+        "points": [
+          "1 mark · Rain can replenish aquifers.",
+          "1 mark · Extraction can still exceed recharge over time."
+        ],
+        "reference": "Rain can replenish aquifers. Extraction can still exceed recharge over time.",
+        "difficulty": "Moderate",
+        "id": "E1-18"
+      },
+      {
+        "text": "Which resource is being depleted by burning coal and petroleum for energy?",
+        "marks": 1,
+        "options": [
+          "Forest cover",
+          "Groundwater",
+          "Fossil fuels",
+          "Topsoil"
+        ],
+        "correct": 2,
+        "reference": "Fossil fuels — burning coal and petroleum for energy.",
+        "difficulty": "Easy",
+        "id": "E1-19"
+      },
+      {
+        "text": "Which comparison best examines the duration of formal education?",
+        "marks": 1,
+        "options": [
+          "Share of households with safe water",
+          "Life expectancy",
+          "Median and average earnings",
+          "Years of schooling"
+        ],
+        "correct": 3,
+        "reference": "Years of schooling — the duration of formal education.",
+        "difficulty": "Easy",
+        "id": "E1-20"
+      },
+      {
+        "text": "How does the human development approach broaden an income-only comparison?",
+        "marks": 3,
+        "points": [
+          "1 mark · It retains a measure of living standards.",
+          "1 mark · It also examines education.",
+          "1 mark · It includes health through life expectancy."
+        ],
+        "reference": "It retains a measure of living standards. It also examines education. It includes health through life expectancy.",
+        "difficulty": "Challenging",
+        "id": "E1-21"
+      },
+      {
+        "text": "Find the annual income per person for a group of 5 earning ₹2 lakh in total.",
+        "marks": 1,
+        "options": [
+          "₹50,000",
+          "₹10,000",
+          "₹20,000",
+          "₹40,000"
+        ],
+        "correct": 3,
+        "reference": "₹40,000 — a group of 5 earning ₹2 lakh in total.",
+        "difficulty": "Easy",
+        "id": "E1-22"
+      },
+      {
+        "text": "Which indicator measures school attendance as a share of children in the relevant age group?",
+        "marks": 1,
+        "options": [
+          "Net attendance ratio",
+          "Per capita income",
+          "Infant mortality rate",
+          "Literacy rate"
+        ],
+        "correct": 0,
+        "reference": "Net attendance ratio — school attendance as a share of children in the relevant age group.",
+        "difficulty": "Moderate",
+        "id": "E1-23"
+      },
+      {
+        "text": "A district earns more but has higher infant mortality. Suggest three explanations to investigate.",
+        "marks": 3,
+        "points": [
+          "1 mark · Check access to maternal and infant health services.",
+          "1 mark · Examine drinking water and sanitation.",
+          "1 mark · Check whether income gains reach poor households."
+        ],
+        "reference": "Check access to maternal and infant health services. Examine drinking water and sanitation. Check whether income gains reach poor households.",
+        "difficulty": "Challenging",
+        "id": "E1-24"
+      },
+      {
+        "text": "Which goal is most directly served by a government clinic within walking distance?",
+        "marks": 1,
+        "options": [
+          "Access to public services",
+          "Income security",
+          "Environmental protection",
+          "Equal treatment"
+        ],
+        "correct": 0,
+        "reference": "Access to public services — a government clinic within walking distance.",
+        "difficulty": "Moderate",
+        "id": "E1-25"
+      },
+      {
+        "text": "Which resource is being depleted by clearing tree stands faster than regeneration?",
+        "marks": 1,
+        "options": [
+          "Topsoil",
+          "Forest cover",
+          "Groundwater",
+          "Fossil fuels"
+        ],
+        "correct": 1,
+        "reference": "Forest cover — clearing tree stands faster than regeneration.",
+        "difficulty": "Moderate",
+        "id": "E1-26"
+      },
+      {
+        "text": "What evidence would you request before approving a new quarry as sustainable?",
+        "marks": 3,
+        "points": [
+          "1 mark · Estimates of the resource and rate of extraction.",
+          "1 mark · Effects on local water and health.",
+          "1 mark · A credible plan for restoring the land."
+        ],
+        "reference": "Estimates of the resource and rate of extraction. Effects on local water and health. A credible plan for restoring the land.",
+        "difficulty": "Challenging",
+        "id": "E1-27"
+      },
+      {
+        "text": "Which comparison best examines access to a specific basic amenity?",
+        "marks": 1,
+        "options": [
+          "Share of households with safe water",
+          "Median and average earnings",
+          "Years of schooling",
+          "Life expectancy"
+        ],
+        "correct": 0,
+        "reference": "Share of households with safe water — access to a specific basic amenity.",
+        "difficulty": "Easy",
+        "id": "E1-28"
+      },
+      {
+        "text": "Find the annual income per person for a group of 4 earning ₹2 lakh in total.",
+        "marks": 1,
+        "options": [
+          "₹40,000",
+          "₹20,000",
+          "₹10,000",
+          "₹50,000"
+        ],
+        "correct": 3,
+        "reference": "₹50,000 — a group of 4 earning ₹2 lakh in total.",
+        "difficulty": "Easy",
+        "id": "E1-29"
+      },
+      {
+        "text": "Design a five-indicator report for comparing two villages, explaining each choice.",
+        "marks": 5,
+        "points": [
+          "1 mark · Per capita income estimates average resources.",
+          "1 mark · Income distribution reveals inequality.",
+          "1 mark · Attendance measures school participation.",
+          "1 mark · Health outcomes show basic well-being.",
+          "1 mark · Groundwater trends reveal long-term sustainability."
+        ],
+        "reference": "Per capita income estimates average resources. Income distribution reveals inequality. Attendance measures school participation. Health outcomes show basic well-being. Groundwater trends reveal long-term sustainability.",
+        "difficulty": "Challenging",
+        "id": "E1-30"
+      }
+    ]
+  },
+  {
+    "id": "E2",
+    "title": "Sectors of the Indian Economy",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which activity is an example of primary production?",
+        "marks": 1,
+        "options": [
+          "Issuing business loans",
+          "Transporting bales",
+          "Cultivating cotton",
+          "Weaving cloth"
+        ],
+        "correct": 2,
+        "reference": "Cultivating cotton — primary production.",
+        "difficulty": "Easy",
+        "id": "E2-1"
+      },
+      {
+        "text": "Identify the sector or category described by registered workplaces following prescribed employment rules.",
+        "marks": 1,
+        "options": [
+          "Unorganised sector",
+          "Organised sector",
+          "Public sector",
+          "Private sector"
+        ],
+        "correct": 1,
+        "reference": "Organised sector — registered workplaces following prescribed employment rules.",
+        "difficulty": "Moderate",
+        "id": "E2-2"
+      },
+      {
+        "text": "Why should flour sold to a bakery be excluded when counting the final loaf in GDP?",
+        "marks": 2,
+        "points": [
+          "1 mark · Flour is an intermediate input.",
+          "1 mark · Its value is already included in the loaf price."
+        ],
+        "reference": "Flour is an intermediate input. Its value is already included in the loaf price.",
+        "difficulty": "Moderate",
+        "id": "E2-3"
+      },
+      {
+        "text": "Which concept applies to workers leaving a farm without reducing output?",
+        "marks": 1,
+        "options": [
+          "Underemployment by hours",
+          "Disguised unemployment",
+          "Open unemployment",
+          "Seasonal unemployment"
+        ],
+        "correct": 1,
+        "reference": "Disguised unemployment — workers leaving a farm without reducing output.",
+        "difficulty": "Easy",
+        "id": "E2-4"
+      },
+      {
+        "text": "In a bread chain, grain sells for ₹20, flour for ₹35 and the final loaf for ₹60. Find the mill’s value added.",
+        "marks": 1,
+        "options": [
+          "₹35",
+          "₹15",
+          "₹60",
+          "₹25"
+        ],
+        "correct": 1,
+        "reference": "₹15 — the mill’s value added.",
+        "difficulty": "Moderate",
+        "id": "E2-5"
+      },
+      {
+        "text": "Can the same bag of sugar be both final and intermediate in different purchases?",
+        "marks": 2,
+        "points": [
+          "1 mark · A family buying it for consumption makes a final purchase.",
+          "1 mark · A sweet shop buys it as an input to further production."
+        ],
+        "reference": "A family buying it for consumption makes a final purchase. A sweet shop buys it as an input to further production.",
+        "difficulty": "Moderate",
+        "id": "E2-6"
+      },
+      {
+        "text": "Identify the correct measure for the value of final goods and services produced within a country over a year.",
+        "marks": 1,
+        "options": [
+          "Output share",
+          "GDP",
+          "Labour productivity",
+          "Employment share"
+        ],
+        "correct": 1,
+        "reference": "GDP — the value of final goods and services produced within a country over a year.",
+        "difficulty": "Moderate",
+        "id": "E2-7"
+      },
+      {
+        "text": "Which activity is an example of secondary production?",
+        "marks": 1,
+        "options": [
+          "Transporting bales",
+          "Cultivating cotton",
+          "Issuing business loans",
+          "Weaving cloth"
+        ],
+        "correct": 3,
+        "reference": "Weaving cloth — secondary production.",
+        "difficulty": "Easy",
+        "id": "E2-8"
+      },
+      {
+        "text": "Why is fishing primary while canning fish is secondary?",
+        "marks": 2,
+        "points": [
+          "1 mark · Fishing obtains a product directly from nature.",
+          "1 mark · Canning processes it into a manufactured product."
+        ],
+        "reference": "Fishing obtains a product directly from nature. Canning processes it into a manufactured product.",
+        "difficulty": "Moderate",
+        "id": "E2-9"
+      },
+      {
+        "text": "Identify the sector or category described by small scattered units commonly lacking job security.",
+        "marks": 1,
+        "options": [
+          "Unorganised sector",
+          "Organised sector",
+          "Public sector",
+          "Private sector"
+        ],
+        "correct": 0,
+        "reference": "Unorganised sector — small scattered units commonly lacking job security.",
+        "difficulty": "Moderate",
+        "id": "E2-10"
+      },
+      {
+        "text": "Which concept applies to farm labourers lacking work between harvests?",
+        "marks": 1,
+        "options": [
+          "Seasonal unemployment",
+          "Underemployment by hours",
+          "Open unemployment",
+          "Disguised unemployment"
+        ],
+        "correct": 0,
+        "reference": "Seasonal unemployment — farm labourers lacking work between harvests.",
+        "difficulty": "Easy",
+        "id": "E2-11"
+      },
+      {
+        "text": "A field produces 50 tonnes with eight workers and also with six. What does this suggest?",
+        "marks": 2,
+        "points": [
+          "1 mark · Two workers can move without reducing output in this example.",
+          "1 mark · This indicates disguised unemployment."
+        ],
+        "reference": "Two workers can move without reducing output in this example. This indicates disguised unemployment.",
+        "difficulty": "Moderate",
+        "id": "E2-12"
+      },
+      {
+        "text": "In a bread chain, grain sells for ₹20, flour for ₹35 and the final loaf for ₹60. Find the bakery’s value added.",
+        "marks": 1,
+        "options": [
+          "₹15",
+          "₹60",
+          "₹25",
+          "₹35"
+        ],
+        "correct": 2,
+        "reference": "₹25 — the bakery’s value added.",
+        "difficulty": "Moderate",
+        "id": "E2-13"
+      },
+      {
+        "text": "Identify the correct measure for workers in a sector as a percentage of all workers.",
+        "marks": 1,
+        "options": [
+          "GDP",
+          "Employment share",
+          "Labour productivity",
+          "Output share"
+        ],
+        "correct": 1,
+        "reference": "Employment share — workers in a sector as a percentage of all workers.",
+        "difficulty": "Moderate",
+        "id": "E2-14"
+      },
+      {
+        "text": "Why may an unorganised worker need protection during illness?",
+        "marks": 2,
+        "points": [
+          "1 mark · There may be no paid sick leave.",
+          "1 mark · Loss of work can interrupt the household’s income."
+        ],
+        "reference": "There may be no paid sick leave. Loss of work can interrupt the household’s income.",
+        "difficulty": "Moderate",
+        "id": "E2-15"
+      },
+      {
+        "text": "Which activity is an example of a transport service?",
+        "marks": 1,
+        "options": [
+          "Transporting bales",
+          "Weaving cloth",
+          "Issuing business loans",
+          "Cultivating cotton"
+        ],
+        "correct": 0,
+        "reference": "Transporting bales — a transport service.",
+        "difficulty": "Easy",
+        "id": "E2-16"
+      },
+      {
+        "text": "Identify the sector or category described by government ownership of major assets.",
+        "marks": 1,
+        "options": [
+          "Public sector",
+          "Private sector",
+          "Organised sector",
+          "Unorganised sector"
+        ],
+        "correct": 0,
+        "reference": "Public sector — government ownership of major assets.",
+        "difficulty": "Moderate",
+        "id": "E2-17"
+      },
+      {
+        "text": "Give two reasons a government might run a service that private firms avoid.",
+        "marks": 2,
+        "points": [
+          "1 mark · High initial investment may deter firms.",
+          "1 mark · Affordable universal provision may offer low profit but high social benefit."
+        ],
+        "reference": "High initial investment may deter firms. Affordable universal provision may offer low profit but high social benefit.",
+        "difficulty": "Moderate",
+        "id": "E2-18"
+      },
+      {
+        "text": "Which concept applies to available job seekers unable to find any work?",
+        "marks": 1,
+        "options": [
+          "Open unemployment",
+          "Disguised unemployment",
+          "Underemployment by hours",
+          "Seasonal unemployment"
+        ],
+        "correct": 0,
+        "reference": "Open unemployment — available job seekers unable to find any work.",
+        "difficulty": "Easy",
+        "id": "E2-19"
+      },
+      {
+        "text": "In a bread chain, grain sells for ₹20, flour for ₹35 and the final loaf for ₹60. Find the final value counted in GDP.",
+        "marks": 1,
+        "options": [
+          "₹15",
+          "₹35",
+          "₹25",
+          "₹60"
+        ],
+        "correct": 3,
+        "reference": "₹60 — the final value counted in GDP.",
+        "difficulty": "Moderate",
+        "id": "E2-20"
+      },
+      {
+        "text": "Explain the employment guarantee under MGNREGA in three points.",
+        "marks": 3,
+        "points": [
+          "1 mark · It covers rural households whose adult members seek unskilled manual work.",
+          "1 mark · It guarantees up to 100 days of wage employment per financial year per household on demand.",
+          "1 mark · Failure to provide work within the prescribed period can create an entitlement to unemployment allowance."
+        ],
+        "reference": "It covers rural households whose adult members seek unskilled manual work. It guarantees up to 100 days of wage employment per financial year per household on demand. Failure to provide work within the prescribed period can create an entitlement to unemployment allowance.",
+        "difficulty": "Challenging",
+        "id": "E2-21"
+      },
+      {
+        "text": "Identify the correct measure for a sector’s contribution as a fraction of domestic output.",
+        "marks": 1,
+        "options": [
+          "GDP",
+          "Employment share",
+          "Labour productivity",
+          "Output share"
+        ],
+        "correct": 3,
+        "reference": "Output share — a sector’s contribution as a fraction of domestic output.",
+        "difficulty": "Moderate",
+        "id": "E2-22"
+      },
+      {
+        "text": "Which activity is an example of a financial service?",
+        "marks": 1,
+        "options": [
+          "Cultivating cotton",
+          "Transporting bales",
+          "Issuing business loans",
+          "Weaving cloth"
+        ],
+        "correct": 2,
+        "reference": "Issuing business loans — a financial service.",
+        "difficulty": "Easy",
+        "id": "E2-23"
+      },
+      {
+        "text": "How could irrigation and storage create work beyond one harvest?",
+        "marks": 3,
+        "points": [
+          "1 mark · Irrigation allows additional cropping.",
+          "1 mark · Storage creates handling and maintenance jobs.",
+          "1 mark · Greater output supports processing and transport."
+        ],
+        "reference": "Irrigation allows additional cropping. Storage creates handling and maintenance jobs. Greater output supports processing and transport.",
+        "difficulty": "Challenging",
+        "id": "E2-24"
+      },
+      {
+        "text": "Identify the sector or category described by ownership by individuals or private companies.",
+        "marks": 1,
+        "options": [
+          "Public sector",
+          "Organised sector",
+          "Private sector",
+          "Unorganised sector"
+        ],
+        "correct": 2,
+        "reference": "Private sector — ownership by individuals or private companies.",
+        "difficulty": "Moderate",
+        "id": "E2-25"
+      },
+      {
+        "text": "Which concept applies to a worker wanting full days but offered only two hours daily throughout the year?",
+        "marks": 1,
+        "options": [
+          "Seasonal unemployment",
+          "Disguised unemployment",
+          "Open unemployment",
+          "Underemployment by hours"
+        ],
+        "correct": 3,
+        "reference": "Underemployment by hours — a worker wanting full days but offered only two hours daily throughout the year.",
+        "difficulty": "Moderate",
+        "id": "E2-26"
+      },
+      {
+        "text": "A sector has 50% of workers and 20% of output. Compare its output per worker to the overall average and interpret.",
+        "marks": 3,
+        "points": [
+          "1 mark · Divide the output share by the worker share.",
+          "1 mark · The result is 0.4 times the economy-wide average.",
+          "1 mark · Low measured productivity may reflect underemployment or limited inputs."
+        ],
+        "reference": "Divide the output share by the worker share. The result is 0.4 times the economy-wide average. Low measured productivity may reflect underemployment or limited inputs.",
+        "difficulty": "Challenging",
+        "id": "E2-27"
+      },
+      {
+        "text": "In a bread chain, grain sells for ₹20, flour for ₹35 and the final loaf for ₹60. Find the mill’s sales revenue.",
+        "marks": 1,
+        "options": [
+          "₹25",
+          "₹60",
+          "₹35",
+          "₹15"
+        ],
+        "correct": 2,
+        "reference": "₹35 — the mill’s sales revenue.",
+        "difficulty": "Moderate",
+        "id": "E2-28"
+      },
+      {
+        "text": "Identify the correct measure for output per worker for a specified period.",
+        "marks": 1,
+        "options": [
+          "GDP",
+          "Labour productivity",
+          "Employment share",
+          "Output share"
+        ],
+        "correct": 1,
+        "reference": "Labour productivity — output per worker for a specified period.",
+        "difficulty": "Easy",
+        "id": "E2-29"
+      },
+      {
+        "text": "Explain five reasons for growth in demand for services.",
+        "marks": 5,
+        "points": [
+          "1 mark · Public education and healthcare expand.",
+          "1 mark · Agriculture requires storage and transport.",
+          "1 mark · Industry needs banking and distribution.",
+          "1 mark · Rising incomes increase demand for travel.",
+          "1 mark · Digital technology creates new information services."
+        ],
+        "reference": "Public education and healthcare expand. Agriculture requires storage and transport. Industry needs banking and distribution. Rising incomes increase demand for travel. Digital technology creates new information services.",
+        "difficulty": "Challenging",
+        "id": "E2-30"
+      }
+    ]
+  },
+  {
+    "id": "E3",
+    "title": "Money and Credit",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which term describes direct exchange of goods without money?",
+        "marks": 1,
+        "options": [
+          "Double coincidence of wants",
+          "Barter",
+          "Demand deposit",
+          "Medium of exchange"
+        ],
+        "correct": 1,
+        "reference": "Barter — direct exchange of goods without money.",
+        "difficulty": "Easy",
+        "id": "E3-1"
+      },
+      {
+        "text": "Which item is part of the terms of credit for an asset pledged as security?",
+        "marks": 1,
+        "options": [
+          "Documentation",
+          "Repayment schedule",
+          "Interest rate",
+          "Collateral"
+        ],
+        "correct": 3,
+        "reference": "Collateral — an asset pledged as security.",
+        "difficulty": "Easy",
+        "id": "E3-2"
+      },
+      {
+        "text": "Why can a shoemaker buy wheat even when the farmer wants no shoes?",
+        "marks": 2,
+        "points": [
+          "1 mark · Shoes can be sold to another buyer for money.",
+          "1 mark · The farmer accepts money in exchange for wheat."
+        ],
+        "reference": "Shoes can be sold to another buyer for money. The farmer accepts money in exchange for wheat.",
+        "difficulty": "Moderate",
+        "id": "E3-3"
+      },
+      {
+        "text": "Which institution best matches supervising formal bank lending?",
+        "marks": 1,
+        "options": [
+          "Cooperative society",
+          "Reserve Bank of India",
+          "Commercial bank",
+          "Self-help group"
+        ],
+        "correct": 1,
+        "reference": "Reserve Bank of India — supervising formal bank lending.",
+        "difficulty": "Easy",
+        "id": "E3-4"
+      },
+      {
+        "text": "At simple interest, what is the interest alone on ₹10,000 at 5% per year for one year?",
+        "marks": 1,
+        "options": [
+          "₹600",
+          "₹2,000",
+          "₹500",
+          "₹1,200"
+        ],
+        "correct": 2,
+        "reference": "₹500 — 5% per year for one year.",
+        "difficulty": "Moderate",
+        "id": "E3-5"
+      },
+      {
+        "text": "What gives modern paper money value despite its low material worth?",
+        "marks": 2,
+        "points": [
+          "1 mark · It is authorised as currency by the government.",
+          "1 mark · Legal acceptance supports its use in settling payments."
+        ],
+        "reference": "It is authorised as currency by the government. Legal acceptance supports its use in settling payments.",
+        "difficulty": "Moderate",
+        "id": "E3-6"
+      },
+      {
+        "text": "Identify the situation illustrating a debt trap.",
+        "marks": 1,
+        "options": [
+          "A trader selling goods today and paying the supplier later",
+          "A buyer instructing a bank in writing to pay a named seller",
+          "A farmer borrowing again to service old debt",
+          "A bank keeping some deposits ready for withdrawals"
+        ],
+        "correct": 2,
+        "reference": "A farmer borrowing again to service old debt — a debt trap.",
+        "difficulty": "Easy",
+        "id": "E3-7"
+      },
+      {
+        "text": "Which term describes each trader wanting exactly what the other offers?",
+        "marks": 1,
+        "options": [
+          "Barter",
+          "Medium of exchange",
+          "Double coincidence of wants",
+          "Demand deposit"
+        ],
+        "correct": 2,
+        "reference": "Double coincidence of wants — each trader wanting exactly what the other offers.",
+        "difficulty": "Easy",
+        "id": "E3-8"
+      },
+      {
+        "text": "Why do banks keep only a fraction of deposits in cash under normal conditions?",
+        "marks": 2,
+        "points": [
+          "1 mark · Only some depositors withdraw at a given time.",
+          "1 mark · Banks lend much of the remainder to earn interest."
+        ],
+        "reference": "Only some depositors withdraw at a given time. Banks lend much of the remainder to earn interest.",
+        "difficulty": "Moderate",
+        "id": "E3-9"
+      },
+      {
+        "text": "Which item is part of the terms of credit for the percentage cost charged on a loan over time?",
+        "marks": 1,
+        "options": [
+          "Collateral",
+          "Documentation",
+          "Interest rate",
+          "Repayment schedule"
+        ],
+        "correct": 2,
+        "reference": "Interest rate — the percentage cost charged on a loan over time.",
+        "difficulty": "Moderate",
+        "id": "E3-10"
+      },
+      {
+        "text": "Which institution best matches taking deposits and using part of them for loans?",
+        "marks": 1,
+        "options": [
+          "Self-help group",
+          "Reserve Bank of India",
+          "Commercial bank",
+          "Cooperative society"
+        ],
+        "correct": 2,
+        "reference": "Commercial bank — taking deposits and using part of them for loans.",
+        "difficulty": "Easy",
+        "id": "E3-11"
+      },
+      {
+        "text": "A lender asks for a land title. How does this protect the lender and exclude some borrowers?",
+        "marks": 2,
+        "points": [
+          "1 mark · A pledged asset can help recover unpaid debt under loan terms.",
+          "1 mark · Landless borrowers may lack acceptable collateral."
+        ],
+        "reference": "A pledged asset can help recover unpaid debt under loan terms. Landless borrowers may lack acceptable collateral.",
+        "difficulty": "Moderate",
+        "id": "E3-12"
+      },
+      {
+        "text": "At simple interest, what is the interest alone on ₹10,000 at 12% per year for one year?",
+        "marks": 1,
+        "options": [
+          "₹500",
+          "₹1,200",
+          "₹2,000",
+          "₹600"
+        ],
+        "correct": 1,
+        "reference": "₹1,200 — 12% per year for one year.",
+        "difficulty": "Moderate",
+        "id": "E3-13"
+      },
+      {
+        "text": "Identify the situation illustrating trade credit.",
+        "marks": 1,
+        "options": [
+          "A bank keeping some deposits ready for withdrawals",
+          "A buyer instructing a bank in writing to pay a named seller",
+          "A farmer borrowing again to service old debt",
+          "A trader selling goods today and paying the supplier later"
+        ],
+        "correct": 3,
+        "reference": "A trader selling goods today and paying the supplier later — trade credit.",
+        "difficulty": "Easy",
+        "id": "E3-14"
+      },
+      {
+        "text": "Why compare more than the stated interest rate on two loans?",
+        "marks": 2,
+        "points": [
+          "1 mark · Fees can change the total borrowing cost.",
+          "1 mark · Repayment dates can clash with seasonal income."
+        ],
+        "reference": "Fees can change the total borrowing cost. Repayment dates can clash with seasonal income.",
+        "difficulty": "Moderate",
+        "id": "E3-15"
+      },
+      {
+        "text": "Which term describes the function of money that separates sale and purchase?",
+        "marks": 1,
+        "options": [
+          "Demand deposit",
+          "Double coincidence of wants",
+          "Medium of exchange",
+          "Barter"
+        ],
+        "correct": 2,
+        "reference": "Medium of exchange — the function of money that separates sale and purchase.",
+        "difficulty": "Easy",
+        "id": "E3-16"
+      },
+      {
+        "text": "Which item is part of the terms of credit for dates and instalments due?",
+        "marks": 1,
+        "options": [
+          "Repayment schedule",
+          "Collateral",
+          "Documentation",
+          "Interest rate"
+        ],
+        "correct": 0,
+        "reference": "Repayment schedule — dates and instalments due.",
+        "difficulty": "Easy",
+        "id": "E3-17"
+      },
+      {
+        "text": "How can a trader lending to a farmer gain from a tied sale?",
+        "marks": 2,
+        "points": [
+          "1 mark · The loan may require the crop to be sold to that trader.",
+          "1 mark · The trader may pay less than the market price."
+        ],
+        "reference": "The loan may require the crop to be sold to that trader. The trader may pay less than the market price.",
+        "difficulty": "Moderate",
+        "id": "E3-18"
+      },
+      {
+        "text": "Which institution best matches a member-owned credit organisation pooling resources?",
+        "marks": 1,
+        "options": [
+          "Cooperative society",
+          "Reserve Bank of India",
+          "Commercial bank",
+          "Self-help group"
+        ],
+        "correct": 0,
+        "reference": "Cooperative society — a member-owned credit organisation pooling resources.",
+        "difficulty": "Moderate",
+        "id": "E3-19"
+      },
+      {
+        "text": "At simple interest, what is the interest alone on ₹10,000 at 10% per year for two years?",
+        "marks": 1,
+        "options": [
+          "₹600",
+          "₹1,200",
+          "₹2,000",
+          "₹500"
+        ],
+        "correct": 2,
+        "reference": "₹2,000 — 10% per year for two years.",
+        "difficulty": "Moderate",
+        "id": "E3-20"
+      },
+      {
+        "text": "A borrower takes ₹20,000 at 12% annual simple interest for six months. Calculate interest and total repayment.",
+        "marks": 3,
+        "points": [
+          "1 mark · Six months is half a year.",
+          "1 mark · Interest is ₹20,000 × 0.12 × 0.5 = ₹1,200.",
+          "1 mark · Total repayment is ₹21,200."
+        ],
+        "reference": "Six months is half a year. Interest is ₹20,000 × 0.12 × 0.5 = ₹1,200. Total repayment is ₹21,200.",
+        "difficulty": "Challenging",
+        "id": "E3-21"
+      },
+      {
+        "text": "Identify the situation illustrating payment by cheque.",
+        "marks": 1,
+        "options": [
+          "A buyer instructing a bank in writing to pay a named seller",
+          "A trader selling goods today and paying the supplier later",
+          "A bank keeping some deposits ready for withdrawals",
+          "A farmer borrowing again to service old debt"
+        ],
+        "correct": 0,
+        "reference": "A buyer instructing a bank in writing to pay a named seller — payment by cheque.",
+        "difficulty": "Easy",
+        "id": "E3-22"
+      },
+      {
+        "text": "Which term describes a bank balance withdrawable when required?",
+        "marks": 1,
+        "options": [
+          "Demand deposit",
+          "Double coincidence of wants",
+          "Barter",
+          "Medium of exchange"
+        ],
+        "correct": 0,
+        "reference": "Demand deposit — a bank balance withdrawable when required.",
+        "difficulty": "Easy",
+        "id": "E3-23"
+      },
+      {
+        "text": "Explain how credit can help a tailor earn more.",
+        "marks": 3,
+        "points": [
+          "1 mark · A loan finances a machine.",
+          "1 mark · Higher output can increase sales.",
+          "1 mark · If extra earnings exceed costs and interest, income rises."
+        ],
+        "reference": "A loan finances a machine. Higher output can increase sales. If extra earnings exceed costs and interest, income rises.",
+        "difficulty": "Challenging",
+        "id": "E3-24"
+      },
+      {
+        "text": "Which item is part of the terms of credit for papers establishing identity or loan conditions?",
+        "marks": 1,
+        "options": [
+          "Repayment schedule",
+          "Documentation",
+          "Collateral",
+          "Interest rate"
+        ],
+        "correct": 1,
+        "reference": "Documentation — papers establishing identity or loan conditions.",
+        "difficulty": "Moderate",
+        "id": "E3-25"
+      },
+      {
+        "text": "Which institution best matches a small savings circle deciding on internal loans?",
+        "marks": 1,
+        "options": [
+          "Self-help group",
+          "Reserve Bank of India",
+          "Cooperative society",
+          "Commercial bank"
+        ],
+        "correct": 0,
+        "reference": "Self-help group — a small savings circle deciding on internal loans.",
+        "difficulty": "Moderate",
+        "id": "E3-26"
+      },
+      {
+        "text": "Explain three differences between a bank and an informal moneylender in rural credit.",
+        "marks": 3,
+        "points": [
+          "1 mark · Banks face central bank supervision.",
+          "1 mark · Their terms are usually more formally documented.",
+          "1 mark · Moneylenders often charge higher rates and may impose tied conditions."
+        ],
+        "reference": "Banks face central bank supervision. Their terms are usually more formally documented. Moneylenders often charge higher rates and may impose tied conditions.",
+        "difficulty": "Challenging",
+        "id": "E3-27"
+      },
+      {
+        "text": "At simple interest, what is the interest alone on ₹10,000 at 12% per year for six months?",
+        "marks": 1,
+        "options": [
+          "₹500",
+          "₹1,200",
+          "₹600",
+          "₹2,000"
+        ],
+        "correct": 2,
+        "reference": "₹600 — 12% per year for six months.",
+        "difficulty": "Moderate",
+        "id": "E3-28"
+      },
+      {
+        "text": "Identify the situation illustrating a cash reserve.",
+        "marks": 1,
+        "options": [
+          "A buyer instructing a bank in writing to pay a named seller",
+          "A trader selling goods today and paying the supplier later",
+          "A bank keeping some deposits ready for withdrawals",
+          "A farmer borrowing again to service old debt"
+        ],
+        "correct": 2,
+        "reference": "A bank keeping some deposits ready for withdrawals — a cash reserve.",
+        "difficulty": "Easy",
+        "id": "E3-29"
+      },
+      {
+        "text": "Explain how a self-help group can improve women’s access to credit and decision-making.",
+        "marks": 5,
+        "points": [
+          "1 mark · Members make regular savings.",
+          "1 mark · The pool supports small loans.",
+          "1 mark · Members collectively decide terms.",
+          "1 mark · A repayment record can support bank linkage without individual collateral.",
+          "1 mark · Meetings strengthen participation in shared decisions."
+        ],
+        "reference": "Members make regular savings. The pool supports small loans. Members collectively decide terms. A repayment record can support bank linkage without individual collateral. Meetings strengthen participation in shared decisions.",
+        "difficulty": "Challenging",
+        "id": "E3-30"
+      }
+    ]
+  },
+  {
+    "id": "E4",
+    "title": "Globalisation and the Indian Economy",
+    "note": "Meaning and enabling factors only",
+    "questions": [
+      {
+        "text": "Identify the process described by growing integration of economies across countries.",
+        "marks": 1,
+        "options": [
+          "Globalisation",
+          "Liberalisation",
+          "Digitisation",
+          "Containerisation"
+        ],
+        "correct": 0,
+        "reference": "Globalisation — growing integration of economies across countries.",
+        "difficulty": "Moderate",
+        "id": "E4-1"
+      },
+      {
+        "text": "Which development most directly reduces time spent crossing oceans?",
+        "marks": 1,
+        "options": [
+          "Faster cargo vessels",
+          "Standard containers",
+          "Video conferencing",
+          "Lower import duties"
+        ],
+        "correct": 0,
+        "reference": "Faster cargo vessels — time spent crossing oceans.",
+        "difficulty": "Easy",
+        "id": "E4-2"
+      },
+      {
+        "text": "Why does international trade connect markets?",
+        "marks": 2,
+        "points": [
+          "1 mark · Goods from different countries compete for buyers.",
+          "1 mark · Changes in prices or demand in one market can affect another."
+        ],
+        "reference": "Goods from different countries compete for buyers. Changes in prices or demand in one market can affect another.",
+        "difficulty": "Moderate",
+        "id": "E4-3"
+      },
+      {
+        "text": "Which flow across borders is illustrated by exporting packaged tea?",
+        "marks": 1,
+        "options": [
+          "Migration",
+          "Foreign investment",
+          "Trade in services",
+          "Trade in goods"
+        ],
+        "correct": 3,
+        "reference": "Trade in goods — exporting packaged tea.",
+        "difficulty": "Easy",
+        "id": "E4-4"
+      },
+      {
+        "text": "Identify the barrier or constraint in a tax collected on imported products.",
+        "marks": 1,
+        "options": [
+          "Transport cost",
+          "Communication delay",
+          "Tariff",
+          "Quota"
+        ],
+        "correct": 2,
+        "reference": "Tariff — a tax collected on imported products.",
+        "difficulty": "Easy",
+        "id": "E4-5"
+      },
+      {
+        "text": "What is the distinction between foreign trade and foreign investment?",
+        "marks": 2,
+        "points": [
+          "1 mark · Trade exchanges goods or services across borders.",
+          "1 mark · Investment places funds in assets or enterprises in another country."
+        ],
+        "reference": "Trade exchanges goods or services across borders. Investment places funds in assets or enterprises in another country.",
+        "difficulty": "Moderate",
+        "id": "E4-6"
+      },
+      {
+        "text": "Which change most directly helps transferring large digital design files rapidly?",
+        "marks": 1,
+        "options": [
+          "Online payment services",
+          "High-speed internet",
+          "Refrigerated transport",
+          "Electronic tracking"
+        ],
+        "correct": 1,
+        "reference": "High-speed internet — transferring large digital design files rapidly.",
+        "difficulty": "Moderate",
+        "id": "E4-7"
+      },
+      {
+        "text": "Identify the process described by government removal of restrictions on trade and investment.",
+        "marks": 1,
+        "options": [
+          "Digitisation",
+          "Globalisation",
+          "Containerisation",
+          "Liberalisation"
+        ],
+        "correct": 3,
+        "reference": "Liberalisation — government removal of restrictions on trade and investment.",
+        "difficulty": "Moderate",
+        "id": "E4-8"
+      },
+      {
+        "text": "Why is a sale between two neighbouring towns insufficient evidence of globalisation?",
+        "marks": 2,
+        "points": [
+          "1 mark · It is a domestic exchange.",
+          "1 mark · Evidence of links across national economies is needed."
+        ],
+        "reference": "It is a domestic exchange. Evidence of links across national economies is needed.",
+        "difficulty": "Moderate",
+        "id": "E4-9"
+      },
+      {
+        "text": "Which development most directly reduces time spent repacking goods at ports?",
+        "marks": 1,
+        "options": [
+          "Video conferencing",
+          "Standard containers",
+          "Faster cargo vessels",
+          "Lower import duties"
+        ],
+        "correct": 1,
+        "reference": "Standard containers — time spent repacking goods at ports.",
+        "difficulty": "Easy",
+        "id": "E4-10"
+      },
+      {
+        "text": "Which flow across borders is illustrated by providing a remote design service to an overseas client?",
+        "marks": 1,
+        "options": [
+          "Migration",
+          "Foreign investment",
+          "Trade in goods",
+          "Trade in services"
+        ],
+        "correct": 3,
+        "reference": "Trade in services — providing a remote design service to an overseas client.",
+        "difficulty": "Moderate",
+        "id": "E4-11"
+      },
+      {
+        "text": "How can the internet enable a service export without moving workers?",
+        "marks": 2,
+        "points": [
+          "1 mark · A provider can receive a foreign client’s instructions online.",
+          "1 mark · Completed digital work can be delivered across borders."
+        ],
+        "reference": "A provider can receive a foreign client’s instructions online. Completed digital work can be delivered across borders.",
+        "difficulty": "Moderate",
+        "id": "E4-12"
+      },
+      {
+        "text": "Identify the barrier or constraint in a numerical ceiling on imports.",
+        "marks": 1,
+        "options": [
+          "Quota",
+          "Communication delay",
+          "Transport cost",
+          "Tariff"
+        ],
+        "correct": 0,
+        "reference": "Quota — a numerical ceiling on imports.",
+        "difficulty": "Easy",
+        "id": "E4-13"
+      },
+      {
+        "text": "Which change most directly helps shipping perishable fruit safely over long distances?",
+        "marks": 1,
+        "options": [
+          "Electronic tracking",
+          "Refrigerated transport",
+          "High-speed internet",
+          "Online payment services"
+        ],
+        "correct": 1,
+        "reference": "Refrigerated transport — shipping perishable fruit safely over long distances.",
+        "difficulty": "Moderate",
+        "id": "E4-14"
+      },
+      {
+        "text": "A tariff falls from 20% to 5% on a ₹1,000 item. Find the reduction in duty and the new duty.",
+        "marks": 2,
+        "points": [
+          "1 mark · Duty falls from ₹200 to ₹50.",
+          "1 mark · The reduction is ₹150."
+        ],
+        "reference": "Duty falls from ₹200 to ₹50. The reduction is ₹150.",
+        "difficulty": "Moderate",
+        "id": "E4-15"
+      },
+      {
+        "text": "Identify the process described by moving standard cargo boxes between ships, trains and trucks.",
+        "marks": 1,
+        "options": [
+          "Containerisation",
+          "Liberalisation",
+          "Globalisation",
+          "Digitisation"
+        ],
+        "correct": 0,
+        "reference": "Containerisation — moving standard cargo boxes between ships, trains and trucks.",
+        "difficulty": "Moderate",
+        "id": "E4-16"
+      },
+      {
+        "text": "Which development most directly reduces the need to travel for routine international meetings?",
+        "marks": 1,
+        "options": [
+          "Standard containers",
+          "Video conferencing",
+          "Lower import duties",
+          "Faster cargo vessels"
+        ],
+        "correct": 1,
+        "reference": "Video conferencing — the need to travel for routine international meetings.",
+        "difficulty": "Moderate",
+        "id": "E4-17"
+      },
+      {
+        "text": "Distinguish fewer trade barriers from cheaper transport.",
+        "marks": 2,
+        "points": [
+          "1 mark · The first reflects a policy change.",
+          "1 mark · The second can follow improvements in logistics and technology."
+        ],
+        "reference": "The first reflects a policy change. The second can follow improvements in logistics and technology.",
+        "difficulty": "Moderate",
+        "id": "E4-18"
+      },
+      {
+        "text": "Which flow across borders is illustrated by an overseas firm purchasing machinery for a new local factory it owns?",
+        "marks": 1,
+        "options": [
+          "Migration",
+          "Foreign investment",
+          "Trade in goods",
+          "Trade in services"
+        ],
+        "correct": 1,
+        "reference": "Foreign investment — an overseas firm purchasing machinery for a new local factory it owns.",
+        "difficulty": "Moderate",
+        "id": "E4-19"
+      },
+      {
+        "text": "Identify the barrier or constraint in freight charges making a low-value export uneconomic.",
+        "marks": 1,
+        "options": [
+          "Communication delay",
+          "Tariff",
+          "Transport cost",
+          "Quota"
+        ],
+        "correct": 2,
+        "reference": "Transport cost — freight charges making a low-value export uneconomic.",
+        "difficulty": "Moderate",
+        "id": "E4-20"
+      },
+      {
+        "text": "Why did India use trade barriers after independence and later reduce many of them?",
+        "marks": 3,
+        "points": [
+          "1 mark · Protection gave young industries time to grow.",
+          "1 mark · Competition was later expected to improve performance.",
+          "1 mark · Reforms from 1991 reduced many trade and investment restrictions."
+        ],
+        "reference": "Protection gave young industries time to grow. Competition was later expected to improve performance. Reforms from 1991 reduced many trade and investment restrictions.",
+        "difficulty": "Challenging",
+        "id": "E4-21"
+      },
+      {
+        "text": "Which change most directly helps settling a cross-border invoice electronically?",
+        "marks": 1,
+        "options": [
+          "Online payment services",
+          "Electronic tracking",
+          "High-speed internet",
+          "Refrigerated transport"
+        ],
+        "correct": 0,
+        "reference": "Online payment services — settling a cross-border invoice electronically.",
+        "difficulty": "Easy",
+        "id": "E4-22"
+      },
+      {
+        "text": "Identify the process described by converting information into a form computers can process.",
+        "marks": 1,
+        "options": [
+          "Globalisation",
+          "Liberalisation",
+          "Containerisation",
+          "Digitisation"
+        ],
+        "correct": 3,
+        "reference": "Digitisation — converting information into a form computers can process.",
+        "difficulty": "Moderate",
+        "id": "E4-23"
+      },
+      {
+        "text": "How does a single container speed up a multi-stage international shipment?",
+        "marks": 3,
+        "points": [
+          "1 mark · Cargo is packed once.",
+          "1 mark · Cranes transfer the standard box across transport modes.",
+          "1 mark · Less manual handling reduces time and cost."
+        ],
+        "reference": "Cargo is packed once. Cranes transfer the standard box across transport modes. Less manual handling reduces time and cost.",
+        "difficulty": "Challenging",
+        "id": "E4-24"
+      },
+      {
+        "text": "Which development most directly reduces a tax cost on foreign goods entering a country?",
+        "marks": 1,
+        "options": [
+          "Lower import duties",
+          "Video conferencing",
+          "Standard containers",
+          "Faster cargo vessels"
+        ],
+        "correct": 0,
+        "reference": "Lower import duties — a tax cost on foreign goods entering a country.",
+        "difficulty": "Moderate",
+        "id": "E4-25"
+      },
+      {
+        "text": "Which flow across borders is illustrated by a person moving abroad to work?",
+        "marks": 1,
+        "options": [
+          "Migration",
+          "Trade in services",
+          "Trade in goods",
+          "Foreign investment"
+        ],
+        "correct": 0,
+        "reference": "Migration — a person moving abroad to work.",
+        "difficulty": "Easy",
+        "id": "E4-26"
+      },
+      {
+        "text": "Explain how a small exporter can overcome distance in three stages.",
+        "marks": 3,
+        "points": [
+          "1 mark · Find customers using online communication.",
+          "1 mark · Exchange specifications and payment information electronically.",
+          "1 mark · Use reliable freight networks for delivery."
+        ],
+        "reference": "Find customers using online communication. Exchange specifications and payment information electronically. Use reliable freight networks for delivery.",
+        "difficulty": "Challenging",
+        "id": "E4-27"
+      },
+      {
+        "text": "Identify the barrier or constraint in orders reaching a distant supplier too late to meet a deadline.",
+        "marks": 1,
+        "options": [
+          "Communication delay",
+          "Quota",
+          "Tariff",
+          "Transport cost"
+        ],
+        "correct": 0,
+        "reference": "Communication delay — orders reaching a distant supplier too late to meet a deadline.",
+        "difficulty": "Moderate",
+        "id": "E4-28"
+      },
+      {
+        "text": "Which change most directly helps following a consignment through several ports?",
+        "marks": 1,
+        "options": [
+          "Online payment services",
+          "Electronic tracking",
+          "Refrigerated transport",
+          "High-speed internet"
+        ],
+        "correct": 1,
+        "reference": "Electronic tracking — following a consignment through several ports.",
+        "difficulty": "Easy",
+        "id": "E4-29"
+      },
+      {
+        "text": "A remote design firm gains clients abroad after new fibre links and policy changes. Explain five connections to globalisation.",
+        "marks": 5,
+        "points": [
+          "1 mark · Foreign clients create cross-border service demand.",
+          "1 mark · Fast internet carries designs.",
+          "1 mark · Live meetings reduce coordination delays.",
+          "1 mark · Fewer restrictions ease transactions.",
+          "1 mark · The firm becomes linked to demand in several economies."
+        ],
+        "reference": "Foreign clients create cross-border service demand. Fast internet carries designs. Live meetings reduce coordination delays. Fewer restrictions ease transactions. The firm becomes linked to demand in several economies.",
+        "difficulty": "Challenging",
+        "id": "E4-30"
+      }
+    ]
+  },
+  {
+    "id": "E5",
+    "title": "Consumer Rights",
+    "note": "Project work only",
+    "questions": [
+      {
+        "text": "Which consumer right is involved most directly when someone expects an appliance to be free of dangerous faults?",
+        "marks": 1,
+        "options": [
+          "Right to information",
+          "Right to choose",
+          "Right to seek redressal",
+          "Right to safety"
+        ],
+        "correct": 3,
+        "reference": "Right to safety — expects an appliance to be free of dangerous faults.",
+        "difficulty": "Moderate",
+        "id": "E5-1"
+      },
+      {
+        "text": "Identify the mark commonly associated with grading agricultural produce.",
+        "marks": 1,
+        "options": [
+          "Hallmark",
+          "AGMARK",
+          "+F logo",
+          "ISI mark"
+        ],
+        "correct": 1,
+        "reference": "AGMARK — grading agricultural produce.",
+        "difficulty": "Easy",
+        "id": "E5-2"
+      },
+      {
+        "text": "Why should a project use fictional receipts or hide personal details?",
+        "marks": 2,
+        "points": [
+          "1 mark · Receipts may identify individuals or reveal purchases.",
+          "1 mark · Redaction protects privacy while preserving relevant evidence."
+        ],
+        "reference": "Receipts may identify individuals or reveal purchases. Redaction protects privacy while preserving relevant evidence.",
+        "difficulty": "Moderate",
+        "id": "E5-3"
+      },
+      {
+        "text": "Which record best supports a claim about the price and date of a sale?",
+        "marks": 1,
+        "options": [
+          "Purchase receipt",
+          "Complaint acknowledgement",
+          "Package label",
+          "Warranty card"
+        ],
+        "correct": 0,
+        "reference": "Purchase receipt — the price and date of a sale.",
+        "difficulty": "Easy",
+        "id": "E5-4"
+      },
+      {
+        "text": "What is the most direct example of short weighing?",
+        "marks": 1,
+        "options": [
+          "Charging above printed MRP for a packaged item in a retail shop",
+          "Adding cheaper material without disclosure",
+          "An unsupported claim that a product cures every illness",
+          "A scale set to display excess weight"
+        ],
+        "correct": 3,
+        "reference": "A scale set to display excess weight — short weighing.",
+        "difficulty": "Easy",
+        "id": "E5-5"
+      },
+      {
+        "text": "How does consumer education support the right to information?",
+        "marks": 2,
+        "points": [
+          "1 mark · It helps people understand labels and prices.",
+          "1 mark · They can use that knowledge to question misleading claims."
+        ],
+        "reference": "It helps people understand labels and prices. They can use that knowledge to question misleading claims.",
+        "difficulty": "Moderate",
+        "id": "E5-6"
+      },
+      {
+        "text": "Which project method best suits gathering comparable responses from many shoppers?",
+        "marks": 1,
+        "options": [
+          "Questionnaire",
+          "Mock consumer hearing",
+          "Label audit",
+          "Awareness poster"
+        ],
+        "correct": 0,
+        "reference": "Questionnaire — gathering comparable responses from many shoppers.",
+        "difficulty": "Moderate",
+        "id": "E5-7"
+      },
+      {
+        "text": "Which consumer right is involved most directly when someone checks ingredients and expiry details?",
+        "marks": 1,
+        "options": [
+          "Right to information",
+          "Right to seek redressal",
+          "Right to safety",
+          "Right to choose"
+        ],
+        "correct": 0,
+        "reference": "Right to information — checks ingredients and expiry details.",
+        "difficulty": "Moderate",
+        "id": "E5-8"
+      },
+      {
+        "text": "What is the difference between being heard and receiving redress?",
+        "marks": 2,
+        "points": [
+          "1 mark · Being heard means a grievance receives consideration.",
+          "1 mark · Redress is an appropriate remedy such as repair or reimbursement."
+        ],
+        "reference": "Being heard means a grievance receives consideration. Redress is an appropriate remedy such as repair or reimbursement.",
+        "difficulty": "Moderate",
+        "id": "E5-9"
+      },
+      {
+        "text": "Identify the mark commonly associated with purity of precious metal jewellery.",
+        "marks": 1,
+        "options": [
+          "AGMARK",
+          "+F logo",
+          "Hallmark",
+          "ISI mark"
+        ],
+        "correct": 2,
+        "reference": "Hallmark — purity of precious metal jewellery.",
+        "difficulty": "Easy",
+        "id": "E5-10"
+      },
+      {
+        "text": "Which record best supports a claim about the promised repair period?",
+        "marks": 1,
+        "options": [
+          "Purchase receipt",
+          "Complaint acknowledgement",
+          "Package label",
+          "Warranty card"
+        ],
+        "correct": 3,
+        "reference": "Warranty card — the promised repair period.",
+        "difficulty": "Easy",
+        "id": "E5-11"
+      },
+      {
+        "text": "A shop insists that buying a notebook requires buying a pen. Which right is at stake and why?",
+        "marks": 2,
+        "points": [
+          "1 mark · The right to choose.",
+          "1 mark · An unrelated compulsory purchase restricts the buyer’s choice."
+        ],
+        "reference": "The right to choose. An unrelated compulsory purchase restricts the buyer’s choice.",
+        "difficulty": "Moderate",
+        "id": "E5-12"
+      },
+      {
+        "text": "What is the most direct example of misleading advertising?",
+        "marks": 1,
+        "options": [
+          "Charging above printed MRP for a packaged item in a retail shop",
+          "A scale set to display excess weight",
+          "Adding cheaper material without disclosure",
+          "An unsupported claim that a product cures every illness"
+        ],
+        "correct": 3,
+        "reference": "An unsupported claim that a product cures every illness — misleading advertising.",
+        "difficulty": "Easy",
+        "id": "E5-13"
+      },
+      {
+        "text": "Which project method best suits checking whether packages display required information?",
+        "marks": 1,
+        "options": [
+          "Questionnaire",
+          "Mock consumer hearing",
+          "Awareness poster",
+          "Label audit"
+        ],
+        "correct": 3,
+        "reference": "Label audit — checking whether packages display required information.",
+        "difficulty": "Moderate",
+        "id": "E5-14"
+      },
+      {
+        "text": "Write two neutral survey questions about bills.",
+        "marks": 2,
+        "points": [
+          "1 mark · Did you receive a receipt for your last purchase?",
+          "1 mark · Did you check the total amount shown on it?"
+        ],
+        "reference": "Did you receive a receipt for your last purchase? Did you check the total amount shown on it?",
+        "difficulty": "Moderate",
+        "id": "E5-15"
+      },
+      {
+        "text": "Which consumer right is involved most directly when someone refuses to buy an unwanted item bundled with a desired one?",
+        "marks": 1,
+        "options": [
+          "Right to safety",
+          "Right to information",
+          "Right to choose",
+          "Right to seek redressal"
+        ],
+        "correct": 2,
+        "reference": "Right to choose — refuses to buy an unwanted item bundled with a desired one.",
+        "difficulty": "Moderate",
+        "id": "E5-16"
+      },
+      {
+        "text": "Identify the mark commonly associated with conformity of specified industrial products to Indian standards.",
+        "marks": 1,
+        "options": [
+          "Hallmark",
+          "AGMARK",
+          "+F logo",
+          "ISI mark"
+        ],
+        "correct": 3,
+        "reference": "ISI mark — conformity of specified industrial products to Indian standards.",
+        "difficulty": "Moderate",
+        "id": "E5-17"
+      },
+      {
+        "text": "Why is a certification mark alone insufficient for choosing packaged food?",
+        "marks": 2,
+        "points": [
+          "1 mark · It addresses specified standards rather than every personal need.",
+          "1 mark · Consumers must still check dates, ingredients and allergens."
+        ],
+        "reference": "It addresses specified standards rather than every personal need. Consumers must still check dates, ingredients and allergens.",
+        "difficulty": "Moderate",
+        "id": "E5-18"
+      },
+      {
+        "text": "Which record best supports a claim about declared net quantity?",
+        "marks": 1,
+        "options": [
+          "Purchase receipt",
+          "Package label",
+          "Complaint acknowledgement",
+          "Warranty card"
+        ],
+        "correct": 1,
+        "reference": "Package label — declared net quantity.",
+        "difficulty": "Easy",
+        "id": "E5-19"
+      },
+      {
+        "text": "What is the most direct example of adulteration?",
+        "marks": 1,
+        "options": [
+          "Charging above printed MRP for a packaged item in a retail shop",
+          "An unsupported claim that a product cures every illness",
+          "Adding cheaper material without disclosure",
+          "A scale set to display excess weight"
+        ],
+        "correct": 2,
+        "reference": "Adding cheaper material without disclosure — adulteration.",
+        "difficulty": "Easy",
+        "id": "E5-20"
+      },
+      {
+        "text": "Of 40 respondents, 28 checked expiry dates. Calculate the percentage, the number who did not and one limitation.",
+        "marks": 3,
+        "points": [
+          "1 mark · 70% checked.",
+          "1 mark · 12 did not check.",
+          "1 mark · A small convenience sample may not represent all shoppers."
+        ],
+        "reference": "70% checked. 12 did not check. A small convenience sample may not represent all shoppers.",
+        "difficulty": "Challenging",
+        "id": "E5-21"
+      },
+      {
+        "text": "Which project method best suits practising how a complaint is presented and considered?",
+        "marks": 1,
+        "options": [
+          "Awareness poster",
+          "Label audit",
+          "Questionnaire",
+          "Mock consumer hearing"
+        ],
+        "correct": 3,
+        "reference": "Mock consumer hearing — practising how a complaint is presented and considered.",
+        "difficulty": "Moderate",
+        "id": "E5-22"
+      },
+      {
+        "text": "Which consumer right is involved most directly when someone claims a remedy for a defective product?",
+        "marks": 1,
+        "options": [
+          "Right to safety",
+          "Right to choose",
+          "Right to information",
+          "Right to seek redressal"
+        ],
+        "correct": 3,
+        "reference": "Right to seek redressal — claims a remedy for a defective product.",
+        "difficulty": "Moderate",
+        "id": "E5-23"
+      },
+      {
+        "text": "List the three levels of consumer disputes redressal commissions from local to national.",
+        "marks": 3,
+        "points": [
+          "1 mark · District Commission.",
+          "1 mark · State Commission.",
+          "1 mark · National Commission."
+        ],
+        "reference": "District Commission. State Commission. National Commission.",
+        "difficulty": "Challenging",
+        "id": "E5-24"
+      },
+      {
+        "text": "Identify the mark commonly associated with fortified foods.",
+        "marks": 1,
+        "options": [
+          "AGMARK",
+          "Hallmark",
+          "+F logo",
+          "ISI mark"
+        ],
+        "correct": 2,
+        "reference": "+F logo — fortified foods.",
+        "difficulty": "Easy",
+        "id": "E5-25"
+      },
+      {
+        "text": "Which record best supports a claim about the date a grievance was filed?",
+        "marks": 1,
+        "options": [
+          "Warranty card",
+          "Purchase receipt",
+          "Complaint acknowledgement",
+          "Package label"
+        ],
+        "correct": 2,
+        "reference": "Complaint acknowledgement — the date a grievance was filed.",
+        "difficulty": "Easy",
+        "id": "E5-26"
+      },
+      {
+        "text": "Outline three elements of a mock complaint about a faulty appliance.",
+        "marks": 3,
+        "points": [
+          "1 mark · Identify the product and purchase date.",
+          "1 mark · Describe the defect with supporting evidence.",
+          "1 mark · Specify a reasonable remedy such as repair or replacement."
+        ],
+        "reference": "Identify the product and purchase date. Describe the defect with supporting evidence. Specify a reasonable remedy such as repair or replacement.",
+        "difficulty": "Challenging",
+        "id": "E5-27"
+      },
+      {
+        "text": "What is the most direct example of overcharging?",
+        "marks": 1,
+        "options": [
+          "A scale set to display excess weight",
+          "Adding cheaper material without disclosure",
+          "An unsupported claim that a product cures every illness",
+          "Charging above printed MRP for a packaged item in a retail shop"
+        ],
+        "correct": 3,
+        "reference": "Charging above printed MRP for a packaged item in a retail shop — overcharging.",
+        "difficulty": "Easy",
+        "id": "E5-28"
+      },
+      {
+        "text": "Which project method best suits sharing a short public message with passing shoppers?",
+        "marks": 1,
+        "options": [
+          "Questionnaire",
+          "Mock consumer hearing",
+          "Awareness poster",
+          "Label audit"
+        ],
+        "correct": 2,
+        "reference": "Awareness poster — sharing a short public message with passing shoppers.",
+        "difficulty": "Moderate",
+        "id": "E5-29"
+      },
+      {
+        "text": "Plan a five-step school project on consumer awareness.",
+        "marks": 5,
+        "points": [
+          "1 mark · Frame a measurable question.",
+          "1 mark · Prepare a short neutral survey.",
+          "1 mark · Collect anonymous responses with permission.",
+          "1 mark · Summarise results in a chart.",
+          "1 mark · Present an evidence-based recommendation."
+        ],
+        "reference": "Frame a measurable question. Prepare a short neutral survey. Collect anonymous responses with permission. Summarise results in a chart. Present an evidence-based recommendation.",
+        "difficulty": "Challenging",
+        "id": "E5-30"
+      }
+    ]
+  }
+]

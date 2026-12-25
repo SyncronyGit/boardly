@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "A1",
+    "title": "Revisiting AI Project Cycle and Ethical Frameworks for AI",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which stage of the AI project cycle fits this task? Agreeing whose problem a project will solve and how success will be judged.",
+        "marks": 1,
+        "options": [
+          "Problem scoping",
+          "Data acquisition",
+          "Modelling",
+          "Data exploration"
+        ],
+        "correct": 0,
+        "reference": "Problem scoping — Agreeing whose problem a project will solve and how success will be judged.",
+        "difficulty": "Moderate",
+        "id": "A1-1"
+      },
+      {
+        "text": "Which ethical principle is most directly involved? Giving people a meaningful choice about participating.",
+        "marks": 1,
+        "options": [
+          "Non-maleficence",
+          "Justice",
+          "Beneficence",
+          "Autonomy"
+        ],
+        "correct": 3,
+        "reference": "Autonomy — Giving people a meaningful choice about participating.",
+        "difficulty": "Moderate",
+        "id": "A1-2"
+      },
+      {
+        "text": "Distinguish evaluation from deployment in an AI project.",
+        "marks": 2,
+        "points": [
+          "1 mark · Evaluation checks how well a model meets its goals on appropriate data.",
+          "1 mark · Deployment puts the solution into practical use with ongoing monitoring."
+        ],
+        "reference": "Evaluation checks how well a model meets its goals on appropriate data. Deployment puts the solution into practical use with ongoing monitoring.",
+        "difficulty": "Moderate",
+        "id": "A1-3"
+      },
+      {
+        "text": "Which part of the 4Ws canvas does the question address? Which people experience the problem?",
+        "marks": 1,
+        "options": [
+          "What",
+          "Where",
+          "Why",
+          "Who"
+        ],
+        "correct": 3,
+        "reference": "Who — Which people experience the problem?",
+        "difficulty": "Moderate",
+        "id": "A1-4"
+      },
+      {
+        "text": "Which stage of the AI project cycle fits this task? Collecting permitted records from the school library.",
+        "marks": 1,
+        "options": [
+          "Data exploration",
+          "Modelling",
+          "Data acquisition",
+          "Problem scoping"
+        ],
+        "correct": 2,
+        "reference": "Data acquisition — Collecting permitted records from the school library.",
+        "difficulty": "Moderate",
+        "id": "A1-5"
+      },
+      {
+        "text": "Name the main AI domain for each task. Identify a shape in an image, translate a message and predict sales from a table of monthly figures.",
+        "marks": 3,
+        "points": [
+          "1 mark · Recognising shapes uses computer vision.",
+          "1 mark · Translation uses natural language processing.",
+          "1 mark · Numerical prediction uses statistical data."
+        ],
+        "reference": "Recognising shapes uses computer vision. Translation uses natural language processing. Numerical prediction uses statistical data.",
+        "difficulty": "Challenging",
+        "id": "A1-6"
+      },
+      {
+        "text": "Which ethical principle is most directly involved? Designing the service to actively improve people’s welfare.",
+        "marks": 1,
+        "options": [
+          "Non-maleficence",
+          "Beneficence",
+          "Justice",
+          "Autonomy"
+        ],
+        "correct": 1,
+        "reference": "Beneficence — Designing the service to actively improve people’s welfare.",
+        "difficulty": "Moderate",
+        "id": "A1-7"
+      },
+      {
+        "text": "Which part of the 4Ws canvas does the question address? What specific difficulty needs solving?",
+        "marks": 1,
+        "options": [
+          "Where",
+          "Who",
+          "Why",
+          "What"
+        ],
+        "correct": 3,
+        "reference": "What — What specific difficulty needs solving?",
+        "difficulty": "Moderate",
+        "id": "A1-8"
+      },
+      {
+        "text": "Why might a project return to data acquisition after evaluation?",
+        "marks": 2,
+        "points": [
+          "1 mark · Evaluation may reveal poor results on underrepresented situations.",
+          "1 mark · Additional relevant examples may improve coverage before retraining and retesting."
+        ],
+        "reference": "Evaluation may reveal poor results on underrepresented situations. Additional relevant examples may improve coverage before retraining and retesting.",
+        "difficulty": "Moderate",
+        "id": "A1-9"
+      },
+      {
+        "text": "Which stage of the AI project cycle fits this task? Plotting borrowing counts to identify patterns and unusual values.",
+        "marks": 1,
+        "options": [
+          "Data exploration",
+          "Data acquisition",
+          "Modelling",
+          "Problem scoping"
+        ],
+        "correct": 0,
+        "reference": "Data exploration — Plotting borrowing counts to identify patterns and unusual values.",
+        "difficulty": "Moderate",
+        "id": "A1-10"
+      },
+      {
+        "text": "Which ethical principle is most directly involved? Avoiding foreseeable harm from an automated recommendation.",
+        "marks": 1,
+        "options": [
+          "Autonomy",
+          "Justice",
+          "Non-maleficence",
+          "Beneficence"
+        ],
+        "correct": 2,
+        "reference": "Non-maleficence — Avoiding foreseeable harm from an automated recommendation.",
+        "difficulty": "Moderate",
+        "id": "A1-11"
+      },
+      {
+        "text": "How does a sector-specific ethical framework differ from a general value-based one?",
+        "marks": 2,
+        "points": [
+          "1 mark · A sector-specific framework addresses the needs of a field such as healthcare.",
+          "1 mark · A value-based framework applies principles such as fairness across different situations."
+        ],
+        "reference": "A sector-specific framework addresses the needs of a field such as healthcare. A value-based framework applies principles such as fairness across different situations.",
+        "difficulty": "Moderate",
+        "id": "A1-12"
+      },
+      {
+        "text": "Which part of the 4Ws canvas does the question address? In which setting does the difficulty arise?",
+        "marks": 1,
+        "options": [
+          "Where",
+          "What",
+          "Why",
+          "Who"
+        ],
+        "correct": 0,
+        "reference": "Where — In which setting does the difficulty arise?",
+        "difficulty": "Moderate",
+        "id": "A1-13"
+      },
+      {
+        "text": "Which stage of the AI project cycle fits this task? Training an algorithm to predict demand for books.",
+        "marks": 1,
+        "options": [
+          "Problem scoping",
+          "Modelling",
+          "Data acquisition",
+          "Data exploration"
+        ],
+        "correct": 1,
+        "reference": "Modelling — Training an algorithm to predict demand for books.",
+        "difficulty": "Moderate",
+        "id": "A1-14"
+      },
+      {
+        "text": "A class wants to predict canteen demand. Suggest two ways to protect privacy.",
+        "marks": 2,
+        "points": [
+          "1 mark · Use aggregate daily counts without identifying students.",
+          "1 mark · Restrict access and retain only data needed for the stated purpose."
+        ],
+        "reference": "Use aggregate daily counts without identifying students. Restrict access and retain only data needed for the stated purpose.",
+        "difficulty": "Moderate",
+        "id": "A1-15"
+      },
+      {
+        "text": "Which ethical principle is most directly involved? Distributing benefits and burdens fairly across groups.",
+        "marks": 1,
+        "options": [
+          "Autonomy",
+          "Justice",
+          "Non-maleficence",
+          "Beneficence"
+        ],
+        "correct": 1,
+        "reference": "Justice — Distributing benefits and burdens fairly across groups.",
+        "difficulty": "Moderate",
+        "id": "A1-16"
+      },
+      {
+        "text": "Which part of the 4Ws canvas does the question address? What benefit would solving the problem bring?",
+        "marks": 1,
+        "options": [
+          "Where",
+          "Why",
+          "What",
+          "Who"
+        ],
+        "correct": 1,
+        "reference": "Why — What benefit would solving the problem bring?",
+        "difficulty": "Moderate",
+        "id": "A1-17"
+      },
+      {
+        "text": "Give a measurable problem statement for a school paper-saving project.",
+        "marks": 2,
+        "points": [
+          "1 mark · Identify users and setting, such as teachers using the school print room.",
+          "1 mark · Specify a measurable goal, for example, reduce wasted sheets by 15% in one term while meeting teaching needs."
+        ],
+        "reference": "Identify users and setting, such as teachers using the school print room. Specify a measurable goal, for example, reduce wasted sheets by 15% in one term while meeting teaching needs.",
+        "difficulty": "Moderate",
+        "id": "A1-18"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "A2",
+    "title": "Advanced Concepts of Modeling in AI",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which learning approach is illustrated? Learning from examples paired with known target values.",
+        "marks": 1,
+        "options": [
+          "Supervised learning",
+          "Rule-based approach",
+          "Unsupervised learning",
+          "Reinforcement learning"
+        ],
+        "correct": 0,
+        "reference": "Supervised learning — Learning from examples paired with known target values.",
+        "difficulty": "Moderate",
+        "id": "A2-1"
+      },
+      {
+        "text": "Which modelling task is illustrated? Predicting whether a package is small, medium or large.",
+        "marks": 1,
+        "options": [
+          "Regression",
+          "Clustering",
+          "Classification",
+          "Association"
+        ],
+        "correct": 2,
+        "reference": "Classification — Predicting whether a package is small, medium or large.",
+        "difficulty": "Moderate",
+        "id": "A2-2"
+      },
+      {
+        "text": "Explain how AI, machine learning and deep learning are related.",
+        "marks": 3,
+        "points": [
+          "1 mark · AI is the broad field of machines performing tasks associated with intelligence.",
+          "1 mark · Machine learning is a subset that learns patterns from data.",
+          "1 mark · Deep learning is a subset of machine learning using multilayer neural networks."
+        ],
+        "reference": "AI is the broad field of machines performing tasks associated with intelligence. Machine learning is a subset that learns patterns from data. Deep learning is a subset of machine learning using multilayer neural networks.",
+        "difficulty": "Challenging",
+        "id": "A2-3"
+      },
+      {
+        "text": "Which part of a simple neural network is described? Receives the feature values of each example.",
+        "marks": 1,
+        "options": [
+          "Weight",
+          "Output layer",
+          "Input layer",
+          "Hidden layer"
+        ],
+        "correct": 2,
+        "reference": "Input layer — Receives the feature values of each example.",
+        "difficulty": "Moderate",
+        "id": "A2-4"
+      },
+      {
+        "text": "Which learning approach is illustrated? Looking for structure in examples without supplied labels.",
+        "marks": 1,
+        "options": [
+          "Rule-based approach",
+          "Unsupervised learning",
+          "Reinforcement learning",
+          "Supervised learning"
+        ],
+        "correct": 1,
+        "reference": "Unsupervised learning — Looking for structure in examples without supplied labels.",
+        "difficulty": "Moderate",
+        "id": "A2-5"
+      },
+      {
+        "text": "A model predicts the price of a flat using area and location. Identify two features and the target.",
+        "marks": 2,
+        "points": [
+          "1 mark · Area and location are the input features.",
+          "1 mark · Price is the target."
+        ],
+        "reference": "Area and location are the input features. Price is the target.",
+        "difficulty": "Moderate",
+        "id": "A2-6"
+      },
+      {
+        "text": "Which modelling task is illustrated? Predicting a journey time in minutes as a continuous value.",
+        "marks": 1,
+        "options": [
+          "Regression",
+          "Classification",
+          "Association",
+          "Clustering"
+        ],
+        "correct": 0,
+        "reference": "Regression — Predicting a journey time in minutes as a continuous value.",
+        "difficulty": "Moderate",
+        "id": "A2-7"
+      },
+      {
+        "text": "Which part of a simple neural network is described? Builds intermediate representations between the first and final layers.",
+        "marks": 1,
+        "options": [
+          "Weight",
+          "Output layer",
+          "Input layer",
+          "Hidden layer"
+        ],
+        "correct": 3,
+        "reference": "Hidden layer — Builds intermediate representations between the first and final layers.",
+        "difficulty": "Moderate",
+        "id": "A2-8"
+      },
+      {
+        "text": "Compare a fixed rule and a learned model for sorting packages.",
+        "marks": 2,
+        "points": [
+          "1 mark · A rule can use a threshold chosen by the programmer.",
+          "1 mark · A learned system estimates decision patterns from example packages."
+        ],
+        "reference": "A rule can use a threshold chosen by the programmer. A learned system estimates decision patterns from example packages.",
+        "difficulty": "Moderate",
+        "id": "A2-9"
+      },
+      {
+        "text": "Which learning approach is illustrated? An agent improves its choices using rewards from interactions.",
+        "marks": 1,
+        "options": [
+          "Supervised learning",
+          "Unsupervised learning",
+          "Reinforcement learning",
+          "Rule-based approach"
+        ],
+        "correct": 2,
+        "reference": "Reinforcement learning — An agent improves its choices using rewards from interactions.",
+        "difficulty": "Moderate",
+        "id": "A2-10"
+      },
+      {
+        "text": "Which modelling task is illustrated? Grouping books by similarity with no predefined categories.",
+        "marks": 1,
+        "options": [
+          "Regression",
+          "Classification",
+          "Association",
+          "Clustering"
+        ],
+        "correct": 3,
+        "reference": "Clustering — Grouping books by similarity with no predefined categories.",
+        "difficulty": "Moderate",
+        "id": "A2-11"
+      },
+      {
+        "text": "A neuron receives inputs 2 and 3 with weights 0.5 and 1. Its bias is −1. Find the weighted sum including bias before activation.",
+        "marks": 2,
+        "points": [
+          "1 mark · The weighted inputs add to 2 × 0.5 + 3 × 1 = 4.",
+          "1 mark · Adding the bias gives 3."
+        ],
+        "reference": "The weighted inputs add to 2 × 0.5 + 3 × 1 = 4. Adding the bias gives 3.",
+        "difficulty": "Moderate",
+        "id": "A2-12"
+      },
+      {
+        "text": "Which part of a simple neural network is described? Produces the model’s final prediction.",
+        "marks": 1,
+        "options": [
+          "Hidden layer",
+          "Weight",
+          "Output layer",
+          "Input layer"
+        ],
+        "correct": 2,
+        "reference": "Output layer — Produces the model’s final prediction.",
+        "difficulty": "Moderate",
+        "id": "A2-13"
+      },
+      {
+        "text": "Which learning approach is illustrated? A programmer supplies every decision condition explicitly.",
+        "marks": 1,
+        "options": [
+          "Supervised learning",
+          "Unsupervised learning",
+          "Reinforcement learning",
+          "Rule-based approach"
+        ],
+        "correct": 3,
+        "reference": "Rule-based approach — A programmer supplies every decision condition explicitly.",
+        "difficulty": "Moderate",
+        "id": "A2-14"
+      },
+      {
+        "text": "Why can a convolutional neural network be useful for images?",
+        "marks": 2,
+        "points": [
+          "1 mark · Local filters can recognise patterns such as edges.",
+          "1 mark · Reusing filters in different positions helps detect similar features across an image."
+        ],
+        "reference": "Local filters can recognise patterns such as edges. Reusing filters in different positions helps detect similar features across an image.",
+        "difficulty": "Moderate",
+        "id": "A2-15"
+      },
+      {
+        "text": "Which modelling task is illustrated? Finding items frequently borrowed together.",
+        "marks": 1,
+        "options": [
+          "Association",
+          "Classification",
+          "Clustering",
+          "Regression"
+        ],
+        "correct": 0,
+        "reference": "Association — Finding items frequently borrowed together.",
+        "difficulty": "Easy",
+        "id": "A2-16"
+      },
+      {
+        "text": "Which part of a simple neural network is described? A learned number controlling the influence of a connection.",
+        "marks": 1,
+        "options": [
+          "Weight",
+          "Hidden layer",
+          "Input layer",
+          "Output layer"
+        ],
+        "correct": 0,
+        "reference": "Weight — A learned number controlling the influence of a connection.",
+        "difficulty": "Moderate",
+        "id": "A2-17"
+      },
+      {
+        "text": "Why might a very complex model perform well during training but poorly on new examples?",
+        "marks": 2,
+        "points": [
+          "1 mark · It may learn incidental details of the training examples, called overfitting.",
+          "1 mark · Those details may fail to generalise to new data."
+        ],
+        "reference": "It may learn incidental details of the training examples, called overfitting. Those details may fail to generalise to new data.",
+        "difficulty": "Moderate",
+        "id": "A2-18"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "A3",
+    "title": "Evaluating Models",
+    "note": "",
+    "questions": [
+      {
+        "text": "A sorter treats recyclable waste as positive. Which outcome is described? A recyclable item is correctly flagged for recycling.",
+        "marks": 1,
+        "options": [
+          "False negative",
+          "True positive",
+          "True negative",
+          "False positive"
+        ],
+        "correct": 1,
+        "reference": "True positive — A recyclable item is correctly flagged for recycling.",
+        "difficulty": "Moderate",
+        "id": "A3-1"
+      },
+      {
+        "text": "Which measure answers this question? What fraction of all predictions are correct?",
+        "marks": 1,
+        "options": [
+          "Recall",
+          "F1 score",
+          "Accuracy",
+          "Precision"
+        ],
+        "correct": 2,
+        "reference": "Accuracy — What fraction of all predictions are correct?",
+        "difficulty": "Moderate",
+        "id": "A3-2"
+      },
+      {
+        "text": "Find the accuracy when TP = 32, TN = 48, FP = 12 and FN = 8.",
+        "marks": 2,
+        "points": [
+          "1 mark · Correct predictions are 32 + 48 = 80 out of 100.",
+          "1 mark · Accuracy is 80%."
+        ],
+        "reference": "Correct predictions are 32 + 48 = 80 out of 100. Accuracy is 80%.",
+        "difficulty": "Moderate",
+        "id": "A3-3"
+      },
+      {
+        "text": "A test has 80 correct predictions out of 100. What is the error rate?",
+        "marks": 1,
+        "options": [
+          "8%",
+          "20%",
+          "25%",
+          "80%"
+        ],
+        "correct": 1,
+        "reference": "There are 20 errors among 100 predictions.",
+        "difficulty": "Moderate",
+        "id": "A3-4"
+      },
+      {
+        "text": "In an 80–20 train-test split of 500 records, how many records are reserved for testing?",
+        "marks": 1,
+        "options": [
+          "100",
+          "20",
+          "80",
+          "400"
+        ],
+        "correct": 0,
+        "reference": "20% of 500 equals 100.",
+        "difficulty": "Moderate",
+        "id": "A3-5"
+      },
+      {
+        "text": "Find precision and recall when TP = 24, FP = 6 and FN = 16.",
+        "marks": 2,
+        "points": [
+          "1 mark · Precision = 24 ÷ (24 + 6) = 80%.",
+          "1 mark · Recall = 24 ÷ (24 + 16) = 60%."
+        ],
+        "reference": "Precision = 24 ÷ (24 + 6) = 80%. Recall = 24 ÷ (24 + 16) = 60%.",
+        "difficulty": "Moderate",
+        "id": "A3-6"
+      },
+      {
+        "text": "A model makes 40 positive predictions. Of these, 30 are correct. What is precision?",
+        "marks": 1,
+        "options": [
+          "25%",
+          "75%",
+          "40%",
+          "30%"
+        ],
+        "correct": 1,
+        "reference": "Divide 30 true positives by 40 positive predictions.",
+        "difficulty": "Moderate",
+        "id": "A3-7"
+      },
+      {
+        "text": "A model identifies 45 out of 50 actual positives. What is recall?",
+        "marks": 1,
+        "options": [
+          "90%",
+          "50%",
+          "10%",
+          "45%"
+        ],
+        "correct": 0,
+        "reference": "Recall divides correctly identified positives by all actual positives.",
+        "difficulty": "Moderate",
+        "id": "A3-8"
+      },
+      {
+        "text": "Find the F1 score if precision is 0.75 and recall is 0.50.",
+        "marks": 2,
+        "points": [
+          "1 mark · Use F1 = 2 × precision × recall ÷ (precision + recall).",
+          "1 mark · The score is 0.75 ÷ 1.25 = 0.60."
+        ],
+        "reference": "Use F1 = 2 × precision × recall ÷ (precision + recall). The score is 0.75 ÷ 1.25 = 0.60.",
+        "difficulty": "Moderate",
+        "id": "A3-9"
+      },
+      {
+        "text": "A sorter treats recyclable waste as positive. Which outcome is described? An unsuitable item is incorrectly flagged for recycling.",
+        "marks": 1,
+        "options": [
+          "False negative",
+          "True negative",
+          "False positive",
+          "True positive"
+        ],
+        "correct": 2,
+        "reference": "False positive — An unsuitable item is incorrectly flagged for recycling.",
+        "difficulty": "Moderate",
+        "id": "A3-10"
+      },
+      {
+        "text": "Which measure answers this question? Of all predicted positives, what fraction are actually positive?",
+        "marks": 1,
+        "options": [
+          "Recall",
+          "Accuracy",
+          "Precision",
+          "F1 score"
+        ],
+        "correct": 2,
+        "reference": "Precision — Of all predicted positives, what fraction are actually positive?",
+        "difficulty": "Moderate",
+        "id": "A3-11"
+      },
+      {
+        "text": "Why can a classifier with 95% accuracy be useless at finding rare defective objects?",
+        "marks": 3,
+        "points": [
+          "1 mark · Suppose only 5 of 100 objects are defective.",
+          "1 mark · Predicting every object as normal achieves 95% accuracy.",
+          "1 mark · It misses all defective objects, giving zero recall for defects."
+        ],
+        "reference": "Suppose only 5 of 100 objects are defective. Predicting every object as normal achieves 95% accuracy. It misses all defective objects, giving zero recall for defects.",
+        "difficulty": "Challenging",
+        "id": "A3-12"
+      },
+      {
+        "text": "A sorter treats recyclable waste as positive. Which outcome is described? An unsuitable item is correctly rejected.",
+        "marks": 1,
+        "options": [
+          "False negative",
+          "True negative",
+          "False positive",
+          "True positive"
+        ],
+        "correct": 1,
+        "reference": "True negative — An unsuitable item is correctly rejected.",
+        "difficulty": "Moderate",
+        "id": "A3-13"
+      },
+      {
+        "text": "Which measure answers this question? What fraction of actual positives were found?",
+        "marks": 1,
+        "options": [
+          "Accuracy",
+          "F1 score",
+          "Recall",
+          "Precision"
+        ],
+        "correct": 2,
+        "reference": "Recall — What fraction of actual positives were found?",
+        "difficulty": "Moderate",
+        "id": "A3-14"
+      },
+      {
+        "text": "Why keep test examples separate from training examples?",
+        "marks": 2,
+        "points": [
+          "1 mark · The test is meant to estimate performance on unseen examples.",
+          "1 mark · Overlap can reward memorisation and give a misleadingly high score."
+        ],
+        "reference": "The test is meant to estimate performance on unseen examples. Overlap can reward memorisation and give a misleadingly high score.",
+        "difficulty": "Moderate",
+        "id": "A3-15"
+      },
+      {
+        "text": "A sorter treats recyclable waste as positive. Which outcome is described? A recyclable item is mistakenly rejected.",
+        "marks": 1,
+        "options": [
+          "False positive",
+          "True positive",
+          "True negative",
+          "False negative"
+        ],
+        "correct": 3,
+        "reference": "False negative — A recyclable item is mistakenly rejected.",
+        "difficulty": "Moderate",
+        "id": "A3-16"
+      },
+      {
+        "text": "Which measure answers this question? What is the harmonic mean of precision and recall?",
+        "marks": 1,
+        "options": [
+          "F1 score",
+          "Precision",
+          "Recall",
+          "Accuracy"
+        ],
+        "correct": 0,
+        "reference": "F1 score — What is the harmonic mean of precision and recall?",
+        "difficulty": "Moderate",
+        "id": "A3-17"
+      },
+      {
+        "text": "A voice assistant works well overall but poorly for one accent. How should this be evaluated?",
+        "marks": 2,
+        "points": [
+          "1 mark · Compare error rates on representative samples of different accents.",
+          "1 mark · Report the gap and test improvements with adequate coverage of affected speakers."
+        ],
+        "reference": "Compare error rates on representative samples of different accents. Report the gap and test improvements with adequate coverage of affected speakers.",
+        "difficulty": "Moderate",
+        "id": "A3-18"
+      }
+    ],
+    "unit": 3
+  },
+  {
+    "id": "A4",
+    "title": "Statistical Data",
+    "note": "Practical assessment only",
+    "questions": [
+      {
+        "text": "Which statistic is described? Sum of the observations divided by their number.",
+        "marks": 1,
+        "options": [
+          "Mean",
+          "Median",
+          "Range",
+          "Mode"
+        ],
+        "correct": 0,
+        "reference": "Mean — Sum of the observations divided by their number.",
+        "difficulty": "Easy",
+        "id": "A4-1"
+      },
+      {
+        "text": "Which Orange widget fits this task? Import a local CSV dataset.",
+        "marks": 1,
+        "options": [
+          "File",
+          "Scatter Plot",
+          "Data Table",
+          "Test and Score"
+        ],
+        "correct": 0,
+        "reference": "File — Import a local CSV dataset.",
+        "difficulty": "Easy",
+        "id": "A4-2"
+      },
+      {
+        "text": "Calculate the mean and median of 2, 3, 3, 4 and 18.",
+        "marks": 2,
+        "points": [
+          "1 mark · Mean = 30 ÷ 5 = 6.",
+          "1 mark · The middle observation is 3, so the median is 3."
+        ],
+        "reference": "Mean = 30 ÷ 5 = 6. The middle observation is 3, so the median is 3.",
+        "difficulty": "Moderate",
+        "id": "A4-3"
+      },
+      {
+        "text": "Which field is categorical in a penguin dataset?",
+        "marks": 1,
+        "options": [
+          "Bill length in millimetres",
+          "Body mass in grams",
+          "Species name",
+          "Flipper length in millimetres"
+        ],
+        "correct": 2,
+        "reference": "Species is a category. The other fields are measurements.",
+        "difficulty": "Moderate",
+        "id": "A4-4"
+      },
+      {
+        "text": "Which chart is most suitable for comparing counts across four species?",
+        "marks": 1,
+        "options": [
+          "Bar chart",
+          "An image thumbnail",
+          "Geographical contour map",
+          "Line graph of dates"
+        ],
+        "correct": 0,
+        "reference": "Separate bars compare category frequencies.",
+        "difficulty": "Moderate",
+        "id": "A4-5"
+      },
+      {
+        "text": "Why might the median better describe typical travel time when one journey took exceptionally long?",
+        "marks": 2,
+        "points": [
+          "1 mark · An extreme value pulls the arithmetic mean upwards.",
+          "1 mark · The median depends on the central position and is less affected."
+        ],
+        "reference": "An extreme value pulls the arithmetic mean upwards. The median depends on the central position and is less affected.",
+        "difficulty": "Moderate",
+        "id": "A4-6"
+      },
+      {
+        "text": "Which spreadsheet formula finds the mean of B2 through B6?",
+        "marks": 1,
+        "options": [
+          "=COUNT(B2:B6)",
+          "=MAX(B2:B6)",
+          "=AVERAGE(B2:B6)",
+          "=SUM(B2:B6)"
+        ],
+        "correct": 2,
+        "reference": "AVERAGE calculates the arithmetic mean of the numerical cells.",
+        "difficulty": "Moderate",
+        "id": "A4-7"
+      },
+      {
+        "text": "What is the defining feature of a no-code workflow in Orange?",
+        "marks": 1,
+        "options": [
+          "Skipping evaluation",
+          "Connecting graphical widgets to perform tasks",
+          "Using only text documents",
+          "Writing a new language"
+        ],
+        "correct": 1,
+        "reference": "The visual workflow links components for operations such as loading and exploring data.",
+        "difficulty": "Moderate",
+        "id": "A4-8"
+      },
+      {
+        "text": "Describe an Orange workflow to inspect missing values before modelling.",
+        "marks": 2,
+        "points": [
+          "1 mark · Connect File to Data Table or a statistics widget and inspect the columns.",
+          "1 mark · Identify missing entries and decide how to handle them before fitting models."
+        ],
+        "reference": "Connect File to Data Table or a statistics widget and inspect the columns. Identify missing entries and decide how to handle them before fitting models.",
+        "difficulty": "Moderate",
+        "id": "A4-9"
+      },
+      {
+        "text": "Which statistic is described? Middle value in a sorted list of odd length.",
+        "marks": 1,
+        "options": [
+          "Mode",
+          "Range",
+          "Median",
+          "Mean"
+        ],
+        "correct": 2,
+        "reference": "Median — Middle value in a sorted list of odd length.",
+        "difficulty": "Easy",
+        "id": "A4-10"
+      },
+      {
+        "text": "Which Orange widget fits this task? Inspect rows and columns in a tabular view.",
+        "marks": 1,
+        "options": [
+          "Scatter Plot",
+          "Test and Score",
+          "File",
+          "Data Table"
+        ],
+        "correct": 3,
+        "reference": "Data Table — Inspect rows and columns in a tabular view.",
+        "difficulty": "Easy",
+        "id": "A4-11"
+      },
+      {
+        "text": "Set up the target and two predictors for classifying penguin species.",
+        "marks": 2,
+        "points": [
+          "1 mark · Set species as the categorical target.",
+          "1 mark · Use measurements such as flipper length and bill length as features."
+        ],
+        "reference": "Set species as the categorical target. Use measurements such as flipper length and bill length as features.",
+        "difficulty": "Moderate",
+        "id": "A4-12"
+      },
+      {
+        "text": "Which statistic is described? Value occurring most often.",
+        "marks": 1,
+        "options": [
+          "Mode",
+          "Median",
+          "Range",
+          "Mean"
+        ],
+        "correct": 0,
+        "reference": "Mode — Value occurring most often.",
+        "difficulty": "Easy",
+        "id": "A4-13"
+      },
+      {
+        "text": "Which Orange widget fits this task? Visualise the relationship between two numerical features as points.",
+        "marks": 1,
+        "options": [
+          "Test and Score",
+          "Data Table",
+          "File",
+          "Scatter Plot"
+        ],
+        "correct": 3,
+        "reference": "Scatter Plot — Visualise the relationship between two numerical features as points.",
+        "difficulty": "Moderate",
+        "id": "A4-14"
+      },
+      {
+        "text": "What is the distinction between low-code and no-code tools?",
+        "marks": 2,
+        "points": [
+          "1 mark · No-code tools let users assemble workflows through a visual interface without programming.",
+          "1 mark · Low-code tools also allow or require small amounts of custom code."
+        ],
+        "reference": "No-code tools let users assemble workflows through a visual interface without programming. Low-code tools also allow or require small amounts of custom code.",
+        "difficulty": "Moderate",
+        "id": "A4-15"
+      },
+      {
+        "text": "Which statistic is described? Maximum value minus minimum value.",
+        "marks": 1,
+        "options": [
+          "Range",
+          "Median",
+          "Mean",
+          "Mode"
+        ],
+        "correct": 0,
+        "reference": "Range — Maximum value minus minimum value.",
+        "difficulty": "Easy",
+        "id": "A4-16"
+      },
+      {
+        "text": "Which Orange widget fits this task? Compare learners using evaluation metrics.",
+        "marks": 1,
+        "options": [
+          "Data Table",
+          "File",
+          "Test and Score",
+          "Scatter Plot"
+        ],
+        "correct": 2,
+        "reference": "Test and Score — Compare learners using evaluation metrics.",
+        "difficulty": "Easy",
+        "id": "A4-17"
+      },
+      {
+        "text": "How would you compare two classifiers fairly in a visual workflow?",
+        "marks": 2,
+        "points": [
+          "1 mark · Use the same data, target and evaluation splits for both learners.",
+          "1 mark · Compare the same relevant metrics in Test and Score."
+        ],
+        "reference": "Use the same data, target and evaluation splits for both learners. Compare the same relevant metrics in Test and Score.",
+        "difficulty": "Moderate",
+        "id": "A4-18"
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "A5",
+    "title": "Computer Vision",
+    "note": "Theory and practical assessment",
+    "questions": [
+      {
+        "text": "Which vision task fits this output? A single label for the whole photograph.",
+        "marks": 1,
+        "options": [
+          "Semantic segmentation",
+          "Object detection",
+          "Feature extraction",
+          "Image classification"
+        ],
+        "correct": 3,
+        "reference": "Image classification — A single label for the whole photograph.",
+        "difficulty": "Easy",
+        "id": "A5-1"
+      },
+      {
+        "text": "Which colour is represented in 8-bit RGB? (0, 0, 0)",
+        "marks": 1,
+        "options": [
+          "White",
+          "Green",
+          "Red",
+          "Black"
+        ],
+        "correct": 3,
+        "reference": "Black — (0, 0, 0).",
+        "difficulty": "Easy",
+        "id": "A5-2"
+      },
+      {
+        "text": "How many channel values does an uncompressed 20 × 10 RGB image contain without an alpha channel?",
+        "marks": 2,
+        "points": [
+          "1 mark · There are 20 × 10 = 200 pixels.",
+          "1 mark · Each has three channels, giving 600 values."
+        ],
+        "reference": "There are 20 × 10 = 200 pixels. Each has three channels, giving 600 values.",
+        "difficulty": "Moderate",
+        "id": "A5-3"
+      },
+      {
+        "text": "How many pixels are there in a 640 × 480 image?",
+        "marks": 1,
+        "options": [
+          "30,720",
+          "921,600",
+          "307,200",
+          "1,120"
+        ],
+        "correct": 2,
+        "reference": "The pixel count is width multiplied by height, independent of the number of channels.",
+        "difficulty": "Moderate",
+        "id": "A5-4"
+      },
+      {
+        "text": "What does a single value usually represent in a grayscale pixel?",
+        "marks": 1,
+        "options": [
+          "Intensity",
+          "Number of objects",
+          "File name",
+          "Image width"
+        ],
+        "correct": 0,
+        "reference": "A conventional grayscale pixel holds one brightness value.",
+        "difficulty": "Moderate",
+        "id": "A5-5"
+      },
+      {
+        "text": "Contrast an 8-bit grayscale image with a 24-bit RGB image.",
+        "marks": 2,
+        "points": [
+          "1 mark · Grayscale stores one intensity from 0 to 255 per pixel.",
+          "1 mark · RGB stores separate 8-bit red, green and blue intensities."
+        ],
+        "reference": "Grayscale stores one intensity from 0 to 255 per pixel. RGB stores separate 8-bit red, green and blue intensities.",
+        "difficulty": "Moderate",
+        "id": "A5-6"
+      },
+      {
+        "text": "Which CNN component slides a small array of weights across the input?",
+        "marks": 1,
+        "options": [
+          "Data folder",
+          "Convolutional filter",
+          "Image caption",
+          "Final class label"
+        ],
+        "correct": 1,
+        "reference": "The filter, or kernel, computes local responses at many positions.",
+        "difficulty": "Moderate",
+        "id": "A5-7"
+      },
+      {
+        "text": "What does a 2 × 2 max-pooling window return for the values 1, 7, 3 and 2?",
+        "marks": 1,
+        "options": [
+          "1",
+          "7",
+          "13",
+          "3.25"
+        ],
+        "correct": 1,
+        "reference": "Max pooling keeps the largest value in the window.",
+        "difficulty": "Moderate",
+        "id": "A5-8"
+      },
+      {
+        "text": "Apply a 2 × 2 averaging filter to a patch containing 4, 8, 12 and 16. Find the output.",
+        "marks": 2,
+        "points": [
+          "1 mark · Add the four entries to get 40.",
+          "1 mark · Divide by 4 for an output of 10."
+        ],
+        "reference": "Add the four entries to get 40. Divide by 4 for an output of 10.",
+        "difficulty": "Moderate",
+        "id": "A5-9"
+      },
+      {
+        "text": "Which vision task fits this output? Bounding boxes and labels around individual vehicles.",
+        "marks": 1,
+        "options": [
+          "Feature extraction",
+          "Semantic segmentation",
+          "Image classification",
+          "Object detection"
+        ],
+        "correct": 3,
+        "reference": "Object detection — Bounding boxes and labels around individual vehicles.",
+        "difficulty": "Moderate",
+        "id": "A5-10"
+      },
+      {
+        "text": "Which colour is represented in 8-bit RGB? (255, 255, 255)",
+        "marks": 1,
+        "options": [
+          "Black",
+          "White",
+          "Green",
+          "Red"
+        ],
+        "correct": 1,
+        "reference": "White — (255, 255, 255).",
+        "difficulty": "Easy",
+        "id": "A5-11"
+      },
+      {
+        "text": "A recyclable-object classifier sees bottles only on blue tables during training. Why might it fail elsewhere?",
+        "marks": 2,
+        "points": [
+          "1 mark · The model may use the background colour as a shortcut.",
+          "1 mark · Vary backgrounds for each class and test on unfamiliar scenes."
+        ],
+        "reference": "The model may use the background colour as a shortcut. Vary backgrounds for each class and test on unfamiliar scenes.",
+        "difficulty": "Moderate",
+        "id": "A5-12"
+      },
+      {
+        "text": "Which vision task fits this output? A class label for each pixel of the road scene.",
+        "marks": 1,
+        "options": [
+          "Semantic segmentation",
+          "Image classification",
+          "Object detection",
+          "Feature extraction"
+        ],
+        "correct": 0,
+        "reference": "Semantic segmentation — A class label for each pixel of the road scene.",
+        "difficulty": "Moderate",
+        "id": "A5-13"
+      },
+      {
+        "text": "Which colour is represented in 8-bit RGB? (255, 0, 0)",
+        "marks": 1,
+        "options": [
+          "Red",
+          "Black",
+          "Green",
+          "White"
+        ],
+        "correct": 0,
+        "reference": "Red — (255, 0, 0).",
+        "difficulty": "Easy",
+        "id": "A5-14"
+      },
+      {
+        "text": "Outline a no-code image classification activity for sorting paper and plastic.",
+        "marks": 3,
+        "points": [
+          "1 mark · Collect varied labelled images for both categories and reserve examples for testing.",
+          "1 mark · Train a classifier on the training images.",
+          "1 mark · Review errors on the held-out images and improve the dataset."
+        ],
+        "reference": "Collect varied labelled images for both categories and reserve examples for testing. Train a classifier on the training images. Review errors on the held-out images and improve the dataset.",
+        "difficulty": "Challenging",
+        "id": "A5-15"
+      },
+      {
+        "text": "Which vision task fits this output? A numerical description of edges and textures for later analysis.",
+        "marks": 1,
+        "options": [
+          "Object detection",
+          "Feature extraction",
+          "Image classification",
+          "Semantic segmentation"
+        ],
+        "correct": 1,
+        "reference": "Feature extraction — A numerical description of edges and textures for later analysis.",
+        "difficulty": "Moderate",
+        "id": "A5-16"
+      },
+      {
+        "text": "Which colour is represented in 8-bit RGB? (0, 255, 0)",
+        "marks": 1,
+        "options": [
+          "White",
+          "Green",
+          "Black",
+          "Red"
+        ],
+        "correct": 1,
+        "reference": "Green — (0, 255, 0).",
+        "difficulty": "Easy",
+        "id": "A5-17"
+      },
+      {
+        "text": "What roles do early and later layers play in a typical CNN?",
+        "marks": 2,
+        "points": [
+          "1 mark · Early layers can detect simple patterns such as edges.",
+          "1 mark · Later layers can combine these into more complex shapes and object features."
+        ],
+        "reference": "Early layers can detect simple patterns such as edges. Later layers can combine these into more complex shapes and object features.",
+        "difficulty": "Moderate",
+        "id": "A5-18"
+      }
+    ],
+    "unit": 5
+  },
+  {
+    "id": "A6",
+    "title": "Natural Language Processing",
+    "note": "Theory and practical assessment",
+    "questions": [
+      {
+        "text": "Which NLP task is illustrated? Estimating whether written feedback is positive or negative.",
+        "marks": 1,
+        "options": [
+          "Text classification by subject",
+          "Sentiment analysis",
+          "Keyword extraction",
+          "Machine translation"
+        ],
+        "correct": 1,
+        "reference": "Sentiment analysis — Estimating whether written feedback is positive or negative.",
+        "difficulty": "Moderate",
+        "id": "A6-1"
+      },
+      {
+        "text": "Which preprocessing operation is described? Splitting text into individual words or other units.",
+        "marks": 1,
+        "options": [
+          "Tokenisation",
+          "Lowercasing",
+          "Stop-word removal",
+          "Lemmatisation"
+        ],
+        "correct": 0,
+        "reference": "Tokenisation — Splitting text into individual words or other units.",
+        "difficulty": "Moderate",
+        "id": "A6-2"
+      },
+      {
+        "text": "Build a count vector for “red blue red” using vocabulary order [blue, green, red].",
+        "marks": 2,
+        "points": [
+          "1 mark · Count one blue, zero green and two red tokens.",
+          "1 mark · The vector is [1, 0, 2]."
+        ],
+        "reference": "Count one blue, zero green and two red tokens. The vector is [1, 0, 2].",
+        "difficulty": "Moderate",
+        "id": "A6-3"
+      },
+      {
+        "text": "Which information does a standard unigram bag of words discard?",
+        "marks": 1,
+        "options": [
+          "Vocabulary entries",
+          "Frequency of each word",
+          "Presence of a word",
+          "Word order"
+        ],
+        "correct": 3,
+        "reference": "The representation records counts without recording the sequence.",
+        "difficulty": "Moderate",
+        "id": "A6-4"
+      },
+      {
+        "text": "What does IDF in TF-IDF stand for?",
+        "marks": 1,
+        "options": [
+          "Indexed document file",
+          "Internal data format",
+          "Initial data frequency",
+          "Inverse document frequency"
+        ],
+        "correct": 3,
+        "reference": "It reduces the relative weight of terms shared across many documents.",
+        "difficulty": "Moderate",
+        "id": "A6-5"
+      },
+      {
+        "text": "Explain why the sentences “Cats chase mice” and “Mice chase cats” can share a bag-of-words representation after lowercasing.",
+        "marks": 2,
+        "points": [
+          "1 mark · They contain identical words with identical counts.",
+          "1 mark · The order reverses the meaning, but a unigram count vector ignores that order."
+        ],
+        "reference": "They contain identical words with identical counts. The order reverses the meaning, but a unigram count vector ignores that order.",
+        "difficulty": "Moderate",
+        "id": "A6-6"
+      },
+      {
+        "text": "Which assistant most clearly uses a scripted approach?",
+        "marks": 1,
+        "options": [
+          "A bot following fixed menu choices",
+          "A system discovering clusters in reviews",
+          "A tool predicting rainfall from a table",
+          "A model trained to recognise birds"
+        ],
+        "correct": 0,
+        "reference": "A scripted bot follows predefined dialogue rules.",
+        "difficulty": "Moderate",
+        "id": "A6-7"
+      },
+      {
+        "text": "Which word makes “The film was not good” risky to analyse by counting positive words alone?",
+        "marks": 1,
+        "options": [
+          "not",
+          "film",
+          "was",
+          "The"
+        ],
+        "correct": 0,
+        "reference": "The negation changes the meaning of good.",
+        "difficulty": "Moderate",
+        "id": "A6-8"
+      },
+      {
+        "text": "How does TF-IDF identify a term that distinguishes one document from others?",
+        "marks": 2,
+        "points": [
+          "1 mark · Term frequency captures its prominence within the document.",
+          "1 mark · Inverse document frequency gives less weight to words appearing in many documents."
+        ],
+        "reference": "Term frequency captures its prominence within the document. Inverse document frequency gives less weight to words appearing in many documents.",
+        "difficulty": "Moderate",
+        "id": "A6-9"
+      },
+      {
+        "text": "Which NLP task is illustrated? Converting a Hindi sentence into English.",
+        "marks": 1,
+        "options": [
+          "Machine translation",
+          "Keyword extraction",
+          "Text classification by subject",
+          "Sentiment analysis"
+        ],
+        "correct": 0,
+        "reference": "Machine translation — Converting a Hindi sentence into English.",
+        "difficulty": "Easy",
+        "id": "A6-10"
+      },
+      {
+        "text": "Which preprocessing operation is described? Converting “Library” and “LIBRARY” to the same small-letter form.",
+        "marks": 1,
+        "options": [
+          "Tokenisation",
+          "Stop-word removal",
+          "Lowercasing",
+          "Lemmatisation"
+        ],
+        "correct": 2,
+        "reference": "Lowercasing — Converting “Library” and “LIBRARY” to the same small-letter form.",
+        "difficulty": "Moderate",
+        "id": "A6-11"
+      },
+      {
+        "text": "How can the word “bank” pose a problem for a language system?",
+        "marks": 2,
+        "points": [
+          "1 mark · It may refer to a financial institution or the side of a river.",
+          "1 mark · Nearby words such as deposit or flood help determine the intended sense."
+        ],
+        "reference": "It may refer to a financial institution or the side of a river. Nearby words such as deposit or flood help determine the intended sense.",
+        "difficulty": "Moderate",
+        "id": "A6-12"
+      },
+      {
+        "text": "Which NLP task is illustrated? Selecting the most important terms in an article.",
+        "marks": 1,
+        "options": [
+          "Text classification by subject",
+          "Machine translation",
+          "Sentiment analysis",
+          "Keyword extraction"
+        ],
+        "correct": 3,
+        "reference": "Keyword extraction — Selecting the most important terms in an article.",
+        "difficulty": "Easy",
+        "id": "A6-13"
+      },
+      {
+        "text": "Which preprocessing operation is described? Dropping frequent function words such as “the” when appropriate.",
+        "marks": 1,
+        "options": [
+          "Tokenisation",
+          "Lowercasing",
+          "Lemmatisation",
+          "Stop-word removal"
+        ],
+        "correct": 3,
+        "reference": "Stop-word removal — Dropping frequent function words such as “the” when appropriate.",
+        "difficulty": "Moderate",
+        "id": "A6-14"
+      },
+      {
+        "text": "Compare a scripted bot with a learned conversational model.",
+        "marks": 2,
+        "points": [
+          "1 mark · A scripted bot follows predefined responses or rules.",
+          "1 mark · A learned model uses training examples to handle varied inputs but can still misunderstand them."
+        ],
+        "reference": "A scripted bot follows predefined responses or rules. A learned model uses training examples to handle varied inputs but can still misunderstand them.",
+        "difficulty": "Moderate",
+        "id": "A6-15"
+      },
+      {
+        "text": "Which NLP task is illustrated? Filing articles under sports, arts or science.",
+        "marks": 1,
+        "options": [
+          "Text classification by subject",
+          "Sentiment analysis",
+          "Machine translation",
+          "Keyword extraction"
+        ],
+        "correct": 0,
+        "reference": "Text classification by subject — Filing articles under sports, arts or science.",
+        "difficulty": "Easy",
+        "id": "A6-16"
+      },
+      {
+        "text": "Which preprocessing operation is described? Using grammatical knowledge to map inflected words to dictionary forms.",
+        "marks": 1,
+        "options": [
+          "Lemmatisation",
+          "Stop-word removal",
+          "Lowercasing",
+          "Tokenisation"
+        ],
+        "correct": 0,
+        "reference": "Lemmatisation — Using grammatical knowledge to map inflected words to dictionary forms.",
+        "difficulty": "Moderate",
+        "id": "A6-17"
+      },
+      {
+        "text": "Describe a sentiment analysis workflow for anonymous school event reviews.",
+        "marks": 3,
+        "points": [
+          "1 mark · Prepare representative reviews with consistent sentiment labels.",
+          "1 mark · Convert the text to features and train a classifier.",
+          "1 mark · Test on unseen reviews and inspect errors such as missed negation."
+        ],
+        "reference": "Prepare representative reviews with consistent sentiment labels. Convert the text to features and train a classifier. Test on unseen reviews and inspect errors such as missed negation.",
+        "difficulty": "Challenging",
+        "id": "A6-18"
+      }
+    ],
+    "unit": 6
+  },
+  {
+    "id": "A7",
+    "title": "Advance Python",
+    "note": "Practical assessment only",
+    "questions": [
+      {
+        "text": "Which Python built-in fits the task? Count the elements of a list.",
+        "marks": 1,
+        "options": [
+          "sum",
+          "sorted",
+          "len",
+          "max"
+        ],
+        "correct": 2,
+        "reference": "len — Count the elements of a list.",
+        "difficulty": "Easy",
+        "id": "A7-1"
+      },
+      {
+        "text": "Which Python type does the expression produce? 7 // 2",
+        "marks": 1,
+        "options": [
+          "bool",
+          "int",
+          "float",
+          "str"
+        ],
+        "correct": 1,
+        "reference": "Floor division of two integers gives the integer 3.",
+        "difficulty": "Easy",
+        "id": "A7-2"
+      },
+      {
+        "text": "For equal-length numeric lists a and b, write a Python expression that adds corresponding elements. What does it give for [1, 2] and [3, 4]?",
+        "marks": 2,
+        "points": [
+          "1 mark · Use [x + y for x, y in zip(a, b)] or an equivalent indexed loop.",
+          "1 mark · The result is [4, 6]."
+        ],
+        "reference": "Use [x + y for x, y in zip(a, b)] or an equivalent indexed loop. The result is [4, 6].",
+        "difficulty": "Moderate",
+        "id": "A7-3"
+      },
+      {
+        "text": "What is the output of print([2, 4, 6][1])?",
+        "marks": 1,
+        "options": [
+          "4",
+          "2",
+          "1",
+          "6"
+        ],
+        "correct": 0,
+        "reference": "List indexing starts at zero, so index 1 selects the second item.",
+        "difficulty": "Moderate",
+        "id": "A7-4"
+      },
+      {
+        "text": "What is the value of list(range(2, 8, 2))?",
+        "marks": 1,
+        "options": [
+          "[2, 4, 6, 8]",
+          "[2, 4, 6]",
+          "[4, 6, 8]",
+          "[2, 3, 4, 5, 6, 7]"
+        ],
+        "correct": 1,
+        "reference": "The step is two and the stop value eight is excluded.",
+        "difficulty": "Moderate",
+        "id": "A7-5"
+      },
+      {
+        "text": "Using NumPy imported as np, find the mean and median of a = [2, 4, 9].",
+        "marks": 2,
+        "points": [
+          "1 mark · np.mean(a) gives 5.",
+          "1 mark · np.median(a) gives 4."
+        ],
+        "reference": "np.mean(a) gives 5. np.median(a) gives 4.",
+        "difficulty": "Moderate",
+        "id": "A7-6"
+      },
+      {
+        "text": "Which command shows the first ten rows of a pandas DataFrame named df?",
+        "marks": 1,
+        "options": [
+          "df.head(10)",
+          "df.tail(10)",
+          "df.info()",
+          "df.shape"
+        ],
+        "correct": 0,
+        "reference": "The head method selects rows from the beginning.",
+        "difficulty": "Moderate",
+        "id": "A7-7"
+      },
+      {
+        "text": "In a Jupyter notebook, what does running a Python code cell do?",
+        "marks": 1,
+        "options": [
+          "Exports a PDF automatically",
+          "Converts the file to a photograph",
+          "Deletes every other cell",
+          "Executes its code in the connected kernel"
+        ],
+        "correct": 3,
+        "reference": "The kernel executes the code and can retain variables for later cells.",
+        "difficulty": "Moderate",
+        "id": "A7-8"
+      },
+      {
+        "text": "With matplotlib.pyplot imported as plt, give Python statements to draw a line from (2, 5) to (9, 10) and display it.",
+        "marks": 2,
+        "points": [
+          "1 mark · Use plt.plot([2, 9], [5, 10]) to supply x and y coordinates.",
+          "1 mark · Call plt.show() to display the plot."
+        ],
+        "reference": "Use plt.plot([2, 9], [5, 10]) to supply x and y coordinates. Call plt.show() to display the plot.",
+        "difficulty": "Moderate",
+        "id": "A7-9"
+      },
+      {
+        "text": "Which Python built-in fits the task? Add all numbers in a list.",
+        "marks": 1,
+        "options": [
+          "len",
+          "sum",
+          "sorted",
+          "max"
+        ],
+        "correct": 1,
+        "reference": "sum — Add all numbers in a list.",
+        "difficulty": "Easy",
+        "id": "A7-10"
+      },
+      {
+        "text": "Which Python type does the expression produce? 7 / 2",
+        "marks": 1,
+        "options": [
+          "bool",
+          "float",
+          "int",
+          "str"
+        ],
+        "correct": 1,
+        "reference": "True division gives 3.5, a floating-point number.",
+        "difficulty": "Easy",
+        "id": "A7-11"
+      },
+      {
+        "text": "Using pandas imported as pd, read a local file called scores.csv and inspect column types and non-null counts.",
+        "marks": 2,
+        "points": [
+          "1 mark · Use df = pd.read_csv(\"scores.csv\").",
+          "1 mark · Call df.info() to inspect the table."
+        ],
+        "reference": "Use df = pd.read_csv(\"scores.csv\"). Call df.info() to inspect the table.",
+        "difficulty": "Moderate",
+        "id": "A7-12"
+      },
+      {
+        "text": "Which Python built-in fits the task? Find the largest value in a list.",
+        "marks": 1,
+        "options": [
+          "len",
+          "sum",
+          "max",
+          "sorted"
+        ],
+        "correct": 2,
+        "reference": "max — Find the largest value in a list.",
+        "difficulty": "Easy",
+        "id": "A7-13"
+      },
+      {
+        "text": "Which Python type does the expression produce? 7 > 2",
+        "marks": 1,
+        "options": [
+          "bool",
+          "int",
+          "float",
+          "str"
+        ],
+        "correct": 0,
+        "reference": "The comparison evaluates to True, a Boolean value.",
+        "difficulty": "Easy",
+        "id": "A7-14"
+      },
+      {
+        "text": "An image array has shape (480, 640, 3) in height-width-channel order. Explain each dimension.",
+        "marks": 2,
+        "points": [
+          "1 mark · The image is 480 pixels high and 640 pixels wide.",
+          "1 mark · Each pixel has three channels."
+        ],
+        "reference": "The image is 480 pixels high and 640 pixels wide. Each pixel has three channels.",
+        "difficulty": "Moderate",
+        "id": "A7-15"
+      },
+      {
+        "text": "Which Python built-in fits the task? Return a new list in ascending order by default.",
+        "marks": 1,
+        "options": [
+          "len",
+          "sum",
+          "sorted",
+          "max"
+        ],
+        "correct": 2,
+        "reference": "sorted — Return a new list in ascending order by default.",
+        "difficulty": "Moderate",
+        "id": "A7-16"
+      },
+      {
+        "text": "Which Python type does the expression produce? \"7\" + \"2\"",
+        "marks": 1,
+        "options": [
+          "bool",
+          "str",
+          "int",
+          "float"
+        ],
+        "correct": 1,
+        "reference": "The quotation marks make these strings, so addition joins them to form \"72\".",
+        "difficulty": "Easy",
+        "id": "A7-17"
+      },
+      {
+        "text": "Why use a virtual environment for a Python notebook project?",
+        "marks": 2,
+        "points": [
+          "1 mark · It keeps project packages separate from other environments.",
+          "1 mark · Different projects can use compatible package versions without changing one another’s dependencies."
+        ],
+        "reference": "It keeps project packages separate from other environments. Different projects can use compatible package versions without changing one another’s dependencies.",
+        "difficulty": "Moderate",
+        "id": "A7-18"
+      }
+    ],
+    "unit": 7
+  }
+]

@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "U1",
+    "title": "Communication Skills – II",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which part of the communication cycle is described? The librarian who initiates a reminder.",
+        "marks": 1,
+        "options": [
+          "Sender",
+          "Channel",
+          "Message",
+          "Feedback"
+        ],
+        "correct": 0,
+        "reference": "Sender — The librarian who initiates a reminder.",
+        "difficulty": "Moderate",
+        "id": "U1-1"
+      },
+      {
+        "text": "Which barrier is illustrated? Drilling nearby makes the announcement inaudible.",
+        "marks": 1,
+        "options": [
+          "Interpersonal",
+          "Physical",
+          "Cultural",
+          "Linguistic"
+        ],
+        "correct": 1,
+        "reference": "Physical — Drilling nearby makes the announcement inaudible.",
+        "difficulty": "Easy",
+        "id": "U1-2"
+      },
+      {
+        "text": "Contrast verbal and non-verbal communication with an example of each.",
+        "marks": 2,
+        "points": [
+          "1 mark · Verbal communication uses words, as in a written notice or a speech.",
+          "1 mark · Non-verbal communication can use expression or gesture, as in a nod."
+        ],
+        "reference": "Verbal communication uses words, as in a written notice or a speech. Non-verbal communication can use expression or gesture, as in a nod.",
+        "difficulty": "Moderate",
+        "id": "U1-3"
+      },
+      {
+        "text": "Which quality of communication does this edit most directly improve? Deleting three repetitions of the same request.",
+        "marks": 1,
+        "options": [
+          "Conciseness",
+          "Correctness",
+          "Courtesy",
+          "Completeness"
+        ],
+        "correct": 0,
+        "reference": "Conciseness — Deleting three repetitions of the same request.",
+        "difficulty": "Moderate",
+        "id": "U1-4"
+      },
+      {
+        "text": "Which part of the communication cycle is described? The actual words stating the revised due date.",
+        "marks": 1,
+        "options": [
+          "Sender",
+          "Channel",
+          "Feedback",
+          "Message"
+        ],
+        "correct": 3,
+        "reference": "Message — The actual words stating the revised due date.",
+        "difficulty": "Moderate",
+        "id": "U1-5"
+      },
+      {
+        "text": "A poster needs improvement. Write one specific, constructive comment about its readability.",
+        "marks": 2,
+        "points": [
+          "1 mark · Identify an observable issue, for example, the grey text fades into the background.",
+          "1 mark · Propose a change such as using darker lettering."
+        ],
+        "reference": "Identify an observable issue, for example, the grey text fades into the background. Propose a change such as using darker lettering.",
+        "difficulty": "Moderate",
+        "id": "U1-6"
+      },
+      {
+        "text": "Which barrier is illustrated? A speaker uses technical expressions unfamiliar to the audience.",
+        "marks": 1,
+        "options": [
+          "Cultural",
+          "Interpersonal",
+          "Linguistic",
+          "Physical"
+        ],
+        "correct": 2,
+        "reference": "Linguistic — A speaker uses technical expressions unfamiliar to the audience.",
+        "difficulty": "Moderate",
+        "id": "U1-7"
+      },
+      {
+        "text": "Which quality of communication does this edit most directly improve? Replacing a rude demand with a considerate request.",
+        "marks": 1,
+        "options": [
+          "Courtesy",
+          "Completeness",
+          "Conciseness",
+          "Correctness"
+        ],
+        "correct": 0,
+        "reference": "Courtesy — Replacing a rude demand with a considerate request.",
+        "difficulty": "Moderate",
+        "id": "U1-8"
+      },
+      {
+        "text": "How can a speaker check that instructions have been understood?",
+        "marks": 2,
+        "points": [
+          "1 mark · Invite the listener to explain the task in their own words.",
+          "1 mark · Use the response to clarify misunderstandings."
+        ],
+        "reference": "Invite the listener to explain the task in their own words. Use the response to clarify misunderstandings.",
+        "difficulty": "Moderate",
+        "id": "U1-9"
+      },
+      {
+        "text": "Which part of the communication cycle is described? The medium used to deliver the reminder.",
+        "marks": 1,
+        "options": [
+          "Message",
+          "Feedback",
+          "Channel",
+          "Sender"
+        ],
+        "correct": 2,
+        "reference": "Channel — The medium used to deliver the reminder.",
+        "difficulty": "Moderate",
+        "id": "U1-10"
+      },
+      {
+        "text": "Which barrier is illustrated? A listener dismisses a proposal because of a long-running personal disagreement.",
+        "marks": 1,
+        "options": [
+          "Cultural",
+          "Linguistic",
+          "Physical",
+          "Interpersonal"
+        ],
+        "correct": 3,
+        "reference": "Interpersonal — A listener dismisses a proposal because of a long-running personal disagreement.",
+        "difficulty": "Moderate",
+        "id": "U1-11"
+      },
+      {
+        "text": "Turn “meeting tomorrow” into a complete, clear message for a school club.",
+        "marks": 2,
+        "points": [
+          "1 mark · Include a subject, verb and specific purpose.",
+          "1 mark · For example, the art club will meet in Room 4 at 10 am on Monday to plan its exhibition."
+        ],
+        "reference": "Include a subject, verb and specific purpose. For example, the art club will meet in Room 4 at 10 am on Monday to plan its exhibition.",
+        "difficulty": "Moderate",
+        "id": "U1-12"
+      },
+      {
+        "text": "Which quality of communication does this edit most directly improve? Fixing spelling and a wrong calculation.",
+        "marks": 1,
+        "options": [
+          "Correctness",
+          "Conciseness",
+          "Courtesy",
+          "Completeness"
+        ],
+        "correct": 0,
+        "reference": "Correctness — Fixing spelling and a wrong calculation.",
+        "difficulty": "Moderate",
+        "id": "U1-13"
+      },
+      {
+        "text": "Which part of the communication cycle is described? A reply confirming that the new date is understood.",
+        "marks": 1,
+        "options": [
+          "Channel",
+          "Message",
+          "Sender",
+          "Feedback"
+        ],
+        "correct": 3,
+        "reference": "Feedback — A reply confirming that the new date is understood.",
+        "difficulty": "Moderate",
+        "id": "U1-14"
+      },
+      {
+        "text": "Which barrier is illustrated? A gesture has different meanings in two communities.",
+        "marks": 1,
+        "options": [
+          "Linguistic",
+          "Interpersonal",
+          "Physical",
+          "Cultural"
+        ],
+        "correct": 3,
+        "reference": "Cultural — A gesture has different meanings in two communities.",
+        "difficulty": "Moderate",
+        "id": "U1-15"
+      },
+      {
+        "text": "Which quality of communication does this edit most directly improve? Adding the venue and date missing from an invitation.",
+        "marks": 1,
+        "options": [
+          "Completeness",
+          "Courtesy",
+          "Correctness",
+          "Conciseness"
+        ],
+        "correct": 0,
+        "reference": "Completeness — Adding the venue and date missing from an invitation.",
+        "difficulty": "Moderate",
+        "id": "U1-16"
+      }
+    ],
+    "unit": 1
+  },
+  {
+    "id": "U2",
+    "title": "Self-Management Skills – II",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which skill is most directly illustrated? Recognising that tiredness makes it harder to concentrate.",
+        "marks": 1,
+        "options": [
+          "Time management",
+          "Emotional regulation",
+          "Self-motivation",
+          "Self-awareness"
+        ],
+        "correct": 3,
+        "reference": "Self-awareness — Recognising that tiredness makes it harder to concentrate.",
+        "difficulty": "Moderate",
+        "id": "U2-1"
+      },
+      {
+        "text": "Which SMART goal criterion is highlighted? Naming the exact chapter to revise.",
+        "marks": 1,
+        "options": [
+          "Measurable",
+          "Time-bound",
+          "Achievable",
+          "Specific"
+        ],
+        "correct": 3,
+        "reference": "Specific — Naming the exact chapter to revise.",
+        "difficulty": "Easy",
+        "id": "U2-2"
+      },
+      {
+        "text": "Give two healthy ways to manage ordinary study stress.",
+        "marks": 2,
+        "points": [
+          "1 mark · Take regular movement or relaxation breaks.",
+          "1 mark · Maintain a consistent sleep routine."
+        ],
+        "reference": "Take regular movement or relaxation breaks. Maintain a consistent sleep routine.",
+        "difficulty": "Moderate",
+        "id": "U2-3"
+      },
+      {
+        "text": "Which is the best example of intrinsic motivation?",
+        "marks": 1,
+        "options": [
+          "Working solely to avoid a penalty",
+          "Joining only for a certificate",
+          "Solving puzzles because the process is enjoyable",
+          "Finishing only for a prize"
+        ],
+        "correct": 2,
+        "reference": "Enjoyment of the activity itself is an internal source of motivation.",
+        "difficulty": "Moderate",
+        "id": "U2-4"
+      },
+      {
+        "text": "What is a helpful first response to several approaching deadlines?",
+        "marks": 1,
+        "options": [
+          "List the tasks and rank them by urgency and importance",
+          "Reduce sleep every night",
+          "Start all tasks at the same time",
+          "Ignore the calendar"
+        ],
+        "correct": 0,
+        "reference": "Prioritising gives a realistic starting point.",
+        "difficulty": "Moderate",
+        "id": "U2-5"
+      },
+      {
+        "text": "Turn “I will get better at Maths” into a measurable, time-bound goal.",
+        "marks": 2,
+        "points": [
+          "1 mark · Specify a realistic task such as solving five linear equation problems.",
+          "1 mark · Give a deadline and a check, for example, check the solutions by Friday."
+        ],
+        "reference": "Specify a realistic task such as solving five linear equation problems. Give a deadline and a check, for example, check the solutions by Friday.",
+        "difficulty": "Moderate",
+        "id": "U2-6"
+      },
+      {
+        "text": "Which behaviour demonstrates independent learning?",
+        "marks": 1,
+        "options": [
+          "Trying a plan, checking progress and seeking help when needed",
+          "Waiting for instructions at every step",
+          "Avoiding feedback completely",
+          "Copying a finished answer"
+        ],
+        "correct": 0,
+        "reference": "Independent work includes using resources and feedback responsibly.",
+        "difficulty": "Moderate",
+        "id": "U2-7"
+      },
+      {
+        "text": "Which goal best satisfies the relevance criterion for a learner preparing for a speaking assessment?",
+        "marks": 1,
+        "options": [
+          "Rearrange a bookshelf by colour",
+          "Buy a larger pencil case",
+          "Practise explaining an idea aloud",
+          "Memorise a shopping list"
+        ],
+        "correct": 2,
+        "reference": "Practising spoken expression directly supports the stated need.",
+        "difficulty": "Moderate",
+        "id": "U2-8"
+      },
+      {
+        "text": "How can self-awareness help when choosing a study routine?",
+        "marks": 2,
+        "points": [
+          "1 mark · Identify when concentration is strongest or what causes distraction.",
+          "1 mark · Schedule difficult work for a suitable period and review the result."
+        ],
+        "reference": "Identify when concentration is strongest or what causes distraction. Schedule difficult work for a suitable period and review the result.",
+        "difficulty": "Moderate",
+        "id": "U2-9"
+      },
+      {
+        "text": "Which skill is most directly illustrated? Continuing a project out of personal curiosity without reminders.",
+        "marks": 1,
+        "options": [
+          "Self-motivation",
+          "Self-awareness",
+          "Emotional regulation",
+          "Time management"
+        ],
+        "correct": 0,
+        "reference": "Self-motivation — Continuing a project out of personal curiosity without reminders.",
+        "difficulty": "Moderate",
+        "id": "U2-10"
+      },
+      {
+        "text": "Which SMART goal criterion is highlighted? Counting the number of problems solved correctly.",
+        "marks": 1,
+        "options": [
+          "Time-bound",
+          "Measurable",
+          "Achievable",
+          "Specific"
+        ],
+        "correct": 1,
+        "reference": "Measurable — Counting the number of problems solved correctly.",
+        "difficulty": "Moderate",
+        "id": "U2-11"
+      },
+      {
+        "text": "Describe a way to handle a missed goal constructively.",
+        "marks": 2,
+        "points": [
+          "1 mark · Identify a specific obstacle without treating one setback as permanent.",
+          "1 mark · Adjust the next step and set a realistic review time."
+        ],
+        "reference": "Identify a specific obstacle without treating one setback as permanent. Adjust the next step and set a realistic review time.",
+        "difficulty": "Moderate",
+        "id": "U2-12"
+      },
+      {
+        "text": "Which skill is most directly illustrated? Dividing an afternoon into work periods and breaks.",
+        "marks": 1,
+        "options": [
+          "Self-motivation",
+          "Time management",
+          "Self-awareness",
+          "Emotional regulation"
+        ],
+        "correct": 1,
+        "reference": "Time management — Dividing an afternoon into work periods and breaks.",
+        "difficulty": "Moderate",
+        "id": "U2-13"
+      },
+      {
+        "text": "Which SMART goal criterion is highlighted? Choosing a workload that fits the available resources and ability.",
+        "marks": 1,
+        "options": [
+          "Measurable",
+          "Specific",
+          "Achievable",
+          "Time-bound"
+        ],
+        "correct": 2,
+        "reference": "Achievable — Choosing a workload that fits the available resources and ability.",
+        "difficulty": "Moderate",
+        "id": "U2-14"
+      },
+      {
+        "text": "Which skill is most directly illustrated? Pausing to calm down before responding to a disagreement.",
+        "marks": 1,
+        "options": [
+          "Self-motivation",
+          "Time management",
+          "Self-awareness",
+          "Emotional regulation"
+        ],
+        "correct": 3,
+        "reference": "Emotional regulation — Pausing to calm down before responding to a disagreement.",
+        "difficulty": "Moderate",
+        "id": "U2-15"
+      },
+      {
+        "text": "Which SMART goal criterion is highlighted? Setting Friday evening as a deadline.",
+        "marks": 1,
+        "options": [
+          "Achievable",
+          "Measurable",
+          "Specific",
+          "Time-bound"
+        ],
+        "correct": 3,
+        "reference": "Time-bound — Setting Friday evening as a deadline.",
+        "difficulty": "Easy",
+        "id": "U2-16"
+      }
+    ],
+    "unit": 2
+  },
+  {
+    "id": "U3",
+    "title": "ICT Skills – II",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which term fits the description? Software that manages hardware and runs applications.",
+        "marks": 1,
+        "options": [
+          "Folder",
+          "Operating system",
+          "File extension",
+          "File"
+        ],
+        "correct": 1,
+        "reference": "Operating system — Software that manages hardware and runs applications.",
+        "difficulty": "Moderate",
+        "id": "U3-1"
+      },
+      {
+        "text": "Which operation fits the task? Keep the original and create a second instance in another folder.",
+        "marks": 1,
+        "options": [
+          "Restore",
+          "Copy",
+          "Rename",
+          "Move"
+        ],
+        "correct": 1,
+        "reference": "Copy — Keep the original and create a second instance in another folder.",
+        "difficulty": "Moderate",
+        "id": "U3-2"
+      },
+      {
+        "text": "Suggest a clear path and file name for a student’s second draft of a Science report.",
+        "marks": 2,
+        "points": [
+          "1 mark · Use a meaningful folder hierarchy such as Class10/Science.",
+          "1 mark · Use a descriptive filename with a version such as LightReport-v2.odt."
+        ],
+        "reference": "Use a meaningful folder hierarchy such as Class10/Science. Use a descriptive filename with a version such as LightReport-v2.odt.",
+        "difficulty": "Moderate",
+        "id": "U3-3"
+      },
+      {
+        "text": "Which practice best meets the stated need? Keep a recovery copy in case the original storage device fails.",
+        "marks": 1,
+        "options": [
+          "Spam filter",
+          "Backup",
+          "Software update",
+          "Screen lock"
+        ],
+        "correct": 1,
+        "reference": "Backup — Keep a recovery copy in case the original storage device fails.",
+        "difficulty": "Moderate",
+        "id": "U3-4"
+      },
+      {
+        "text": "Which term fits the description? A named collection of stored data.",
+        "marks": 1,
+        "options": [
+          "File",
+          "File extension",
+          "Folder",
+          "Operating system"
+        ],
+        "correct": 0,
+        "reference": "File — A named collection of stored data.",
+        "difficulty": "Easy",
+        "id": "U3-5"
+      },
+      {
+        "text": "Why should you save work before shutting down properly?",
+        "marks": 2,
+        "points": [
+          "1 mark · Saving writes recent edits to storage.",
+          "1 mark · Orderly shutdown gives applications time to close files correctly."
+        ],
+        "reference": "Saving writes recent edits to storage. Orderly shutdown gives applications time to close files correctly.",
+        "difficulty": "Moderate",
+        "id": "U3-6"
+      },
+      {
+        "text": "Which operation fits the task? Transfer a document to a different folder without leaving it in the first.",
+        "marks": 1,
+        "options": [
+          "Rename",
+          "Restore",
+          "Copy",
+          "Move"
+        ],
+        "correct": 3,
+        "reference": "Move — Transfer a document to a different folder without leaving it in the first.",
+        "difficulty": "Moderate",
+        "id": "U3-7"
+      },
+      {
+        "text": "Which practice best meets the stated need? Apply fixes released by a trusted software publisher.",
+        "marks": 1,
+        "options": [
+          "Spam filter",
+          "Software update",
+          "Screen lock",
+          "Backup"
+        ],
+        "correct": 1,
+        "reference": "Software update — Apply fixes released by a trusted software publisher.",
+        "difficulty": "Moderate",
+        "id": "U3-8"
+      },
+      {
+        "text": "Give two precautions when caring for a computer’s exterior.",
+        "marks": 2,
+        "points": [
+          "1 mark · Switch off and disconnect power before cleaning.",
+          "1 mark · Use a suitable soft cloth and avoid spraying liquid into openings."
+        ],
+        "reference": "Switch off and disconnect power before cleaning. Use a suitable soft cloth and avoid spraying liquid into openings.",
+        "difficulty": "Moderate",
+        "id": "U3-9"
+      },
+      {
+        "text": "Which term fits the description? A container used to organise documents and subfolders.",
+        "marks": 1,
+        "options": [
+          "File extension",
+          "File",
+          "Operating system",
+          "Folder"
+        ],
+        "correct": 3,
+        "reference": "Folder — A container used to organise documents and subfolders.",
+        "difficulty": "Moderate",
+        "id": "U3-10"
+      },
+      {
+        "text": "Which operation fits the task? Change the displayed name while keeping the contents and location.",
+        "marks": 1,
+        "options": [
+          "Move",
+          "Rename",
+          "Restore",
+          "Copy"
+        ],
+        "correct": 1,
+        "reference": "Rename — Change the displayed name while keeping the contents and location.",
+        "difficulty": "Moderate",
+        "id": "U3-11"
+      },
+      {
+        "text": "Why is renaming a file extension unreliable as a way to convert a document?",
+        "marks": 2,
+        "points": [
+          "1 mark · The extension is part of the name and does not rewrite the data.",
+          "1 mark · Use the application’s export or save-as feature for a real conversion."
+        ],
+        "reference": "The extension is part of the name and does not rewrite the data. Use the application’s export or save-as feature for a real conversion.",
+        "difficulty": "Moderate",
+        "id": "U3-12"
+      },
+      {
+        "text": "Which practice best meets the stated need? Prevent casual access when stepping away from a shared desk.",
+        "marks": 1,
+        "options": [
+          "Spam filter",
+          "Screen lock",
+          "Backup",
+          "Software update"
+        ],
+        "correct": 1,
+        "reference": "Screen lock — Prevent casual access when stepping away from a shared desk.",
+        "difficulty": "Moderate",
+        "id": "U3-13"
+      },
+      {
+        "text": "Which term fits the description? The ending of a filename that often indicates its format.",
+        "marks": 1,
+        "options": [
+          "File extension",
+          "Folder",
+          "File",
+          "Operating system"
+        ],
+        "correct": 0,
+        "reference": "File extension — The ending of a filename that often indicates its format.",
+        "difficulty": "Moderate",
+        "id": "U3-14"
+      },
+      {
+        "text": "Which operation fits the task? Return a deleted document from the recycle bin to its earlier location.",
+        "marks": 1,
+        "options": [
+          "Restore",
+          "Copy",
+          "Rename",
+          "Move"
+        ],
+        "correct": 0,
+        "reference": "Restore — Return a deleted document from the recycle bin to its earlier location.",
+        "difficulty": "Moderate",
+        "id": "U3-15"
+      },
+      {
+        "text": "Which practice best meets the stated need? Sort likely unwanted email away from the inbox.",
+        "marks": 1,
+        "options": [
+          "Spam filter",
+          "Screen lock",
+          "Software update",
+          "Backup"
+        ],
+        "correct": 0,
+        "reference": "Spam filter — Sort likely unwanted email away from the inbox.",
+        "difficulty": "Moderate",
+        "id": "U3-16"
+      }
+    ],
+    "unit": 3
+  },
+  {
+    "id": "U4",
+    "title": "Entrepreneurial Skills – II",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which entrepreneurial quality is most apparent? Starting a repair service after noticing an unmet local need.",
+        "marks": 1,
+        "options": [
+          "Calculated risk-taking",
+          "Persistence",
+          "Initiative",
+          "Creativity"
+        ],
+        "correct": 2,
+        "reference": "Initiative — Starting a repair service after noticing an unmet local need.",
+        "difficulty": "Moderate",
+        "id": "U4-1"
+      },
+      {
+        "text": "Which activity is described? Asking families which lunch containers they prefer.",
+        "marks": 1,
+        "options": [
+          "Resource mobilisation",
+          "Market research",
+          "Quality control",
+          "Marketing"
+        ],
+        "correct": 1,
+        "reference": "Market research — Asking families which lunch containers they prefer.",
+        "difficulty": "Easy",
+        "id": "U4-2"
+      },
+      {
+        "text": "Distinguish an entrepreneur from an enterprise.",
+        "marks": 2,
+        "points": [
+          "1 mark · An entrepreneur is a person who initiates and organises a venture and bears its risks.",
+          "1 mark · An enterprise is the venture itself."
+        ],
+        "reference": "An entrepreneur is a person who initiates and organises a venture and bears its risks. An enterprise is the venture itself.",
+        "difficulty": "Moderate",
+        "id": "U4-3"
+      },
+      {
+        "text": "Which is an example of wage employment?",
+        "marks": 1,
+        "options": [
+          "A designer starts a small firm",
+          "A potter owns and runs a studio",
+          "A technician receives a monthly salary from a workshop",
+          "A gardener runs her own nursery"
+        ],
+        "correct": 2,
+        "reference": "A wage employee works for an employer in return for pay.",
+        "difficulty": "Moderate",
+        "id": "U4-4"
+      },
+      {
+        "text": "Which statement challenges a common myth about entrepreneurship?",
+        "marks": 1,
+        "options": [
+          "Every venture requires a huge investment",
+          "Every new idea guarantees profit",
+          "Planning and communication can be learnt",
+          "Only people born with business skills can succeed"
+        ],
+        "correct": 2,
+        "reference": "Many relevant skills improve through practice and experience.",
+        "difficulty": "Moderate",
+        "id": "U4-5"
+      },
+      {
+        "text": "How can customer feedback guide a new stationery service?",
+        "marks": 2,
+        "points": [
+          "1 mark · Feedback can reveal missing products or inconvenient hours.",
+          "1 mark · The owner can test a suitable change and observe demand."
+        ],
+        "reference": "Feedback can reveal missing products or inconvenient hours. The owner can test a suitable change and observe demand.",
+        "difficulty": "Moderate",
+        "id": "U4-6"
+      },
+      {
+        "text": "What is a social contribution of a new repair workshop that hires local trainees?",
+        "marks": 1,
+        "options": [
+          "Elimination of every business risk",
+          "Guaranteed profit for all firms",
+          "Creation of jobs and practical skills",
+          "An end to all competition"
+        ],
+        "correct": 2,
+        "reference": "Local training and employment can create benefits beyond the owner’s income.",
+        "difficulty": "Moderate",
+        "id": "U4-7"
+      },
+      {
+        "text": "A tailor receives ₹900 for an order that costs ₹700 in total. What is the profit?",
+        "marks": 1,
+        "options": [
+          "₹200",
+          "₹900",
+          "₹1,600",
+          "₹700"
+        ],
+        "correct": 0,
+        "reference": "Profit equals revenue minus total cost, giving ₹200.",
+        "difficulty": "Moderate",
+        "id": "U4-8"
+      },
+      {
+        "text": "Give two ways a small enterprise can support the local economy.",
+        "marks": 2,
+        "points": [
+          "1 mark · It can offer work to residents.",
+          "1 mark · It can purchase materials or services from local suppliers."
+        ],
+        "reference": "It can offer work to residents. It can purchase materials or services from local suppliers.",
+        "difficulty": "Moderate",
+        "id": "U4-9"
+      },
+      {
+        "text": "Which entrepreneurial quality is most apparent? Trying an improved design after early attempts fail.",
+        "marks": 1,
+        "options": [
+          "Initiative",
+          "Calculated risk-taking",
+          "Persistence",
+          "Creativity"
+        ],
+        "correct": 2,
+        "reference": "Persistence — Trying an improved design after early attempts fail.",
+        "difficulty": "Moderate",
+        "id": "U4-10"
+      },
+      {
+        "text": "Which activity is described? Arranging workers, tools and raw materials.",
+        "marks": 1,
+        "options": [
+          "Resource mobilisation",
+          "Market research",
+          "Marketing",
+          "Quality control"
+        ],
+        "correct": 0,
+        "reference": "Resource mobilisation — Arranging workers, tools and raw materials.",
+        "difficulty": "Easy",
+        "id": "U4-11"
+      },
+      {
+        "text": "Why does a good idea alone rarely guarantee a successful venture?",
+        "marks": 2,
+        "points": [
+          "1 mark · Customers must need the product and be willing to pay for it.",
+          "1 mark · Resources, costs and delivery must also be managed."
+        ],
+        "reference": "Customers must need the product and be willing to pay for it. Resources, costs and delivery must also be managed.",
+        "difficulty": "Moderate",
+        "id": "U4-12"
+      },
+      {
+        "text": "Which entrepreneurial quality is most apparent? Turning leftover fabric into an original reusable product.",
+        "marks": 1,
+        "options": [
+          "Calculated risk-taking",
+          "Persistence",
+          "Creativity",
+          "Initiative"
+        ],
+        "correct": 2,
+        "reference": "Creativity — Turning leftover fabric into an original reusable product.",
+        "difficulty": "Moderate",
+        "id": "U4-13"
+      },
+      {
+        "text": "Which activity is described? Explaining the value of a new product to potential customers.",
+        "marks": 1,
+        "options": [
+          "Quality control",
+          "Resource mobilisation",
+          "Marketing",
+          "Market research"
+        ],
+        "correct": 2,
+        "reference": "Marketing — Explaining the value of a new product to potential customers.",
+        "difficulty": "Moderate",
+        "id": "U4-14"
+      },
+      {
+        "text": "Which entrepreneurial quality is most apparent? Testing a small batch after comparing expected cost and demand.",
+        "marks": 1,
+        "options": [
+          "Calculated risk-taking",
+          "Initiative",
+          "Creativity",
+          "Persistence"
+        ],
+        "correct": 0,
+        "reference": "Calculated risk-taking — Testing a small batch after comparing expected cost and demand.",
+        "difficulty": "Moderate",
+        "id": "U4-15"
+      },
+      {
+        "text": "Which activity is described? Checking finished products against agreed standards.",
+        "marks": 1,
+        "options": [
+          "Marketing",
+          "Quality control",
+          "Resource mobilisation",
+          "Market research"
+        ],
+        "correct": 1,
+        "reference": "Quality control — Checking finished products against agreed standards.",
+        "difficulty": "Moderate",
+        "id": "U4-16"
+      }
+    ],
+    "unit": 4
+  },
+  {
+    "id": "U5",
+    "title": "Green Skills – II",
+    "note": "",
+    "questions": [
+      {
+        "text": "Which action is illustrated? Printing fewer unnecessary pages.",
+        "marks": 1,
+        "options": [
+          "Reduce",
+          "Reuse",
+          "Recycle",
+          "Repair"
+        ],
+        "correct": 0,
+        "reference": "Reduce — Printing fewer unnecessary pages.",
+        "difficulty": "Easy",
+        "id": "U5-1"
+      },
+      {
+        "text": "Which sustainable development goal is the closest match? Improving access to safe drinking water.",
+        "marks": 1,
+        "options": [
+          "Clean Water and Sanitation",
+          "Responsible Consumption and Production",
+          "Life Below Water",
+          "Affordable and Clean Energy"
+        ],
+        "correct": 0,
+        "reference": "Clean Water and Sanitation — Improving access to safe drinking water.",
+        "difficulty": "Moderate",
+        "id": "U5-2"
+      },
+      {
+        "text": "Define sustainable development in terms of two generations.",
+        "marks": 2,
+        "points": [
+          "1 mark · It meets the needs of people today.",
+          "1 mark · It preserves the ability of future generations to meet their own needs."
+        ],
+        "reference": "It meets the needs of people today. It preserves the ability of future generations to meet their own needs.",
+        "difficulty": "Moderate",
+        "id": "U5-3"
+      },
+      {
+        "text": "Which environmental issue is most directly associated with this observation? Wells run dry as withdrawals outpace recharge.",
+        "marks": 1,
+        "options": [
+          "Water scarcity",
+          "Soil erosion",
+          "Air pollution",
+          "Biodiversity loss"
+        ],
+        "correct": 0,
+        "reference": "Water scarcity — Wells run dry as withdrawals outpace recharge.",
+        "difficulty": "Moderate",
+        "id": "U5-4"
+      },
+      {
+        "text": "Which action is illustrated? Using a clean jar again for storage.",
+        "marks": 1,
+        "options": [
+          "Reduce",
+          "Reuse",
+          "Recycle",
+          "Repair"
+        ],
+        "correct": 1,
+        "reference": "Reuse — Using a clean jar again for storage.",
+        "difficulty": "Easy",
+        "id": "U5-5"
+      },
+      {
+        "text": "Suggest two measurable actions for a school water conservation plan.",
+        "marks": 2,
+        "points": [
+          "1 mark · Record water use weekly and check for unusual increases.",
+          "1 mark · Count leaking taps and track how many are repaired."
+        ],
+        "reference": "Record water use weekly and check for unusual increases. Count leaking taps and track how many are repaired.",
+        "difficulty": "Moderate",
+        "id": "U5-6"
+      },
+      {
+        "text": "Which sustainable development goal is the closest match? Making reliable solar electricity accessible in villages.",
+        "marks": 1,
+        "options": [
+          "Affordable and Clean Energy",
+          "Life Below Water",
+          "Clean Water and Sanitation",
+          "Responsible Consumption and Production"
+        ],
+        "correct": 0,
+        "reference": "Affordable and Clean Energy — Making reliable solar electricity accessible in villages.",
+        "difficulty": "Moderate",
+        "id": "U5-7"
+      },
+      {
+        "text": "Which environmental issue is most directly associated with this observation? Smoke increases the concentration of fine particles near a road.",
+        "marks": 1,
+        "options": [
+          "Biodiversity loss",
+          "Air pollution",
+          "Soil erosion",
+          "Water scarcity"
+        ],
+        "correct": 1,
+        "reference": "Air pollution — Smoke increases the concentration of fine particles near a road.",
+        "difficulty": "Moderate",
+        "id": "U5-8"
+      },
+      {
+        "text": "How could a shared textbook scheme support both society and the environment?",
+        "marks": 2,
+        "points": [
+          "1 mark · Reusing copies can lower costs for families.",
+          "1 mark · It can reduce demand for new paper and other materials."
+        ],
+        "reference": "Reusing copies can lower costs for families. It can reduce demand for new paper and other materials.",
+        "difficulty": "Moderate",
+        "id": "U5-9"
+      },
+      {
+        "text": "Which action is illustrated? Processing discarded paper into new paper fibres.",
+        "marks": 1,
+        "options": [
+          "Recycle",
+          "Reuse",
+          "Repair",
+          "Reduce"
+        ],
+        "correct": 0,
+        "reference": "Recycle — Processing discarded paper into new paper fibres.",
+        "difficulty": "Easy",
+        "id": "U5-10"
+      },
+      {
+        "text": "Which sustainable development goal is the closest match? Reducing material waste through better product design.",
+        "marks": 1,
+        "options": [
+          "Responsible Consumption and Production",
+          "Life Below Water",
+          "Clean Water and Sanitation",
+          "Affordable and Clean Energy"
+        ],
+        "correct": 0,
+        "reference": "Responsible Consumption and Production — Reducing material waste through better product design.",
+        "difficulty": "Moderate",
+        "id": "U5-11"
+      },
+      {
+        "text": "Why should an environmental project consider local livelihoods?",
+        "marks": 2,
+        "points": [
+          "1 mark · Resource use can be tied to employment and daily needs.",
+          "1 mark · Involving residents helps develop fair alternatives and lasting support."
+        ],
+        "reference": "Resource use can be tied to employment and daily needs. Involving residents helps develop fair alternatives and lasting support.",
+        "difficulty": "Moderate",
+        "id": "U5-12"
+      },
+      {
+        "text": "Which environmental issue is most directly associated with this observation? Several native species disappear after a habitat is cleared.",
+        "marks": 1,
+        "options": [
+          "Soil erosion",
+          "Biodiversity loss",
+          "Water scarcity",
+          "Air pollution"
+        ],
+        "correct": 1,
+        "reference": "Biodiversity loss — Several native species disappear after a habitat is cleared.",
+        "difficulty": "Moderate",
+        "id": "U5-13"
+      },
+      {
+        "text": "Which action is illustrated? Replacing a broken zip to extend the life of a bag.",
+        "marks": 1,
+        "options": [
+          "Repair",
+          "Reuse",
+          "Recycle",
+          "Reduce"
+        ],
+        "correct": 0,
+        "reference": "Repair — Replacing a broken zip to extend the life of a bag.",
+        "difficulty": "Easy",
+        "id": "U5-14"
+      },
+      {
+        "text": "Which sustainable development goal is the closest match? Protecting marine habitats from pollution.",
+        "marks": 1,
+        "options": [
+          "Responsible Consumption and Production",
+          "Clean Water and Sanitation",
+          "Affordable and Clean Energy",
+          "Life Below Water"
+        ],
+        "correct": 3,
+        "reference": "Life Below Water — Protecting marine habitats from pollution.",
+        "difficulty": "Moderate",
+        "id": "U5-15"
+      },
+      {
+        "text": "Which environmental issue is most directly associated with this observation? Heavy rain carries exposed topsoil downhill.",
+        "marks": 1,
+        "options": [
+          "Biodiversity loss",
+          "Water scarcity",
+          "Air pollution",
+          "Soil erosion"
+        ],
+        "correct": 3,
+        "reference": "Soil erosion — Heavy rain carries exposed topsoil downhill.",
+        "difficulty": "Moderate",
+        "id": "U5-16"
+      }
+    ],
+    "unit": 5
+  }
+]

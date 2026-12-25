@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "F1",
+    "title": "A Letter to God",
+    "note": "",
+    "questions": [
+      {
+        "text": "What does Lencho initially hope for as he watches the sky?",
+        "marks": 1,
+        "options": [
+          "A second letter",
+          "A hailstorm",
+          "A collection at the post office",
+          "A shower of rain"
+        ],
+        "correct": 3,
+        "reference": "A shower of rain.",
+        "difficulty": "Easy",
+        "id": "F1-1"
+      },
+      {
+        "text": "Who compares the raindrops to money?",
+        "marks": 1,
+        "options": [
+          "Lencho’s wife",
+          "Lencho",
+          "The postman",
+          "The postmaster"
+        ],
+        "correct": 1,
+        "reference": "Lencho.",
+        "difficulty": "Easy",
+        "id": "F1-2"
+      },
+      {
+        "text": "Explain the comparison between rain and coins.",
+        "marks": 2,
+        "points": [
+          "1 mark · The field needs water to yield a good harvest.",
+          "1 mark · Lencho sees the income each drop might bring his family."
+        ],
+        "reference": "The field needs water to yield a good harvest. Lencho sees the income each drop might bring his family.",
+        "difficulty": "Moderate",
+        "id": "F1-3"
+      },
+      {
+        "text": "What flattens the family’s crop?",
+        "marks": 1,
+        "options": [
+          "A hailstorm",
+          "A second letter",
+          "A shower of rain",
+          "A collection at the post office"
+        ],
+        "correct": 0,
+        "reference": "A hailstorm.",
+        "difficulty": "Easy",
+        "id": "F1-4"
+      },
+      {
+        "text": "Who decides to preserve the writer’s faith after reading his appeal?",
+        "marks": 1,
+        "options": [
+          "The postmaster",
+          "Lencho",
+          "The postman",
+          "Lencho’s wife"
+        ],
+        "correct": 0,
+        "reference": "The postmaster.",
+        "difficulty": "Easy",
+        "id": "F1-5"
+      },
+      {
+        "text": "Why does the postmaster change his response to the letter?",
+        "marks": 2,
+        "points": [
+          "1 mark · The unlikely address initially amuses him.",
+          "1 mark · The intensity of Lencho’s belief moves him to help."
+        ],
+        "reference": "The unlikely address initially amuses him. The intensity of Lencho’s belief moves him to help.",
+        "difficulty": "Moderate",
+        "id": "F1-6"
+      },
+      {
+        "text": "What actually finances the reply to Lencho?",
+        "marks": 1,
+        "options": [
+          "A hailstorm",
+          "A second letter",
+          "A collection at the post office",
+          "A shower of rain"
+        ],
+        "correct": 2,
+        "reference": "A collection at the post office.",
+        "difficulty": "Easy",
+        "id": "F1-7"
+      },
+      {
+        "text": "Who first brings the unusual letter to the head of the office?",
+        "marks": 1,
+        "options": [
+          "The postmaster",
+          "Lencho’s wife",
+          "The postman",
+          "Lencho"
+        ],
+        "correct": 2,
+        "reference": "The postman.",
+        "difficulty": "Easy",
+        "id": "F1-8"
+      },
+      {
+        "text": "How much money does Lencho think is missing, and why does he rule out one explanation?",
+        "marks": 2,
+        "points": [
+          "1 mark · He asks for one hundred pesos and receives seventy, a shortfall of thirty.",
+          "1 mark · His absolute faith rules out a mistake or refusal by God."
+        ],
+        "reference": "He asks for one hundred pesos and receives seventy, a shortfall of thirty. His absolute faith rules out a mistake or refusal by God.",
+        "difficulty": "Moderate",
+        "id": "F1-9"
+      },
+      {
+        "text": "How does Lencho act on his suspicion that money has gone missing?",
+        "marks": 1,
+        "options": [
+          "A hailstorm",
+          "A shower of rain",
+          "A second letter",
+          "A collection at the post office"
+        ],
+        "correct": 2,
+        "reference": "A second letter.",
+        "difficulty": "Easy",
+        "id": "F1-10"
+      },
+      {
+        "text": "How does the landscape make the family’s situation precarious?",
+        "marks": 3,
+        "points": [
+          "1 mark · The house stands apart from others.",
+          "1 mark · The family's livelihood depends on the exposed crop.",
+          "1 mark · When hail destroys it, food and the next sowing are at risk."
+        ],
+        "reference": "The house stands apart from others. The family's livelihood depends on the exposed crop. When hail destroys it, food and the next sowing are at risk.",
+        "difficulty": "Challenging",
+        "id": "F1-11"
+      },
+      {
+        "text": "Whom does Lencho address when predicting rain at the beginning?",
+        "marks": 1,
+        "options": [
+          "The postman",
+          "The postmaster",
+          "Lencho",
+          "Lencho’s wife"
+        ],
+        "correct": 3,
+        "reference": "Lencho’s wife.",
+        "difficulty": "Easy",
+        "id": "F1-12"
+      },
+      {
+        "text": "Show how the reader’s knowledge creates irony at the end.",
+        "marks": 3,
+        "points": [
+          "1 mark · The reader witnesses the staff collecting money.",
+          "1 mark · Lencho believes the same staff stole part of it.",
+          "1 mark · His gratitude to God coexists with an unjust accusation against his helpers."
+        ],
+        "reference": "The reader witnesses the staff collecting money. Lencho believes the same staff stole part of it. His gratitude to God coexists with an unjust accusation against his helpers.",
+        "difficulty": "Challenging",
+        "id": "F1-13"
+      },
+      {
+        "text": "Give a balanced assessment of Lencho’s character.",
+        "marks": 3,
+        "points": [
+          "1 mark · He works hard to support his household.",
+          "1 mark · Faith gives him the confidence to seek help.",
+          "1 mark · His certainty also leaves little room to recognise human generosity."
+        ],
+        "reference": "He works hard to support his household. Faith gives him the confidence to seek help. His certainty also leaves little room to recognise human generosity.",
+        "difficulty": "Challenging",
+        "id": "F1-14"
+      }
+    ]
+  },
+  {
+    "id": "F2",
+    "title": "Nelson Mandela – Long Walk to Freedom",
+    "note": "",
+    "questions": [
+      {
+        "text": "In which city does the inauguration take place?",
+        "marks": 1,
+        "options": [
+          "The Union Buildings",
+          "10 May 1994",
+          "Pretoria",
+          "The new national flag"
+        ],
+        "correct": 2,
+        "reference": "Pretoria.",
+        "difficulty": "Easy",
+        "id": "F2-1"
+      },
+      {
+        "text": "What does Mandela define through overcoming fear?",
+        "marks": 1,
+        "options": [
+          "Reconciliation",
+          "Twin obligations",
+          "Courage",
+          "Apartheid"
+        ],
+        "correct": 2,
+        "reference": "Courage.",
+        "difficulty": "Easy",
+        "id": "F2-2"
+      },
+      {
+        "text": "What made the presence of foreign leaders particularly significant?",
+        "marks": 2,
+        "points": [
+          "1 mark · South Africa had faced international isolation under apartheid.",
+          "1 mark · Their attendance signalled acceptance of its democratic transformation."
+        ],
+        "reference": "South Africa had faced international isolation under apartheid. Their attendance signalled acceptance of its democratic transformation.",
+        "difficulty": "Moderate",
+        "id": "F2-3"
+      },
+      {
+        "text": "Which complex hosts the ceremony?",
+        "marks": 1,
+        "options": [
+          "Pretoria",
+          "The Union Buildings",
+          "10 May 1994",
+          "The new national flag"
+        ],
+        "correct": 1,
+        "reference": "The Union Buildings.",
+        "difficulty": "Easy",
+        "id": "F2-4"
+      },
+      {
+        "text": "What term links duties to family and community?",
+        "marks": 1,
+        "options": [
+          "Reconciliation",
+          "Courage",
+          "Apartheid",
+          "Twin obligations"
+        ],
+        "correct": 3,
+        "reference": "Twin obligations.",
+        "difficulty": "Easy",
+        "id": "F2-5"
+      },
+      {
+        "text": "Why does the military display carry special meaning for Mandela?",
+        "marks": 2,
+        "points": [
+          "1 mark · The forces once served a state that could arrest him.",
+          "1 mark · Their salute now signals allegiance to a democratically elected government."
+        ],
+        "reference": "The forces once served a state that could arrest him. Their salute now signals allegiance to a democratically elected government.",
+        "difficulty": "Moderate",
+        "id": "F2-6"
+      },
+      {
+        "text": "When does the ceremony occur?",
+        "marks": 1,
+        "options": [
+          "The Union Buildings",
+          "10 May 1994",
+          "Pretoria",
+          "The new national flag"
+        ],
+        "correct": 1,
+        "reference": "10 May 1994.",
+        "difficulty": "Easy",
+        "id": "F2-7"
+      },
+      {
+        "text": "What system legally divided people on racial grounds?",
+        "marks": 1,
+        "options": [
+          "Apartheid",
+          "Twin obligations",
+          "Reconciliation",
+          "Courage"
+        ],
+        "correct": 0,
+        "reference": "Apartheid.",
+        "difficulty": "Easy",
+        "id": "F2-8"
+      },
+      {
+        "text": "Explain how Mandela’s understanding of freedom changes with age.",
+        "marks": 3,
+        "points": [
+          "1 mark · Childhood freedom means ordinary pleasures and movement.",
+          "1 mark · As a young adult he wants to make his own choices.",
+          "1 mark · He comes to see that his own liberty depends on the liberty of his people."
+        ],
+        "reference": "Childhood freedom means ordinary pleasures and movement. As a young adult he wants to make his own choices. He comes to see that his own liberty depends on the liberty of his people.",
+        "difficulty": "Challenging",
+        "id": "F2-9"
+      },
+      {
+        "text": "What do the colours of the smoke trails represent?",
+        "marks": 1,
+        "options": [
+          "The Union Buildings",
+          "Pretoria",
+          "10 May 1994",
+          "The new national flag"
+        ],
+        "correct": 3,
+        "reference": "The new national flag.",
+        "difficulty": "Easy",
+        "id": "F2-10"
+      },
+      {
+        "text": "In what sense can an oppressor also lack freedom?",
+        "marks": 2,
+        "points": [
+          "1 mark · Prejudice traps the oppressor in hatred.",
+          "1 mark · Denying another person dignity diminishes one’s own humanity."
+        ],
+        "reference": "Prejudice traps the oppressor in hatred. Denying another person dignity diminishes one’s own humanity.",
+        "difficulty": "Moderate",
+        "id": "F2-11"
+      },
+      {
+        "text": "What ideal is expressed by singing two anthems at the ceremony?",
+        "marks": 1,
+        "options": [
+          "Reconciliation",
+          "Twin obligations",
+          "Courage",
+          "Apartheid"
+        ],
+        "correct": 0,
+        "reference": "Reconciliation.",
+        "difficulty": "Easy",
+        "id": "F2-12"
+      },
+      {
+        "text": "How does Mandela account for the remarkable individuals produced by a brutal system?",
+        "marks": 3,
+        "points": [
+          "1 mark · Extreme oppression led people to resist.",
+          "1 mark · Resistance brought out extraordinary courage and generosity.",
+          "1 mark · He honours the sacrifices that made his public role possible."
+        ],
+        "reference": "Extreme oppression led people to resist. Resistance brought out extraordinary courage and generosity. He honours the sacrifices that made his public role possible.",
+        "difficulty": "Challenging",
+        "id": "F2-13"
+      },
+      {
+        "text": "Why were ordinary family responsibilities and public duties hard to reconcile?",
+        "marks": 3,
+        "points": [
+          "1 mark · Racial laws limited how a Black person could live.",
+          "1 mark · Resistance could bring separation, imprisonment or exile.",
+          "1 mark · Serving the community could therefore mean losing time with family."
+        ],
+        "reference": "Racial laws limited how a Black person could live. Resistance could bring separation, imprisonment or exile. Serving the community could therefore mean losing time with family.",
+        "difficulty": "Challenging",
+        "id": "F2-14"
+      }
+    ]
+  },
+  {
+    "id": "F3",
+    "title": "Stories About Flying",
+    "note": "",
+    "questions": [
+      {
+        "text": "Where does the young seagull hesitate?",
+        "marks": 1,
+        "options": [
+          "The back of the ledge",
+          "The green sea",
+          "The edge of a ledge",
+          "A piece of fish"
+        ],
+        "correct": 2,
+        "reference": "The edge of a ledge.",
+        "difficulty": "Easy",
+        "id": "F3-1"
+      },
+      {
+        "text": "Which city has the Dakota left behind on its route to England?",
+        "marks": 1,
+        "options": [
+          "The black aeroplane",
+          "Storm clouds",
+          "The control centre",
+          "Paris"
+        ],
+        "correct": 3,
+        "reference": "Paris.",
+        "difficulty": "Easy",
+        "id": "F3-2"
+      },
+      {
+        "text": "How does hunger affect the seagull’s first flight?",
+        "marks": 2,
+        "points": [
+          "1 mark · His mother tempts him with food but pauses beyond reach.",
+          "1 mark · He dives towards the food before he can reconsider his fear."
+        ],
+        "reference": "His mother tempts him with food but pauses beyond reach. He dives towards the food before he can reconsider his fear.",
+        "difficulty": "Moderate",
+        "id": "F3-3"
+      },
+      {
+        "text": "What does the mother hold just out of reach?",
+        "marks": 1,
+        "options": [
+          "A piece of fish",
+          "The edge of a ledge",
+          "The back of the ledge",
+          "The green sea"
+        ],
+        "correct": 0,
+        "reference": "A piece of fish.",
+        "difficulty": "Easy",
+        "id": "F3-4"
+      },
+      {
+        "text": "What obstacle does the pilot decide to enter?",
+        "marks": 1,
+        "options": [
+          "The black aeroplane",
+          "Paris",
+          "Storm clouds",
+          "The control centre"
+        ],
+        "correct": 2,
+        "reference": "Storm clouds.",
+        "difficulty": "Easy",
+        "id": "F3-5"
+      },
+      {
+        "text": "Describe the seagull’s first moments in the air.",
+        "marks": 3,
+        "points": [
+          "1 mark · He is terrified as he drops.",
+          "1 mark · His wings spread and he feels the supporting wind.",
+          "1 mark · Fear turns into excitement as he begins to manoeuvre."
+        ],
+        "reference": "He is terrified as he drops. His wings spread and he feels the supporting wind. Fear turns into excitement as he begins to manoeuvre.",
+        "difficulty": "Challenging",
+        "id": "F3-6"
+      },
+      {
+        "text": "What surface eventually supports the exhausted young bird?",
+        "marks": 1,
+        "options": [
+          "The green sea",
+          "The back of the ledge",
+          "A piece of fish",
+          "The edge of a ledge"
+        ],
+        "correct": 0,
+        "reference": "The green sea.",
+        "difficulty": "Easy",
+        "id": "F3-7"
+      },
+      {
+        "text": "What guides the Dakota towards safety?",
+        "marks": 1,
+        "options": [
+          "The control centre",
+          "Storm clouds",
+          "The black aeroplane",
+          "Paris"
+        ],
+        "correct": 2,
+        "reference": "The black aeroplane.",
+        "difficulty": "Easy",
+        "id": "F3-8"
+      },
+      {
+        "text": "Why does the pilot take an avoidable risk?",
+        "marks": 2,
+        "points": [
+          "1 mark · He wants to get home in time for breakfast with his family.",
+          "1 mark · He presses into the storm despite the safer option of turning towards Paris."
+        ],
+        "reference": "He wants to get home in time for breakfast with his family. He presses into the storm despite the safer option of turning towards Paris.",
+        "difficulty": "Moderate",
+        "id": "F3-9"
+      },
+      {
+        "text": "Where does the bird run to hide in a small hole?",
+        "marks": 1,
+        "options": [
+          "The back of the ledge",
+          "A piece of fish",
+          "The edge of a ledge",
+          "The green sea"
+        ],
+        "correct": 0,
+        "reference": "The back of the ledge.",
+        "difficulty": "Easy",
+        "id": "F3-10"
+      },
+      {
+        "text": "Which details explain why the Dakota needs guidance?",
+        "marks": 3,
+        "points": [
+          "1 mark · Visibility disappears in the storm.",
+          "1 mark · The compass and other instruments become unreliable and the radio fails.",
+          "1 mark · Fuel is running low, so he has little time to find a runway."
+        ],
+        "reference": "Visibility disappears in the storm. The compass and other instruments become unreliable and the radio fails. Fuel is running low, so he has little time to find a runway.",
+        "difficulty": "Challenging",
+        "id": "F3-11"
+      },
+      {
+        "text": "Where does the pilot learn that no second aircraft appeared on radar?",
+        "marks": 1,
+        "options": [
+          "Storm clouds",
+          "Paris",
+          "The black aeroplane",
+          "The control centre"
+        ],
+        "correct": 3,
+        "reference": "The control centre.",
+        "difficulty": "Easy",
+        "id": "F3-12"
+      },
+      {
+        "text": "Why is the second story’s ending open to interpretation?",
+        "marks": 3,
+        "points": [
+          "1 mark · The pilot sees a guide who then disappears.",
+          "1 mark · The radar record provides no confirmation of the other plane.",
+          "1 mark · Both a mysterious rescue and a subjective experience can be argued from the evidence."
+        ],
+        "reference": "The pilot sees a guide who then disappears. The radar record provides no confirmation of the other plane. Both a mysterious rescue and a subjective experience can be argued from the evidence.",
+        "difficulty": "Challenging",
+        "id": "F3-13"
+      },
+      {
+        "text": "Compare the role of the guides in both stories.",
+        "marks": 3,
+        "points": [
+          "1 mark · The seagull’s mother deliberately sets a challenge.",
+          "1 mark · The unknown pilot signals a route out of danger.",
+          "1 mark · One guide builds independence while the other helps a traveller survive an emergency."
+        ],
+        "reference": "The seagull’s mother deliberately sets a challenge. The unknown pilot signals a route out of danger. One guide builds independence while the other helps a traveller survive an emergency.",
+        "difficulty": "Challenging",
+        "id": "F3-14"
+      }
+    ]
+  },
+  {
+    "id": "F4",
+    "title": "From the Diary of Anne Frank",
+    "note": "",
+    "questions": [
+      {
+        "text": "What name does Anne give her diary confidante?",
+        "marks": 1,
+        "options": [
+          "Anne’s mother",
+          "Mr Keesing",
+          "Sanne",
+          "Kitty"
+        ],
+        "correct": 3,
+        "reference": "Kitty.",
+        "difficulty": "Easy",
+        "id": "F4-1"
+      },
+      {
+        "text": "What is the first essay title?",
+        "marks": 1,
+        "options": [
+          "An Incorrigible Chatterbox",
+          "Quack, Quack, Quack, Said Mistress Chatterbox",
+          "A diary entry",
+          "A Chatterbox"
+        ],
+        "correct": 3,
+        "reference": "A Chatterbox.",
+        "difficulty": "Easy",
+        "id": "F4-2"
+      },
+      {
+        "text": "Why does Anne feel lonely even though she has friends?",
+        "marks": 2,
+        "points": [
+          "1 mark · She has many companions for ordinary conversation.",
+          "1 mark · She lacks a confidante for serious and private thoughts."
+        ],
+        "reference": "She has many companions for ordinary conversation. She lacks a confidante for serious and private thoughts.",
+        "difficulty": "Moderate",
+        "id": "F4-3"
+      },
+      {
+        "text": "Who assigns essays to address Anne’s talking?",
+        "marks": 1,
+        "options": [
+          "Kitty",
+          "Sanne",
+          "Anne’s mother",
+          "Mr Keesing"
+        ],
+        "correct": 3,
+        "reference": "Mr Keesing.",
+        "difficulty": "Easy",
+        "id": "F4-4"
+      },
+      {
+        "text": "Which title revisits the problem after Anne keeps talking?",
+        "marks": 1,
+        "options": [
+          "A diary entry",
+          "An Incorrigible Chatterbox",
+          "A Chatterbox",
+          "Quack, Quack, Quack, Said Mistress Chatterbox"
+        ],
+        "correct": 1,
+        "reference": "An Incorrigible Chatterbox.",
+        "difficulty": "Easy",
+        "id": "F4-5"
+      },
+      {
+        "text": "Why does Anne introduce her family before describing school?",
+        "marks": 2,
+        "points": [
+          "1 mark · She doubts an unfamiliar reader could follow her life without background.",
+          "1 mark · The family sketch provides context and makes her voice more personal."
+        ],
+        "reference": "She doubts an unfamiliar reader could follow her life without background. The family sketch provides context and makes her voice more personal.",
+        "difficulty": "Moderate",
+        "id": "F4-6"
+      },
+      {
+        "text": "Who helps Anne compose a humorous poem?",
+        "marks": 1,
+        "options": [
+          "Mr Keesing",
+          "Sanne",
+          "Anne’s mother",
+          "Kitty"
+        ],
+        "correct": 1,
+        "reference": "Sanne.",
+        "difficulty": "Easy",
+        "id": "F4-7"
+      },
+      {
+        "text": "Which title prompts a verse about a family of birds?",
+        "marks": 1,
+        "options": [
+          "Quack, Quack, Quack, Said Mistress Chatterbox",
+          "A diary entry",
+          "An Incorrigible Chatterbox",
+          "A Chatterbox"
+        ],
+        "correct": 0,
+        "reference": "Quack, Quack, Quack, Said Mistress Chatterbox.",
+        "difficulty": "Easy",
+        "id": "F4-8"
+      },
+      {
+        "text": "How does Anne defend her habit in the first essay?",
+        "marks": 3,
+        "points": [
+          "1 mark · She accepts that she could try to control it.",
+          "1 mark · She describes talking as a student trait.",
+          "1 mark · Her mother’s example lets her joke that inherited traits are hard to change."
+        ],
+        "reference": "She accepts that she could try to control it. She describes talking as a student trait. Her mother’s example lets her joke that inherited traits are hard to change.",
+        "difficulty": "Challenging",
+        "id": "F4-9"
+      },
+      {
+        "text": "Whom does Anne cite as evidence that talking runs in the family?",
+        "marks": 1,
+        "options": [
+          "Mr Keesing",
+          "Kitty",
+          "Anne’s mother",
+          "Sanne"
+        ],
+        "correct": 2,
+        "reference": "Anne’s mother.",
+        "difficulty": "Easy",
+        "id": "F4-10"
+      },
+      {
+        "text": "How does the final assignment change the relationship with Mr Keesing?",
+        "marks": 3,
+        "points": [
+          "1 mark · Anne and Sanne turn punishment into a comic poem.",
+          "1 mark · The teacher appreciates and shares the joke.",
+          "1 mark · He becomes more tolerant and stops assigning extra work for talking."
+        ],
+        "reference": "Anne and Sanne turn punishment into a comic poem. The teacher appreciates and shares the joke. He becomes more tolerant and stops assigning extra work for talking.",
+        "difficulty": "Challenging",
+        "id": "F4-11"
+      },
+      {
+        "text": "In what form does Anne tell us about the classroom incident?",
+        "marks": 1,
+        "options": [
+          "A Chatterbox",
+          "A diary entry",
+          "Quack, Quack, Quack, Said Mistress Chatterbox",
+          "An Incorrigible Chatterbox"
+        ],
+        "correct": 1,
+        "reference": "A diary entry.",
+        "difficulty": "Easy",
+        "id": "F4-12"
+      },
+      {
+        "text": "What does the class’s response to promotion decisions reveal?",
+        "marks": 2,
+        "points": [
+          "1 mark · Pupils make predictions and wagers about results.",
+          "1 mark · Their behaviour reveals uncertainty about how teachers decide."
+        ],
+        "reference": "Pupils make predictions and wagers about results. Their behaviour reveals uncertainty about how teachers decide.",
+        "difficulty": "Moderate",
+        "id": "F4-13"
+      },
+      {
+        "text": "How does addressing Kitty affect the narrative style?",
+        "marks": 2,
+        "points": [
+          "1 mark · A named listener makes the writing conversational.",
+          "1 mark · It encourages frank admissions alongside playful observations."
+        ],
+        "reference": "A named listener makes the writing conversational. It encourages frank admissions alongside playful observations.",
+        "difficulty": "Moderate",
+        "id": "F4-14"
+      }
+    ]
+  },
+  {
+    "id": "F5",
+    "title": "Glimpses of India",
+    "note": "",
+    "questions": [
+      {
+        "text": "What announces the baker to Goan children?",
+        "marks": 1,
+        "options": [
+          "The sound of a bamboo staff",
+          "A pencil record on the wall",
+          "Bread bangles",
+          "Kabai"
+        ],
+        "correct": 0,
+        "reference": "The sound of a bamboo staff.",
+        "difficulty": "Easy",
+        "id": "F5-1"
+      },
+      {
+        "text": "Which river draws water from the hills of Coorg?",
+        "marks": 1,
+        "options": [
+          "Rajvir",
+          "The river Kaveri",
+          "The Kodavus",
+          "Pranjol"
+        ],
+        "correct": 1,
+        "reference": "The river Kaveri.",
+        "difficulty": "Easy",
+        "id": "F5-2"
+      },
+      {
+        "text": "How does bread connect everyday life with celebrations in Goa?",
+        "marks": 2,
+        "points": [
+          "1 mark · The baker makes regular visits to households.",
+          "1 mark · Bread and sweet preparations also accompany marriages and festivals."
+        ],
+        "reference": "The baker makes regular visits to households. Bread and sweet preparations also accompany marriages and festivals.",
+        "difficulty": "Moderate",
+        "id": "F5-3"
+      },
+      {
+        "text": "What special treat draws children towards the baker?",
+        "marks": 1,
+        "options": [
+          "A pencil record on the wall",
+          "The sound of a bamboo staff",
+          "Bread bangles",
+          "Kabai"
+        ],
+        "correct": 2,
+        "reference": "Bread bangles.",
+        "difficulty": "Easy",
+        "id": "F5-4"
+      },
+      {
+        "text": "Which community’s traditions are described in the Coorg account?",
+        "marks": 1,
+        "options": [
+          "The Kodavus",
+          "Rajvir",
+          "The river Kaveri",
+          "Pranjol"
+        ],
+        "correct": 0,
+        "reference": "The Kodavus.",
+        "difficulty": "Easy",
+        "id": "F5-5"
+      },
+      {
+        "text": "What evidence suggests that baking was a prosperous occupation?",
+        "marks": 2,
+        "points": [
+          "1 mark · Bakers and their families are described as well fed.",
+          "1 mark · The continued demand for bread gives the trade reliable custom."
+        ],
+        "reference": "Bakers and their families are described as well fed. The continued demand for bread gives the trade reliable custom.",
+        "difficulty": "Moderate",
+        "id": "F5-6"
+      },
+      {
+        "text": "What name is given to the baker’s traditional long garment?",
+        "marks": 1,
+        "options": [
+          "Kabai",
+          "The sound of a bamboo staff",
+          "A pencil record on the wall",
+          "Bread bangles"
+        ],
+        "correct": 0,
+        "reference": "Kabai.",
+        "difficulty": "Easy",
+        "id": "F5-7"
+      },
+      {
+        "text": "Who shares legends about tea during the train journey?",
+        "marks": 1,
+        "options": [
+          "Rajvir",
+          "The Kodavus",
+          "Pranjol",
+          "The river Kaveri"
+        ],
+        "correct": 0,
+        "reference": "Rajvir.",
+        "difficulty": "Easy",
+        "id": "F5-8"
+      },
+      {
+        "text": "Give two reasons why Coorg attracts visitors with different interests.",
+        "marks": 2,
+        "points": [
+          "1 mark · Forests, wildlife and coffee estates attract nature lovers.",
+          "1 mark · Rafting and trekking offer opportunities for adventure."
+        ],
+        "reference": "Forests, wildlife and coffee estates attract nature lovers. Rafting and trekking offer opportunities for adventure.",
+        "difficulty": "Moderate",
+        "id": "F5-9"
+      },
+      {
+        "text": "How are bread accounts kept in the Goan household?",
+        "marks": 1,
+        "options": [
+          "Bread bangles",
+          "A pencil record on the wall",
+          "The sound of a bamboo staff",
+          "Kabai"
+        ],
+        "correct": 1,
+        "reference": "A pencil record on the wall.",
+        "difficulty": "Easy",
+        "id": "F5-10"
+      },
+      {
+        "text": "How does the account of Coorg connect dress to a possible ancestry?",
+        "marks": 2,
+        "points": [
+          "1 mark · The long belted garment of the Kodavus is compared with an Arab garment.",
+          "1 mark · The resemblance supports one tradition of origin without establishing it as fact."
+        ],
+        "reference": "The long belted garment of the Kodavus is compared with an Arab garment. The resemblance supports one tradition of origin without establishing it as fact.",
+        "difficulty": "Moderate",
+        "id": "F5-11"
+      },
+      {
+        "text": "Whose father manages a tea estate in Assam?",
+        "marks": 1,
+        "options": [
+          "Pranjol",
+          "Rajvir",
+          "The river Kaveri",
+          "The Kodavus"
+        ],
+        "correct": 0,
+        "reference": "Pranjol.",
+        "difficulty": "Easy",
+        "id": "F5-12"
+      },
+      {
+        "text": "Compare the reactions of the two boys to the tea gardens.",
+        "marks": 2,
+        "points": [
+          "1 mark · Rajvir is excited by the extensive greenery and workers.",
+          "1 mark · Pranjol grew up on a plantation and finds the sight familiar."
+        ],
+        "reference": "Rajvir is excited by the extensive greenery and workers. Pranjol grew up on a plantation and finds the sight familiar.",
+        "difficulty": "Moderate",
+        "id": "F5-13"
+      },
+      {
+        "text": "How do the three sketches make regional identity vivid?",
+        "marks": 3,
+        "points": [
+          "1 mark · In Goa the narrator recalls the sounds and rituals of a trade.",
+          "1 mark · Coorg is evoked through landscape and community traditions.",
+          "1 mark · Assam is explored through tea gardens, conversation and legends."
+        ],
+        "reference": "In Goa the narrator recalls the sounds and rituals of a trade. Coorg is evoked through landscape and community traditions. Assam is explored through tea gardens, conversation and legends.",
+        "difficulty": "Challenging",
+        "id": "F5-14"
+      }
+    ]
+  },
+  {
+    "id": "F6",
+    "title": "Mijbil the Otter",
+    "note": "",
+    "questions": [
+      {
+        "text": "In which country does the narrator acquire Mij?",
+        "marks": 1,
+        "options": [
+          "London",
+          "The marshes of the Tigris",
+          "Iraq",
+          "Camusfearna"
+        ],
+        "correct": 2,
+        "reference": "Iraq.",
+        "difficulty": "Easy",
+        "id": "F6-1"
+      },
+      {
+        "text": "Which new skill gives Mij independent access to bath water?",
+        "marks": 1,
+        "options": [
+          "Turning a tap",
+          "Running along a low wall",
+          "Playing with a ping-pong ball on a suitcase",
+          "Tearing the lining of a box"
+        ],
+        "correct": 0,
+        "reference": "Turning a tap.",
+        "difficulty": "Easy",
+        "id": "F6-2"
+      },
+      {
+        "text": "Why does Maxwell consider an otter after the loss of his dog?",
+        "marks": 2,
+        "points": [
+          "1 mark · He is reluctant to replace his dog with another dog.",
+          "1 mark · Water near his home makes an otter seem a suitable companion."
+        ],
+        "reference": "He is reluctant to replace his dog with another dog. Water near his home makes an otter seem a suitable companion.",
+        "difficulty": "Moderate",
+        "id": "F6-3"
+      },
+      {
+        "text": "Which habitat is associated with the otter’s origins?",
+        "marks": 1,
+        "options": [
+          "London",
+          "Iraq",
+          "Camusfearna",
+          "The marshes of the Tigris"
+        ],
+        "correct": 3,
+        "reference": "The marshes of the Tigris.",
+        "difficulty": "Easy",
+        "id": "F6-4"
+      },
+      {
+        "text": "Which game uses a sloping surface as a return ramp?",
+        "marks": 1,
+        "options": [
+          "Turning a tap",
+          "Tearing the lining of a box",
+          "Playing with a ping-pong ball on a suitcase",
+          "Running along a low wall"
+        ],
+        "correct": 2,
+        "reference": "Playing with a ping-pong ball on a suitcase.",
+        "difficulty": "Easy",
+        "id": "F6-5"
+      },
+      {
+        "text": "How does Mij’s behaviour change in the first few days?",
+        "marks": 2,
+        "points": [
+          "1 mark · He keeps his distance at first.",
+          "1 mark · He soon seeks closeness and becomes an active companion."
+        ],
+        "reference": "He keeps his distance at first. He soon seeks closeness and becomes an active companion.",
+        "difficulty": "Moderate",
+        "id": "F6-6"
+      },
+      {
+        "text": "Where do pedestrians offer guesses about the unusual pet?",
+        "marks": 1,
+        "options": [
+          "Camusfearna",
+          "The marshes of the Tigris",
+          "Iraq",
+          "London"
+        ],
+        "correct": 3,
+        "reference": "London.",
+        "difficulty": "Easy",
+        "id": "F6-7"
+      },
+      {
+        "text": "What causes an injury just before the journey by air?",
+        "marks": 1,
+        "options": [
+          "Playing with a ping-pong ball on a suitcase",
+          "Running along a low wall",
+          "Turning a tap",
+          "Tearing the lining of a box"
+        ],
+        "correct": 3,
+        "reference": "Tearing the lining of a box.",
+        "difficulty": "Easy",
+        "id": "F6-8"
+      },
+      {
+        "text": "What does Mij’s response to a bathroom reveal about him?",
+        "marks": 2,
+        "points": [
+          "1 mark · He delights in splashing and moving water.",
+          "1 mark · His persistence with the tap shows curiosity and learning."
+        ],
+        "reference": "He delights in splashing and moving water. His persistence with the tap shows curiosity and learning.",
+        "difficulty": "Moderate",
+        "id": "F6-9"
+      },
+      {
+        "text": "Which home does Maxwell imagine as particularly suitable for an otter?",
+        "marks": 1,
+        "options": [
+          "Iraq",
+          "Camusfearna",
+          "The marshes of the Tigris",
+          "London"
+        ],
+        "correct": 1,
+        "reference": "Camusfearna.",
+        "difficulty": "Easy",
+        "id": "F6-10"
+      },
+      {
+        "text": "Why is the journey to the airport so tense?",
+        "marks": 3,
+        "points": [
+          "1 mark · The otter has injured himself trying to escape his box.",
+          "1 mark · The narrator discovers the problem just as he must leave.",
+          "1 mark · He has little time to care for Mij and still catch the flight."
+        ],
+        "reference": "The otter has injured himself trying to escape his box. The narrator discovers the problem just as he must leave. He has little time to care for Mij and still catch the flight.",
+        "difficulty": "Challenging",
+        "id": "F6-11"
+      },
+      {
+        "text": "What routine does Mij develop near a school?",
+        "marks": 1,
+        "options": [
+          "Playing with a ping-pong ball on a suitcase",
+          "Turning a tap",
+          "Tearing the lining of a box",
+          "Running along a low wall"
+        ],
+        "correct": 3,
+        "reference": "Running along a low wall.",
+        "difficulty": "Easy",
+        "id": "F6-12"
+      },
+      {
+        "text": "Why does Maxwell remember the air hostess favourably?",
+        "marks": 2,
+        "points": [
+          "1 mark · She responds sympathetically to the injured animal.",
+          "1 mark · She allows him to take the pet onto his knee."
+        ],
+        "reference": "She responds sympathetically to the injured animal. She allows him to take the pet onto his knee.",
+        "difficulty": "Moderate",
+        "id": "F6-13"
+      },
+      {
+        "text": "What makes the guesses of London pedestrians comic?",
+        "marks": 2,
+        "points": [
+          "1 mark · Mij looks familiar enough to invite confident identification.",
+          "1 mark · The incompatible guesses expose how unfamiliar an otter is to many people."
+        ],
+        "reference": "Mij looks familiar enough to invite confident identification. The incompatible guesses expose how unfamiliar an otter is to many people.",
+        "difficulty": "Moderate",
+        "id": "F6-14"
+      }
+    ]
+  },
+  {
+    "id": "F7",
+    "title": "Madam Rides the Bus",
+    "note": "",
+    "questions": [
+      {
+        "text": "How old is Valli?",
+        "marks": 1,
+        "options": [
+          "Thirty paise",
+          "Sixty paise",
+          "Eight years",
+          "Six miles"
+        ],
+        "correct": 2,
+        "reference": "Eight years.",
+        "difficulty": "Easy",
+        "id": "F7-1"
+      },
+      {
+        "text": "What daily pastime sparks Valli’s travel plans?",
+        "marks": 1,
+        "options": [
+          "Listening to passengers",
+          "Watching from the doorway",
+          "Declining a free drink",
+          "Seeing the dead cow"
+        ],
+        "correct": 1,
+        "reference": "Watching from the doorway.",
+        "difficulty": "Easy",
+        "id": "F7-2"
+      },
+      {
+        "text": "How does Valli show self-discipline before the trip?",
+        "marks": 2,
+        "points": [
+          "1 mark · She saves small amounts over time.",
+          "1 mark · She resists tempting purchases and even a ride at the fair."
+        ],
+        "reference": "She saves small amounts over time. She resists tempting purchases and even a ride at the fair.",
+        "difficulty": "Moderate",
+        "id": "F7-3"
+      },
+      {
+        "text": "How much is a single bus fare?",
+        "marks": 1,
+        "options": [
+          "Eight years",
+          "Sixty paise",
+          "Thirty paise",
+          "Six miles"
+        ],
+        "correct": 2,
+        "reference": "Thirty paise.",
+        "difficulty": "Easy",
+        "id": "F7-4"
+      },
+      {
+        "text": "How does Valli learn the fare and route without asking her family?",
+        "marks": 1,
+        "options": [
+          "Watching from the doorway",
+          "Listening to passengers",
+          "Declining a free drink",
+          "Seeing the dead cow"
+        ],
+        "correct": 1,
+        "reference": "Listening to passengers.",
+        "difficulty": "Easy",
+        "id": "F7-5"
+      },
+      {
+        "text": "Why is the afternoon a convenient time for the journey?",
+        "marks": 2,
+        "points": [
+          "1 mark · Valli knows when her mother usually takes a nap.",
+          "1 mark · The timetable allows her to go and return during it."
+        ],
+        "reference": "Valli knows when her mother usually takes a nap. The timetable allows her to go and return during it.",
+        "difficulty": "Moderate",
+        "id": "F7-6"
+      },
+      {
+        "text": "What amount does Valli save for the round trip?",
+        "marks": 1,
+        "options": [
+          "Eight years",
+          "Thirty paise",
+          "Sixty paise",
+          "Six miles"
+        ],
+        "correct": 2,
+        "reference": "Sixty paise.",
+        "difficulty": "Easy",
+        "id": "F7-7"
+      },
+      {
+        "text": "How does Valli show her independence when the bus reaches town?",
+        "marks": 1,
+        "options": [
+          "Watching from the doorway",
+          "Declining a free drink",
+          "Listening to passengers",
+          "Seeing the dead cow"
+        ],
+        "correct": 1,
+        "reference": "Declining a free drink.",
+        "difficulty": "Easy",
+        "id": "F7-8"
+      },
+      {
+        "text": "Why does the conductor call Valli madam?",
+        "marks": 2,
+        "points": [
+          "1 mark · She insists on paying and being treated as an independent passenger.",
+          "1 mark · His playful politeness both respects and gently teases her seriousness."
+        ],
+        "reference": "She insists on paying and being treated as an independent passenger. His playful politeness both respects and gently teases her seriousness.",
+        "difficulty": "Moderate",
+        "id": "F7-9"
+      },
+      {
+        "text": "How far away is the town from Valli’s village?",
+        "marks": 1,
+        "options": [
+          "Six miles",
+          "Eight years",
+          "Thirty paise",
+          "Sixty paise"
+        ],
+        "correct": 0,
+        "reference": "Six miles.",
+        "difficulty": "Easy",
+        "id": "F7-10"
+      },
+      {
+        "text": "What does Valli’s refusal to explore the town suggest?",
+        "marks": 2,
+        "points": [
+          "1 mark · Her goal is the ride itself.",
+          "1 mark · She also recognises the limits of her confidence in an unfamiliar place."
+        ],
+        "reference": "Her goal is the ride itself. She also recognises the limits of her confidence in an unfamiliar place.",
+        "difficulty": "Moderate",
+        "id": "F7-11"
+      },
+      {
+        "text": "What brings an end to her delight on the return journey?",
+        "marks": 1,
+        "options": [
+          "Watching from the doorway",
+          "Seeing the dead cow",
+          "Listening to passengers",
+          "Declining a free drink"
+        ],
+        "correct": 1,
+        "reference": "Seeing the dead cow.",
+        "difficulty": "Easy",
+        "id": "F7-12"
+      },
+      {
+        "text": "How does the cow change the emotional direction of the story?",
+        "marks": 3,
+        "points": [
+          "1 mark · Its lively dash makes Valli laugh on the outward trip.",
+          "1 mark · Seeing it dead on the return shocks her.",
+          "1 mark · She becomes aware of how suddenly joy and life can end."
+        ],
+        "reference": "Its lively dash makes Valli laugh on the outward trip. Seeing it dead on the return shocks her. She becomes aware of how suddenly joy and life can end.",
+        "difficulty": "Challenging",
+        "id": "F7-13"
+      },
+      {
+        "text": "Explain the irony in the adults’ conversation at the end.",
+        "marks": 2,
+        "points": [
+          "1 mark · They discuss how much happens beyond their knowledge.",
+          "1 mark · They remain unaware of the adventure Valli has just completed."
+        ],
+        "reference": "They discuss how much happens beyond their knowledge. They remain unaware of the adventure Valli has just completed.",
+        "difficulty": "Moderate",
+        "id": "F7-14"
+      }
+    ]
+  },
+  {
+    "id": "F8",
+    "title": "The Sermon at Benares",
+    "note": "",
+    "questions": [
+      {
+        "text": "How does Siddhartha begin his life?",
+        "marks": 1,
+        "options": [
+          "A sheltered prince",
+          "Kisa Gotami",
+          "The Buddha",
+          "A wandering seeker"
+        ],
+        "correct": 0,
+        "reference": "A sheltered prince.",
+        "difficulty": "Easy",
+        "id": "F8-1"
+      },
+      {
+        "text": "Under what does the seeker attain enlightenment?",
+        "marks": 1,
+        "options": [
+          "Mustard seeds",
+          "A peepal tree",
+          "City lights going out",
+          "Benares"
+        ],
+        "correct": 1,
+        "reference": "A peepal tree.",
+        "difficulty": "Easy",
+        "id": "F8-2"
+      },
+      {
+        "text": "How do the sights outside the palace alter Siddhartha’s priorities?",
+        "marks": 2,
+        "points": [
+          "1 mark · Illness, ageing and death reveal suffering that privilege had hidden.",
+          "1 mark · The sight of a mendicant suggests a different way to seek understanding."
+        ],
+        "reference": "Illness, ageing and death reveal suffering that privilege had hidden. The sight of a mendicant suggests a different way to seek understanding.",
+        "difficulty": "Moderate",
+        "id": "F8-3"
+      },
+      {
+        "text": "What does Siddhartha become after confronting suffering?",
+        "marks": 1,
+        "options": [
+          "The Buddha",
+          "A wandering seeker",
+          "A sheltered prince",
+          "Kisa Gotami"
+        ],
+        "correct": 1,
+        "reference": "A wandering seeker.",
+        "difficulty": "Easy",
+        "id": "F8-4"
+      },
+      {
+        "text": "Where is the first sermon in the chapter delivered?",
+        "marks": 1,
+        "options": [
+          "Benares",
+          "Mustard seeds",
+          "City lights going out",
+          "A peepal tree"
+        ],
+        "correct": 0,
+        "reference": "Benares.",
+        "difficulty": "Easy",
+        "id": "F8-5"
+      },
+      {
+        "text": "What makes the Buddha’s apparently simple request impossible?",
+        "marks": 2,
+        "points": [
+          "1 mark · Mustard seeds are readily available.",
+          "1 mark · They must come from a home untouched by death, which she cannot find."
+        ],
+        "reference": "Mustard seeds are readily available. They must come from a home untouched by death, which she cannot find.",
+        "difficulty": "Moderate",
+        "id": "F8-6"
+      },
+      {
+        "text": "What title does Siddhartha receive after enlightenment?",
+        "marks": 1,
+        "options": [
+          "The Buddha",
+          "A wandering seeker",
+          "A sheltered prince",
+          "Kisa Gotami"
+        ],
+        "correct": 0,
+        "reference": "The Buddha.",
+        "difficulty": "Easy",
+        "id": "F8-7"
+      },
+      {
+        "text": "What ordinary household item must the grieving mother collect?",
+        "marks": 1,
+        "options": [
+          "Mustard seeds",
+          "Benares",
+          "City lights going out",
+          "A peepal tree"
+        ],
+        "correct": 0,
+        "reference": "Mustard seeds.",
+        "difficulty": "Easy",
+        "id": "F8-8"
+      },
+      {
+        "text": "Why is the door-to-door search more powerful than a direct explanation?",
+        "marks": 3,
+        "points": [
+          "1 mark · Each family shares an experience of loss.",
+          "1 mark · Kisa Gotami discovers the universality of death for herself.",
+          "1 mark · Her private grief becomes part of a shared human condition."
+        ],
+        "reference": "Each family shares an experience of loss. Kisa Gotami discovers the universality of death for herself. Her private grief becomes part of a shared human condition.",
+        "difficulty": "Challenging",
+        "id": "F8-9"
+      },
+      {
+        "text": "Who asks for help after losing her only child?",
+        "marks": 1,
+        "options": [
+          "The Buddha",
+          "Kisa Gotami",
+          "A wandering seeker",
+          "A sheltered prince"
+        ],
+        "correct": 1,
+        "reference": "Kisa Gotami.",
+        "difficulty": "Easy",
+        "id": "F8-10"
+      },
+      {
+        "text": "Explain how the image of ripe fruit illustrates the teaching.",
+        "marks": 2,
+        "points": [
+          "1 mark · Ripe fruit can fall at any moment.",
+          "1 mark · The image suggests both certainty of death and uncertainty about its timing."
+        ],
+        "reference": "Ripe fruit can fall at any moment. The image suggests both certainty of death and uncertainty about its timing.",
+        "difficulty": "Moderate",
+        "id": "F8-11"
+      },
+      {
+        "text": "What evening sight helps her understand the brevity of life?",
+        "marks": 1,
+        "options": [
+          "Benares",
+          "Mustard seeds",
+          "City lights going out",
+          "A peepal tree"
+        ],
+        "correct": 2,
+        "reference": "City lights going out.",
+        "difficulty": "Easy",
+        "id": "F8-12"
+      },
+      {
+        "text": "What is implied by comparing human lives to earthen vessels?",
+        "marks": 2,
+        "points": [
+          "1 mark · Different pots are all liable to break.",
+          "1 mark · Differences among people do not exempt anyone from mortality."
+        ],
+        "reference": "Different pots are all liable to break. Differences among people do not exempt anyone from mortality.",
+        "difficulty": "Moderate",
+        "id": "F8-13"
+      },
+      {
+        "text": "Distinguish acceptance from indifference in the sermon.",
+        "marks": 2,
+        "points": [
+          "1 mark · Acceptance recognises that grief cannot undo death.",
+          "1 mark · Compassion remains possible, as the Buddha’s patient guidance shows."
+        ],
+        "reference": "Acceptance recognises that grief cannot undo death. Compassion remains possible, as the Buddha’s patient guidance shows.",
+        "difficulty": "Moderate",
+        "id": "F8-14"
+      }
+    ]
+  },
+  {
+    "id": "F9",
+    "title": "The Proposal",
+    "note": "",
+    "questions": [
+      {
+        "text": "Who visits in formal evening clothes?",
+        "marks": 1,
+        "options": [
+          "A marriage proposal",
+          "Natalya",
+          "Lomov",
+          "Chubukov"
+        ],
+        "correct": 2,
+        "reference": "Lomov.",
+        "difficulty": "Easy",
+        "id": "F9-1"
+      },
+      {
+        "text": "What property causes the first quarrel?",
+        "marks": 1,
+        "options": [
+          "Squeezer",
+          "Oxen Meadows",
+          "Champagne",
+          "Guess"
+        ],
+        "correct": 1,
+        "reference": "Oxen Meadows.",
+        "difficulty": "Easy",
+        "id": "F9-2"
+      },
+      {
+        "text": "Why does Lomov think this is a suitable time to marry?",
+        "marks": 2,
+        "points": [
+          "1 mark · He considers his age and health reasons to settle down.",
+          "1 mark · He sees Natalya as a capable and acceptable match."
+        ],
+        "reference": "He considers his age and health reasons to settle down. He sees Natalya as a capable and acceptable match.",
+        "difficulty": "Moderate",
+        "id": "F9-3"
+      },
+      {
+        "text": "Who initially suspects that his visitor has come to borrow money?",
+        "marks": 1,
+        "options": [
+          "Lomov",
+          "A marriage proposal",
+          "Natalya",
+          "Chubukov"
+        ],
+        "correct": 3,
+        "reference": "Chubukov.",
+        "difficulty": "Easy",
+        "id": "F9-4"
+      },
+      {
+        "text": "What is the name of Lomov’s dog?",
+        "marks": 1,
+        "options": [
+          "Squeezer",
+          "Guess",
+          "Oxen Meadows",
+          "Champagne"
+        ],
+        "correct": 1,
+        "reference": "Guess.",
+        "difficulty": "Easy",
+        "id": "F9-5"
+      },
+      {
+        "text": "How does Natalya’s change of attitude create comedy?",
+        "marks": 2,
+        "points": [
+          "1 mark · She vigorously helps drive the visitor away.",
+          "1 mark · Once she knows his intention, she urgently demands his return."
+        ],
+        "reference": "She vigorously helps drive the visitor away. Once she knows his intention, she urgently demands his return.",
+        "difficulty": "Moderate",
+        "id": "F9-6"
+      },
+      {
+        "text": "Who urgently wants the visitor brought back after learning the purpose of his call?",
+        "marks": 1,
+        "options": [
+          "A marriage proposal",
+          "Chubukov",
+          "Lomov",
+          "Natalya"
+        ],
+        "correct": 3,
+        "reference": "Natalya.",
+        "difficulty": "Moderate",
+        "id": "F9-7"
+      },
+      {
+        "text": "Which dog does Natalya defend as superior?",
+        "marks": 1,
+        "options": [
+          "Squeezer",
+          "Champagne",
+          "Oxen Meadows",
+          "Guess"
+        ],
+        "correct": 0,
+        "reference": "Squeezer.",
+        "difficulty": "Easy",
+        "id": "F9-8"
+      },
+      {
+        "text": "What is absurd about the dispute over the meadows?",
+        "marks": 2,
+        "points": [
+          "1 mark · The parties insist on ownership despite the modest value at stake.",
+          "1 mark · They allow family pride to threaten a marriage both want."
+        ],
+        "reference": "The parties insist on ownership despite the modest value at stake. They allow family pride to threaten a marriage both want.",
+        "difficulty": "Moderate",
+        "id": "F9-9"
+      },
+      {
+        "text": "What is the intended business of the visit?",
+        "marks": 1,
+        "options": [
+          "Chubukov",
+          "Natalya",
+          "Lomov",
+          "A marriage proposal"
+        ],
+        "correct": 3,
+        "reference": "A marriage proposal.",
+        "difficulty": "Easy",
+        "id": "F9-10"
+      },
+      {
+        "text": "How do physical symptoms work as a dramatic device?",
+        "marks": 3,
+        "points": [
+          "1 mark · Lomov repeatedly draws attention to his heart and other ailments.",
+          "1 mark · His rising distress interrupts the proposal.",
+          "1 mark · His apparent collapse pushes the farce to a climax."
+        ],
+        "reference": "Lomov repeatedly draws attention to his heart and other ailments. His rising distress interrupts the proposal. His apparent collapse pushes the farce to a climax.",
+        "difficulty": "Challenging",
+        "id": "F9-11"
+      },
+      {
+        "text": "What does Chubukov call for as the quarrelling continues at the end?",
+        "marks": 1,
+        "options": [
+          "Guess",
+          "Oxen Meadows",
+          "Champagne",
+          "Squeezer"
+        ],
+        "correct": 2,
+        "reference": "Champagne.",
+        "difficulty": "Easy",
+        "id": "F9-12"
+      },
+      {
+        "text": "How does the dog dispute mirror the land dispute?",
+        "marks": 3,
+        "points": [
+          "1 mark · An ordinary subject unexpectedly triggers rivalry.",
+          "1 mark · Each side insists on superiority and talks past the other.",
+          "1 mark · The original purpose of the meeting is again forgotten."
+        ],
+        "reference": "An ordinary subject unexpectedly triggers rivalry. Each side insists on superiority and talks past the other. The original purpose of the meeting is again forgotten.",
+        "difficulty": "Challenging",
+        "id": "F9-13"
+      },
+      {
+        "text": "Why does the final exchange complicate the idea of a happy ending?",
+        "marks": 2,
+        "points": [
+          "1 mark · The marriage is agreed upon in haste.",
+          "1 mark · The couple immediately resume arguing, suggesting that their habits will persist."
+        ],
+        "reference": "The marriage is agreed upon in haste. The couple immediately resume arguing, suggesting that their habits will persist.",
+        "difficulty": "Moderate",
+        "id": "F9-14"
+      }
+    ]
+  }
+]

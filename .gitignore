@@ -155,3 +155,7 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Chapter manifest and lazy question chunks built by scripts/catalog.mjs
+/src/content/generated/
+/src/content/catalog.json

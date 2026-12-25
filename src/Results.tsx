@@ -10,6 +10,7 @@ import {
 import { motion } from "motion/react";
 import {
   chatLink,
+  explanation,
   makeCode,
   parseCode,
   promptFor,
@@ -19,7 +20,7 @@ import {
 import { receive } from "./store";
 import { duration } from "./stats";
 import { Back, Bar, go } from "./ui";
-import type { Start } from "./Topics";
+import type { Start } from "./Chapters";
 
 function PromptFile({ prompt }: { prompt: string }) {
   return (
@@ -230,7 +231,8 @@ export function Results({
     <div className="stack">
       <Back />
       <div className="panel pad stack resultHead">
-        <h2>{a.name}</h2>
+        <small>{a.items[0].book} · Original practice</small>
+        <h2>{a.items[0].chapter}</h2>
         <motion.div
           className="score"
           initial={{ opacity: 0, y: 8 }}
@@ -312,7 +314,7 @@ export function Results({
         <article className="panel pad review" key={q.id}>
           <div className="line">
             <small className="mr-auto">
-              Q{i + 1} · {q.topic}
+              Q{i + 1} · {q.id}
             </small>{" "}
             <strong>
               {a.scores[q.id]
@@ -342,10 +344,14 @@ export function Results({
             <summary>
               Reference answer {q.points ? "and marking points" : ""}
             </summary>
-            <p>
-              {q.options && <b>{q.options[q.correct!]} · </b>}
-              {q.reference}
-            </p>
+            {q.points
+              ?.map((point) => point.replace(/^1 mark · /, ""))
+              .join(" ") !== q.reference && (
+              <p>
+                {q.options && <b>{q.options[q.correct!]} </b>}
+                {explanation(q)}
+              </p>
+            )}
             {q.points?.map((pt) => (
               <p key={pt}>• {pt}</p>
             ))}
@@ -353,7 +359,7 @@ export function Results({
         </article>
       ))}
       <small>
-        Original practice · NCERT Contemporary India – II, chapter 1
+        Original practice · {a.items[0].book} · {a.items[0].chapter}
       </small>
     </div>
   );
