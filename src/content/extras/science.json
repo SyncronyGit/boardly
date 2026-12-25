@@ -1,0 +1,827 @@
+{
+  "S1": [
+    {
+      "text": "Explain how whitewashing illustrates two chemical reactions, giving both equations.",
+      "marks": 4,
+      "reference": "CaO + H₂O → Ca(OH)₂. This forms slaked lime, releasing heat. Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. Calcium carbonate forms the firm white coating.",
+      "id": "ARC-S1-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What changes occur to a clean iron nail and blue copper sulphate solution when they react?",
+      "marks": 3,
+      "reference": "A reddish-brown copper deposit forms. The solution turns pale green as iron(II) sulphate forms. Iron is more reactive and displaces copper.",
+      "id": "ARC-S1-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "In CuO + H₂ → Cu + H₂O, identify what is oxidised, what is reduced and the oxidising agent.",
+      "marks": 3,
+      "reference": "Hydrogen gains oxygen and is oxidised. CuO loses oxygen and is reduced. CuO supplies oxygen and is the oxidising agent.",
+      "id": "ARC-S1-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Balance Mg + O₂ → MgO and explain the need for balancing.",
+      "marks": 2,
+      "reference": "2Mg + O₂ → 2MgO. Each element must have the same number of atoms on both sides by conservation of mass.",
+      "id": "ARC-S1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why must one avoid changing formula subscripts to balance an equation?",
+      "marks": 2,
+      "reference": "Subscripts specify the composition of a substance. Changing them can change its identity, while coefficients change only amounts.",
+      "id": "ARC-S1-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A silver chloride sample darkens in sunlight. Explain with an equation.",
+      "marks": 2,
+      "reference": "Light causes silver chloride to decompose, producing grey silver. 2AgCl → 2Ag + Cl₂.",
+      "id": "ARC-S1-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S2": [
+    {
+      "text": "A carbonate reacts with an acid and the gas turns limewater milky. Identify the gas, precipitate and equation for the milkiness.",
+      "marks": 3,
+      "reference": "The gas is carbon dioxide. The precipitate is calcium carbonate. Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
+      "id": "ARC-S2-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does water of crystallisation explain the colour changes of hydrated copper sulphate?",
+      "marks": 3,
+      "reference": "Blue crystals contain five water molecules per formula unit. Loss of water produces white anhydrous copper sulphate. Rehydration restores the blue colour.",
+      "id": "ARC-S2-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does dry hydrogen chloride gas fail to change dry blue litmus?",
+      "marks": 2,
+      "reference": "Water is needed for formation of hydronium ions. Without that moisture the acidic colour change does not occur.",
+      "id": "ARC-S2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does a solution of glucose fail to behave as an acid despite containing hydrogen?",
+      "marks": 2,
+      "reference": "Its hydrogen is covalently bound. It does not release appreciable H⁺ ions in water.",
+      "id": "ARC-S2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Describe neutralisation using a balanced sodium hydroxide and hydrochloric acid equation.",
+      "marks": 2,
+      "reference": "HCl + NaOH → NaCl + H₂O. Hydrogen ions and hydroxide ions combine to form water.",
+      "id": "ARC-S2-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain how basic toothpaste can help protect teeth.",
+      "marks": 2,
+      "reference": "Acids formed by mouth bacteria can lower pH and damage enamel. A mild base helps neutralise excess acid.",
+      "id": "ARC-S2-12",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S3": [
+    {
+      "text": "An iron gate rusts faster near a humid coast. Explain the conditions and give two prevention methods.",
+      "marks": 4,
+      "reference": "Oxygen and moisture are needed. Salts in coastal moisture accelerate corrosion. Paint blocks contact with air and water. A zinc coating protects the iron.",
+      "id": "ARC-S3-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain MgCl₂ formation by electron transfer.",
+      "marks": 3,
+      "reference": "Magnesium loses two electrons to form Mg²⁺. Two chlorine atoms each gain one electron to form two Cl⁻ ions. Electrostatic attraction holds the ions in a neutral compound.",
+      "id": "ARC-S3-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain why the same reduction method is unsuitable for sodium and iron ores.",
+      "marks": 3,
+      "reference": "Sodium is more reactive than carbon. Carbon cannot easily reduce sodium compounds, so electrolysis is used. Iron oxides can be reduced by carbon monoxide.",
+      "id": "ARC-S3-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does solid sodium chloride fail to conduct electricity while molten sodium chloride conducts?",
+      "marks": 2,
+      "reference": "The ions in the solid occupy fixed positions. In the melt they are mobile and carry charge.",
+      "id": "ARC-S3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is aluminium corrosion-resistant despite being reactive?",
+      "marks": 2,
+      "reference": "Aluminium reacts with oxygen at the surface. The compact oxide layer protects the underlying metal.",
+      "id": "ARC-S3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can zinc displace copper from its salt solution but copper cannot displace zinc?",
+      "marks": 2,
+      "reference": "Zinc is higher in the reactivity series. Only the more reactive metal can displace the less reactive one in this pair.",
+      "id": "ARC-S3-12",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S4": [
+    {
+      "text": "Explain how micelles remove an oily stain.",
+      "marks": 4,
+      "reference": "Soap has a water-attracting head and oil-attracting tail. Tails point into the grease. Heads face surrounding water. The suspended droplets can be rinsed away.",
+      "id": "ARC-S4-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does carbon usually share electrons instead of forming C⁴⁺ or C⁴⁻?",
+      "marks": 3,
+      "reference": "Losing four electrons requires a great deal of energy. Gaining four would leave a small nucleus holding many extra electrons. Sharing allows carbon to complete its octet.",
+      "id": "ARC-S4-3",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Give the two possible carbon skeletons for C₄H₁₀ and name this phenomenon.",
+      "marks": 3,
+      "reference": "Butane has a straight four-carbon chain. 2-methylpropane has a branched skeleton. They show structural isomerism.",
+      "id": "ARC-S4-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Compare the carbon-carbon bonds in ethane, ethene and ethyne.",
+      "marks": 3,
+      "reference": "Ethane contains a single bond. Ethene contains a double bond. Ethyne contains a triple bond.",
+      "id": "ARC-S4-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does soap perform poorly in hard water compared with many detergents?",
+      "marks": 3,
+      "reference": "Calcium and magnesium ions react with soap. Insoluble scum consumes soap and reduces lather. Many detergents do not form such insoluble salts.",
+      "id": "ARC-S4-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How do adjacent members of a homologous series differ? Include a mass difference.",
+      "marks": 2,
+      "reference": "The molecular formula changes by CH₂. Relative molecular mass changes by 14.",
+      "id": "ARC-S4-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S5": [
+    {
+      "text": "Trace blood from the vena cava to the aorta, explaining double circulation.",
+      "marks": 5,
+      "reference": "Venous blood enters the right atrium and right ventricle. The pulmonary artery takes it to the lungs for oxygenation. Pulmonary veins return it to the left atrium. The left ventricle pumps it into the aorta. Blood passes through the heart twice per complete circuit, keeping the streams separate.",
+      "id": "ARC-S5-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What happens in photosynthesis after chlorophyll captures sunlight?",
+      "marks": 3,
+      "reference": "Light energy is converted into chemical energy. Water is split and oxygen released. Carbon dioxide is reduced to carbohydrates.",
+      "id": "ARC-S5-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Contrast aerobic breakdown of glucose with breakdown during oxygen shortage in muscle.",
+      "marks": 3,
+      "reference": "Aerobic respiration uses oxygen and produces carbon dioxide and water. Muscle cells can form lactic acid when oxygen is insufficient. Aerobic breakdown releases more energy per glucose molecule.",
+      "id": "ARC-S5-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Describe the roles of filtration and reabsorption in urine formation.",
+      "marks": 3,
+      "reference": "Small dissolved substances and water filter from blood into the nephron. Useful substances and much water return to blood. The remaining fluid containing wastes becomes urine.",
+      "id": "ARC-S5-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why is diffusion alone inadequate in large multicellular organisms?",
+      "marks": 2,
+      "reference": "Many cells are far from the surface. Diffusion across long distances is too slow to meet demand.",
+      "id": "ARC-S5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Describe two ways alveoli support rapid diffusion.",
+      "marks": 2,
+      "reference": "Many alveoli provide a large surface area. Thin moist walls minimise the diffusion distance.",
+      "id": "ARC-S5-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S6": [
+    {
+      "text": "Explain bending of a young shoot towards a window.",
+      "marks": 3,
+      "reference": "Auxin accumulates on the shaded side. Cells there elongate more. Unequal growth bends the shoot towards light.",
+      "id": "ARC-S6-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does adrenaline help prepare the body for sudden action?",
+      "marks": 3,
+      "reference": "It increases heart rate. Breathing rate rises. Blood supply is redirected towards skeletal muscles.",
+      "id": "ARC-S6-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Compare nervous and hormonal coordination in three respects.",
+      "marks": 3,
+      "reference": "Nervous impulses travel along neurons while hormones travel in blood. Nervous responses are generally faster. Hormonal effects often last longer.",
+      "id": "ARC-S6-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Outline the pathway of an impulse through a neuron.",
+      "marks": 2,
+      "reference": "Dendrites receive the signal and pass it towards the cell body. The impulse travels along the axon to its endings.",
+      "id": "ARC-S6-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does information cross a chemical synapse?",
+      "marks": 2,
+      "reference": "The arriving impulse triggers release of chemicals. They cross the gap and stimulate the next cell.",
+      "id": "ARC-S6-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is withdrawal from a hot object often faster than conscious recognition?",
+      "marks": 2,
+      "reference": "A spinal reflex can activate muscles before conscious interpretation. Information also reaches the brain, producing awareness.",
+      "id": "ARC-S6-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S7": [
+    {
+      "text": "How does a pollen grain lead to fertilisation in a flowering plant?",
+      "marks": 3,
+      "reference": "A compatible grain germinates on the stigma. A pollen tube grows through the style towards an ovule. A male gamete fuses with the egg.",
+      "id": "ARC-S7-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain why reproductive health education includes both contraception and infection prevention.",
+      "marks": 3,
+      "reference": "Some methods prevent pregnancy without preventing infections. Condoms reduce the risk of many sexually transmitted infections as well as pregnancy. Accurate information supports informed healthcare decisions.",
+      "id": "ARC-S7-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Give three differences between sexual and asexual reproduction.",
+      "marks": 3,
+      "reference": "Sexual reproduction involves gamete fusion, asexual reproduction does not. Sexual reproduction typically combines contributions from two parents, while asexual reproduction involves one. Sexual reproduction usually generates greater variation.",
+      "id": "ARC-S7-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why is reproduction essential for a species although individuals can live without reproducing?",
+      "marks": 2,
+      "reference": "Individual life processes maintain one organism. Reproduction replaces individuals and maintains the population across generations.",
+      "id": "ARC-S7-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is similarity between offspring and parents usually accompanied by some variation?",
+      "marks": 2,
+      "reference": "Inherited DNA passes on the basic body design. Copying differences or new combinations of parental DNA produce variation.",
+      "id": "ARC-S7-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish self-pollination from cross-pollination.",
+      "marks": 2,
+      "reference": "Self-pollination transfers pollen within the same plant. Cross-pollination transfers it between different plants of the same species.",
+      "id": "ARC-S7-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S8": [
+    {
+      "text": "For Tt × Tt, list the possible allele combinations and expected tall to short ratio.",
+      "marks": 3,
+      "reference": "Each parent contributes T or t. Expected genotypes are TT, Tt, Tt and tt in equal slots. The expected phenotype ratio is 3 tall to 1 short.",
+      "id": "ARC-S8-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How can geographic separation contribute to the origin of species?",
+      "marks": 3,
+      "reference": "A barrier reduces interbreeding. Populations accumulate different inherited changes. They may eventually become reproductively isolated.",
+      "id": "ARC-S8-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does evolution resemble a branching tree rather than a ladder?",
+      "marks": 3,
+      "reference": "Different groups share ancestors. Lineages diverge under different conditions. Living species are not steps towards a single highest form.",
+      "id": "ARC-S8-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How can a trait disappear in the first generation but reappear in the second?",
+      "marks": 2,
+      "reference": "A recessive allele can be masked in heterozygous individuals. Two recessive copies can come together in later offspring.",
+      "id": "ARC-S8-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why a dominant trait need not be the most frequent.",
+      "marks": 2,
+      "reference": "Dominance describes expression in a heterozygote. Population frequency depends on how common the alleles are.",
+      "id": "ARC-S8-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "In the usual XX/XY model, why is it incorrect to blame the mother for the sex chromosomes of a child?",
+      "marks": 2,
+      "reference": "Eggs typically contribute X. A sperm may contribute X or Y, producing XX or XY by chance.",
+      "id": "ARC-S8-12",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S9": [
+    {
+      "text": "A concave mirror has f = −10 cm and u = −30 cm. Find image distance and magnification.",
+      "marks": 3,
+      "reference": "Use 1/v = 1/f − 1/u = −1/15. v = −15 cm. m = −v/u = −0.5, giving an inverted diminished image.",
+      "id": "ARC-S9-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A convex lens has focal length 15 cm. An object is 30 cm to its left. Locate and describe the image.",
+      "marks": 3,
+      "reference": "Use 1/v = 1/f + 1/u = 1/15 − 1/30. v = +30 cm. Magnification is −1, giving a real inverted image of equal size.",
+      "id": "ARC-S9-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How can two rays locate an image formed by a concave mirror for an object beyond the centre of curvature?",
+      "marks": 3,
+      "reference": "A parallel ray reflects through the focus. A ray through the centre of curvature retraces its path. The rays meet between the focus and centre.",
+      "id": "ARC-S9-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does a light ray bend towards the normal when entering glass obliquely from air?",
+      "marks": 2,
+      "reference": "Light travels more slowly in glass. The greater refractive index gives a smaller angle of refraction.",
+      "id": "ARC-S9-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Light travels at 2 × 10⁸ m/s in a medium. Find its refractive index using c = 3 × 10⁸ m/s.",
+      "marks": 2,
+      "reference": "Use n = c/v. n = 3/2 = 1.5.",
+      "id": "ARC-S9-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is a ray emerging from a parallel-sided glass slab parallel to the incident ray in air?",
+      "marks": 2,
+      "reference": "The two surfaces have parallel normals. The second refraction reverses the angular deviation, leaving a lateral shift.",
+      "id": "ARC-S9-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S10": [
+    {
+      "text": "Why do stars usually twinkle more noticeably than planets?",
+      "marks": 3,
+      "reference": "Stars appear nearly point-like. Changing atmospheric refraction alters the light received. Planets have apparent discs whose fluctuations tend to average out.",
+      "id": "ARC-S10-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A myopic eye has a far point of 2 m. Estimate the required lens power for distant objects.",
+      "marks": 3,
+      "reference": "A correcting lens forms a virtual image at the far point. For an object at infinity f ≈ −2 m. Power = 1/f = −0.5 D.",
+      "id": "ARC-S10-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how a rainbow separates and redirects sunlight inside raindrops.",
+      "marks": 3,
+      "reference": "Refraction on entry disperses the colours. Internal reflection redirects the rays. Refraction on exit further separates them.",
+      "id": "ARC-S10-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What happens to the eye lens when a distant reader looks down at a nearby book?",
+      "marks": 2,
+      "reference": "Ciliary muscles contract and the lens becomes more curved. Its focal length decreases, increasing power.",
+      "id": "ARC-S10-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does a prism deviate violet light more than red light in ordinary glass?",
+      "marks": 2,
+      "reference": "The refractive index of glass is higher for violet than red. The difference in refraction produces greater deviation for violet.",
+      "id": "ARC-S10-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can two identical prisms produce white light from dispersed colours?",
+      "marks": 2,
+      "reference": "The second prism is inverted relative to the first. It reverses the dispersion and recombines the colours.",
+      "id": "ARC-S10-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S11": [
+    {
+      "text": "A 100 W lamp runs for 5 hours each day for 10 days. Find the energy in kWh and cost at ₹6 per kWh.",
+      "marks": 3,
+      "reference": "Power is 0.1 kW and total time is 50 hours. Energy is 5 kWh. Cost is ₹30.",
+      "id": "ARC-S11-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two resistors of 4 Ω and 12 Ω are parallel across 12 V. Find branch currents and total current.",
+      "marks": 3,
+      "reference": "The 4 Ω branch takes 3 A. The 12 Ω branch takes 1 A. Total current is 4 A.",
+      "id": "ARC-S11-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Derive two expressions for power from P = VI and Ohm’s law. What happens to power if voltage doubles at fixed resistance?",
+      "marks": 3,
+      "reference": "Substitute V = IR to get P = I²R. Substitute I = V/R to get P = V²/R. Doubling voltage makes power four times as large.",
+      "id": "ARC-S11-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A charge of 240 C passes in two minutes. Calculate the current.",
+      "marks": 2,
+      "reference": "Convert the time to 120 seconds. I = Q/t = 240/120 = 2 A.",
+      "id": "ARC-S11-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A source does 45 J of work moving 5 C. Find the potential difference.",
+      "marks": 2,
+      "reference": "V = W/Q. V = 45/5 = 9 V.",
+      "id": "ARC-S11-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "If the length of a uniform wire doubles and its area halves, how does resistance change at constant temperature?",
+      "marks": 2,
+      "reference": "R = ρL/A. The length contributes a factor of 2 and the area another factor of 2, so R becomes 4R.",
+      "id": "ARC-S11-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S12": [
+    {
+      "text": "Distinguish AC and DC. What does 50 Hz mean for AC?",
+      "marks": 3,
+      "reference": "Direct current flows in one direction. Alternating current reverses periodically. 50 Hz means 50 complete cycles each second.",
+      "id": "ARC-S12-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "For formative revision, compare the energy changes in a motor and a generator and identify the generator principle.",
+      "marks": 3,
+      "reference": "A motor converts electrical energy to mechanical motion. A generator converts mechanical energy to electrical energy. A generator works by electromagnetic induction.",
+      "id": "ARC-S12-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why cannot two magnetic field lines intersect?",
+      "marks": 2,
+      "reference": "The tangent shows the field direction at a point. Intersection would imply two different directions at one point.",
+      "id": "ARC-S12-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What happens to the field near a straight wire when current increases and when its direction reverses?",
+      "marks": 2,
+      "reference": "Greater current produces a stronger field at a fixed point. Reversal of current reverses field direction.",
+      "id": "ARC-S12-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can the field at the centre of a circular current loop be increased in two ways?",
+      "marks": 2,
+      "reference": "Increase current. Increase the number of closely wound turns.",
+      "id": "ARC-S12-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A conductor perpendicular to a magnetic field carries current. Predict what happens to the force if current alone reverses and if both current and field reverse.",
+      "marks": 2,
+      "reference": "Reversing current alone reverses force. Reversing both leaves the original force direction unchanged.",
+      "id": "ARC-S12-12",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S13": [
+    {
+      "text": "Explain the role of ozone, a cause of its depletion and one control measure.",
+      "marks": 3,
+      "reference": "Stratospheric ozone absorbs harmful ultraviolet radiation. CFCs can release chlorine species that destroy ozone. Phasing out ozone-depleting chemicals helps protect the layer.",
+      "id": "ARC-S13-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why might a fish-eating bird carry more persistent pesticide than the water around it?",
+      "marks": 3,
+      "reference": "Small organisms take up the pollutant. The substance resists breakdown and accumulates. The bird consumes many contaminated fish, increasing concentration.",
+      "id": "ARC-S13-19",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Design a three-part waste plan for a school lunch area and justify the actions.",
+      "marks": 3,
+      "reference": "Separate waste so recyclables remain usable. Compost food scraps to return nutrients. Encourage reusable containers to prevent waste at source.",
+      "id": "ARC-S13-20",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why are most food chains short?",
+      "marks": 2,
+      "reference": "Only a small fraction of energy is passed to each higher level. Eventually too little energy remains to support another level.",
+      "id": "ARC-S13-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish biodegradable and non-biodegradable waste with one example each.",
+      "marks": 2,
+      "reference": "Microorganisms can break down materials such as fruit peel. Many conventional plastics persist because they resist biological decomposition.",
+      "id": "ARC-S13-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can removing snakes affect frogs and grasshoppers in a simple food chain?",
+      "marks": 2,
+      "reference": "Reduced predation may increase frog numbers. More frogs may reduce grasshopper numbers.",
+      "id": "ARC-S13-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "S14": [
+    {
+      "text": "An element has configuration 2,8,6. Give its period, group and usual valency.",
+      "marks": 3,
+      "reference": "Three occupied shells give period 3. Six outer electrons place it in group 16. It needs two electrons for an octet, giving valency 2.",
+      "id": "ARC-S14-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Using approximate masses 7, 23 and 39 for Li, Na and K, illustrate a triad.",
+      "marks": 2,
+      "reference": "The mean of 7 and 39 is 23. This matches the middle element and the three have similar chemical properties.",
+      "id": "ARC-S14-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "State two limitations of Newlands’ arrangement.",
+      "marks": 2,
+      "reference": "The pattern worked well only up to calcium. It left no suitable gaps for many later discoveries.",
+      "id": "ARC-S14-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why were gaps in Mendeléev’s table useful?",
+      "marks": 2,
+      "reference": "They allowed similar elements to stay together. They enabled predictions of undiscovered elements and their properties.",
+      "id": "ARC-S14-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does atomic number solve the problem of isotope placement?",
+      "marks": 2,
+      "reference": "Isotopes have different masses but the same atomic number. They therefore occupy the same position.",
+      "id": "ARC-S14-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why do lithium and sodium have similar chemical properties?",
+      "marks": 2,
+      "reference": "Each has one electron in the outermost shell. Both tend to lose that electron and form positive ions.",
+      "id": "ARC-S14-17",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

@@ -8,8 +8,10 @@ export type Question = {
   marks: number;
   options?: string[];
   correct?: number;
+  extra?: boolean;
   source:
     | { kind: "original" }
+    | { kind: "archive" }
     | { kind: "sample" | "bank"; page: number; number: string; file: string }
     | {
         kind?: undefined;

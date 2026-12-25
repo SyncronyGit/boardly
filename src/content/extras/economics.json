@@ -1,0 +1,2575 @@
+{
+  "E1": [
+    {
+      "text": "Design a five-indicator report for comparing two villages, explaining each choice.",
+      "marks": 5,
+      "reference": "Per capita income estimates average resources. Income distribution reveals inequality. Attendance measures school participation. Health outcomes show basic well-being. Groundwater trends reveal long-term sustainability.",
+      "id": "ARC-E1-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-2-25",
+      "text": "Why could different persons have different notions of a country’s development ? Explain with examples.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "25",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-3-29",
+      "text": "‘‘Money in your pocket cannot buy all the goods and services that you may need to live well.’’ Support the statement with example.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/3",
+        "number": "29",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_3_Social Science.pdf",
+        "schemeFile": "32-4-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-1-29",
+      "text": "Why has the issue of sustainability become essential for development in present times ? Explain with example.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "29",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-2-29",
+      "text": "Analyse the development of Punjab, Kerala and Bihar states on the basis of literacy.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/2",
+        "number": "29",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_2_Social Science.pdf",
+        "schemeFile": "32-5-2 E.pdf"
+      }
+    },
+    {
+      "text": "A district earns more but has higher infant mortality. Suggest three explanations to investigate.",
+      "marks": 3,
+      "reference": "Check access to maternal and infant health services. Examine drinking water and sanitation. Check whether income gains reach poor households.",
+      "id": "ARC-E1-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What evidence would you request before approving a new quarry as sustainable?",
+      "marks": 3,
+      "reference": "Estimates of the resource and rate of extraction. Effects on local water and health. A credible plan for restoring the land.",
+      "id": "ARC-E1-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does the human development approach broaden an income-only comparison?",
+      "marks": 3,
+      "reference": "It retains a measure of living standards. It also examines education. It includes health through life expectancy.",
+      "id": "ARC-E1-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-23",
+      "text": "“Different persons can have different developmental goals.” Support the statement with an example.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "23",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-1-24",
+      "text": "How can a nation achieve a balance between economic growth and environment sustainability ? Explain by giving any two arguments.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "24",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-2-24",
+      "text": "‘Different people have different notions of development.’ Explain the statement with examples.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "24",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-23",
+      "text": "How does the United Nations Development Program’s (UNDP’s) developmental criterion differ from the World Bank ? Explain.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "23",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "text": "Three households earn ₹10,000, ₹10,000 and ₹70,000 monthly. Find the average and explain its limitation.",
+      "marks": 2,
+      "reference": "The average is ₹90,000 divided by three or ₹30,000. Two households earn much less than this, so it hides inequality.",
+      "id": "ARC-E1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can public sanitation improve the welfare of rich and poor households together?",
+      "marks": 2,
+      "reference": "Shared drains and waste removal reduce exposure to contamination. The benefit extends beyond individual property boundaries.",
+      "id": "ARC-E1-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might a new dam represent development for one group and loss for another?",
+      "marks": 2,
+      "reference": "Irrigated farmers may gain reliable water. Displaced households can lose land and livelihoods.",
+      "id": "ARC-E1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why being renewable does not guarantee groundwater sustainability.",
+      "marks": 2,
+      "reference": "Rain can replenish aquifers. Extraction can still exceed recharge over time.",
+      "id": "ARC-E1-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two non-income benefits that may influence a worker’s job choice.",
+      "marks": 2,
+      "reference": "A secure contract reduces uncertainty. Safe working conditions protect health.",
+      "id": "ARC-E1-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why compare average income rather than total income across states?",
+      "marks": 2,
+      "reference": "Populations differ across states. Dividing by population provides a common per-person scale.",
+      "id": "ARC-E1-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which indicator measures the percentage aged seven and above who can read and write with understanding in India?",
+      "marks": 1,
+      "options": [
+        "Per capita income",
+        "Literacy rate",
+        "Infant mortality rate",
+        "Net attendance ratio"
+      ],
+      "correct": 1,
+      "reference": "Literacy rate — the percentage aged seven and above who can read and write with understanding in India.",
+      "id": "ARC-E1-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which goal is most directly served by the same wage for equally productive work irrespective of gender?",
+      "marks": 1,
+      "options": [
+        "Income security",
+        "Equal treatment",
+        "Access to public services",
+        "Environmental protection"
+      ],
+      "correct": 1,
+      "reference": "Equal treatment — the same wage for equally productive work irrespective of gender.",
+      "id": "ARC-E1-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which indicator measures school attendance as a share of children in the relevant age group?",
+      "marks": 1,
+      "options": [
+        "Net attendance ratio",
+        "Per capita income",
+        "Infant mortality rate",
+        "Literacy rate"
+      ],
+      "correct": 0,
+      "reference": "Net attendance ratio — school attendance as a share of children in the relevant age group.",
+      "id": "ARC-E1-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which resource is being depleted by uncontrolled removal of surface earth by runoff?",
+      "marks": 1,
+      "options": [
+        "Forest cover",
+        "Groundwater",
+        "Topsoil",
+        "Fossil fuels"
+      ],
+      "correct": 2,
+      "reference": "Topsoil — uncontrolled removal of surface earth by runoff.",
+      "id": "ARC-E1-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which comparison best examines whether high earners may be pulling up average pay?",
+      "marks": 1,
+      "options": [
+        "Share of households with safe water",
+        "Life expectancy",
+        "Years of schooling",
+        "Median and average earnings"
+      ],
+      "correct": 3,
+      "reference": "Median and average earnings — whether high earners may be pulling up average pay.",
+      "id": "ARC-E1-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which goal is most directly served by a government clinic within walking distance?",
+      "marks": 1,
+      "options": [
+        "Access to public services",
+        "Income security",
+        "Environmental protection",
+        "Equal treatment"
+      ],
+      "correct": 0,
+      "reference": "Access to public services — a government clinic within walking distance.",
+      "id": "ARC-E1-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which resource is being depleted by clearing tree stands faster than regeneration?",
+      "marks": 1,
+      "options": [
+        "Topsoil",
+        "Forest cover",
+        "Groundwater",
+        "Fossil fuels"
+      ],
+      "correct": 1,
+      "reference": "Forest cover — clearing tree stands faster than regeneration.",
+      "id": "ARC-E1-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find the annual income per person for a group of 20 earning ₹2 lakh in total.",
+      "marks": 1,
+      "options": [
+        "₹50,000",
+        "₹40,000",
+        "₹20,000",
+        "₹10,000"
+      ],
+      "correct": 3,
+      "reference": "₹10,000 — a group of 20 earning ₹2 lakh in total.",
+      "id": "ARC-E1-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find the annual income per person for a group of 10 earning ₹2 lakh in total.",
+      "marks": 1,
+      "options": [
+        "₹20,000",
+        "₹40,000",
+        "₹50,000",
+        "₹10,000"
+      ],
+      "correct": 0,
+      "reference": "₹20,000 — a group of 10 earning ₹2 lakh in total.",
+      "id": "ARC-E1-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find the annual income per person for a group of 5 earning ₹2 lakh in total.",
+      "marks": 1,
+      "options": [
+        "₹50,000",
+        "₹10,000",
+        "₹20,000",
+        "₹40,000"
+      ],
+      "correct": 3,
+      "reference": "₹40,000 — a group of 5 earning ₹2 lakh in total.",
+      "id": "ARC-E1-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find the annual income per person for a group of 4 earning ₹2 lakh in total.",
+      "marks": 1,
+      "options": [
+        "₹40,000",
+        "₹20,000",
+        "₹10,000",
+        "₹50,000"
+      ],
+      "correct": 3,
+      "reference": "₹50,000 — a group of 4 earning ₹2 lakh in total.",
+      "id": "ARC-E1-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which goal is most directly served by a guaranteed number of paid workdays?",
+      "marks": 1,
+      "options": [
+        "Income security",
+        "Access to public services",
+        "Environmental protection",
+        "Equal treatment"
+      ],
+      "correct": 0,
+      "reference": "Income security — a guaranteed number of paid workdays.",
+      "id": "ARC-E1-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which comparison best examines how long people can expect to live at birth?",
+      "marks": 1,
+      "options": [
+        "Share of households with safe water",
+        "Life expectancy",
+        "Median and average earnings",
+        "Years of schooling"
+      ],
+      "correct": 1,
+      "reference": "Life expectancy — how long people can expect to live at birth.",
+      "id": "ARC-E1-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which resource is being depleted by burning coal and petroleum for energy?",
+      "marks": 1,
+      "options": [
+        "Forest cover",
+        "Groundwater",
+        "Fossil fuels",
+        "Topsoil"
+      ],
+      "correct": 2,
+      "reference": "Fossil fuels — burning coal and petroleum for energy.",
+      "id": "ARC-E1-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which resource is being depleted by pumping faster than aquifer recharge?",
+      "marks": 1,
+      "options": [
+        "Fossil fuels",
+        "Topsoil",
+        "Groundwater",
+        "Forest cover"
+      ],
+      "correct": 2,
+      "reference": "Groundwater — pumping faster than aquifer recharge.",
+      "id": "ARC-E1-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which indicator measures deaths before age one per thousand live births?",
+      "marks": 1,
+      "options": [
+        "Per capita income",
+        "Literacy rate",
+        "Infant mortality rate",
+        "Net attendance ratio"
+      ],
+      "correct": 2,
+      "reference": "Infant mortality rate — deaths before age one per thousand live births.",
+      "id": "ARC-E1-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which goal is most directly served by limits on discharge into a river?",
+      "marks": 1,
+      "options": [
+        "Equal treatment",
+        "Income security",
+        "Environmental protection",
+        "Access to public services"
+      ],
+      "correct": 2,
+      "reference": "Environmental protection — limits on discharge into a river.",
+      "id": "ARC-E1-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which comparison best examines access to a specific basic amenity?",
+      "marks": 1,
+      "options": [
+        "Share of households with safe water",
+        "Median and average earnings",
+        "Years of schooling",
+        "Life expectancy"
+      ],
+      "correct": 0,
+      "reference": "Share of households with safe water — access to a specific basic amenity.",
+      "id": "ARC-E1-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which comparison best examines the duration of formal education?",
+      "marks": 1,
+      "options": [
+        "Share of households with safe water",
+        "Life expectancy",
+        "Median and average earnings",
+        "Years of schooling"
+      ],
+      "correct": 3,
+      "reference": "Years of schooling — the duration of formal education.",
+      "id": "ARC-E1-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which indicator measures total income divided by population?",
+      "marks": 1,
+      "options": [
+        "Per capita income",
+        "Net attendance ratio",
+        "Literacy rate",
+        "Infant mortality rate"
+      ],
+      "correct": 0,
+      "reference": "Per capita income — total income divided by population.",
+      "id": "ARC-E1-1",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "E2": [
+    {
+      "id": "CB24-32-4-2-30a",
+      "text": "‘‘There is a need for protection and support of the workers in the unorganised sector.’’ Examine the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "30(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-2-30b",
+      "text": "‘‘Activities in the private sector are guided by the motive to earn profits.’’ Examine the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "30(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-1-33a",
+      "text": "Explain the differences between public and private sector of economic activities.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "33(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-1-33b",
+      "text": "Explain the differences between the organised and unorganised sector of economic activities.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "33(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-2-33a",
+      "text": "Examine the significance of the tertiary sector in the Indian economy.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/2",
+        "number": "33(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_2_Social Science.pdf",
+        "schemeFile": "32-5-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-2-33b",
+      "text": "Explain the contribution of the primary sector in the context of employment in India.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/2",
+        "number": "33(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_2_Social Science.pdf",
+        "schemeFile": "32-5-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain five reasons for growth in demand for services.",
+      "marks": 5,
+      "reference": "Public education and healthcare expand. Agriculture requires storage and transport. Industry needs banking and distribution. Rising incomes increase demand for travel. Digital technology creates new information services.",
+      "id": "ARC-E2-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-29",
+      "text": "How are primary, secondary and tertiary sectors dependent on each other ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "29",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-5-3-29",
+      "text": "Why do people prefer to work in the organised sector ? Explain any three reasons.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/3",
+        "number": "29",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_3 Social Science.pdf",
+        "schemeFile": "32_5_3 E.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-1-28",
+      "text": "Differentiate between primary and secondary sectors with examples.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "28",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-1-29",
+      "text": "Examine the rising importance of the tertiary sector in India.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "29",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-2-28",
+      "text": "Differentiate between secondary and tertiary sectors with examples.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/2",
+        "number": "28",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_2 Social Science.pdf",
+        "schemeFile": "32-2-2 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-3-28",
+      "text": "How can more employment be created/generated in India ? Explain with examples.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "28",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-1-29A",
+      "text": "Why is ‘Tertiary Sector’ becoming important in India ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "29(A)",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-1-29B",
+      "text": "Why is there a need to protect workers in the Unorganized Sector ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "29(B)",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-2-29A",
+      "text": "Examine the benefits that are enjoyed by the people working in the organized sector.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/2",
+        "number": "29(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_2 Social Science.pdf",
+        "schemeFile": "32-4-2 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-2-29B",
+      "text": "Examine how ‘Public Sector’ contributes in the economic development of the nation ?",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/2",
+        "number": "29(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_2 Social Science.pdf",
+        "schemeFile": "32-4-2 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-3-29A",
+      "text": "Compare the employment conditions prevailing in the organized and unorganized sector.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/3",
+        "number": "29(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_3 Social Science.pdf",
+        "schemeFile": "32-4-3 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-3-29B",
+      "text": "Explain how ‘Tertiary Sector’ is different from other sectors.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/3",
+        "number": "29(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_3 Social Science.pdf",
+        "schemeFile": "32-4-3 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-5-1-29",
+      "text": "Which are the two sectors based on the ownership of resources ? Explain each of them.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/1",
+        "number": "29",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_1 Social Science.pdf",
+        "schemeFile": "32_5_1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-1-29",
+      "text": "“Tertiary sector has a pivotal role in the economy of the country.” Support your answer with day-to-day examples.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "29",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-2-29",
+      "text": "Give any three suggestions to increase the employment in rural society and explain them.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "29",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-3-29",
+      "text": "What efforts are being made by the government to increase employment in the urban areas ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/3",
+        "number": "29",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_3_Social Science.pdf",
+        "schemeFile": "32-2-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-29",
+      "text": "Examine the role of Public Sector in the development and well-being of a country.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "29",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-2-29",
+      "text": "Examine the role of Tertiary sector in the development of the country.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/2",
+        "number": "29",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_2_Social Science.pdf",
+        "schemeFile": "32-3-2 E (1).pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-3-29",
+      "text": "Examine the role of Public Sector in the development of the country.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "29",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      }
+    },
+    {
+      "text": "A sector has 50% of workers and 20% of output. Compare its output per worker to the overall average and interpret.",
+      "marks": 3,
+      "reference": "Divide the output share by the worker share. The result is 0.4 times the economy-wide average. Low measured productivity may reflect underemployment or limited inputs.",
+      "id": "ARC-E2-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How could irrigation and storage create work beyond one harvest?",
+      "marks": 3,
+      "reference": "Irrigation allows additional cropping. Storage creates handling and maintenance jobs. Greater output supports processing and transport.",
+      "id": "ARC-E2-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain the employment guarantee under MGNREGA in three points.",
+      "marks": 3,
+      "reference": "It covers rural households whose adult members seek unskilled manual work. It guarantees up to 100 days of wage employment per financial year per household on demand. Failure to provide work within the prescribed period can create an entitlement to unemployment allowance.",
+      "id": "ARC-E2-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-24",
+      "text": "Suggest any two ways to create more employment in the rural sector.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "24",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      }
+    },
+    {
+      "text": "A field produces 50 tonnes with eight workers and also with six. What does this suggest?",
+      "marks": 2,
+      "reference": "Two workers can move without reducing output in this example. This indicates disguised unemployment.",
+      "id": "ARC-E2-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why should flour sold to a bakery be excluded when counting the final loaf in GDP?",
+      "marks": 2,
+      "reference": "Flour is an intermediate input. Its value is already included in the loaf price.",
+      "id": "ARC-E2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Can the same bag of sugar be both final and intermediate in different purchases?",
+      "marks": 2,
+      "reference": "A family buying it for consumption makes a final purchase. A sweet shop buys it as an input to further production.",
+      "id": "ARC-E2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two reasons a government might run a service that private firms avoid.",
+      "marks": 2,
+      "reference": "High initial investment may deter firms. Affordable universal provision may offer low profit but high social benefit.",
+      "id": "ARC-E2-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why may an unorganised worker need protection during illness?",
+      "marks": 2,
+      "reference": "There may be no paid sick leave. Loss of work can interrupt the household’s income.",
+      "id": "ARC-E2-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is fishing primary while canning fish is secondary?",
+      "marks": 2,
+      "reference": "Fishing obtains a product directly from nature. Canning processes it into a manufactured product.",
+      "id": "ARC-E2-9",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "E3": [
+    {
+      "id": "CB23-32-5-2-30a",
+      "text": "How does credit play a positive and a negative role ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "30(a)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-30b",
+      "text": "What is a collateral ? Why is it a main reason to prevent the poor getting a loan from banks ? Explain.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "30(b)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-33A",
+      "text": "Justify the role of ‘Self Help Groups’ in the rural economy.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "33(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-33B",
+      "text": "“Cheap and affordable credit is crucial for the country’s development.” Justify the statement.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "33(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how a self-help group can improve women’s access to credit and decision-making.",
+      "marks": 5,
+      "reference": "Members make regular savings. The pool supports small loans. Members collectively decide terms. A repayment record can support bank linkage without individual collateral. Meetings strengthen participation in shared decisions.",
+      "id": "ARC-E3-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-28",
+      "text": "Examine the significance of credit in economic development of the country.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "28",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-28",
+      "text": "How can the formal sector loans be made beneficial for poor farmers and workers ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "28",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-2-28",
+      "text": "Why is cheap and affordable credit important for the country’s development ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/2",
+        "number": "28",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_2_Social Science.pdf",
+        "schemeFile": "32-3-2 E (1).pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-3-28",
+      "text": "Explain the role of ‘Self Help Groups’ in the rural society.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "28",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      }
+    },
+    {
+      "text": "A borrower takes ₹20,000 at 12% annual simple interest for six months. Calculate interest and total repayment.",
+      "marks": 3,
+      "reference": "Six months is half a year. Interest is ₹20,000 × 0.12 × 0.5 = ₹1,200. Total repayment is ₹21,200.",
+      "id": "ARC-E3-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain three differences between a bank and an informal moneylender in rural credit.",
+      "marks": 3,
+      "reference": "Banks face central bank supervision. Their terms are usually more formally documented. Moneylenders often charge higher rates and may impose tied conditions.",
+      "id": "ARC-E3-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how credit can help a tailor earn more.",
+      "marks": 3,
+      "reference": "A loan finances a machine. Higher output can increase sales. If extra earnings exceed costs and interest, income rises.",
+      "id": "ARC-E3-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-2-24",
+      "text": "Differentiate between formal and informal sources of loans.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/2",
+        "number": "24",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_2 Social Science.pdf",
+        "schemeFile": "32-2-2 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-3-24",
+      "text": "How does the use of money make it easier to exchange things ? Explain with examples.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "24",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "text": "A lender asks for a land title. How does this protect the lender and exclude some borrowers?",
+      "marks": 2,
+      "reference": "A pledged asset can help recover unpaid debt under loan terms. Landless borrowers may lack acceptable collateral.",
+      "id": "ARC-E3-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why do banks keep only a fraction of deposits in cash under normal conditions?",
+      "marks": 2,
+      "reference": "Only some depositors withdraw at a given time. Banks lend much of the remainder to earn interest.",
+      "id": "ARC-E3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What gives modern paper money value despite its low material worth?",
+      "marks": 2,
+      "reference": "It is authorised as currency by the government. Legal acceptance supports its use in settling payments.",
+      "id": "ARC-E3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can a shoemaker buy wheat even when the farmer wants no shoes?",
+      "marks": 2,
+      "reference": "Shoes can be sold to another buyer for money. The farmer accepts money in exchange for wheat.",
+      "id": "ARC-E3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why compare more than the stated interest rate on two loans?",
+      "marks": 2,
+      "reference": "Fees can change the total borrowing cost. Repayment dates can clash with seasonal income.",
+      "id": "ARC-E3-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can a trader lending to a farmer gain from a tied sale?",
+      "marks": 2,
+      "reference": "The loan may require the crop to be sold to that trader. The trader may pay less than the market price.",
+      "id": "ARC-E3-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which item is part of the terms of credit for the percentage cost charged on a loan over time?",
+      "marks": 1,
+      "options": [
+        "Collateral",
+        "Documentation",
+        "Interest rate",
+        "Repayment schedule"
+      ],
+      "correct": 2,
+      "reference": "Interest rate — the percentage cost charged on a loan over time.",
+      "id": "ARC-E3-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which item is part of the terms of credit for papers establishing identity or loan conditions?",
+      "marks": 1,
+      "options": [
+        "Repayment schedule",
+        "Documentation",
+        "Collateral",
+        "Interest rate"
+      ],
+      "correct": 1,
+      "reference": "Documentation — papers establishing identity or loan conditions.",
+      "id": "ARC-E3-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "At simple interest, what is the interest alone on ₹10,000 at 12% per year for six months?",
+      "marks": 1,
+      "options": [
+        "₹500",
+        "₹1,200",
+        "₹600",
+        "₹2,000"
+      ],
+      "correct": 2,
+      "reference": "₹600 — 12% per year for six months.",
+      "id": "ARC-E3-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "At simple interest, what is the interest alone on ₹10,000 at 10% per year for two years?",
+      "marks": 1,
+      "options": [
+        "₹600",
+        "₹1,200",
+        "₹2,000",
+        "₹500"
+      ],
+      "correct": 2,
+      "reference": "₹2,000 — 10% per year for two years.",
+      "id": "ARC-E3-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "At simple interest, what is the interest alone on ₹10,000 at 12% per year for one year?",
+      "marks": 1,
+      "options": [
+        "₹500",
+        "₹1,200",
+        "₹2,000",
+        "₹600"
+      ],
+      "correct": 1,
+      "reference": "₹1,200 — 12% per year for one year.",
+      "id": "ARC-E3-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "At simple interest, what is the interest alone on ₹10,000 at 5% per year for one year?",
+      "marks": 1,
+      "options": [
+        "₹600",
+        "₹2,000",
+        "₹500",
+        "₹1,200"
+      ],
+      "correct": 2,
+      "reference": "₹500 — 5% per year for one year.",
+      "id": "ARC-E3-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which institution best matches a member-owned credit organisation pooling resources?",
+      "marks": 1,
+      "options": [
+        "Cooperative society",
+        "Reserve Bank of India",
+        "Commercial bank",
+        "Self-help group"
+      ],
+      "correct": 0,
+      "reference": "Cooperative society — a member-owned credit organisation pooling resources.",
+      "id": "ARC-E3-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which institution best matches a small savings circle deciding on internal loans?",
+      "marks": 1,
+      "options": [
+        "Self-help group",
+        "Reserve Bank of India",
+        "Cooperative society",
+        "Commercial bank"
+      ],
+      "correct": 0,
+      "reference": "Self-help group — a small savings circle deciding on internal loans.",
+      "id": "ARC-E3-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which institution best matches taking deposits and using part of them for loans?",
+      "marks": 1,
+      "options": [
+        "Self-help group",
+        "Reserve Bank of India",
+        "Commercial bank",
+        "Cooperative society"
+      ],
+      "correct": 2,
+      "reference": "Commercial bank — taking deposits and using part of them for loans.",
+      "id": "ARC-E3-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which term describes the function of money that separates sale and purchase?",
+      "marks": 1,
+      "options": [
+        "Demand deposit",
+        "Double coincidence of wants",
+        "Medium of exchange",
+        "Barter"
+      ],
+      "correct": 2,
+      "reference": "Medium of exchange — the function of money that separates sale and purchase.",
+      "id": "ARC-E3-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which item is part of the terms of credit for an asset pledged as security?",
+      "marks": 1,
+      "options": [
+        "Documentation",
+        "Repayment schedule",
+        "Interest rate",
+        "Collateral"
+      ],
+      "correct": 3,
+      "reference": "Collateral — an asset pledged as security.",
+      "id": "ARC-E3-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which item is part of the terms of credit for dates and instalments due?",
+      "marks": 1,
+      "options": [
+        "Repayment schedule",
+        "Collateral",
+        "Documentation",
+        "Interest rate"
+      ],
+      "correct": 0,
+      "reference": "Repayment schedule — dates and instalments due.",
+      "id": "ARC-E3-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which term describes each trader wanting exactly what the other offers?",
+      "marks": 1,
+      "options": [
+        "Barter",
+        "Medium of exchange",
+        "Double coincidence of wants",
+        "Demand deposit"
+      ],
+      "correct": 2,
+      "reference": "Double coincidence of wants — each trader wanting exactly what the other offers.",
+      "id": "ARC-E3-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which institution best matches supervising formal bank lending?",
+      "marks": 1,
+      "options": [
+        "Cooperative society",
+        "Reserve Bank of India",
+        "Commercial bank",
+        "Self-help group"
+      ],
+      "correct": 1,
+      "reference": "Reserve Bank of India — supervising formal bank lending.",
+      "id": "ARC-E3-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which term describes a bank balance withdrawable when required?",
+      "marks": 1,
+      "options": [
+        "Demand deposit",
+        "Double coincidence of wants",
+        "Barter",
+        "Medium of exchange"
+      ],
+      "correct": 0,
+      "reference": "Demand deposit — a bank balance withdrawable when required.",
+      "id": "ARC-E3-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which term describes direct exchange of goods without money?",
+      "marks": 1,
+      "options": [
+        "Double coincidence of wants",
+        "Barter",
+        "Demand deposit",
+        "Medium of exchange"
+      ],
+      "correct": 1,
+      "reference": "Barter — direct exchange of goods without money.",
+      "id": "ARC-E3-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the situation illustrating payment by cheque.",
+      "marks": 1,
+      "options": [
+        "A buyer instructing a bank in writing to pay a named seller",
+        "A trader selling goods today and paying the supplier later",
+        "A bank keeping some deposits ready for withdrawals",
+        "A farmer borrowing again to service old debt"
+      ],
+      "correct": 0,
+      "reference": "A buyer instructing a bank in writing to pay a named seller — payment by cheque.",
+      "id": "ARC-E3-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the situation illustrating a cash reserve.",
+      "marks": 1,
+      "options": [
+        "A buyer instructing a bank in writing to pay a named seller",
+        "A trader selling goods today and paying the supplier later",
+        "A bank keeping some deposits ready for withdrawals",
+        "A farmer borrowing again to service old debt"
+      ],
+      "correct": 2,
+      "reference": "A bank keeping some deposits ready for withdrawals — a cash reserve.",
+      "id": "ARC-E3-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the situation illustrating trade credit.",
+      "marks": 1,
+      "options": [
+        "A bank keeping some deposits ready for withdrawals",
+        "A buyer instructing a bank in writing to pay a named seller",
+        "A farmer borrowing again to service old debt",
+        "A trader selling goods today and paying the supplier later"
+      ],
+      "correct": 3,
+      "reference": "A trader selling goods today and paying the supplier later — trade credit.",
+      "id": "ARC-E3-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the situation illustrating a debt trap.",
+      "marks": 1,
+      "options": [
+        "A trader selling goods today and paying the supplier later",
+        "A buyer instructing a bank in writing to pay a named seller",
+        "A farmer borrowing again to service old debt",
+        "A bank keeping some deposits ready for withdrawals"
+      ],
+      "correct": 2,
+      "reference": "A farmer borrowing again to service old debt — a debt trap.",
+      "id": "ARC-E3-7",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "E4": [
+    {
+      "id": "CB23-32-2-1-33a",
+      "text": "How do Multinational Corporations (MNCs) interlink production across countries ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "33(a)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-1-33b",
+      "text": "Explain any five steps taken by the Central and State Governments to attract foreign investments.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "33(b)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-3-33a",
+      "text": "Analyse the impact of globalisation on the Indian economy.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "33(a)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-3-33b",
+      "text": "Analyse any five steps for ensuring fair globalisation in India.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "33(b)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-33a",
+      "text": "“Rapid improvement in technology has been one major factor that has stimulated the globalisation process.” Explain the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "33(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-33b",
+      "text": "“Foreign trade and foreign investment policies are the aspects of liberalisation and globalisation.” Explain the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "33(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-1-33a",
+      "text": "Analyse the role of Liberalisation in the globalisation.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "33(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-1-33b",
+      "text": "Examine five factors to promote the process of globalisation.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "33(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-3-33a",
+      "text": "Examine the transformations observed in India’s trade since 1991.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "33(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-3-33b",
+      "text": "Examine the factors that have enabled globalization in India.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "33(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A remote design firm gains clients abroad after new fibre links and policy changes. Explain five connections to globalisation.",
+      "marks": 5,
+      "reference": "Foreign clients create cross-border service demand. Fast internet carries designs. Live meetings reduce coordination delays. Fewer restrictions ease transactions. The firm becomes linked to demand in several economies.",
+      "id": "ARC-E4-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-25",
+      "text": "Describe the impact of flexibility in the labour laws on the workers in India.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "25",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-1-27",
+      "text": "How is information technology connected with globalization ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "27",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "text": "Why did India use trade barriers after independence and later reduce many of them?",
+      "marks": 3,
+      "reference": "Protection gave young industries time to grow. Competition was later expected to improve performance. Reforms from 1991 reduced many trade and investment restrictions.",
+      "id": "ARC-E4-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does a single container speed up a multi-stage international shipment?",
+      "marks": 3,
+      "reference": "Cargo is packed once. Cranes transfer the standard box across transport modes. Less manual handling reduces time and cost.",
+      "id": "ARC-E4-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how a small exporter can overcome distance in three stages.",
+      "marks": 3,
+      "reference": "Find customers using online communication. Exchange specifications and payment information electronically. Use reliable freight networks for delivery.",
+      "id": "ARC-E4-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-2-24",
+      "text": "‘‘Foreign trade results in connecting the markets in different countries.’’ Support the statement in context of globalisation.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "24",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-3-24",
+      "text": "Explain the steps taken by Indian government for globalisation in 1991.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/3",
+        "number": "24",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_3_Social Science.pdf",
+        "schemeFile": "32-4-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-1-24",
+      "text": "How have the developments in information and communication technology been the major factor to enable globalisation ? Explain.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "24",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-3-24",
+      "text": "Analyse the steps taken by the Government of India to promote foreign investment in the country.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/3",
+        "number": "24",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_3_Social Science.pdf",
+        "schemeFile": "32-5-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-1-24",
+      "text": "How is technology an important factor of globalisation ? Explain with examples.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/1",
+        "number": "24",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_1_Social Science.pdf",
+        "schemeFile": "32-4-1 E.pdf"
+      }
+    },
+    {
+      "text": "A tariff falls from 20% to 5% on a ₹1,000 item. Find the reduction in duty and the new duty.",
+      "marks": 2,
+      "reference": "Duty falls from ₹200 to ₹50. The reduction is ₹150.",
+      "id": "ARC-E4-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is a sale between two neighbouring towns insufficient evidence of globalisation?",
+      "marks": 2,
+      "reference": "It is a domestic exchange. Evidence of links across national economies is needed.",
+      "id": "ARC-E4-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the distinction between foreign trade and foreign investment?",
+      "marks": 2,
+      "reference": "Trade exchanges goods or services across borders. Investment places funds in assets or enterprises in another country.",
+      "id": "ARC-E4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can the internet enable a service export without moving workers?",
+      "marks": 2,
+      "reference": "A provider can receive a foreign client’s instructions online. Completed digital work can be delivered across borders.",
+      "id": "ARC-E4-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish fewer trade barriers from cheaper transport.",
+      "marks": 2,
+      "reference": "The first reflects a policy change. The second can follow improvements in logistics and technology.",
+      "id": "ARC-E4-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does international trade connect markets?",
+      "marks": 2,
+      "reference": "Goods from different countries compete for buyers. Changes in prices or demand in one market can affect another.",
+      "id": "ARC-E4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which flow across borders is illustrated by an overseas firm purchasing machinery for a new local factory it owns?",
+      "marks": 1,
+      "options": [
+        "Migration",
+        "Foreign investment",
+        "Trade in goods",
+        "Trade in services"
+      ],
+      "correct": 1,
+      "reference": "Foreign investment — an overseas firm purchasing machinery for a new local factory it owns.",
+      "id": "ARC-E4-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the barrier or constraint in orders reaching a distant supplier too late to meet a deadline.",
+      "marks": 1,
+      "options": [
+        "Communication delay",
+        "Quota",
+        "Tariff",
+        "Transport cost"
+      ],
+      "correct": 0,
+      "reference": "Communication delay — orders reaching a distant supplier too late to meet a deadline.",
+      "id": "ARC-E4-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which flow across borders is illustrated by providing a remote design service to an overseas client?",
+      "marks": 1,
+      "options": [
+        "Migration",
+        "Foreign investment",
+        "Trade in goods",
+        "Trade in services"
+      ],
+      "correct": 3,
+      "reference": "Trade in services — providing a remote design service to an overseas client.",
+      "id": "ARC-E4-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the process described by moving standard cargo boxes between ships, trains and trucks.",
+      "marks": 1,
+      "options": [
+        "Containerisation",
+        "Liberalisation",
+        "Globalisation",
+        "Digitisation"
+      ],
+      "correct": 0,
+      "reference": "Containerisation — moving standard cargo boxes between ships, trains and trucks.",
+      "id": "ARC-E4-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which development most directly reduces the need to travel for routine international meetings?",
+      "marks": 1,
+      "options": [
+        "Standard containers",
+        "Video conferencing",
+        "Lower import duties",
+        "Faster cargo vessels"
+      ],
+      "correct": 1,
+      "reference": "Video conferencing — the need to travel for routine international meetings.",
+      "id": "ARC-E4-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the process described by government removal of restrictions on trade and investment.",
+      "marks": 1,
+      "options": [
+        "Digitisation",
+        "Globalisation",
+        "Containerisation",
+        "Liberalisation"
+      ],
+      "correct": 3,
+      "reference": "Liberalisation — government removal of restrictions on trade and investment.",
+      "id": "ARC-E4-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the barrier or constraint in freight charges making a low-value export uneconomic.",
+      "marks": 1,
+      "options": [
+        "Communication delay",
+        "Tariff",
+        "Transport cost",
+        "Quota"
+      ],
+      "correct": 2,
+      "reference": "Transport cost — freight charges making a low-value export uneconomic.",
+      "id": "ARC-E4-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the process described by converting information into a form computers can process.",
+      "marks": 1,
+      "options": [
+        "Globalisation",
+        "Liberalisation",
+        "Containerisation",
+        "Digitisation"
+      ],
+      "correct": 3,
+      "reference": "Digitisation — converting information into a form computers can process.",
+      "id": "ARC-E4-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which development most directly reduces a tax cost on foreign goods entering a country?",
+      "marks": 1,
+      "options": [
+        "Lower import duties",
+        "Video conferencing",
+        "Standard containers",
+        "Faster cargo vessels"
+      ],
+      "correct": 0,
+      "reference": "Lower import duties — a tax cost on foreign goods entering a country.",
+      "id": "ARC-E4-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which change most directly helps shipping perishable fruit safely over long distances?",
+      "marks": 1,
+      "options": [
+        "Electronic tracking",
+        "Refrigerated transport",
+        "High-speed internet",
+        "Online payment services"
+      ],
+      "correct": 1,
+      "reference": "Refrigerated transport — shipping perishable fruit safely over long distances.",
+      "id": "ARC-E4-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the process described by growing integration of economies across countries.",
+      "marks": 1,
+      "options": [
+        "Globalisation",
+        "Liberalisation",
+        "Digitisation",
+        "Containerisation"
+      ],
+      "correct": 0,
+      "reference": "Globalisation — growing integration of economies across countries.",
+      "id": "ARC-E4-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which change most directly helps transferring large digital design files rapidly?",
+      "marks": 1,
+      "options": [
+        "Online payment services",
+        "High-speed internet",
+        "Refrigerated transport",
+        "Electronic tracking"
+      ],
+      "correct": 1,
+      "reference": "High-speed internet — transferring large digital design files rapidly.",
+      "id": "ARC-E4-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which change most directly helps settling a cross-border invoice electronically?",
+      "marks": 1,
+      "options": [
+        "Online payment services",
+        "Electronic tracking",
+        "High-speed internet",
+        "Refrigerated transport"
+      ],
+      "correct": 0,
+      "reference": "Online payment services — settling a cross-border invoice electronically.",
+      "id": "ARC-E4-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which change most directly helps following a consignment through several ports?",
+      "marks": 1,
+      "options": [
+        "Online payment services",
+        "Electronic tracking",
+        "Refrigerated transport",
+        "High-speed internet"
+      ],
+      "correct": 1,
+      "reference": "Electronic tracking — following a consignment through several ports.",
+      "id": "ARC-E4-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which development most directly reduces time spent repacking goods at ports?",
+      "marks": 1,
+      "options": [
+        "Video conferencing",
+        "Standard containers",
+        "Faster cargo vessels",
+        "Lower import duties"
+      ],
+      "correct": 1,
+      "reference": "Standard containers — time spent repacking goods at ports.",
+      "id": "ARC-E4-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the barrier or constraint in a tax collected on imported products.",
+      "marks": 1,
+      "options": [
+        "Transport cost",
+        "Communication delay",
+        "Tariff",
+        "Quota"
+      ],
+      "correct": 2,
+      "reference": "Tariff — a tax collected on imported products.",
+      "id": "ARC-E4-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which flow across borders is illustrated by a person moving abroad to work?",
+      "marks": 1,
+      "options": [
+        "Migration",
+        "Trade in services",
+        "Trade in goods",
+        "Foreign investment"
+      ],
+      "correct": 0,
+      "reference": "Migration — a person moving abroad to work.",
+      "id": "ARC-E4-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the barrier or constraint in a numerical ceiling on imports.",
+      "marks": 1,
+      "options": [
+        "Quota",
+        "Communication delay",
+        "Transport cost",
+        "Tariff"
+      ],
+      "correct": 0,
+      "reference": "Quota — a numerical ceiling on imports.",
+      "id": "ARC-E4-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which development most directly reduces time spent crossing oceans?",
+      "marks": 1,
+      "options": [
+        "Faster cargo vessels",
+        "Standard containers",
+        "Video conferencing",
+        "Lower import duties"
+      ],
+      "correct": 0,
+      "reference": "Faster cargo vessels — time spent crossing oceans.",
+      "id": "ARC-E4-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which flow across borders is illustrated by exporting packaged tea?",
+      "marks": 1,
+      "options": [
+        "Migration",
+        "Foreign investment",
+        "Trade in services",
+        "Trade in goods"
+      ],
+      "correct": 3,
+      "reference": "Trade in goods — exporting packaged tea.",
+      "id": "ARC-E4-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "E5": [
+    {
+      "text": "Plan a five-step school project on consumer awareness.",
+      "marks": 5,
+      "reference": "Frame a measurable question. Prepare a short neutral survey. Collect anonymous responses with permission. Summarise results in a chart. Present an evidence-based recommendation.",
+      "id": "ARC-E5-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Of 40 respondents, 28 checked expiry dates. Calculate the percentage, the number who did not and one limitation.",
+      "marks": 3,
+      "reference": "70% checked. 12 did not check. A small convenience sample may not represent all shoppers.",
+      "id": "ARC-E5-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "List the three levels of consumer disputes redressal commissions from local to national.",
+      "marks": 3,
+      "reference": "District Commission. State Commission. National Commission.",
+      "id": "ARC-E5-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Outline three elements of a mock complaint about a faulty appliance.",
+      "marks": 3,
+      "reference": "Identify the product and purchase date. Describe the defect with supporting evidence. Specify a reasonable remedy such as repair or replacement.",
+      "id": "ARC-E5-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A shop insists that buying a notebook requires buying a pen. Which right is at stake and why?",
+      "marks": 2,
+      "reference": "The right to choose. An unrelated compulsory purchase restricts the buyer’s choice.",
+      "id": "ARC-E5-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is a certification mark alone insufficient for choosing packaged food?",
+      "marks": 2,
+      "reference": "It addresses specified standards rather than every personal need. Consumers must still check dates, ingredients and allergens.",
+      "id": "ARC-E5-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why should a project use fictional receipts or hide personal details?",
+      "marks": 2,
+      "reference": "Receipts may identify individuals or reveal purchases. Redaction protects privacy while preserving relevant evidence.",
+      "id": "ARC-E5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the difference between being heard and receiving redress?",
+      "marks": 2,
+      "reference": "Being heard means a grievance receives consideration. Redress is an appropriate remedy such as repair or reimbursement.",
+      "id": "ARC-E5-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does consumer education support the right to information?",
+      "marks": 2,
+      "reference": "It helps people understand labels and prices. They can use that knowledge to question misleading claims.",
+      "id": "ARC-E5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Write two neutral survey questions about bills.",
+      "marks": 2,
+      "reference": "Did you receive a receipt for your last purchase? Did you check the total amount shown on it?",
+      "id": "ARC-E5-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which consumer right is involved most directly when someone refuses to buy an unwanted item bundled with a desired one?",
+      "marks": 1,
+      "options": [
+        "Right to safety",
+        "Right to information",
+        "Right to choose",
+        "Right to seek redressal"
+      ],
+      "correct": 2,
+      "reference": "Right to choose — refuses to buy an unwanted item bundled with a desired one.",
+      "id": "ARC-E5-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which consumer right is involved most directly when someone expects an appliance to be free of dangerous faults?",
+      "marks": 1,
+      "options": [
+        "Right to information",
+        "Right to choose",
+        "Right to seek redressal",
+        "Right to safety"
+      ],
+      "correct": 3,
+      "reference": "Right to safety — expects an appliance to be free of dangerous faults.",
+      "id": "ARC-E5-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the mark commonly associated with conformity of specified industrial products to Indian standards.",
+      "marks": 1,
+      "options": [
+        "Hallmark",
+        "AGMARK",
+        "+F logo",
+        "ISI mark"
+      ],
+      "correct": 3,
+      "reference": "ISI mark — conformity of specified industrial products to Indian standards.",
+      "id": "ARC-E5-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which consumer right is involved most directly when someone claims a remedy for a defective product?",
+      "marks": 1,
+      "options": [
+        "Right to safety",
+        "Right to choose",
+        "Right to information",
+        "Right to seek redressal"
+      ],
+      "correct": 3,
+      "reference": "Right to seek redressal — claims a remedy for a defective product.",
+      "id": "ARC-E5-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which consumer right is involved most directly when someone checks ingredients and expiry details?",
+      "marks": 1,
+      "options": [
+        "Right to information",
+        "Right to seek redressal",
+        "Right to safety",
+        "Right to choose"
+      ],
+      "correct": 0,
+      "reference": "Right to information — checks ingredients and expiry details.",
+      "id": "ARC-E5-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which project method best suits checking whether packages display required information?",
+      "marks": 1,
+      "options": [
+        "Questionnaire",
+        "Mock consumer hearing",
+        "Awareness poster",
+        "Label audit"
+      ],
+      "correct": 3,
+      "reference": "Label audit — checking whether packages display required information.",
+      "id": "ARC-E5-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which project method best suits practising how a complaint is presented and considered?",
+      "marks": 1,
+      "options": [
+        "Awareness poster",
+        "Label audit",
+        "Questionnaire",
+        "Mock consumer hearing"
+      ],
+      "correct": 3,
+      "reference": "Mock consumer hearing — practising how a complaint is presented and considered.",
+      "id": "ARC-E5-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which project method best suits sharing a short public message with passing shoppers?",
+      "marks": 1,
+      "options": [
+        "Questionnaire",
+        "Mock consumer hearing",
+        "Awareness poster",
+        "Label audit"
+      ],
+      "correct": 2,
+      "reference": "Awareness poster — sharing a short public message with passing shoppers.",
+      "id": "ARC-E5-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which project method best suits gathering comparable responses from many shoppers?",
+      "marks": 1,
+      "options": [
+        "Questionnaire",
+        "Mock consumer hearing",
+        "Label audit",
+        "Awareness poster"
+      ],
+      "correct": 0,
+      "reference": "Questionnaire — gathering comparable responses from many shoppers.",
+      "id": "ARC-E5-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the mark commonly associated with purity of precious metal jewellery.",
+      "marks": 1,
+      "options": [
+        "AGMARK",
+        "+F logo",
+        "Hallmark",
+        "ISI mark"
+      ],
+      "correct": 2,
+      "reference": "Hallmark — purity of precious metal jewellery.",
+      "id": "ARC-E5-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the mark commonly associated with grading agricultural produce.",
+      "marks": 1,
+      "options": [
+        "Hallmark",
+        "AGMARK",
+        "+F logo",
+        "ISI mark"
+      ],
+      "correct": 1,
+      "reference": "AGMARK — grading agricultural produce.",
+      "id": "ARC-E5-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which record best supports a claim about the date a grievance was filed?",
+      "marks": 1,
+      "options": [
+        "Warranty card",
+        "Purchase receipt",
+        "Complaint acknowledgement",
+        "Package label"
+      ],
+      "correct": 2,
+      "reference": "Complaint acknowledgement — the date a grievance was filed.",
+      "id": "ARC-E5-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which record best supports a claim about the price and date of a sale?",
+      "marks": 1,
+      "options": [
+        "Purchase receipt",
+        "Complaint acknowledgement",
+        "Package label",
+        "Warranty card"
+      ],
+      "correct": 0,
+      "reference": "Purchase receipt — the price and date of a sale.",
+      "id": "ARC-E5-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which record best supports a claim about the promised repair period?",
+      "marks": 1,
+      "options": [
+        "Purchase receipt",
+        "Complaint acknowledgement",
+        "Package label",
+        "Warranty card"
+      ],
+      "correct": 3,
+      "reference": "Warranty card — the promised repair period.",
+      "id": "ARC-E5-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which record best supports a claim about declared net quantity?",
+      "marks": 1,
+      "options": [
+        "Purchase receipt",
+        "Package label",
+        "Complaint acknowledgement",
+        "Warranty card"
+      ],
+      "correct": 1,
+      "reference": "Package label — declared net quantity.",
+      "id": "ARC-E5-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the mark commonly associated with fortified foods.",
+      "marks": 1,
+      "options": [
+        "AGMARK",
+        "Hallmark",
+        "+F logo",
+        "ISI mark"
+      ],
+      "correct": 2,
+      "reference": "+F logo — fortified foods.",
+      "id": "ARC-E5-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the most direct example of misleading advertising?",
+      "marks": 1,
+      "options": [
+        "Charging above printed MRP for a packaged item in a retail shop",
+        "A scale set to display excess weight",
+        "Adding cheaper material without disclosure",
+        "An unsupported claim that a product cures every illness"
+      ],
+      "correct": 3,
+      "reference": "An unsupported claim that a product cures every illness — misleading advertising.",
+      "id": "ARC-E5-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the most direct example of short weighing?",
+      "marks": 1,
+      "options": [
+        "Charging above printed MRP for a packaged item in a retail shop",
+        "Adding cheaper material without disclosure",
+        "An unsupported claim that a product cures every illness",
+        "A scale set to display excess weight"
+      ],
+      "correct": 3,
+      "reference": "A scale set to display excess weight — short weighing.",
+      "id": "ARC-E5-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the most direct example of adulteration?",
+      "marks": 1,
+      "options": [
+        "Charging above printed MRP for a packaged item in a retail shop",
+        "An unsupported claim that a product cures every illness",
+        "Adding cheaper material without disclosure",
+        "A scale set to display excess weight"
+      ],
+      "correct": 2,
+      "reference": "Adding cheaper material without disclosure — adulteration.",
+      "id": "ARC-E5-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the most direct example of overcharging?",
+      "marks": 1,
+      "options": [
+        "A scale set to display excess weight",
+        "Adding cheaper material without disclosure",
+        "An unsupported claim that a product cures every illness",
+        "Charging above printed MRP for a packaged item in a retail shop"
+      ],
+      "correct": 3,
+      "reference": "Charging above printed MRP for a packaged item in a retail shop — overcharging.",
+      "id": "ARC-E5-28",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

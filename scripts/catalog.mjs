@@ -6,7 +6,6 @@ const dir = "src/content/",
 mkdirSync(target, { recursive: true });
 const read = (file) => JSON.parse(readFileSync(dir + file + ".json", "utf8"));
 const catalog = [],
-  unavailable = [],
   seen = new Set(),
   ids = new Set();
 const hasText = (value) => typeof value === "string" && value.trim().length > 0;
@@ -14,6 +13,7 @@ const hasText = (value) => typeof value === "string" && value.trim().length > 0;
 for (const [subject, books] of Object.entries(read("books"))) {
   for (const [book, file] of Object.entries(books)) {
     const list = read(file);
+    const extras = read("extras/" + file);
     assert(list.length, file);
     for (const [
       i,
@@ -27,13 +27,12 @@ for (const [subject, books] of Object.entries(read("books"))) {
         id,
       );
       seen.add(id);
-      writeFileSync(target + id + ".json", JSON.stringify(questions));
-      if (!questions.length) {
-        unavailable.push({ id, subject, book, title, number: unit ?? i + 1 });
-        continue;
-      }
+      assert(extras[id]?.length, "Missing extra questions in " + id);
+      const extra = extras[id].map((q) => ({ ...q, extra: true }));
+      const combined = [...questions, ...extra];
+      writeFileSync(target + id + ".json", JSON.stringify(combined));
       const prompts = new Set();
-      for (const q of questions) {
+      for (const q of combined) {
         if (q.source?.kind) {
           const { kind, page, file, number } = q.source;
           assert(
@@ -49,7 +48,12 @@ for (const [subject, books] of Object.entries(read("books"))) {
             Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= 6,
             q.id,
           );
-          if (kind === "original")
+          if (kind === "archive")
+            assert(
+              q.extra && q.id.startsWith("ARC-") && hasText(q.reference),
+              q.id,
+            );
+          else if (kind === "original")
             assert(
               q.id.startsWith("BL-") && hasText(q.reference) && q.challenge,
               q.id,
@@ -105,7 +109,11 @@ for (const [subject, books] of Object.entries(read("books"))) {
           "AI (417)": "104",
         }[subject];
         assert(
-          [2025, 2026].includes(year) &&
+          (year < 2025
+            ? q.extra &&
+              subject === "Social Science" &&
+              [2023, 2024].includes(year)
+            : [2025, 2026].includes(year)) &&
             (year === 2026 ||
               ["Social Science", "Mathematics", "English"].includes(subject)),
           q.id,
@@ -164,13 +172,16 @@ for (const [subject, books] of Object.entries(read("books"))) {
         note,
         mcqs: questions.filter((q) => q.options).length,
         challenges: questions.filter((q) => q.challenge).length,
-        ids: questions.map((q) => q.id),
+        regularCount: questions.length,
+        extraCount: extra.length,
+        extraChallenges: extra.filter((q) => q.challenge).length,
+        pastExtras: extra.filter((q) => !q.source.kind).length,
+        ids: combined.map((q) => q.id),
       };
       catalog.push(item);
     }
   }
 }
-writeFileSync(dir + "unavailable.json", JSON.stringify(unavailable));
 writeFileSync(dir + "catalog.json", JSON.stringify(catalog));
 console.log(
   catalog.length + " chapters and units, " + ids.size + " unique questions",

@@ -1682,3 +1682,20 @@ code {
 .distribution tbody th {
   font-weight: 500;
 }
+.practiceSwitch {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.practiceSwitch span {
+  font-variant-numeric: tabular-nums;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.1rem 0.55rem;
+  border-radius: 1rem;
+}
+
+p.notice {
+  color: var(--ink);
+}

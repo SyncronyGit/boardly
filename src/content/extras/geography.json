@@ -1,0 +1,3774 @@
+{
+  "G1": [
+    {
+      "id": "ARC-E6",
+      "marks": 5,
+      "context": "A hillside village removed trees for fuel. After two monsoons, streams carried more sediment and crop yields fell.",
+      "text": "Explain the link between tree loss, erosion and lower yields. Recommend two ways to protect the remaining farmland and explain each.",
+      "reference": "Tree loss exposes the ground and removes binding roots. Rainwater washes away loose topsoil. Loss of nutrient-rich soil reduces yields. Replant trees to bind slopes and terrace fields to slow runoff.",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "ARC-P6",
+      "marks": 5,
+      "context": "One company controls most wells in a dry village. It supplies a nearby factory while household wells run dry and the water table falls.",
+      "text": "Explain two problems caused by this pattern of resource use. Propose three measures that balance present and future needs.",
+      "reference": "Concentrated control limits fair access and excessive extraction depletes groundwater. Set community water quotas, monitor withdrawals against recharge and build recharge pits to replenish the aquifer.",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "ARC-S5",
+      "marks": 3,
+      "text": "Identify the dominant soil in each region for a soil map exercise. Give your answers in order for the Ganga plain, the basalt plateau of Maharashtra and western Rajasthan.",
+      "reference": "The Ganga plain has alluvial soil, the basalt plateau has black soil and western Rajasthan has arid soil.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-E5",
+      "marks": 3,
+      "text": "Recommend a different soil conservation technique for each site and explain how it works. The sites are a steep hillside, a windy plain and an overgrazed pasture.",
+      "reference": "Terraces shorten the steep slope and slow runoff. Grass strips break wind force across the plain. Controlled grazing lets protective plant cover recover.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-P5",
+      "marks": 3,
+      "text": "Two districts have similar iron ore deposits. Only one has a thriving steel industry. Give three reasons for the difference beyond the amount of ore.",
+      "reference": "One district may have better processing technology, workers trained to operate steel plants and institutions that finance transport and production.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-R5",
+      "marks": 3,
+      "text": "An island has a large mineral deposit. Explain three conditions that must be met for the deposit to count as a resource for the community.",
+      "reference": "People must be able to access the mineral with available technology, afford extraction at a viable cost and accept its use within their culture.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-L6",
+      "marks": 3,
+      "text": "A mining district has open pits, heaps of waste rock and dusty fields. Explain how these damage the land and suggest a way to reclaim it.",
+      "reference": "Abandoned pits scar the surface and spoil heaps cover productive soil. Dust can clog pores and reduce infiltration. Backfill and grade pits, then restore topsoil and vegetation.",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "ARC-L3",
+      "marks": 3,
+      "context": "A fictional district has 1,000 hectares of land. Forest cover fell from 300 to 220 hectares over ten years, while built-up land rose from 100 to 180 hectares.",
+      "text": "Calculate the fall in forest cover in percentage points. State one possible ecological effect and suggest one planning response.",
+      "reference": "Forest cover fell from 30% to 22%, a drop of 8 percentage points. Less cover can increase erosion. Replanting native trees on degraded land could stabilise the soil.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-S3",
+      "marks": 3,
+      "text": "Explain how laterite soil forms, why it can be poor in nutrients and how farmers can improve it.",
+      "reference": "High temperatures and heavy rainfall promote intense leaching. Water carries soluble nutrients down through the soil. Manure and suitable fertilisers can restore fertility.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-P3",
+      "marks": 3,
+      "text": "Outline the three stages of resource planning in India, in order.",
+      "reference": "Identify and survey resources. Set up a planning structure with skills, technology and institutions. Match resource development plans to national development plans.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-22a",
+      "text": "Suggest any two ways to solve the problem of land degradation.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "22(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-22b",
+      "text": "Suggest any two ways for the conservation of resources.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "22(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "id": "ARC-S6",
+      "marks": 2,
+      "text": "Contrast the texture of forest soils on upper mountain slopes and in valleys. Why do soils on lower river terraces generally support farming better?",
+      "reference": "Upper slopes have coarse soil while valley soils are loamy and silty. Lower terraces accumulate finer, fertile deposits that support crops.",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "ARC-R6",
+      "marks": 2,
+      "text": "A town pumps groundwater faster than rain can replenish it. Why can this renewable resource still become scarce? Give one remedy.",
+      "reference": "Withdrawal exceeds natural recharge so the water table falls. The town could limit pumping or replenish aquifers through rainwater harvesting.",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "ARC-R3",
+      "marks": 2,
+      "text": "A windy coast has no turbines yet. Explain why the wind is a potential resource and how it could become a developed resource.",
+      "reference": "The wind is present but remains unused for power. A survey to measure its capacity followed by the installation and use of turbines would develop it.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-L5",
+      "marks": 2,
+      "text": "Explain one physical and one human factor that influence how land is used. Give an example of each.",
+      "reference": "Flat terrain favours cultivation because machinery moves easily. High population density increases demand for land for housing.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-E3",
+      "marks": 2,
+      "text": "Why does ploughing along contour lines reduce erosion compared with ploughing down a slope?",
+      "reference": "Furrows along lines of equal height interrupt the downhill flow of water. Slower runoff carries away less soil.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-R1",
+      "marks": 1,
+      "text": "A village manages a grazing ground that all its households can use. How is this resource classified by ownership?",
+      "options": [
+        "Individual",
+        "Community",
+        "National",
+        "International"
+      ],
+      "correct": 1,
+      "reference": "The grazing ground is a community resource because local households share access.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-R4",
+      "marks": 1,
+      "text": "Which classification puts coal and sunlight into different groups according to how quickly they can be replaced?",
+      "options": [
+        "Ownership",
+        "Origin",
+        "Status of development",
+        "Exhaustibility"
+      ],
+      "correct": 3,
+      "reference": "Exhaustibility separates renewable resources like sunlight from non-renewable ones like coal.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-L2",
+      "marks": 1,
+      "text": "A farm sows 80 hectares in July and sows 30 of those hectares again in November. What is its gross cropped area?",
+      "options": [
+        "30 hectares",
+        "50 hectares",
+        "80 hectares",
+        "110 hectares"
+      ],
+      "correct": 3,
+      "reference": "Gross cropped area counts each sowing. Add 80 and 30 hectares. Net sown area remains 80 hectares.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-S1",
+      "marks": 1,
+      "text": "A farmer in the Deccan notices deep cracks in dry soil that becomes sticky in the rains. Which soil is this?",
+      "options": [
+        "Arid soil",
+        "Laterite soil",
+        "Black soil",
+        "Forest soil"
+      ],
+      "correct": 2,
+      "reference": "Clay-rich black soil retains moisture and develops cracks in hot weather. It is also called regur.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-L4",
+      "marks": 1,
+      "text": "A heavily irrigated field in Punjab develops a white crust and waterlogging. Which process is most likely?",
+      "options": [
+        "Salt accumulation due to over-irrigation",
+        "Gully formation due to grazing",
+        "Leaching caused by monsoon forests",
+        "Wind erosion of topsoil"
+      ],
+      "correct": 0,
+      "reference": "Excess irrigation can raise the water table and cause salinity and alkalinity.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-E4",
+      "marks": 1,
+      "text": "Deep channels cut through a field, leaving ravines like those in the Chambal basin. What caused them?",
+      "options": [
+        "Running water cutting gullies",
+        "Salt rising through the soil",
+        "Wind depositing sand",
+        "Leaching under forest cover"
+      ],
+      "correct": 0,
+      "reference": "Concentrated runoff cuts deep gullies, creating ravines that can make cultivation difficult.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-E1",
+      "marks": 1,
+      "text": "After a storm, a thin layer of soil disappears evenly across a field. Which type of erosion occurred?",
+      "options": [
+        "Gully erosion",
+        "Wind erosion",
+        "Sheet erosion",
+        "Glacial erosion"
+      ],
+      "correct": 2,
+      "reference": "Water spreading over a wide surface can remove a uniform layer of topsoil. This is sheet erosion.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-L1",
+      "marks": 1,
+      "text": "A farmer leaves a plot uncultivated for one agricultural year. Which category applies?",
+      "options": [
+        "Permanent pasture",
+        "Current fallow",
+        "Barren land",
+        "Culturable waste"
+      ],
+      "correct": 1,
+      "reference": "Current fallow is land left without cultivation for one agricultural year or less.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-S4",
+      "marks": 1,
+      "text": "Why can the same iron-bearing soil appear red in one place and yellow in another?",
+      "options": [
+        "A difference in salt deposits",
+        "A change in the hydration of iron compounds",
+        "A difference in humus alone",
+        "A change in the age of alluvium"
+      ],
+      "correct": 1,
+      "reference": "Iron gives these soils a reddish colour. Hydrated iron compounds give a yellow appearance.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-E2",
+      "marks": 1,
+      "text": "Which method directly reduces wind speed across fields in an arid district?",
+      "options": [
+        "Digging canals",
+        "Growing shelter belts",
+        "Ploughing downhill",
+        "Increasing grazing"
+      ],
+      "correct": 1,
+      "reference": "Rows of trees act as windbreaks and protect loose soil from being blown away.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-S2",
+      "marks": 1,
+      "text": "Which name is given to newer alluvium deposited on floodplains?",
+      "options": [
+        "Khadar",
+        "Bangar",
+        "Regur",
+        "Laterite"
+      ],
+      "correct": 0,
+      "reference": "Khadar is newer, finer alluvium. Older bangar contains more kankar nodules.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-P1",
+      "marks": 1,
+      "text": "A state is starting a resource plan. Which step comes first?",
+      "options": [
+        "Identify and inventory available resources",
+        "Approve industrial sites",
+        "Export surplus minerals",
+        "Align completed projects with the national plan"
+      ],
+      "correct": 0,
+      "reference": "Planning starts with surveys, mapping and estimates of the quality and quantity of resources.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-P4",
+      "marks": 1,
+      "text": "Which proposal best demonstrates sustainable development?",
+      "options": [
+        "Extract a forest’s timber in one season",
+        "Harvest timber within the rate of forest regeneration",
+        "Move logging to an unprotected forest after depletion",
+        "Divide all timber profits equally while clearing the forest"
+      ],
+      "correct": 1,
+      "reference": "Limiting use to the rate of renewal supports present livelihoods and future access.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-P2",
+      "marks": 1,
+      "text": "Which international meeting adopted Agenda 21?",
+      "options": [
+        "Stockholm Conference, 1972",
+        "Kyoto Conference, 1997",
+        "Rio Earth Summit, 1992",
+        "Paris Conference, 2015"
+      ],
+      "correct": 2,
+      "reference": "The 1992 Earth Summit in Rio de Janeiro adopted Agenda 21 to promote sustainable development.",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "id": "ARC-R2",
+      "marks": 1,
+      "text": "Which pair contains only abiotic resources?",
+      "options": [
+        "Fish and timber",
+        "Trees and rocks",
+        "Copper and sunlight",
+        "Cattle and water"
+      ],
+      "correct": 2,
+      "reference": "Abiotic resources come from non-living things. Copper and sunlight both fit.",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G2": [
+    {
+      "text": "Design a five-point plan to conserve a forest used for fuel, grazing and wildlife movement.",
+      "marks": 5,
+      "reference": "Keep a connected corridor free of construction. Organise rotational grazing so young growth recovers. Reduce fuelwood pressure through alternative energy. Restore native mixed vegetation. Give local users a role in monitoring and sharing benefits.",
+      "id": "ARC-G2-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "In a forest survey, mature trees rose from 800 to 880 but seedlings fell from 500 to 250. Calculate both percentage changes and interpret them.",
+      "marks": 3,
+      "reference": "Mature trees increased by 10%. Seedlings fell by 50%. Recruitment is weakening despite more mature trees.",
+      "id": "ARC-G2-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how a forest committee can give villagers a stake in restoration.",
+      "marks": 3,
+      "reference": "Community members help guard degraded land. They can receive non-timber produce or a share in timber benefits. Long-term benefits encourage continued protection.",
+      "id": "ARC-G2-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-1-22",
+      "text": "Suggest any two ways to conserve wildlife in India.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "22",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-2-22",
+      "text": "Explain any two causes of depletion of forests during the colonial period in India.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/2",
+        "number": "22",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_2_2 Social Science.pdf",
+        "schemeFile": "32-2-2 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-3-22",
+      "text": "Differentiate between reserved and protected forests.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "22",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "text": "A mining proposal promises jobs beside a reserve. Name a conservation risk and a response used at Sariska.",
+      "marks": 2,
+      "reference": "Mining can fragment wildlife habitat. Villagers invoked wildlife protection law to challenge mining.",
+      "id": "ARC-G2-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two provisions of India’s 1972 wildlife protection law that support conservation.",
+      "marks": 2,
+      "reference": "It restricts hunting of protected species. It provides legal protection for habitats.",
+      "id": "ARC-G2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can replacing a mixed forest with one commercial tree species reduce biodiversity?",
+      "marks": 2,
+      "reference": "A single species provides a narrower range of food. Fewer kinds of shelter support fewer specialised organisms.",
+      "id": "ARC-G2-21",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might a fruit farm lose income when a nearby wildflower patch disappears?",
+      "marks": 2,
+      "reference": "The patch supports pollinating insects. Fewer pollinators can mean fewer fruits and lower sales.",
+      "id": "ARC-G2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might a small isolated tiger reserve struggle even if hunting stops?",
+      "marks": 2,
+      "reference": "An isolated population has fewer opportunities to breed with unrelated tigers. Limited space or declining prey can restrict survival.",
+      "id": "ARC-G2-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How do sacred groves conserve species without a government patrol?",
+      "marks": 2,
+      "reference": "Local customs restrict cutting or disturbance. The surviving vegetation shelters other species.",
+      "id": "ARC-G2-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain two ways uncontrolled grazing can slow forest recovery.",
+      "marks": 2,
+      "reference": "Animals eat new shoots. Trampling compacts soil and makes establishment difficult.",
+      "id": "ARC-G2-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which initiative matches this account — village institutions share forest protection duties and benefits under formal arrangements?",
+      "marks": 1,
+      "options": [
+        "Chipko",
+        "Joint Forest Management",
+        "Project Tiger",
+        "Beej Bachao Andolan"
+      ],
+      "correct": 1,
+      "reference": "Joint Forest Management — village institutions share forest protection duties and benefits under formal arrangements.",
+      "id": "ARC-G2-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which forest category fits this description — the category covering over half of recorded forest land in the NCERT account?",
+      "marks": 1,
+      "options": [
+        "Unclassed forests",
+        "Reserved forests",
+        "Protected forests",
+        "Permanent forest estates"
+      ],
+      "correct": 1,
+      "reference": "Reserved forests — the category covering over half of recorded forest land in the NCERT account.",
+      "id": "ARC-G2-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which initiative matches this account — a national programme launched in 1973 to conserve a major predator and its habitat?",
+      "marks": 1,
+      "options": [
+        "Joint Forest Management",
+        "Beej Bachao Andolan",
+        "Chipko",
+        "Project Tiger"
+      ],
+      "correct": 3,
+      "reference": "Project Tiger — a national programme launched in 1973 to conserve a major predator and its habitat.",
+      "id": "ARC-G2-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which forest category fits this description — other forests and wastelands under government, private or community control?",
+      "marks": 1,
+      "options": [
+        "Reserved forests",
+        "Unclassed forests",
+        "Protected forests",
+        "Permanent forest estates"
+      ],
+      "correct": 1,
+      "reference": "Unclassed forests — other forests and wastelands under government, private or community control.",
+      "id": "ARC-G2-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which forest category fits this description — the category covering about a third, shielded from further depletion?",
+      "marks": 1,
+      "options": [
+        "Protected forests",
+        "Unclassed forests",
+        "Reserved forests",
+        "Permanent forest estates"
+      ],
+      "correct": 0,
+      "reference": "Protected forests — the category covering about a third, shielded from further depletion.",
+      "id": "ARC-G2-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which forest category fits this description — the collective term for reserved and protected forests?",
+      "marks": 1,
+      "options": [
+        "Permanent forest estates",
+        "Unclassed forests",
+        "Protected forests",
+        "Reserved forests"
+      ],
+      "correct": 0,
+      "reference": "Permanent forest estates — the collective term for reserved and protected forests.",
+      "id": "ARC-G2-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is associated with Munda and Santhal traditions of protecting mahua and kadamba trees?",
+      "marks": 1,
+      "options": [
+        "Chota Nagpur",
+        "Odisha",
+        "Alwar",
+        "Madhya Pradesh"
+      ],
+      "correct": 0,
+      "reference": "Chota Nagpur — Munda and Santhal traditions of protecting mahua and kadamba trees.",
+      "id": "ARC-G2-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is associated with the first state resolution on joint forest management in 1988?",
+      "marks": 1,
+      "options": [
+        "Odisha",
+        "Alwar",
+        "Madhya Pradesh",
+        "Chota Nagpur"
+      ],
+      "correct": 0,
+      "reference": "Odisha — the first state resolution on joint forest management in 1988.",
+      "id": "ARC-G2-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is associated with the largest area of permanent forests in the textbook account?",
+      "marks": 1,
+      "options": [
+        "Madhya Pradesh",
+        "Alwar",
+        "Chota Nagpur",
+        "Odisha"
+      ],
+      "correct": 0,
+      "reference": "Madhya Pradesh — the largest area of permanent forests in the textbook account.",
+      "id": "ARC-G2-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which initiative matches this account — farmers in Tehri preserve indigenous seed varieties?",
+      "marks": 1,
+      "options": [
+        "Joint Forest Management",
+        "Project Tiger",
+        "Beej Bachao Andolan",
+        "Chipko"
+      ],
+      "correct": 2,
+      "reference": "Beej Bachao Andolan — farmers in Tehri preserve indigenous seed varieties.",
+      "id": "ARC-G2-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which initiative matches this account — Himalayan residents resist commercial tree felling?",
+      "marks": 1,
+      "options": [
+        "Beej Bachao Andolan",
+        "Project Tiger",
+        "Chipko",
+        "Joint Forest Management"
+      ],
+      "correct": 2,
+      "reference": "Chipko — Himalayan residents resist commercial tree felling.",
+      "id": "ARC-G2-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is associated with five villages declaring the Bhairodev Dakav sanctuary?",
+      "marks": 1,
+      "options": [
+        "Odisha",
+        "Alwar",
+        "Madhya Pradesh",
+        "Chota Nagpur"
+      ],
+      "correct": 1,
+      "reference": "Alwar — five villages declaring the Bhairodev Dakav sanctuary.",
+      "id": "ARC-G2-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the term for the variety of living forms and their genetic differences.",
+      "marks": 1,
+      "options": [
+        "Biodiversity",
+        "Habitat",
+        "Fauna",
+        "Flora"
+      ],
+      "correct": 0,
+      "reference": "Biodiversity — the variety of living forms and their genetic differences.",
+      "id": "ARC-G2-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the term for the natural home of an organism.",
+      "marks": 1,
+      "options": [
+        "Biodiversity",
+        "Habitat",
+        "Fauna",
+        "Flora"
+      ],
+      "correct": 1,
+      "reference": "Habitat — the natural home of an organism.",
+      "id": "ARC-G2-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the term for the animal life of a region.",
+      "marks": 1,
+      "options": [
+        "Habitat",
+        "Biodiversity",
+        "Flora",
+        "Fauna"
+      ],
+      "correct": 3,
+      "reference": "Fauna — the animal life of a region.",
+      "id": "ARC-G2-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the term for the plant life of a region.",
+      "marks": 1,
+      "options": [
+        "Biodiversity",
+        "Habitat",
+        "Fauna",
+        "Flora"
+      ],
+      "correct": 3,
+      "reference": "Flora — the plant life of a region.",
+      "id": "ARC-G2-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which reserve belongs in Uttarakhand?",
+      "marks": 1,
+      "options": [
+        "Sariska",
+        "Periyar",
+        "Corbett",
+        "Manas"
+      ],
+      "correct": 2,
+      "reference": "Corbett — Uttarakhand.",
+      "id": "ARC-G2-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which reserve belongs in Rajasthan?",
+      "marks": 1,
+      "options": [
+        "Manas",
+        "Periyar",
+        "Corbett",
+        "Sariska"
+      ],
+      "correct": 3,
+      "reference": "Sariska — Rajasthan.",
+      "id": "ARC-G2-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which reserve belongs in Kerala?",
+      "marks": 1,
+      "options": [
+        "Manas",
+        "Periyar",
+        "Corbett",
+        "Sariska"
+      ],
+      "correct": 1,
+      "reference": "Periyar — Kerala.",
+      "id": "ARC-G2-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which reserve belongs in Assam?",
+      "marks": 1,
+      "options": [
+        "Manas",
+        "Corbett",
+        "Sariska",
+        "Periyar"
+      ],
+      "correct": 0,
+      "reference": "Manas — Assam.",
+      "id": "ARC-G2-8",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G3": [
+    {
+      "text": "Assess a proposal to submerge three villages for a reservoir. Give two benefits, two costs and a condition for proceeding.",
+      "marks": 5,
+      "reference": "Irrigation could stabilise crop yields. Hydropower could supply electricity. Residents could lose homes and livelihoods. Submergence could destroy forests. Require meaningful consultation and a credible rehabilitation plan before deciding.",
+      "id": "ARC-G3-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A village has a shrinking pond and falling well levels. Propose three local measures.",
+      "marks": 3,
+      "reference": "Desilt and restore the pond to improve storage. Route clean runoff into recharge pits. Use drip irrigation to reduce withdrawals.",
+      "id": "ARC-G3-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why were large dams described as instruments of development? Give three functions.",
+      "marks": 3,
+      "reference": "Stored water supports irrigation. Water through turbines generates power. Regulated supplies meet domestic or industrial demand.",
+      "id": "ARC-G3-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain why a dam designed to reduce floods might still contribute to one.",
+      "marks": 3,
+      "reference": "Sediment reduces storage capacity. Heavy inflow may require sudden releases. Releases coinciding with heavy rain can inundate downstream settlements.",
+      "id": "ARC-G3-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A roof collects 80% of 0.5 m of rain on 100 m². Calculate the water collected in litres.",
+      "marks": 2,
+      "reference": "Rainfall volume is 100 × 0.5 = 50 m³. The usable share is 40 m³ or 40,000 litres.",
+      "id": "ARC-G3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain how a dam can affect farmland downstream even with regular water releases.",
+      "marks": 2,
+      "reference": "The reservoir traps sediment. Less fertile silt reaches the plains.",
+      "id": "ARC-G3-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Two states share a river. Explain one likely dispute and propose a solution.",
+      "marks": 2,
+      "reference": "Upstream diversion may limit downstream irrigation. A joint allocation agreement with monitored releases can protect both users.",
+      "id": "ARC-G3-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can industrialisation affect both the amount and quality of freshwater?",
+      "marks": 2,
+      "reference": "Production withdraws water for processes and cooling. Untreated effluent makes remaining supplies unsafe.",
+      "id": "ARC-G3-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is the first rain usually diverted away from a rooftop tank?",
+      "marks": 2,
+      "reference": "Dust and debris collect on the roof. Diverting the first flush keeps these contaminants out of storage.",
+      "id": "ARC-G3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can a city with high rainfall still face water scarcity?",
+      "marks": 2,
+      "reference": "Hard surfaces increase runoff and reduce recharge. Heavy demand can exhaust available storage between rains.",
+      "id": "ARC-G3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which water system fits this description — runoff stored behind earthen embankments on farmland in Jaisalmer?",
+      "marks": 1,
+      "options": [
+        "Kuls",
+        "Bamboo drip irrigation",
+        "Khadins",
+        "Tankas"
+      ],
+      "correct": 2,
+      "reference": "Khadins — runoff stored behind earthen embankments on farmland in Jaisalmer.",
+      "id": "ARC-G3-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is known for the first state to make rooftop rainwater harvesting compulsory across the state?",
+      "marks": 1,
+      "options": [
+        "Tamil Nadu",
+        "Shillong",
+        "Gendathur",
+        "Bengal plains"
+      ],
+      "correct": 0,
+      "reference": "Tamil Nadu — the first state to make rooftop rainwater harvesting compulsory across the state.",
+      "id": "ARC-G3-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which water system fits this description — underground rainwater stores in Rajasthan homes?",
+      "marks": 1,
+      "options": [
+        "Bamboo drip irrigation",
+        "Tankas",
+        "Khadins",
+        "Kuls"
+      ],
+      "correct": 1,
+      "reference": "Tankas — underground rainwater stores in Rajasthan homes.",
+      "id": "ARC-G3-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which water system fits this description — diversion channels in the western Himalayas?",
+      "marks": 1,
+      "options": [
+        "Khadins",
+        "Tankas",
+        "Bamboo drip irrigation",
+        "Kuls"
+      ],
+      "correct": 3,
+      "reference": "Kuls — diversion channels in the western Himalayas.",
+      "id": "ARC-G3-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is known for rooftop collection despite heavy rainfall nearby in Meghalaya?",
+      "marks": 1,
+      "options": [
+        "Bengal plains",
+        "Gendathur",
+        "Shillong",
+        "Tamil Nadu"
+      ],
+      "correct": 2,
+      "reference": "Shillong — rooftop collection despite heavy rainfall nearby in Meghalaya.",
+      "id": "ARC-G3-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which process explains a water table falling because wells withdraw more than recharge?",
+      "marks": 1,
+      "options": [
+        "Sedimentation",
+        "Over-extraction",
+        "Waterlogging",
+        "Groundwater recharge"
+      ],
+      "correct": 1,
+      "reference": "Over-extraction — a water table falling because wells withdraw more than recharge.",
+      "id": "ARC-G3-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which water system fits this description — gravity-fed bamboo pipes in Meghalaya?",
+      "marks": 1,
+      "options": [
+        "Khadins",
+        "Tankas",
+        "Kuls",
+        "Bamboo drip irrigation"
+      ],
+      "correct": 3,
+      "reference": "Bamboo drip irrigation — gravity-fed bamboo pipes in Meghalaya.",
+      "id": "ARC-G3-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is known for a Karnataka village with widespread rooftop collection?",
+      "marks": 1,
+      "options": [
+        "Bengal plains",
+        "Tamil Nadu",
+        "Gendathur",
+        "Shillong"
+      ],
+      "correct": 2,
+      "reference": "Gendathur — a Karnataka village with widespread rooftop collection.",
+      "id": "ARC-G3-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which process explains the root zone becoming saturated by excess irrigation?",
+      "marks": 1,
+      "options": [
+        "Groundwater recharge",
+        "Sedimentation",
+        "Over-extraction",
+        "Waterlogging"
+      ],
+      "correct": 3,
+      "reference": "Waterlogging — the root zone becoming saturated by excess irrigation.",
+      "id": "ARC-G3-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the dam on the Krishna on the Telangana–Andhra Pradesh boundary.",
+      "marks": 1,
+      "options": [
+        "Sardar Sarovar",
+        "Nagarjuna Sagar",
+        "Tungabhadra Dam",
+        "Hirakud"
+      ],
+      "correct": 1,
+      "reference": "Nagarjuna Sagar — Krishna on the Telangana–Andhra Pradesh boundary.",
+      "id": "ARC-G3-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which process explains a reservoir losing capacity as material settles?",
+      "marks": 1,
+      "options": [
+        "Over-extraction",
+        "Waterlogging",
+        "Groundwater recharge",
+        "Sedimentation"
+      ],
+      "correct": 3,
+      "reference": "Sedimentation — a reservoir losing capacity as material settles.",
+      "id": "ARC-G3-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which process explains rain infiltrating to replenish aquifers?",
+      "marks": 1,
+      "options": [
+        "Waterlogging",
+        "Groundwater recharge",
+        "Sedimentation",
+        "Over-extraction"
+      ],
+      "correct": 1,
+      "reference": "Groundwater recharge — rain infiltrating to replenish aquifers.",
+      "id": "ARC-G3-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which river is associated with the Rana Pratap Sagar project?",
+      "marks": 1,
+      "options": [
+        "Chambal",
+        "Bhagirathi",
+        "Chenab",
+        "Sutlej"
+      ],
+      "correct": 0,
+      "reference": "Chambal — Rana Pratap Sagar.",
+      "id": "ARC-G3-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which place is known for inundation channels for irrigation?",
+      "marks": 1,
+      "options": [
+        "Tamil Nadu",
+        "Gendathur",
+        "Bengal plains",
+        "Shillong"
+      ],
+      "correct": 2,
+      "reference": "Bengal plains — inundation channels for irrigation.",
+      "id": "ARC-G3-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which river is associated with the Bhakra Nangal project?",
+      "marks": 1,
+      "options": [
+        "Chenab",
+        "Chambal",
+        "Sutlej",
+        "Bhagirathi"
+      ],
+      "correct": 2,
+      "reference": "Sutlej — Bhakra Nangal.",
+      "id": "ARC-G3-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the dam on the Tungabhadra near Hosapete.",
+      "marks": 1,
+      "options": [
+        "Sardar Sarovar",
+        "Tungabhadra Dam",
+        "Nagarjuna Sagar",
+        "Hirakud"
+      ],
+      "correct": 1,
+      "reference": "Tungabhadra Dam — Tungabhadra near Hosapete.",
+      "id": "ARC-G3-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which river is associated with the Salal project?",
+      "marks": 1,
+      "options": [
+        "Chenab",
+        "Sutlej",
+        "Bhagirathi",
+        "Chambal"
+      ],
+      "correct": 0,
+      "reference": "Chenab — Salal.",
+      "id": "ARC-G3-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which river is associated with the Tehri project?",
+      "marks": 1,
+      "options": [
+        "Chenab",
+        "Chambal",
+        "Bhagirathi",
+        "Sutlej"
+      ],
+      "correct": 2,
+      "reference": "Bhagirathi — Tehri.",
+      "id": "ARC-G3-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the dam on the Narmada in Gujarat.",
+      "marks": 1,
+      "options": [
+        "Nagarjuna Sagar",
+        "Tungabhadra Dam",
+        "Hirakud",
+        "Sardar Sarovar"
+      ],
+      "correct": 3,
+      "reference": "Sardar Sarovar — Narmada in Gujarat.",
+      "id": "ARC-G3-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the dam on the Mahanadi in Odisha.",
+      "marks": 1,
+      "options": [
+        "Hirakud",
+        "Tungabhadra Dam",
+        "Sardar Sarovar",
+        "Nagarjuna Sagar"
+      ],
+      "correct": 0,
+      "reference": "Hirakud — Mahanadi in Odisha.",
+      "id": "ARC-G3-10",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G4": [
+    {
+      "id": "CB23-32-2-1-31a",
+      "text": "Explain the features of primitive subsistence and commercial farming in India.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "31(a)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-1-31b",
+      "text": "Explain the features of intensive subsistence and plantation farming in India.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/1",
+        "number": "31(b)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_1 Social Science.pdf",
+        "schemeFile": "32-2-1 MARKING SCHEME- 2023- FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-1-31a",
+      "text": "Explain the importance of agriculture in the Indian Economy.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "31(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-1-31b",
+      "text": "Explain the Technological and Institutional reforms taken by the government in the interest of farmers.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "31(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-2-31a",
+      "text": "Explain the features of Commercial Farming.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/2",
+        "number": "31(a)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_2_Social Science.pdf",
+        "schemeFile": "32-3-2 E (1).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-2-31b",
+      "text": "Explain the features of Primitive Subsistence Farming.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/2",
+        "number": "31(b)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_2_Social Science.pdf",
+        "schemeFile": "32-3-2 E (1).pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-3-31a",
+      "text": "Explain the initiative taken by the government to ensure the increase in agricultural production.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "31(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-3-3-31b",
+      "text": "Explain the geographical conditions required for the growth of tea.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/3",
+        "number": "31(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_3_3_Social Science.pdf",
+        "schemeFile": "32-3-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Describe five links from cotton farming to the wider economy.",
+      "marks": 5,
+      "reference": "Farms employ pickers. Ginning separates fibre from seed. Spinning mills produce yarn. Weavers turn yarn into cloth. Garment production and trade add income and jobs.",
+      "id": "ARC-G4-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-26",
+      "text": "Explain any three institutional reforms taken for the development of Indian agriculture.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "26",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-1-26",
+      "text": "Describe any three impacts of globalisation on Indian agriculture.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "26",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-2-26",
+      "text": "Describe any three features of Rabi crop season.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/2",
+        "number": "26",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_2_Social Science.pdf",
+        "schemeFile": "32-5-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-3-26",
+      "text": "Describe any three features of Kharif season of Indian agriculture.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/3",
+        "number": "26",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_3_Social Science.pdf",
+        "schemeFile": "32-5-3 E.pdf"
+      }
+    },
+    {
+      "text": "How can a farmer reduce losses from an unreliable monsoon? Suggest three measures.",
+      "marks": 3,
+      "reference": "Harvest runoff to bridge dry spells. Use locally suitable drought-tolerant varieties. Diversify crops to spread risk.",
+      "id": "ARC-G4-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain how three institutional measures can reduce farmers’ financial risk.",
+      "marks": 3,
+      "reference": "Accessible formal credit reduces dependence on moneylenders. Crop insurance cushions losses. Minimum support prices with procurement can limit distress sales.",
+      "id": "ARC-G4-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain three constraints on small farmers using modern machinery.",
+      "marks": 3,
+      "reference": "Fragmented plots limit machine use. High purchase costs strain limited savings. Seasonal use can make individual ownership uneconomic.",
+      "id": "ARC-G4-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-23a",
+      "text": "Differentiate between Primitive Subsistence and Commercial Farming.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "23(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-1-23b",
+      "text": "Differentiate between Rabi and Kharif cropping seasons.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "23(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-2-23a",
+      "text": "Differentiate between Intensive Subsistence and Plantation Farming.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "23(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-2-23b",
+      "text": "Differentiate between Kharif and Zaid cropping seasons.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "23(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      }
+    },
+    {
+      "text": "A dry district wants to replace irrigated paddy with millet. Give one advantage and one challenge.",
+      "marks": 2,
+      "reference": "Millets generally need less water. Farmers may need new buyers or price support.",
+      "id": "ARC-G4-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can rice be commercial in one region and subsistence in another?",
+      "marks": 2,
+      "reference": "Irrigated farms may produce a large marketable surplus. Small households elsewhere may consume most of their output.",
+      "id": "ARC-G4-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Compare kharif and rabi sowing times and give an example of each.",
+      "marks": 2,
+      "reference": "Kharif crops such as rice are sown with the monsoon. Rabi crops such as wheat are sown in winter.",
+      "id": "ARC-G4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why tea processing is often located close to the garden.",
+      "marks": 2,
+      "reference": "Fresh leaves lose quality after plucking. Nearby processing limits delay and preserves quality.",
+      "id": "ARC-G4-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish the Green Revolution from the White Revolution.",
+      "marks": 2,
+      "reference": "The Green Revolution raised crop yields with improved seeds and inputs. The White Revolution expanded milk production through dairy development.",
+      "id": "ARC-G4-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can pulses improve a cereal rotation?",
+      "marks": 2,
+      "reference": "Root-associated bacteria fix atmospheric nitrogen. The next crop benefits from improved soil nitrogen.",
+      "id": "ARC-G4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop fits these conditions — cool growth followed by bright sunshine at ripening, common in Punjab in winter?",
+      "marks": 1,
+      "options": [
+        "Rice",
+        "Bajra",
+        "Wheat",
+        "Ragi"
+      ],
+      "correct": 2,
+      "reference": "Wheat — cool growth followed by bright sunshine at ripening, common in Punjab in winter.",
+      "id": "ARC-G4-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which farming system is illustrated by high family labour inputs on tiny plots in a densely settled plain?",
+      "marks": 1,
+      "options": [
+        "Intensive subsistence",
+        "Commercial grain farming",
+        "Plantation",
+        "Primitive subsistence"
+      ],
+      "correct": 0,
+      "reference": "Intensive subsistence — high family labour inputs on tiny plots in a densely settled plain.",
+      "id": "ARC-G4-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop is the best example of a major kharif cereal also used as fodder and industrial raw material?",
+      "marks": 1,
+      "options": [
+        "Maize",
+        "Mustard",
+        "Watermelon",
+        "Gram"
+      ],
+      "correct": 0,
+      "reference": "Maize — a major kharif cereal also used as fodder and industrial raw material.",
+      "id": "ARC-G4-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the crop from its production clue — fibre grown on black soils with a long frost-free season.",
+      "marks": 1,
+      "options": [
+        "Rubber",
+        "Sugarcane",
+        "Cotton",
+        "Jute"
+      ],
+      "correct": 2,
+      "reference": "Cotton — fibre grown on black soils with a long frost-free season.",
+      "id": "ARC-G4-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop fits these conditions — high heat and humidity with abundant water in the growing season?",
+      "marks": 1,
+      "options": [
+        "Ragi",
+        "Rice",
+        "Wheat",
+        "Bajra"
+      ],
+      "correct": 1,
+      "reference": "Rice — high heat and humidity with abundant water in the growing season.",
+      "id": "ARC-G4-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the location linked to a humid Kerala belt suitable for plantation crops such as rubber.",
+      "marks": 1,
+      "options": [
+        "Baba Budan Hills",
+        "Darjeeling",
+        "Upper Ganga plain",
+        "Malabar coast"
+      ],
+      "correct": 3,
+      "reference": "Malabar coast — a humid Kerala belt suitable for plantation crops such as rubber.",
+      "id": "ARC-G4-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the crop from its production clue — a long-duration crop crushed for gur and molasses.",
+      "marks": 1,
+      "options": [
+        "Jute",
+        "Cotton",
+        "Rubber",
+        "Sugarcane"
+      ],
+      "correct": 3,
+      "reference": "Sugarcane — a long-duration crop crushed for gur and molasses.",
+      "id": "ARC-G4-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which farming system is illustrated by large mechanised fields producing grain mainly for sale?",
+      "marks": 1,
+      "options": [
+        "Primitive subsistence",
+        "Intensive subsistence",
+        "Plantation",
+        "Commercial grain farming"
+      ],
+      "correct": 3,
+      "reference": "Commercial grain farming — large mechanised fields producing grain mainly for sale.",
+      "id": "ARC-G4-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop fits these conditions — a finger millet rich in calcium grown widely in Karnataka?",
+      "marks": 1,
+      "options": [
+        "Wheat",
+        "Ragi",
+        "Rice",
+        "Bajra"
+      ],
+      "correct": 1,
+      "reference": "Ragi — a finger millet rich in calcium grown widely in Karnataka.",
+      "id": "ARC-G4-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the crop from its production clue — golden fibre grown on renewed floodplain soils.",
+      "marks": 1,
+      "options": [
+        "Rubber",
+        "Sugarcane",
+        "Cotton",
+        "Jute"
+      ],
+      "correct": 3,
+      "reference": "Jute — golden fibre grown on renewed floodplain soils.",
+      "id": "ARC-G4-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which farming system is illustrated by tea grown on an estate linked to a processing unit?",
+      "marks": 1,
+      "options": [
+        "Commercial grain farming",
+        "Intensive subsistence",
+        "Plantation",
+        "Primitive subsistence"
+      ],
+      "correct": 2,
+      "reference": "Plantation — tea grown on an estate linked to a processing unit.",
+      "id": "ARC-G4-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which farming system is illustrated by a household using simple tools and shifting plots?",
+      "marks": 1,
+      "options": [
+        "Primitive subsistence",
+        "Intensive subsistence",
+        "Commercial grain farming",
+        "Plantation"
+      ],
+      "correct": 0,
+      "reference": "Primitive subsistence — a household using simple tools and shifting plots.",
+      "id": "ARC-G4-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the crop from its production clue — latex collected in humid Kerala plantations.",
+      "marks": 1,
+      "options": [
+        "Sugarcane",
+        "Rubber",
+        "Cotton",
+        "Jute"
+      ],
+      "correct": 1,
+      "reference": "Rubber — latex collected in humid Kerala plantations.",
+      "id": "ARC-G4-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop fits these conditions — sandy soils and low rainfall in arid Rajasthan?",
+      "marks": 1,
+      "options": [
+        "Bajra",
+        "Ragi",
+        "Rice",
+        "Wheat"
+      ],
+      "correct": 0,
+      "reference": "Bajra — sandy soils and low rainfall in arid Rajasthan.",
+      "id": "ARC-G4-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the location linked to the introduction of coffee cultivation in India.",
+      "marks": 1,
+      "options": [
+        "Upper Ganga plain",
+        "Darjeeling",
+        "Baba Budan Hills",
+        "Malabar coast"
+      ],
+      "correct": 2,
+      "reference": "Baba Budan Hills — the introduction of coffee cultivation in India.",
+      "id": "ARC-G4-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop is the best example of a rabi pulse helping to restore nitrogen?",
+      "marks": 1,
+      "options": [
+        "Watermelon",
+        "Maize",
+        "Mustard",
+        "Gram"
+      ],
+      "correct": 3,
+      "reference": "Gram — a rabi pulse helping to restore nitrogen.",
+      "id": "ARC-G4-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the location linked to a large sugarcane belt in Uttar Pradesh.",
+      "marks": 1,
+      "options": [
+        "Darjeeling",
+        "Malabar coast",
+        "Upper Ganga plain",
+        "Baba Budan Hills"
+      ],
+      "correct": 2,
+      "reference": "Upper Ganga plain — a large sugarcane belt in Uttar Pradesh.",
+      "id": "ARC-G4-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the location linked to a famous West Bengal hill tea district.",
+      "marks": 1,
+      "options": [
+        "Darjeeling",
+        "Malabar coast",
+        "Baba Budan Hills",
+        "Upper Ganga plain"
+      ],
+      "correct": 0,
+      "reference": "Darjeeling — a famous West Bengal hill tea district.",
+      "id": "ARC-G4-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop is the best example of a summer fruit of the zaid season?",
+      "marks": 1,
+      "options": [
+        "Gram",
+        "Mustard",
+        "Maize",
+        "Watermelon"
+      ],
+      "correct": 3,
+      "reference": "Watermelon — a summer fruit of the zaid season.",
+      "id": "ARC-G4-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which crop is the best example of a rabi oilseed?",
+      "marks": 1,
+      "options": [
+        "Maize",
+        "Gram",
+        "Mustard",
+        "Watermelon"
+      ],
+      "correct": 2,
+      "reference": "Mustard — a rabi oilseed.",
+      "id": "ARC-G4-5",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G5": [
+    {
+      "id": "CB24-32-2-1-31a",
+      "text": "“Promotion of energy conservation is important plank of sustainable energy.” Explain the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "31(a)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-31b",
+      "text": "“Energy is required for all kinds of activities.” Explain this statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "31(b)",
+        "page": 23,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-2-31a",
+      "text": "How is energy a basic requirement for economic development ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "31(a)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-2-31b",
+      "text": "How do minerals occur ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "31(b)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-3-31a",
+      "text": "“Solar energy has a bright future in India.” Explain the statement with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/3",
+        "number": "31(a)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_3_Social Science.pdf",
+        "schemeFile": "32-2-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-3-31b",
+      "text": "Why do we need to conserve mineral resources ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/3",
+        "number": "31(b)",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_3_Social Science.pdf",
+        "schemeFile": "32-2-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Propose five measures to extend the life of finite mineral resources.",
+      "marks": 5,
+      "reference": "Recycle scrap metal. Repair durable goods before replacing them. Reduce processing losses. Improve techniques to use lower-grade ores. Use suitable abundant substitutes where possible.",
+      "id": "ARC-G5-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-2-2-26",
+      "text": "Analyse any three ways to conserve energy resources.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/2",
+        "number": "26",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_2 Social Science.pdf",
+        "schemeFile": "32-2-2 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-2-3-26",
+      "text": "Explain any three characteristics of Durg-Bastar-Chandrapur iron-ore belt in India.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/2/3",
+        "number": "26",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_2_3 Social Science.pdf",
+        "schemeFile": "32-2-3 MARKING SCHEME-2023-FINAL.pdf"
+      }
+    },
+    {
+      "text": "Classify coal, solar energy and hydropower by renewability and justify each.",
+      "marks": 3,
+      "reference": "Coal forms over geological time and is exhaustible. Sunlight is continuously supplied. The water cycle replenishes flowing water.",
+      "id": "ARC-G5-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain three reasons petroleum is important beyond petrol for cars.",
+      "marks": 3,
+      "reference": "It supplies fuel for aviation. It provides lubricants for machinery. It is a feedstock for petrochemical products.",
+      "id": "ARC-G5-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain three environmental costs of mining.",
+      "marks": 3,
+      "reference": "Surface excavation scars land. Dust affects air quality. Mine waste can contaminate nearby water.",
+      "id": "ARC-G5-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-22b",
+      "text": "Why is there a pressing need to use non-conventional energy resources ? Explain.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "22(b)",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-2-22",
+      "text": "‘‘India has enormous possibilities of tapping solar energy.’’ Explain the statement with example.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "22",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-3-22",
+      "text": "‘‘India has great potential of wind power generation.’’ Explain the statement in context of wind energy.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/3",
+        "number": "22",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_3_Social Science.pdf",
+        "schemeFile": "32-4-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-1-22a",
+      "text": "‘‘Minerals occur in igneous and metamorphic rocks.’’ Explain the statement with example.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "22(a)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-5-1-22b",
+      "text": "‘‘The ocean waters contain vast quantities of minerals.’’ Explain the statement with example.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "22(b)",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-4-1-22",
+      "text": "How is energy a basic requirement for economic development of a country ? Explain with examples.",
+      "marks": 2,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/1",
+        "number": "22",
+        "page": 17,
+        "file": "SOCIAL_SCIENCE/32_4_1_Social Science.pdf",
+        "schemeFile": "32-4-1 E.pdf"
+      }
+    },
+    {
+      "text": "On a map, in which state would you mark Digboi and Naharkatia? What resource links them?",
+      "marks": 2,
+      "reference": "Both are in Assam. Both are petroleum fields.",
+      "id": "ARC-G5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish magnetite and haematite in terms of their importance.",
+      "marks": 2,
+      "reference": "Magnetite has very high iron content and magnetic properties. Haematite is a major industrial iron ore widely used in India.",
+      "id": "ARC-G5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why do mineral reserves change even without new deposits forming?",
+      "marks": 2,
+      "reference": "Better technology can make extraction possible. Price changes can turn previously uneconomic deposits into reserves.",
+      "id": "ARC-G5-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give the state for each thermal station, Namrup and Ramagundam.",
+      "marks": 2,
+      "reference": "Namrup is in Assam. Ramagundam is in Telangana.",
+      "id": "ARC-G5-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is rooftop solar a useful option for dispersed settlements?",
+      "marks": 2,
+      "reference": "It generates power close to homes. It reduces dependence on extending long transmission lines.",
+      "id": "ARC-G5-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two advantages of biogas made from cattle waste.",
+      "marks": 2,
+      "reference": "It supplies fuel and can reduce fuelwood demand. The slurry can be used as manure.",
+      "id": "ARC-G5-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Match the mineral deposit to its location. Which site is in the Dantewada iron ore region of Chhattisgarh?",
+      "marks": 1,
+      "options": [
+        "Kudremukh",
+        "Neyveli",
+        "Bailadila",
+        "Mayurbhanj"
+      ],
+      "correct": 2,
+      "reference": "Bailadila — the Dantewada iron ore region of Chhattisgarh.",
+      "id": "ARC-G5-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which type of deposit is illustrated by bauxite left after weathering removes more soluble constituents?",
+      "marks": 1,
+      "options": [
+        "Residual",
+        "Vein",
+        "Placer",
+        "Bed"
+      ],
+      "correct": 0,
+      "reference": "Residual — bauxite left after weathering removes more soluble constituents.",
+      "id": "ARC-G5-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mineral is especially useful for insulating components that must withstand high voltage?",
+      "marks": 1,
+      "options": [
+        "Mica",
+        "Bauxite",
+        "Manganese",
+        "Limestone"
+      ],
+      "correct": 0,
+      "reference": "Mica — insulating components that must withstand high voltage.",
+      "id": "ARC-G5-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Match the mineral deposit to its location. Which site is in the lignite belt of Tamil Nadu?",
+      "marks": 1,
+      "options": [
+        "Bailadila",
+        "Kudremukh",
+        "Mayurbhanj",
+        "Neyveli"
+      ],
+      "correct": 3,
+      "reference": "Neyveli — the lignite belt of Tamil Nadu.",
+      "id": "ARC-G5-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mineral is especially useful for supplying the main rock input to cement manufacture?",
+      "marks": 1,
+      "options": [
+        "Manganese",
+        "Mica",
+        "Bauxite",
+        "Limestone"
+      ],
+      "correct": 3,
+      "reference": "Limestone — supplying the main rock input to cement manufacture.",
+      "id": "ARC-G5-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Match the mineral deposit to its location. Which site is in Karnataka’s Western Ghats?",
+      "marks": 1,
+      "options": [
+        "Mayurbhanj",
+        "Neyveli",
+        "Bailadila",
+        "Kudremukh"
+      ],
+      "correct": 3,
+      "reference": "Kudremukh — Karnataka’s Western Ghats.",
+      "id": "ARC-G5-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Match the mineral deposit to its location. Which site is in Odisha’s iron ore belt?",
+      "marks": 1,
+      "options": [
+        "Kudremukh",
+        "Mayurbhanj",
+        "Neyveli",
+        "Bailadila"
+      ],
+      "correct": 1,
+      "reference": "Mayurbhanj — Odisha’s iron ore belt.",
+      "id": "ARC-G5-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which type of deposit is illustrated by a narrow mineral filling in a rock crack?",
+      "marks": 1,
+      "options": [
+        "Placer",
+        "Bed",
+        "Vein",
+        "Residual"
+      ],
+      "correct": 2,
+      "reference": "Vein — a narrow mineral filling in a rock crack.",
+      "id": "ARC-G5-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mineral is especially useful for making steel alloys and bleaching powder?",
+      "marks": 1,
+      "options": [
+        "Manganese",
+        "Limestone",
+        "Bauxite",
+        "Mica"
+      ],
+      "correct": 0,
+      "reference": "Manganese — making steel alloys and bleaching powder.",
+      "id": "ARC-G5-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which type of deposit is illustrated by coal forming in a sedimentary layer?",
+      "marks": 1,
+      "options": [
+        "Vein",
+        "Residual",
+        "Bed",
+        "Placer"
+      ],
+      "correct": 2,
+      "reference": "Bed — coal forming in a sedimentary layer.",
+      "id": "ARC-G5-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which type of deposit is illustrated by gold concentrated in river sands?",
+      "marks": 1,
+      "options": [
+        "Placer",
+        "Residual",
+        "Bed",
+        "Vein"
+      ],
+      "correct": 0,
+      "reference": "Placer — gold concentrated in river sands.",
+      "id": "ARC-G5-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mineral is especially useful for extracting aluminium?",
+      "marks": 1,
+      "options": [
+        "Manganese",
+        "Limestone",
+        "Bauxite",
+        "Mica"
+      ],
+      "correct": 2,
+      "reference": "Bauxite — extracting aluminium.",
+      "id": "ARC-G5-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which site matches an offshore oilfield west of Maharashtra?",
+      "marks": 1,
+      "options": [
+        "Bokaro",
+        "Mumbai High",
+        "Raniganj",
+        "Talcher"
+      ],
+      "correct": 1,
+      "reference": "Mumbai High — an offshore oilfield west of Maharashtra.",
+      "id": "ARC-G5-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the nuclear power station in Uttar Pradesh.",
+      "marks": 1,
+      "options": [
+        "Kakrapara",
+        "Kalpakkam",
+        "Narora",
+        "Tarapur"
+      ],
+      "correct": 2,
+      "reference": "Narora — Uttar Pradesh.",
+      "id": "ARC-G5-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the nuclear power station in Maharashtra.",
+      "marks": 1,
+      "options": [
+        "Kakrapara",
+        "Kalpakkam",
+        "Narora",
+        "Tarapur"
+      ],
+      "correct": 3,
+      "reference": "Tarapur — Maharashtra.",
+      "id": "ARC-G5-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the nuclear power station in Tamil Nadu.",
+      "marks": 1,
+      "options": [
+        "Narora",
+        "Tarapur",
+        "Kalpakkam",
+        "Kakrapara"
+      ],
+      "correct": 2,
+      "reference": "Kalpakkam — Tamil Nadu.",
+      "id": "ARC-G5-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which site matches a coalfield in West Bengal?",
+      "marks": 1,
+      "options": [
+        "Talcher",
+        "Mumbai High",
+        "Bokaro",
+        "Raniganj"
+      ],
+      "correct": 3,
+      "reference": "Raniganj — a coalfield in West Bengal.",
+      "id": "ARC-G5-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the nuclear power station in Gujarat.",
+      "marks": 1,
+      "options": [
+        "Kakrapara",
+        "Tarapur",
+        "Narora",
+        "Kalpakkam"
+      ],
+      "correct": 0,
+      "reference": "Kakrapara — Gujarat.",
+      "id": "ARC-G5-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which site matches a coalfield in Jharkhand?",
+      "marks": 1,
+      "options": [
+        "Raniganj",
+        "Bokaro",
+        "Talcher",
+        "Mumbai High"
+      ],
+      "correct": 1,
+      "reference": "Bokaro — a coalfield in Jharkhand.",
+      "id": "ARC-G5-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which site matches a coalfield in Odisha?",
+      "marks": 1,
+      "options": [
+        "Raniganj",
+        "Bokaro",
+        "Mumbai High",
+        "Talcher"
+      ],
+      "correct": 3,
+      "reference": "Talcher — a coalfield in Odisha.",
+      "id": "ARC-G5-17",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G6": [
+    {
+      "id": "CB23-32-5-2-31a",
+      "text": "Explain any five factors affecting the location of industries.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "31(a)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-31b",
+      "text": "Explain any five causes of air and water pollution.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "31(b)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-3-31a",
+      "text": "How are industries contributing to the national economy ? Explain.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/3",
+        "number": "31(a)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_3 Social Science.pdf",
+        "schemeFile": "32_5_3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-3-31b",
+      "text": "Explain any five ways to reduce air and water pollution.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/3",
+        "number": "31(b)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_3 Social Science.pdf",
+        "schemeFile": "32_5_3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-1-31a",
+      "text": "Explain the importance of manufacturing industries.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/1",
+        "number": "31(a)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_1 Social Science.pdf",
+        "schemeFile": "32_5_1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-1-31b",
+      "text": "Explain any five ways to reduce industrial pollution.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/1",
+        "number": "31(b)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_1 Social Science.pdf",
+        "schemeFile": "32_5_1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-2-31a",
+      "text": "How are industries the main source of water pollution ? Mention any two suggestions for the conservation of water.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "31(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-2-31b",
+      "text": "How are industries the main factor for air pollution ? Mention any two suggestions to overcome the problem of air pollution.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/2",
+        "number": "31(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_2_Social Science.pdf",
+        "schemeFile": "32-4-2 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-3-33a",
+      "text": "Describe the role of manufacturing industries in the economic development of a country.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/3",
+        "number": "33(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_3_Social Science.pdf",
+        "schemeFile": "32-4-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-3-33b",
+      "text": "Describe any five steps taken to control industrial pollution of fresh water.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/3",
+        "number": "33(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_3_Social Science.pdf",
+        "schemeFile": "32-4-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-1-31a",
+      "text": "‘‘Manufacturing sector is considered the backbone of development of the country.’’ Justify the statement.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "31(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-1-31b",
+      "text": "‘‘Agriculture and Industry move hand in hand.’’ Justify the statement.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/1",
+        "number": "31(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+        "schemeFile": "32-5-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-3-31a",
+      "text": "Explain the measures to reduce industrial pollution with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/3",
+        "number": "31(a)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_3_Social Science.pdf",
+        "schemeFile": "32-5-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-5-3-31b",
+      "text": "How is the economic progress of a country measured by the development of manufacturing industries ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/5/3",
+        "number": "31(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_5_3_Social Science.pdf",
+        "schemeFile": "32-5-3 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-4-1-31b",
+      "text": "Describe any five steps taken to save fresh water from industrial pollution.",
+      "marks": 5,
+      "source": {
+        "year": 2024,
+        "paper": "32/4/1",
+        "number": "31(b)",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_4_1_Social Science.pdf",
+        "schemeFile": "32-4-1 E.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A steel plant is proposed near a mineral belt. Evaluate five location factors.",
+      "marks": 5,
+      "reference": "Heavy ore is costly to move. Coal or other energy inputs need reliable supply. Processing needs water. Rail links carry finished steel to market. Skilled workers support operations and maintenance.",
+      "id": "ARC-G6-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB24-32-2-1-26",
+      "text": "“India’s prosperity lies in expanding and diversifying its manufacturing industries.” Justify the statement.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/1",
+        "number": "26",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_2_1_Social Science.pdf",
+        "schemeFile": "32-2-1 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-2-26",
+      "text": "‘Manufacturing sector is considered the backbone of an economic development.’ Justify the statement.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/2",
+        "number": "26",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_2_Social Science.pdf",
+        "schemeFile": "32-2-2 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-2-3-26",
+      "text": "How can fresh water be saved from the industrial pollution ? Suggest any three ways.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/2/3",
+        "number": "26",
+        "page": 19,
+        "file": "SOCIAL_SCIENCE/32_2_3_Social Science.pdf",
+        "schemeFile": "32-2-3 E.pdf"
+      }
+    },
+    {
+      "id": "CB24-32-3-1-26",
+      "text": "“The development process of India has experienced transformation due to the significant influence of Information Technology (I.T.) and Electronic Industry.” Explain the statement with examples.",
+      "marks": 3,
+      "source": {
+        "year": 2024,
+        "paper": "32/3/1",
+        "number": "26",
+        "page": 21,
+        "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+        "schemeFile": "32-3-1 E (2).pdf"
+      }
+    },
+    {
+      "text": "A textile unit faces water shortages. Recommend three ways to cut freshwater demand.",
+      "marks": 3,
+      "reference": "Reuse rinse water where suitable. Treat wastewater for recycling. Harvest roof runoff.",
+      "id": "ARC-G6-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Show how manufacturing and farming support each other with three links.",
+      "marks": 3,
+      "reference": "Farms supply raw materials. Factories supply tools and pumps. Processing provides a market for agricultural produce.",
+      "id": "ARC-G6-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why did the Hugli belt attract jute mills? Give three factors.",
+      "marks": 3,
+      "reference": "Nearby fields supplied raw jute. The river and railways enabled transport. Kolkata offered port and banking facilities.",
+      "id": "ARC-G6-21",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-22",
+      "text": "“Agriculture and industry move hand in hand.” Support the statement with examples.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "22",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-2-22",
+      "text": "‘‘Industrialisation and Urbanisation go hand in hand.’’ Explain.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/2",
+        "number": "22",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_2 Social Science.pdf",
+        "schemeFile": "32-4-2 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-4-3-22",
+      "text": "Why does the textile industry occupy unique position in the Indian economy. Explain.",
+      "marks": 2,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/3",
+        "number": "22",
+        "page": 13,
+        "file": "SOCIAL_SCIENCE/32_4_3 Social Science.pdf",
+        "schemeFile": "32-4-3 MARKING SCHEME 2023 FINAL.pdf"
+      }
+    },
+    {
+      "text": "Give two reasons several factories benefit from clustering in a city.",
+      "marks": 2,
+      "reference": "They share transport and other infrastructure. They draw on common suppliers or skilled workers.",
+      "id": "ARC-G6-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Mark the two Jharkhand steel centres on the CBSE list by naming them.",
+      "marks": 2,
+      "reference": "Bokaro. Jamshedpur.",
+      "id": "ARC-G6-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Contrast an agro-based and a mineral-based industry with examples.",
+      "marks": 2,
+      "reference": "An agro-based mill uses crops such as cotton. A mineral-based plant uses mined material such as iron ore.",
+      "id": "ARC-G6-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is manufacturing said to add value? Illustrate with cotton.",
+      "marks": 2,
+      "reference": "Processing changes a raw material into a usable product. Yarn or fabric usually sells for more than the cotton input alone.",
+      "id": "ARC-G6-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can a sugar mill lose output if transport is slow?",
+      "marks": 2,
+      "reference": "Harvested cane begins to lose sucrose. Less recoverable sugar lowers mill output.",
+      "id": "ARC-G6-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Distinguish public and cooperative ownership.",
+      "marks": 2,
+      "reference": "Government owns and operates a public sector enterprise. Member producers, suppliers or workers jointly own a cooperative.",
+      "id": "ARC-G6-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which pollution control device or practice addresses high temperatures of water discharged from plants?",
+      "marks": 1,
+      "options": [
+        "Cooling pond",
+        "Effluent treatment plant",
+        "Acoustic enclosure",
+        "Electrostatic precipitator"
+      ],
+      "correct": 0,
+      "reference": "Cooling pond — high temperatures of water discharged from plants.",
+      "id": "ARC-G6-14",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which pollution control device or practice addresses fine particles escaping through chimneys?",
+      "marks": 1,
+      "options": [
+        "Effluent treatment plant",
+        "Acoustic enclosure",
+        "Cooling pond",
+        "Electrostatic precipitator"
+      ],
+      "correct": 3,
+      "reference": "Electrostatic precipitator — fine particles escaping through chimneys.",
+      "id": "ARC-G6-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which industry particularly depends on large quantities of electricity to process alumina?",
+      "marks": 1,
+      "options": [
+        "Cement production",
+        "Jute milling",
+        "Sugar refining",
+        "Aluminium smelting"
+      ],
+      "correct": 3,
+      "reference": "Aluminium smelting — large quantities of electricity to process alumina.",
+      "id": "ARC-G6-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which pollution control device or practice addresses dissolved pollutants in wastewater?",
+      "marks": 1,
+      "options": [
+        "Cooling pond",
+        "Electrostatic precipitator",
+        "Effluent treatment plant",
+        "Acoustic enclosure"
+      ],
+      "correct": 2,
+      "reference": "Effluent treatment plant — dissolved pollutants in wastewater.",
+      "id": "ARC-G6-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which industry particularly depends on a bulky bast fibre grown on the Ganga delta?",
+      "marks": 1,
+      "options": [
+        "Cement production",
+        "Jute milling",
+        "Sugar refining",
+        "Aluminium smelting"
+      ],
+      "correct": 1,
+      "reference": "Jute milling — a bulky bast fibre grown on the Ganga delta.",
+      "id": "ARC-G6-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which industry particularly depends on rapid deliveries of freshly harvested cane?",
+      "marks": 1,
+      "options": [
+        "Cement production",
+        "Aluminium smelting",
+        "Jute milling",
+        "Sugar refining"
+      ],
+      "correct": 3,
+      "reference": "Sugar refining — rapid deliveries of freshly harvested cane.",
+      "id": "ARC-G6-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which pollution control device or practice addresses loud industrial machinery?",
+      "marks": 1,
+      "options": [
+        "Electrostatic precipitator",
+        "Effluent treatment plant",
+        "Cooling pond",
+        "Acoustic enclosure"
+      ],
+      "correct": 3,
+      "reference": "Acoustic enclosure — loud industrial machinery.",
+      "id": "ARC-G6-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which industry particularly depends on limestone, silica and gypsum?",
+      "marks": 1,
+      "options": [
+        "Aluminium smelting",
+        "Jute milling",
+        "Sugar refining",
+        "Cement production"
+      ],
+      "correct": 3,
+      "reference": "Cement production — limestone, silica and gypsum.",
+      "id": "ARC-G6-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the software technology centre in Uttar Pradesh.",
+      "marks": 1,
+      "options": [
+        "Thiruvananthapuram",
+        "Pune",
+        "Noida",
+        "Hyderabad"
+      ],
+      "correct": 2,
+      "reference": "Noida — Uttar Pradesh.",
+      "id": "ARC-G6-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the software technology centre in Maharashtra.",
+      "marks": 1,
+      "options": [
+        "Hyderabad",
+        "Pune",
+        "Thiruvananthapuram",
+        "Noida"
+      ],
+      "correct": 1,
+      "reference": "Pune — Maharashtra.",
+      "id": "ARC-G6-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the software technology centre in Telangana.",
+      "marks": 1,
+      "options": [
+        "Thiruvananthapuram",
+        "Pune",
+        "Noida",
+        "Hyderabad"
+      ],
+      "correct": 3,
+      "reference": "Hyderabad — Telangana.",
+      "id": "ARC-G6-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which steel centre should be marked in Chhattisgarh?",
+      "marks": 1,
+      "options": [
+        "Salem",
+        "Vijayanagar",
+        "Durgapur",
+        "Bhilai"
+      ],
+      "correct": 3,
+      "reference": "Bhilai — Chhattisgarh.",
+      "id": "ARC-G6-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which steel centre should be marked in West Bengal?",
+      "marks": 1,
+      "options": [
+        "Salem",
+        "Bhilai",
+        "Vijayanagar",
+        "Durgapur"
+      ],
+      "correct": 3,
+      "reference": "Durgapur — West Bengal.",
+      "id": "ARC-G6-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which steel centre should be marked in Tamil Nadu?",
+      "marks": 1,
+      "options": [
+        "Bhilai",
+        "Durgapur",
+        "Vijayanagar",
+        "Salem"
+      ],
+      "correct": 3,
+      "reference": "Salem — Tamil Nadu.",
+      "id": "ARC-G6-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the software technology centre in Kerala.",
+      "marks": 1,
+      "options": [
+        "Pune",
+        "Hyderabad",
+        "Thiruvananthapuram",
+        "Noida"
+      ],
+      "correct": 2,
+      "reference": "Thiruvananthapuram — Kerala.",
+      "id": "ARC-G6-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which cotton textile centre is in Madhya Pradesh?",
+      "marks": 1,
+      "options": [
+        "Kanpur",
+        "Indore",
+        "Surat",
+        "Coimbatore"
+      ],
+      "correct": 1,
+      "reference": "Indore — Madhya Pradesh.",
+      "id": "ARC-G6-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which steel centre should be marked in Karnataka?",
+      "marks": 1,
+      "options": [
+        "Durgapur",
+        "Bhilai",
+        "Salem",
+        "Vijayanagar"
+      ],
+      "correct": 3,
+      "reference": "Vijayanagar — Karnataka.",
+      "id": "ARC-G6-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which cotton textile centre is in Uttar Pradesh?",
+      "marks": 1,
+      "options": [
+        "Kanpur",
+        "Coimbatore",
+        "Indore",
+        "Surat"
+      ],
+      "correct": 0,
+      "reference": "Kanpur — Uttar Pradesh.",
+      "id": "ARC-G6-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which cotton textile centre is in Tamil Nadu?",
+      "marks": 1,
+      "options": [
+        "Surat",
+        "Kanpur",
+        "Indore",
+        "Coimbatore"
+      ],
+      "correct": 3,
+      "reference": "Coimbatore — Tamil Nadu.",
+      "id": "ARC-G6-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which cotton textile centre is in Gujarat?",
+      "marks": 1,
+      "options": [
+        "Surat",
+        "Kanpur",
+        "Coimbatore",
+        "Indore"
+      ],
+      "correct": 0,
+      "reference": "Surat — Gujarat.",
+      "id": "ARC-G6-2",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "G7": [
+    {
+      "id": "CB23-32-4-1-31A",
+      "text": "How is pipeline transport network important in the transport system of India ? Explain with an example.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "31(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-1-31B",
+      "text": "How have physical and economic factors influenced the distribution pattern of the Indian Railway Network ? Explain with examples.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/1",
+        "number": "31(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_1 Social Science.pdf",
+        "schemeFile": "32-4-1 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-2-31A",
+      "text": "Analyse the problems of Road Transport in India.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/2",
+        "number": "31(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_2 Social Science.pdf",
+        "schemeFile": "32-4-2 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-2-31B",
+      "text": "‘Railways in India promotes the socio-economic life of the country.’ Examine the statement.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/2",
+        "number": "31(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_2 Social Science.pdf",
+        "schemeFile": "32-4-2 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-3-31A",
+      "text": "Explain the rapid transformation in the communication sector in the modern times.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/3",
+        "number": "31(A)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_3 Social Science.pdf",
+        "schemeFile": "32-4-3 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-4-3-31B",
+      "text": "Explain the characteristics of International trade of India.",
+      "marks": 5,
+      "source": {
+        "year": 2023,
+        "paper": "32/4/3",
+        "number": "31(B)",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_4_3 Social Science.pdf",
+        "schemeFile": "32-4-3 MARKING SCHEME 2023 FINAL.pdf"
+      },
+      "challenge": true
+    },
+    {
+      "id": "CB23-32-5-2-26",
+      "text": "Why is road transport more important than the other means of transportation in India ? Explain.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/2",
+        "number": "26",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_2 Social Science.pdf",
+        "schemeFile": "32_5_2 E.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-5-3-26",
+      "text": "Explain the importance of Railways as a means of transportation in India.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/3",
+        "number": "26",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_3 Social Science.pdf",
+        "schemeFile": "32_5_3 E.pdf"
+      }
+    },
+    {
+      "id": "CB23-32-5-1-26",
+      "text": "Explain the importance of pipelines as a means of transportation in India.",
+      "marks": 3,
+      "source": {
+        "year": 2023,
+        "paper": "32/5/1",
+        "number": "26",
+        "page": 15,
+        "file": "SOCIAL_SCIENCE/32_5_1 Social Science.pdf",
+        "schemeFile": "32_5_1 E.pdf"
+      }
+    },
+    {
+      "text": "Starting at Gujarat, write the first three prescribed west-coast seaports in north-to-south order.",
+      "marks": 3,
+      "reference": "Kandla. Mumbai. Marmagao.",
+      "id": "ARC-G7-3",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "List the three prescribed east-coast ports north of Chennai, in order moving north.",
+      "marks": 3,
+      "reference": "Visakhapatnam. Paradip. Haldia.",
+      "id": "ARC-G7-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Give the states for New Mangalore, Visakhapatnam and Tuticorin in order.",
+      "marks": 3,
+      "reference": "Karnataka. Andhra Pradesh. Tamil Nadu.",
+      "id": "ARC-G7-30",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A map shows two West Bengal symbols, one for the airport near the metropolis and another for the seaport downstream. Identify the cities.",
+      "marks": 2,
+      "reference": "Kolkata. Haldia.",
+      "id": "ARC-G7-27",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Two air routes end in the Punjab city on the prescribed list and the capital of Telangana. Label the cities in order.",
+      "marks": 2,
+      "reference": "Amritsar. Hyderabad.",
+      "id": "ARC-G7-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which two prescribed international airport cities also have sea ports of the same city name on the list?",
+      "marks": 2,
+      "reference": "Mumbai. Chennai.",
+      "id": "ARC-G7-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Name the southernmost prescribed west-coast port and the southernmost prescribed east-coast port.",
+      "marks": 2,
+      "reference": "Kochi. Tuticorin.",
+      "id": "ARC-G7-18",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "On a blank east-coast map, label both prescribed ports in Tamil Nadu from north to south.",
+      "marks": 2,
+      "reference": "Chennai. Tuticorin (Thoothukudi).",
+      "id": "ARC-G7-21",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "From Goa, name the next two prescribed ports southward before rounding the peninsula.",
+      "marks": 2,
+      "reference": "New Mangalore. Kochi.",
+      "id": "ARC-G7-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Name the two prescribed airports in northern India from west to east by city.",
+      "marks": 2,
+      "reference": "Amritsar. Delhi.",
+      "id": "ARC-G7-24",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Label the port indicated by the natural harbour on the coast of Maharashtra on the prescribed list.",
+      "marks": 1,
+      "options": [
+        "Kandla",
+        "Mumbai",
+        "Marmagao",
+        "New Mangalore"
+      ],
+      "correct": 1,
+      "reference": "Mumbai — the natural harbour on the coast of Maharashtra on the prescribed list.",
+      "id": "ARC-G7-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the port near the northern Tamil Nadu coast around the state capital.",
+      "marks": 1,
+      "options": [
+        "Kochi",
+        "Visakhapatnam",
+        "Tuticorin",
+        "Chennai"
+      ],
+      "correct": 3,
+      "reference": "Chennai — the northern Tamil Nadu coast around the state capital.",
+      "id": "ARC-G7-17",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the port near the Andhra Pradesh coast near Dolphin’s Nose.",
+      "marks": 1,
+      "options": [
+        "Chennai",
+        "Visakhapatnam",
+        "Kochi",
+        "Tuticorin"
+      ],
+      "correct": 1,
+      "reference": "Visakhapatnam — the Andhra Pradesh coast near Dolphin’s Nose.",
+      "id": "ARC-G7-25",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which feature belongs at the Odisha coast near the Mahanadi delta?",
+      "marks": 1,
+      "options": [
+        "Indira Gandhi International Airport",
+        "Haldia Port",
+        "Paradip Port",
+        "Raja Sansi Airport"
+      ],
+      "correct": 2,
+      "reference": "Paradip Port — the Odisha coast near the Mahanadi delta.",
+      "id": "ARC-G7-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Label the port indicated by the Goa coast near the Zuari estuary.",
+      "marks": 1,
+      "options": [
+        "New Mangalore",
+        "Marmagao",
+        "Kandla",
+        "Mumbai"
+      ],
+      "correct": 1,
+      "reference": "Marmagao — the Goa coast near the Zuari estuary.",
+      "id": "ARC-G7-16",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which feature belongs at the national capital in northern India?",
+      "marks": 1,
+      "options": [
+        "Raja Sansi Airport",
+        "Indira Gandhi International Airport",
+        "Paradip Port",
+        "Haldia Port"
+      ],
+      "correct": 1,
+      "reference": "Indira Gandhi International Airport — the national capital in northern India.",
+      "id": "ARC-G7-26",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Label the port indicated by the Gulf of Kachchh, Gujarat.",
+      "marks": 1,
+      "options": [
+        "Mumbai",
+        "Marmagao",
+        "New Mangalore",
+        "Kandla"
+      ],
+      "correct": 3,
+      "reference": "Kandla — the Gulf of Kachchh, Gujarat.",
+      "id": "ARC-G7-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which feature belongs at the lower Hugli in West Bengal?",
+      "marks": 1,
+      "options": [
+        "Haldia Port",
+        "Indira Gandhi International Airport",
+        "Raja Sansi Airport",
+        "Paradip Port"
+      ],
+      "correct": 0,
+      "reference": "Haldia Port — the lower Hugli in West Bengal.",
+      "id": "ARC-G7-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the port near the Gulf of Mannar in Tamil Nadu.",
+      "marks": 1,
+      "options": [
+        "Chennai",
+        "Visakhapatnam",
+        "Kochi",
+        "Tuticorin"
+      ],
+      "correct": 3,
+      "reference": "Tuticorin — the Gulf of Mannar in Tamil Nadu.",
+      "id": "ARC-G7-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the airport at the map point in Hyderabad.",
+      "marks": 1,
+      "options": [
+        "Chhatrapati Shivaji Maharaj",
+        "Meenambakkam",
+        "Netaji Subhas Chandra Bose",
+        "Rajiv Gandhi"
+      ],
+      "correct": 3,
+      "reference": "Rajiv Gandhi — Hyderabad.",
+      "id": "ARC-G7-13",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Label the port indicated by the coast of Karnataka.",
+      "marks": 1,
+      "options": [
+        "Marmagao",
+        "Mumbai",
+        "Kandla",
+        "New Mangalore"
+      ],
+      "correct": 3,
+      "reference": "New Mangalore — the coast of Karnataka.",
+      "id": "ARC-G7-23",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the airport at the map point in Kolkata.",
+      "marks": 1,
+      "options": [
+        "Netaji Subhas Chandra Bose",
+        "Meenambakkam",
+        "Rajiv Gandhi",
+        "Chhatrapati Shivaji Maharaj"
+      ],
+      "correct": 0,
+      "reference": "Netaji Subhas Chandra Bose — Kolkata.",
+      "id": "ARC-G7-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the airport at the map point in Chennai.",
+      "marks": 1,
+      "options": [
+        "Chhatrapati Shivaji Maharaj",
+        "Meenambakkam",
+        "Netaji Subhas Chandra Bose",
+        "Rajiv Gandhi"
+      ],
+      "correct": 1,
+      "reference": "Meenambakkam — Chennai.",
+      "id": "ARC-G7-28",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the airport at the map point in Mumbai.",
+      "marks": 1,
+      "options": [
+        "Netaji Subhas Chandra Bose",
+        "Rajiv Gandhi",
+        "Chhatrapati Shivaji Maharaj",
+        "Meenambakkam"
+      ],
+      "correct": 2,
+      "reference": "Chhatrapati Shivaji Maharaj — Mumbai.",
+      "id": "ARC-G7-20",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Identify the port near the Kerala backwaters.",
+      "marks": 1,
+      "options": [
+        "Chennai",
+        "Visakhapatnam",
+        "Kochi",
+        "Tuticorin"
+      ],
+      "correct": 2,
+      "reference": "Kochi — the Kerala backwaters.",
+      "id": "ARC-G7-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which feature belongs at Amritsar in Punjab?",
+      "marks": 1,
+      "options": [
+        "Paradip Port",
+        "Haldia Port",
+        "Indira Gandhi International Airport",
+        "Raja Sansi Airport"
+      ],
+      "correct": 3,
+      "reference": "Raja Sansi Airport — Amritsar in Punjab.",
+      "id": "ARC-G7-19",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mapped state contains Marmagao?",
+      "marks": 1,
+      "options": [
+        "Goa",
+        "Gujarat",
+        "Kerala",
+        "Odisha"
+      ],
+      "correct": 0,
+      "reference": "Goa — Marmagao.",
+      "id": "ARC-G7-22",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mapped state contains Paradip?",
+      "marks": 1,
+      "options": [
+        "Gujarat",
+        "Odisha",
+        "Kerala",
+        "Goa"
+      ],
+      "correct": 1,
+      "reference": "Odisha — Paradip.",
+      "id": "ARC-G7-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mapped state contains Kandla?",
+      "marks": 1,
+      "options": [
+        "Kerala",
+        "Odisha",
+        "Goa",
+        "Gujarat"
+      ],
+      "correct": 3,
+      "reference": "Gujarat — Kandla.",
+      "id": "ARC-G7-29",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which mapped state contains Kochi?",
+      "marks": 1,
+      "options": [
+        "Gujarat",
+        "Odisha",
+        "Kerala",
+        "Goa"
+      ],
+      "correct": 2,
+      "reference": "Kerala — Kochi.",
+      "id": "ARC-G7-14",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

@@ -78,10 +78,12 @@ function App() {
   const title =
     nav.find(([p]) => page === p)?.[1] ||
     (
-      { chapter: "Chapter", results: "Results", study: "Practice" } as Record<
-        string,
-        string
-      >
+      {
+        extra: "Extra questions",
+        chapter: "Chapter",
+        results: "Results",
+        study: "Practice",
+      } as Record<string, string>
     )[page] ||
     "Dashboard";
   const refresh = async () => load(await all());
@@ -162,7 +164,9 @@ function App() {
       lock(false);
     }
   };
-  const currentChapter = byId(page === "chapter" ? id : prefs.chapterId);
+  const currentChapter = byId(
+    page === "chapter" || page === "extra" ? id : prefs.chapterId,
+  );
   const selection = {
     current: currentChapter,
     choose: (c: Chapter) => update({ chapterId: c.id }),
@@ -183,6 +187,7 @@ function App() {
         </p>
       );
     switch (page) {
+      case "extra":
       case "chapter":
         if (currentChapter.id !== id)
           return (
@@ -194,7 +199,16 @@ function App() {
               </p>
             </div>
           );
-        return <Practice key={hash} {...selection} start={start} full />;
+        return (
+          <Practice
+            key={hash}
+            {...selection}
+            start={start}
+            full
+            covered={today.covered}
+            extra={page === "extra"}
+          />
+        );
       case "subjects":
         return (
           <Subjects
@@ -320,9 +334,11 @@ function App() {
           <div className="panel pad stack">
             <h2>Boardly · Class 10 CBSE</h2>
             <p>
-              Quick quiz picks up to three questions from one chapter. Use
-              Practice to choose a chapter, timer, exam year and marks. Resume
-              any draft from Progress.
+              Quick quiz picks up to three regular questions from one chapter.
+              Extra questions opens a separate set of past exams and earlier
+              Boardly exercises. The archive contains original practice, with
+              suggested answers. Use Practice to choose a chapter, timer, exam
+              year and marks. Resume any draft from Progress.
             </p>
             <h3>How do I mark written work?</h3>
             <p>
@@ -344,16 +360,16 @@ function App() {
             <h3>Content and privacy</h3>
             <p>
               Version {__VERSION__} includes selected questions from CBSE Class
-              10 board papers from 2025 and 2026, sample papers, the CBSE
-              English question bank and labelled Boardly originals. Select Board
-              exams under Source for past papers only. Only chapters with
-              available questions appear in practice. Each side of a printed
-              choice can be practised separately. Higher marks come first by
-              default. Choose Challenge set where available for questions
-              selected by Boardly for analysis, application or multi-step work.
-              CBSE does not assign these labels. Boardly is independent of CBSE
-              and NCERT. Marks are estimates for revision. Your attempts stay in
-              this browser unless you share or export them.
+              10 board papers from 2023–2026, sample papers, the CBSE English
+              question bank and labelled Boardly originals. Select Board exams
+              under Source for past papers only. Only chapters with available
+              questions appear in practice. Each side of a printed choice can be
+              practised separately. Higher marks come first by default. Choose
+              Challenge set where available for questions selected by Boardly
+              for analysis, application or multi-step work. CBSE does not assign
+              these labels. Boardly is independent of CBSE and NCERT. Marks are
+              estimates for revision. Your attempts stay in this browser unless
+              you share or export them.
             </p>
             <h3>What should I revise for Science?</h3>
             <p>
@@ -381,7 +397,7 @@ function App() {
               These are complete papers hosted by CBSE. Earlier exams may
               include material outside the current assessment scope.
             </p>
-            {["2026", "2025"].map((year) => (
+            {["2026", "2025", "2024", "2023"].map((year) => (
               <details key={year}>
                 <summary>Class 10 papers · {year}</summary>
                 <div className="stack mt-4">
@@ -413,7 +429,9 @@ function App() {
       onClick={() => open(false)}
       href={"#/" + path}
       aria-current={
-        (page === "chapter" ? "subjects" : page) === path ? "page" : undefined
+        (page === "chapter" || page === "extra" ? "subjects" : page) === path
+          ? "page"
+          : undefined
       }
     >
       <Icon size={21} />

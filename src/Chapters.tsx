@@ -1,4 +1,3 @@
-import unavailable from "./content/unavailable.json";
 import { useEffect, useState } from "react";
 import {
   BookOpen,
@@ -146,8 +145,12 @@ export function ChapterList({
       )}
       <div className="chapterList">
         {list.map((c) => {
+          const primary = c.regularCount
+            ? c.ids.slice(0, c.regularCount)
+            : c.ids;
           const pct = Math.round(
-            (100 * c.ids.filter((id) => covered.has(id)).length) / c.ids.length,
+            (100 * primary.filter((id) => covered.has(id)).length) /
+              primary.length,
           );
           return (
             <a
@@ -163,7 +166,12 @@ export function ChapterList({
                 <strong>{c.title}</strong>
                 <small>
                   {active ? c.book + " · " : ""}
-                  {c.ids.length} question{c.ids.length === 1 ? "" : "s"}
+                  {c.regularCount > 0 &&
+                    c.regularCount +
+                      " question" +
+                      (c.regularCount === 1 ? "" : "s") +
+                      " · "}
+                  {c.extraCount} extras
                   {c.mcqs > 0 &&
                     " · " + c.mcqs + " MCQ" + (c.mcqs === 1 ? "" : "s")}
                 </small>
@@ -215,11 +223,11 @@ export function Subjects({
     <div className="stack directory">
       <p>
         CBSE exams, sample papers, question banks and Boardly originals.
-        Chapters without questions are listed separately.
+        Question totals include optional extras. Chapter bars track regular
+        practice where available.
       </p>
       {subjects.map((s) => {
         const list = chapters.filter((c) => c.subject === s);
-        const missing = unavailable.filter((c) => c.subject === s);
         const ids = list.flatMap((c) => c.ids);
         return (
           <section key={s}>
@@ -251,18 +259,6 @@ export function Subjects({
                 );
               })}
             </div>
-            {!!missing.length && (
-              <details className="mt-3">
-                <summary>Without questions ({missing.length})</summary>
-                <ul className="stack mt-3">
-                  {missing.map((c) => (
-                    <li key={c.id}>
-                      {c.book} · {c.number}. {c.title}
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )}
           </section>
         );
       })}
@@ -329,6 +325,7 @@ export function Bookmarks({
                   onClick={() => start(c.title, [q])}
                 >
                   <small className="block">{citation(q)}</small>
+                  {q.context && <small className="block">{q.context}</small>}
                   {q.text}
                 </button>
                 <button

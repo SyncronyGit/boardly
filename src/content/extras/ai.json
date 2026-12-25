@@ -1,0 +1,399 @@
+{
+  "A1": [
+    {
+      "text": "Name the main AI domain for each task. Identify a shape in an image, translate a message and predict sales from a table of monthly figures.",
+      "marks": 3,
+      "reference": "Recognising shapes uses computer vision. Translation uses natural language processing. Numerical prediction uses statistical data.",
+      "id": "ARC-A1-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Distinguish evaluation from deployment in an AI project.",
+      "marks": 2,
+      "reference": "Evaluation checks how well a model meets its goals on appropriate data. Deployment puts the solution into practical use with ongoing monitoring.",
+      "id": "ARC-A1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might a project return to data acquisition after evaluation?",
+      "marks": 2,
+      "reference": "Evaluation may reveal poor results on underrepresented situations. Additional relevant examples may improve coverage before retraining and retesting.",
+      "id": "ARC-A1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does a sector-specific ethical framework differ from a general value-based one?",
+      "marks": 2,
+      "reference": "A sector-specific framework addresses the needs of a field such as healthcare. A value-based framework applies principles such as fairness across different situations.",
+      "id": "ARC-A1-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A class wants to predict canteen demand. Suggest two ways to protect privacy.",
+      "marks": 2,
+      "reference": "Use aggregate daily counts without identifying students. Restrict access and retain only data needed for the stated purpose.",
+      "id": "ARC-A1-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give a measurable problem statement for a school paper-saving project.",
+      "marks": 2,
+      "reference": "Identify users and setting, such as teachers using the school print room. Specify a measurable goal, for example, reduce wasted sheets by 15% in one term while meeting teaching needs.",
+      "id": "ARC-A1-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A2": [
+    {
+      "text": "Explain how AI, machine learning and deep learning are related.",
+      "marks": 3,
+      "reference": "AI is the broad field of machines performing tasks associated with intelligence. Machine learning is a subset that learns patterns from data. Deep learning is a subset of machine learning using multilayer neural networks.",
+      "id": "ARC-A2-3",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A model predicts the price of a flat using area and location. Identify two features and the target.",
+      "marks": 2,
+      "reference": "Area and location are the input features. Price is the target.",
+      "id": "ARC-A2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Compare a fixed rule and a learned model for sorting packages.",
+      "marks": 2,
+      "reference": "A rule can use a threshold chosen by the programmer. A learned system estimates decision patterns from example packages.",
+      "id": "ARC-A2-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A neuron receives inputs 2 and 3 with weights 0.5 and 1. Its bias is −1. Find the weighted sum including bias before activation.",
+      "marks": 2,
+      "reference": "The weighted inputs add to 2 × 0.5 + 3 × 1 = 4. Adding the bias gives 3.",
+      "id": "ARC-A2-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can a convolutional neural network be useful for images?",
+      "marks": 2,
+      "reference": "Local filters can recognise patterns such as edges. Reusing filters in different positions helps detect similar features across an image.",
+      "id": "ARC-A2-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might a very complex model perform well during training but poorly on new examples?",
+      "marks": 2,
+      "reference": "It may learn incidental details of the training examples, called overfitting. Those details may fail to generalise to new data.",
+      "id": "ARC-A2-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A3": [
+    {
+      "text": "Why can a classifier with 95% accuracy be useless at finding rare defective objects?",
+      "marks": 3,
+      "reference": "Suppose only 5 of 100 objects are defective. Predicting every object as normal achieves 95% accuracy. It misses all defective objects, giving zero recall for defects.",
+      "id": "ARC-A3-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the accuracy when TP = 32, TN = 48, FP = 12 and FN = 8.",
+      "marks": 2,
+      "reference": "Correct predictions are 32 + 48 = 80 out of 100. Accuracy is 80%.",
+      "id": "ARC-A3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find precision and recall when TP = 24, FP = 6 and FN = 16.",
+      "marks": 2,
+      "reference": "Precision = 24 ÷ (24 + 6) = 80%. Recall = 24 ÷ (24 + 16) = 60%.",
+      "id": "ARC-A3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Find the F1 score if precision is 0.75 and recall is 0.50.",
+      "marks": 2,
+      "reference": "Use F1 = 2 × precision × recall ÷ (precision + recall). The score is 0.75 ÷ 1.25 = 0.60.",
+      "id": "ARC-A3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why keep test examples separate from training examples?",
+      "marks": 2,
+      "reference": "The test is meant to estimate performance on unseen examples. Overlap can reward memorisation and give a misleadingly high score.",
+      "id": "ARC-A3-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A voice assistant works well overall but poorly for one accent. How should this be evaluated?",
+      "marks": 2,
+      "reference": "Compare error rates on representative samples of different accents. Report the gap and test improvements with adequate coverage of affected speakers.",
+      "id": "ARC-A3-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A4": [
+    {
+      "text": "Calculate the mean and median of 2, 3, 3, 4 and 18.",
+      "marks": 2,
+      "reference": "Mean = 30 ÷ 5 = 6. The middle observation is 3, so the median is 3.",
+      "id": "ARC-A4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might the median better describe typical travel time when one journey took exceptionally long?",
+      "marks": 2,
+      "reference": "An extreme value pulls the arithmetic mean upwards. The median depends on the central position and is less affected.",
+      "id": "ARC-A4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Describe an Orange workflow to inspect missing values before modelling.",
+      "marks": 2,
+      "reference": "Connect File to Data Table or a statistics widget and inspect the columns. Identify missing entries and decide how to handle them before fitting models.",
+      "id": "ARC-A4-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Set up the target and two predictors for classifying penguin species.",
+      "marks": 2,
+      "reference": "Set species as the categorical target. Use measurements such as flipper length and bill length as features.",
+      "id": "ARC-A4-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the distinction between low-code and no-code tools?",
+      "marks": 2,
+      "reference": "No-code tools let users assemble workflows through a visual interface without programming. Low-code tools also allow or require small amounts of custom code.",
+      "id": "ARC-A4-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How would you compare two classifiers fairly in a visual workflow?",
+      "marks": 2,
+      "reference": "Use the same data, target and evaluation splits for both learners. Compare the same relevant metrics in Test and Score.",
+      "id": "ARC-A4-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A5": [
+    {
+      "text": "Outline a no-code image classification activity for sorting paper and plastic.",
+      "marks": 3,
+      "reference": "Collect varied labelled images for both categories and reserve examples for testing. Train a classifier on the training images. Review errors on the held-out images and improve the dataset.",
+      "id": "ARC-A5-15",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How many channel values does an uncompressed 20 × 10 RGB image contain without an alpha channel?",
+      "marks": 2,
+      "reference": "There are 20 × 10 = 200 pixels. Each has three channels, giving 600 values.",
+      "id": "ARC-A5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Contrast an 8-bit grayscale image with a 24-bit RGB image.",
+      "marks": 2,
+      "reference": "Grayscale stores one intensity from 0 to 255 per pixel. RGB stores separate 8-bit red, green and blue intensities.",
+      "id": "ARC-A5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Apply a 2 × 2 averaging filter to a patch containing 4, 8, 12 and 16. Find the output.",
+      "marks": 2,
+      "reference": "Add the four entries to get 40. Divide by 4 for an output of 10.",
+      "id": "ARC-A5-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A recyclable-object classifier sees bottles only on blue tables during training. Why might it fail elsewhere?",
+      "marks": 2,
+      "reference": "The model may use the background colour as a shortcut. Vary backgrounds for each class and test on unfamiliar scenes.",
+      "id": "ARC-A5-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What roles do early and later layers play in a typical CNN?",
+      "marks": 2,
+      "reference": "Early layers can detect simple patterns such as edges. Later layers can combine these into more complex shapes and object features.",
+      "id": "ARC-A5-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A6": [
+    {
+      "text": "Describe a sentiment analysis workflow for anonymous school event reviews.",
+      "marks": 3,
+      "reference": "Prepare representative reviews with consistent sentiment labels. Convert the text to features and train a classifier. Test on unseen reviews and inspect errors such as missed negation.",
+      "id": "ARC-A6-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Build a count vector for “red blue red” using vocabulary order [blue, green, red].",
+      "marks": 2,
+      "reference": "Count one blue, zero green and two red tokens. The vector is [1, 0, 2].",
+      "id": "ARC-A6-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why the sentences “Cats chase mice” and “Mice chase cats” can share a bag-of-words representation after lowercasing.",
+      "marks": 2,
+      "reference": "They contain identical words with identical counts. The order reverses the meaning, but a unigram count vector ignores that order.",
+      "id": "ARC-A6-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does TF-IDF identify a term that distinguishes one document from others?",
+      "marks": 2,
+      "reference": "Term frequency captures its prominence within the document. Inverse document frequency gives less weight to words appearing in many documents.",
+      "id": "ARC-A6-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can the word “bank” pose a problem for a language system?",
+      "marks": 2,
+      "reference": "It may refer to a financial institution or the side of a river. Nearby words such as deposit or flood help determine the intended sense.",
+      "id": "ARC-A6-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Compare a scripted bot with a learned conversational model.",
+      "marks": 2,
+      "reference": "A scripted bot follows predefined responses or rules. A learned model uses training examples to handle varied inputs but can still misunderstand them.",
+      "id": "ARC-A6-15",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "A7": [
+    {
+      "text": "For equal-length numeric lists a and b, write a Python expression that adds corresponding elements. What does it give for [1, 2] and [3, 4]?",
+      "marks": 2,
+      "reference": "Use [x + y for x, y in zip(a, b)] or an equivalent indexed loop. The result is [4, 6].",
+      "id": "ARC-A7-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Using NumPy imported as np, find the mean and median of a = [2, 4, 9].",
+      "marks": 2,
+      "reference": "np.mean(a) gives 5. np.median(a) gives 4.",
+      "id": "ARC-A7-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "With matplotlib.pyplot imported as plt, give Python statements to draw a line from (2, 5) to (9, 10) and display it.",
+      "marks": 2,
+      "reference": "Use plt.plot([2, 9], [5, 10]) to supply x and y coordinates. Call plt.show() to display the plot.",
+      "id": "ARC-A7-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Using pandas imported as pd, read a local file called scores.csv and inspect column types and non-null counts.",
+      "marks": 2,
+      "reference": "Use df = pd.read_csv(\"scores.csv\"). Call df.info() to inspect the table.",
+      "id": "ARC-A7-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "An image array has shape (480, 640, 3) in height-width-channel order. Explain each dimension.",
+      "marks": 2,
+      "reference": "The image is 480 pixels high and 640 pixels wide. Each pixel has three channels.",
+      "id": "ARC-A7-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why use a virtual environment for a Python notebook project?",
+      "marks": 2,
+      "reference": "It keeps project packages separate from other environments. Different projects can use compatible package versions without changing one another’s dependencies.",
+      "id": "ARC-A7-18",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

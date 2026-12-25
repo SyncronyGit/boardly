@@ -52,8 +52,9 @@ export function Progress({
         </div>
         <Bar value={(100 * s.covered.size) / questionCount} />
         <small>
-          Each new question answered earns 10 XP once. Every 100 XP adds a
-          level. Score includes fully marked sets, including unverified marks.
+          Totals include optional extras. Each new question answered earns 10 XP
+          once. Every 100 XP adds a level. Score includes fully marked sets,
+          including unverified marks.
         </small>
         {data.length > 0 && (
           <details>

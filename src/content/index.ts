@@ -53,10 +53,11 @@ export async function questions(c: Chapter): Promise<Question[]> {
   });
   return list.default.map((q: Question) => ({
     ...q,
-    context:
-      q.source.kind === "sample" &&
-      c.subject === "English" &&
-      q.source.number.startsWith("8")
+    context: q.extra
+      ? q.context
+      : q.source.kind === "sample" &&
+          c.subject === "English" &&
+          q.source.number.startsWith("8")
         ? "About 50 words"
         : q.source.kind === "sample" && c.subject === "AI (417)"
           ? q.marks === 4
@@ -106,6 +107,8 @@ export const papers = [
     "15 MB",
   ],
   ["AI (417)", "2026/X/Artificial_Intelleigence.zip", "698 KB"],
+  ["Social Science", "2023/X/SOCIAL_SCIENCE.zip", "39 MB"],
+  ["Social Science", "2024/X/SOCIAL_SCIENCE.zip", "39 MB"],
   ["Social Science", "2025/X/087_Social_Science.zip", "55 MB"],
   ["Mathematics · Basic", "2025/X/241_Mathematics_Basic.zip", "50 MB"],
   ["Mathematics · Standard", "2025/X/041_Mathematics_Standard.zip", "55 MB"],
@@ -125,6 +128,8 @@ export const papers = [
 }));
 
 const schemes: Record<number, Record<string, string>> = {
+  2023: { "Social Science": "Social_Science_English_Medium" },
+  2024: { "Social Science": "Social_Science" },
   2025: {
     "Social Science": "Social%20Science",
     English: "English",
@@ -149,7 +154,7 @@ export function archives(q: Question) {
   );
   const name = schemes[year]?.[q.subject];
   if (!name || !paper) throw Error("Missing CBSE archive for " + q.id);
-  const dir = year === 2025 ? "Marking-Scheme" : "marking-scheme";
+  const dir = year < 2026 ? "Marking-Scheme" : "marking-scheme";
   return {
     paper,
     scheme:
@@ -164,6 +169,7 @@ export function archives(q: Question) {
 }
 export function citation(q: Question) {
   const s = q.source;
+  if (s.kind === "archive") return "Boardly archive · Original practice";
   if (s.kind === "original") return "Boardly original · Challenge";
   if (s.kind)
     return (
@@ -193,7 +199,7 @@ export function citation(q: Question) {
 export function supplement(q: Question) {
   const root = "https://cbseacademic.nic.in/web_material/";
   const s = q.source;
-  if (!s.kind || s.kind === "original") return;
+  if (!s.kind || s.kind === "original" || s.kind === "archive") return;
   if (s.kind === "bank")
     return {
       pdf: root + "QuestionBank/ClassX/EnglishX.pdf#page=" + s.page,

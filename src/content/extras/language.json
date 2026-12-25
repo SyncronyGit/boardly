@@ -1,0 +1,176 @@
+{
+  "L1": [
+    {
+      "text": "At first the repair café weighed every broken item it saved. After three months it also asked visitors what they had learnt to fix. Explain how its idea of success changed.",
+      "marks": 2,
+      "reference": "Initially it measured material kept out of waste. It later included visitors’ ability to repair things independently.",
+      "id": "ARC-L1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "The class planted the same seeds in two beds. One received more sun and more water. Its plants grew taller. Why is it unsafe to conclude that the extra water caused the difference?",
+      "marks": 2,
+      "reference": "Both sunlight and water changed. A comparison with equal sunlight would help isolate the effect of water.",
+      "id": "ARC-L1-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A library recorded 240 loans in April and 300 in May. In June it recorded 270. Describe the overall change and the peak.",
+      "marks": 2,
+      "reference": "May was the peak at 300 loans. June was 30 loans above April despite a decline from May.",
+      "id": "ARC-L1-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "The last ferry had left. Noor unfolded her map, turned it sideways, and began tracing the road along the shore. What do her actions suggest? Cite a detail.",
+      "marks": 2,
+      "reference": "She is looking for another way to reach her destination. Tracing the road shows she is considering a land route.",
+      "id": "ARC-L1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A poster says “Nine out of ten readers loved our magazine.” The small print says that ten volunteers from the magazine club replied. Identify two limitations.",
+      "marks": 2,
+      "reference": "Only ten people responded, so the sample is small. Club volunteers may already favour the magazine.",
+      "id": "ARC-L1-11",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "The school kept its oldest tree when the new hall was built. The plans show a curved wall. At noon the queue for lunch winds through a patch of cool shade. How do the last two details support the opening statement?",
+      "marks": 2,
+      "reference": "The curved wall suggests the building was designed around the tree. The shade shows a continuing benefit of preserving it.",
+      "id": "ARC-L1-12",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "L2": [
+    {
+      "text": "Report this the following day. Tina said, “I am preparing for a debate today.”",
+      "marks": 2,
+      "reference": "Change the tense and time reference. Tina said that she was preparing for a debate that day.",
+      "id": "ARC-L2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Report this request. Dev said to me, “Please help me with this graph.”",
+      "marks": 2,
+      "reference": "Use a request verb and adjust both pronouns. Dev asked me to help him with that graph.",
+      "id": "ARC-L2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Report this command. The coach said to the players, “Do not leave the field.”",
+      "marks": 2,
+      "reference": "Use a negative infinitive. The coach told the players not to leave the field.",
+      "id": "ARC-L2-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Report this question. I asked Nita, “Where did you find the keys?”",
+      "marks": 2,
+      "reference": "Use statement word order after where. I asked Nita where she had found the keys.",
+      "id": "ARC-L2-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Correct the agreement error. One of the chairs need repair.",
+      "marks": 2,
+      "reference": "The subject one is singular. One of the chairs needs repair.",
+      "id": "ARC-L2-15",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Correct the determiner. I have a little coins in my pocket.",
+      "marks": 2,
+      "reference": "Coins are countable. I have a few coins in my pocket.",
+      "id": "ARC-L2-17",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "L3": [
+    {
+      "text": "Write a 100–120 word letter to the municipal officer about overflowing bins outside your school. Give two effects and suggest a practical solution. Use a fictional address.",
+      "marks": 5,
+      "reference": "Use the formal layout, date, addresses, subject, salutation and close. Locate the bins and describe the recurring overflow. Explain two effects such as blocked paths and unpleasant smells. Request a practical measure such as more frequent collection. Use concise, accurate, courteous language throughout.",
+      "id": "ARC-L3-2",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Write a 100–120 word letter to the editor about the shortage of public reading spaces in your locality. Suggest two measures. Use fictional details.",
+      "marks": 5,
+      "reference": "Use addresses, date, specific subject, salutation and formal close. Identify who lacks a quiet place to read. Illustrate the problem with a relevant example. Suggest two measures such as longer library hours and a community reading room. Keep the argument coherent, accurate and polite.",
+      "id": "ARC-L3-4",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Write a 100–120 word letter to a bookseller enquiring about thirty dictionaries for the school library. Ask about the edition, discount and delivery.",
+      "marks": 5,
+      "reference": "Use the correct formal letter format. State the purpose and quantity needed. Request edition details and the price after a bulk discount. Ask about delivery costs and dates and request a reply. Use clear, grammatically accurate language.",
+      "id": "ARC-L3-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Write a 100–120 word complaint to the manager of a sports shop. Six of twenty racquets delivered to your school have damaged frames. Use fictional order details and propose a remedy.",
+      "marks": 5,
+      "reference": "Include addresses, date, subject, salutation and closing. Identify the order and the six defective items. Describe the damage and its effect on use. Request replacement or refund and give a reasonable time frame. Maintain a firm, courteous tone and correct expression.",
+      "id": "ARC-L3-8",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Write a 100–120 word analytical paragraph about travel to school. In 2024 the shares were bus 40%, walk 30%, cycle 20%, car 10%. In 2026 they were bus 35%, walk 25%, cycle 30%, car 10%.",
+      "marks": 5,
+      "reference": "Introduce the comparison of travel shares across two years. Identify the bus as the most common mode in both years. Explain the ten percentage point rise in cycling and its move ahead of walking. Note the declines in bus use and walking and the unchanged car share. Organise the paragraph clearly and avoid unsupported causes.",
+      "id": "ARC-L3-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Write a 100–120 word analytical paragraph comparing library loans. Fiction, science and biography recorded 180, 90 and 30 loans in Term 1 and 150, 120 and 60 in Term 2 respectively.",
+      "marks": 5,
+      "reference": "Identify the library and the two terms. Compare total loans of 300 and 330. Show that fiction remained highest despite a fall of 30. Compare the increase of 30 in each other category and the doubling of biography. Use accurate connected prose and end with an overall observation.",
+      "id": "ARC-L3-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ]
+}

@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { Selectors, type Selection, type Start } from "./Chapters";
 import { questions, subtitle } from "./content";
-import { Back } from "./ui";
+import { Back, Bar } from "./ui";
 import type { Attempt, Question } from "./engine";
 export function Practice({
   start,
@@ -18,7 +18,15 @@ export function Practice({
   choose,
   preset,
   full = false,
-}: { start: Start; preset?: string; full?: boolean } & Selection) {
+  extra = false,
+  covered,
+}: {
+  start: Start;
+  preset?: string;
+  extra?: boolean;
+  covered?: Set<string>;
+  full?: boolean;
+} & Selection) {
   const [poolData, setData] = useState<Question[]>([]);
   const [error, fail] = useState(false);
   useEffect(() => {
@@ -35,24 +43,33 @@ export function Practice({
       ignore = true;
     };
   }, [current]);
-  const bank = poolData.filter((q) => q.chapterId === current.id);
+  const bank = poolData.filter(
+    (q) => q.chapterId === current.id && !!q.extra === extra,
+  );
+  const done = current.ids
+    .slice(current.regularCount)
+    .filter((id) => covered?.has(id)).length;
+  const countInSet = extra ? current.extraCount : current.regularCount;
+  const challenges = extra ? current.extraChallenges : current.challenges;
   const [source, changeSource] = useState("All");
   const [format, changeFormat] = useState("All");
   const [year, setYear] = useState("All");
   const label = (q: Question) =>
-    q.source.kind === "sample"
-      ? "Sample papers"
-      : q.source.kind === "bank"
-        ? "Question banks"
-        : q.source.kind === "original"
-          ? "Boardly originals"
-          : "Board exams";
-  const [count, amount] = useState(full ? "all" : "5");
+    q.source.kind === "archive"
+      ? "Boardly archive"
+      : q.source.kind === "sample"
+        ? "Sample papers"
+        : q.source.kind === "bank"
+          ? "Question banks"
+          : q.source.kind === "original"
+            ? "Boardly originals"
+            : "Board exams";
+  const [count, amount] = useState(full && !extra ? "all" : "5");
   const [mode, setMode] = useState<Attempt["mode"]>("Practice");
   const [time, timer] = useState("0");
   const [marks, level] = useState(preset === "high" ? "Highest" : "Any");
   const [challenge, harder] = useState(
-    preset === "challenge" && current.challenges > 0,
+    preset === "challenge" && challenges > 0,
   );
   const [shuffle, mix] = useState(false);
   const eligible = bank
@@ -75,12 +92,21 @@ export function Practice({
     count === "all" ? pool.length : Math.min(pool.length, Number(count));
   function launch() {
     const items = [...pool];
+    if (extra && !shuffle && covered)
+      items.sort(
+        (a, b) => Number(covered.has(a.id)) - Number(covered.has(b.id)),
+      );
     if (shuffle)
       for (let i = items.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [items[i], items[j]] = [items[j], items[i]];
       }
-    start(current.title, items.slice(0, size), mode, Number(time));
+    start(
+      current.title + (extra ? " · Extras" : ""),
+      items.slice(0, size),
+      mode,
+      Number(time),
+    );
   }
   return (
     <div className="stack">
@@ -102,173 +128,218 @@ export function Practice({
       )}
       <section className="panel pad stack">
         <small>
-          {subtitle(current)} · {current.ids.length} question
-          {current.ids.length === 1 ? "" : "s"}
+          {subtitle(current)} · {countInSet} question
+          {countInSet === 1 ? "" : "s"}
         </small>
         <h2>{current.title}</h2>
         {current.note && <p className="notice">{current.note}</p>}
-        {error && (
-          <p role="alert">
-            Questions couldn’t load. Check your connection and reload.
-          </p>
-        )}
-        {!bank.length && !error && <p role="status">Loading questions…</p>}
-        {current.challenges > 0 && (
-          <label className="challengeOption">
-            <input
-              type="checkbox"
-              checked={challenge}
-              onChange={(e) => {
-                harder(e.target.checked);
-                level("Any");
-                setYear("All");
-              }}
-            />
-            <span>
-              Challenge set · {current.challenges}
-              <small className="block">
-                Boardly picks for analysis, application or multi-step work
+        <div className="practiceSwitch">
+          {extra ? (
+            <div className="flex-1 min-w-40">
+              <small>
+                {done} of {current.extraCount} extras answered
               </small>
-            </span>
-          </label>
-        )}
-        <div className="formgrid">
-          <label>
-            <Layers3 /> Source
-            <select
-              value={source}
-              onChange={(e) => {
-                changeSource(e.target.value);
-                changeFormat("All");
-                setYear("All");
-                level("Any");
-              }}
-            >
-              {["All", ...new Set(bank.map(label))].map((x) => (
-                <option key={x}>{x}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            Question type
-            <select
-              value={format}
-              onChange={(e) => {
-                changeFormat(e.target.value);
-                level("Any");
-              }}
-            >
-              {[
-                "All",
-                ...new Set(
-                  bank
-                    .filter((q) => source === "All" || label(q) === source)
-                    .map((q) => (q.options ? "MCQ" : "Written")),
-                ),
-              ].map((x) => (
-                <option key={x}>{x}</option>
-              ))}
-            </select>
-          </label>
-          {source === "Board exams" && (
-            <label>
-              Exam year
-              <select
-                value={year}
-                onChange={(e) => {
-                  setYear(e.target.value);
-                  level("Any");
-                }}
-              >
-                {[
-                  "All",
-                  ...new Set(
-                    bank.flatMap((q) => (q.source.kind ? [] : [q.source.year])),
-                  ),
-                ].map((x) => (
-                  <option key={x}>{x}</option>
-                ))}
-              </select>
-            </label>
+              <Bar value={done / current.extraCount} />
+            </div>
+          ) : (
+            <a className="button ghost" href={"#/extra/" + current.id}>
+              <Layers3 /> Extra questions <span>{current.extraCount}</span>
+            </a>
           )}
-          <label>
-            <ListChecks /> Questions
-            <select
-              value={size === pool.length ? "all" : count}
-              onChange={(e) => amount(e.target.value)}
-            >
-              {[1, 3, 5, 10, 15, 20]
-                .filter((n) => n < pool.length)
-                .map((n) => (
-                  <option key={n} value={n}>
-                    {n}
-                  </option>
-                ))}
-              <option value="all">All</option>
-            </select>
-          </label>
-          <label>
-            <ChevronDown /> Marks per question
-            <select value={marks} onChange={(e) => level(e.target.value)}>
-              {["Any", "Highest", ...values].map((x) => (
-                <option key={x}>{x}</option>
-              ))}
-            </select>
-          </label>
-          <label>
-            <Clock3 /> Timer
-            <select value={time} onChange={(e) => timer(e.target.value)}>
-              {[0, 5, 10, 15, 30, 60, 90].map((n) => (
-                <option key={n} value={n}>
-                  {n ? n + " minutes" : "Untimed"}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            <NotebookPen /> Mode
-            <select
-              value={mode}
-              onChange={(e) => setMode(e.target.value as Attempt["mode"])}
-            >
-              <option>Practice</option>
-              <option>Exam</option>
-            </select>
-          </label>
-          <label>
-            <Shuffle /> Shuffle questions
-            <input
-              type="checkbox"
-              checked={shuffle}
-              onChange={(e) => mix(e.target.checked)}
-            />
-          </label>
+          {extra && current.regularCount > 0 && (
+            <a className="button ghost" href={"#/chapter/" + current.id}>
+              Regular practice
+            </a>
+          )}
         </div>
-        <p>
-          {mode === "Practice"
-            ? "Check MCQs as you go. Higher marks come first unless you shuffle."
-            : "Review your work after submission."}{" "}
-          {bank.length > 0 &&
-            (pool.length === 1
-              ? "1 question matches your choices."
-              : pool.length + " questions match your choices.")}
-        </p>
-        <button
-          className="primary button self-start"
-          disabled={!size}
-          onClick={launch}
-        >
-          {!bank.length
-            ? error
-              ? "Unavailable"
-              : "Loading…"
-            : full && size === current.ids.length
-              ? "Start practice"
-              : size
-                ? "Start " + size + (size === 1 ? " question" : " questions")
-                : "No matching questions"}{" "}
-          <ArrowRight />
-        </button>
+        {extra && (
+          <small>
+            {current.pastExtras > 0 && (
+              <>{current.pastExtras} past exam questions · </>
+            )}
+            {current.extraCount - current.pastExtras} original Boardly archive
+            exercises.{" "}
+            {current.pastExtras > 0 &&
+              "Choose Board exams under Source for exam questions only."}
+          </small>
+        )}
+        {!countInSet ? (
+          <p>
+            This chapter currently has extra practice only. Open Extra questions
+            to begin.
+          </p>
+        ) : (
+          <>
+            {error && (
+              <p role="alert">
+                Questions couldn’t load. Check your connection and reload.
+              </p>
+            )}
+            {!bank.length && !error && <p role="status">Loading questions…</p>}
+            {challenges > 0 && (
+              <label className="challengeOption">
+                <input
+                  type="checkbox"
+                  checked={challenge}
+                  onChange={(e) => {
+                    harder(e.target.checked);
+                    level("Any");
+                    setYear("All");
+                  }}
+                />
+                <span>
+                  Challenge set · {challenges}
+                  <small className="block">
+                    Boardly picks for analysis, application or multi-step work
+                  </small>
+                </span>
+              </label>
+            )}
+            <div className="formgrid">
+              <label>
+                <Layers3 /> Source
+                <select
+                  value={source}
+                  onChange={(e) => {
+                    changeSource(e.target.value);
+                    changeFormat("All");
+                    setYear("All");
+                    level("Any");
+                  }}
+                >
+                  {["All", ...new Set(bank.map(label))].map((x) => (
+                    <option key={x}>{x}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                Question type
+                <select
+                  value={format}
+                  onChange={(e) => {
+                    changeFormat(e.target.value);
+                    level("Any");
+                  }}
+                >
+                  {[
+                    "All",
+                    ...new Set(
+                      bank
+                        .filter((q) => source === "All" || label(q) === source)
+                        .map((q) => (q.options ? "MCQ" : "Written")),
+                    ),
+                  ].map((x) => (
+                    <option key={x}>{x}</option>
+                  ))}
+                </select>
+              </label>
+              {source === "Board exams" && (
+                <label>
+                  Exam year
+                  <select
+                    value={year}
+                    onChange={(e) => {
+                      setYear(e.target.value);
+                      level("Any");
+                    }}
+                  >
+                    {[
+                      "All",
+                      ...new Set(
+                        bank.flatMap((q) =>
+                          q.source.kind ? [] : [q.source.year],
+                        ),
+                      ),
+                    ].map((x) => (
+                      <option key={x}>{x}</option>
+                    ))}
+                  </select>
+                </label>
+              )}
+              <label>
+                <ListChecks /> Questions
+                <select
+                  value={size === pool.length ? "all" : count}
+                  onChange={(e) => amount(e.target.value)}
+                >
+                  {[1, 3, 5, 10, 15, 20]
+                    .filter((n) => n < pool.length)
+                    .map((n) => (
+                      <option key={n} value={n}>
+                        {n}
+                      </option>
+                    ))}
+                  <option value="all">All</option>
+                </select>
+              </label>
+              <label>
+                <ChevronDown /> Marks per question
+                <select value={marks} onChange={(e) => level(e.target.value)}>
+                  {["Any", "Highest", ...values].map((x) => (
+                    <option key={x}>{x}</option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                <Clock3 /> Timer
+                <select value={time} onChange={(e) => timer(e.target.value)}>
+                  {[0, 5, 10, 15, 30, 60, 90].map((n) => (
+                    <option key={n} value={n}>
+                      {n ? n + " minutes" : "Untimed"}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label>
+                <NotebookPen /> Mode
+                <select
+                  value={mode}
+                  onChange={(e) => setMode(e.target.value as Attempt["mode"])}
+                >
+                  <option>Practice</option>
+                  <option>Exam</option>
+                </select>
+              </label>
+              <label>
+                <Shuffle /> Shuffle questions
+                <input
+                  type="checkbox"
+                  checked={shuffle}
+                  onChange={(e) => mix(e.target.checked)}
+                />
+              </label>
+            </div>
+            <p>
+              {extra
+                ? "Unanswered questions come first unless you shuffle."
+                : mode === "Practice"
+                  ? "Check MCQs as you go. Higher marks come first unless you shuffle."
+                  : "Review your work after submission."}{" "}
+              {bank.length > 0 &&
+                (pool.length === 1
+                  ? "1 question matches your choices."
+                  : pool.length + " questions match your choices.")}
+            </p>
+            <button
+              className="primary button self-start"
+              disabled={!size}
+              onClick={launch}
+            >
+              {!bank.length
+                ? error
+                  ? "Unavailable"
+                  : "Loading…"
+                : full && size === countInSet
+                  ? "Start practice"
+                  : size
+                    ? "Start " +
+                      size +
+                      (size === 1 ? " question" : " questions")
+                    : "No matching questions"}{" "}
+              <ArrowRight />
+            </button>
+          </>
+        )}
       </section>
     </div>
   );

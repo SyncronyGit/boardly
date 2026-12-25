@@ -1,0 +1,711 @@
+{
+  "V1": [
+    {
+      "text": "How does the title capture the poem’s central idea?",
+      "marks": 3,
+      "reference": "The tiny quantity of snow suggests something easily overlooked. Its effect shows how little it can take to redirect attention. The modest title fits the quiet scale of the recovery.",
+      "id": "ARC-V1-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How do the two stanzas divide the experience?",
+      "marks": 2,
+      "reference": "The first presents a small physical incident. The second describes its emotional effect.",
+      "id": "ARC-V1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is the choice of bird and tree striking?",
+      "marks": 2,
+      "reference": "A crow and a poisonous tree may suggest gloom. Here they unexpectedly contribute to a better mood.",
+      "id": "ARC-V1-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What can we infer about the speaker before the incident?",
+      "marks": 2,
+      "reference": "The speaker has been regretting the day. The precise reason is left unstated.",
+      "id": "ARC-V1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which word best describes the scale of the speaker’s claim at the end?",
+      "marks": 1,
+      "options": [
+        "Despairing",
+        "Threatening",
+        "Triumphant",
+        "Modest"
+      ],
+      "correct": 3,
+      "reference": "The speaker recovers part of one day and makes no claim about a permanent cure.",
+      "id": "ARC-V1-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which rhyme pattern describes the first stanza?",
+      "marks": 1,
+      "options": [
+        "AAAA",
+        "AABB",
+        "ABBA",
+        "ABAB"
+      ],
+      "correct": 3,
+      "reference": "Alternate lines rhyme, giving the incident a light rhythm.",
+      "id": "ARC-V1-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V2": [
+    {
+      "text": "How does the movement from the opening to the ending broaden the warning?",
+      "marks": 3,
+      "reference": "The speaker begins with rival predictions. A preference for fire gives way to recognition of ice. Opposite emotions can have equally destructive consequences.",
+      "id": "ARC-V2-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why are the two images effective opposites?",
+      "marks": 2,
+      "reference": "Fire suggests heat and uncontrolled appetite. Ice suggests emotional coldness and hostility.",
+      "id": "ARC-V2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What kind of evidence does the speaker use to assess the two predictions?",
+      "marks": 2,
+      "reference": "Personal experience of wanting informs the first view. Familiarity with hatred informs the second.",
+      "id": "ARC-V2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Illustrate the symbolism with an everyday conflict.",
+      "marks": 2,
+      "reference": "Unchecked desire for status might drive friends into rivalry. Cold resentment might prevent either friend from making peace.",
+      "id": "ARC-V2-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the effect of imagining a second destruction of the world?",
+      "marks": 1,
+      "options": [
+        "It provides a date for the event",
+        "It lets the speaker consider both dangers",
+        "It guarantees the world will recover",
+        "It disproves the first possibility"
+      ],
+      "correct": 1,
+      "reference": "The hypothetical second ending gives hatred its own place in the argument.",
+      "id": "ARC-V2-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How is the tone of the ending best described?",
+      "marks": 1,
+      "options": [
+        "Formal and ceremonial",
+        "Ecstatic",
+        "Wry and understated",
+        "Panicked"
+      ],
+      "correct": 2,
+      "reference": "The speaker discusses total destruction in unexpectedly restrained language.",
+      "id": "ARC-V2-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V3": [
+    {
+      "text": "Explain the shift in the poem’s final scene.",
+      "marks": 3,
+      "reference": "Daytime crowds give way to sounds of night patrols. The animal turns his attention upwards. The open sky suggests a freedom beyond the bars.",
+      "id": "ARC-V3-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does the contrast between stripes and concrete contribute to the poem?",
+      "marks": 2,
+      "reference": "The striking stripes suggest the vivid life of a wild creature. The bare enclosure emphasises the poverty of its surroundings.",
+      "id": "ARC-V3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does the poet imagine a hunt near water?",
+      "marks": 2,
+      "reference": "It shows the tiger exercising skill and instinct. That freedom makes his limited movement in captivity more painful.",
+      "id": "ARC-V3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can silence express anger here?",
+      "marks": 2,
+      "reference": "The tiger’s soft movements make little sound. Repeated pacing indicates restless energy that has no outlet.",
+      "id": "ARC-V3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which pair best describes the tiger’s movement in the cage?",
+      "marks": 1,
+      "options": [
+        "Powerful but restricted",
+        "Playful and sociable",
+        "Lazy and carefree",
+        "Weak and stumbling"
+      ],
+      "correct": 0,
+      "reference": "Short repeated steps confine the energy of a powerful animal.",
+      "id": "ARC-V3-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which device links the tiger’s bright eyes with the night sky?",
+      "marks": 1,
+      "options": [
+        "A historical allusion",
+        "A spoken dialogue",
+        "Comic exaggeration",
+        "Repeated description"
+      ],
+      "correct": 3,
+      "reference": "The same quality of brightness connects the captive animal to the distant stars.",
+      "id": "ARC-V3-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V4": [
+    {
+      "text": "How does the speaker parody an expert guide?",
+      "marks": 3,
+      "reference": "The speaker addresses readers directly and lists distinguishing features. Calm confidence persists through absurdly dangerous encounters. The gap between helpful form and impossible advice makes the parody work.",
+      "id": "ARC-V4-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What makes the poem’s identification advice impractical?",
+      "marks": 2,
+      "reference": "The observer often has to experience an attack first. Recognition comes too late to be useful, which creates the joke.",
+      "id": "ARC-V4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is the bear’s embrace comic?",
+      "marks": 2,
+      "reference": "An embrace normally suggests affection. The apparently friendly gesture here spells danger.",
+      "id": "ARC-V4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How is the last animal a change from earlier examples?",
+      "marks": 2,
+      "reference": "Earlier creatures reveal themselves by dramatic actions. The chameleon is identified through its apparent absence.",
+      "id": "ARC-V4-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which animal is identified by a tawny coat and a roar?",
+      "marks": 1,
+      "options": [
+        "Bengal tiger",
+        "Asian lion",
+        "Leopard",
+        "Bear"
+      ],
+      "correct": 1,
+      "reference": "Asian lion.",
+      "id": "ARC-V4-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which animal is linked with a grin?",
+      "marks": 1,
+      "options": [
+        "Chameleon",
+        "Hyena",
+        "Leopard",
+        "Crocodile"
+      ],
+      "correct": 1,
+      "reference": "Hyena.",
+      "id": "ARC-V4-2",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V5": [
+    {
+      "text": "What responsibility does the speaker connect with growing up?",
+      "marks": 3,
+      "reference": "People form attachments to things they possess. They must learn to face the possibility of losing them. Recovery involves finding the strength to continue.",
+      "id": "ARC-V5-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does the ball’s movement contrast with the boy’s reaction?",
+      "marks": 2,
+      "reference": "The ball bounces freely away. The boy becomes still as he realises it is gone.",
+      "id": "ARC-V5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might an adult underestimate this grief?",
+      "marks": 2,
+      "reference": "An adult may see an inexpensive toy. For the child it carries a history of experiences.",
+      "id": "ARC-V5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does the observer’s restraint suggest about sympathy?",
+      "marks": 2,
+      "reference": "The observer understands the depth of the loss. Giving the boy room to process it is presented as a form of care.",
+      "id": "ARC-V5-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does the speaker refrain from offering money?",
+      "marks": 1,
+      "options": [
+        "The shop has closed",
+        "The boy has requested solitude aloud",
+        "A replacement cannot restore the same memories",
+        "The boy already has a new ball"
+      ],
+      "correct": 2,
+      "reference": "The speaker understands the difference between market price and personal value.",
+      "id": "ARC-V5-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which description best fits the boy immediately after the loss?",
+      "marks": 1,
+      "options": [
+        "Angry with another child",
+        "Eager to buy a replacement",
+        "Motionless and shaken",
+        "Relieved and amused"
+      ],
+      "correct": 2,
+      "reference": "He stands staring after the lost object, absorbed in grief.",
+      "id": "ARC-V5-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V6": [
+    {
+      "text": "What is ironic about the final concern over nagging?",
+      "marks": 3,
+      "reference": "The speaker worries that others may think Amanda is being nagged. The complaint itself continues the pattern of criticism. The speaker overlooks the possible cause of the child’s withdrawal.",
+      "id": "ARC-V6-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What do the repeated instructions suggest about daily life?",
+      "marks": 2,
+      "reference": "Small parts of Amanda’s behaviour are closely supervised. She has little uninterrupted time to herself.",
+      "id": "ARC-V6-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why might the fantasy of being an orphan be misunderstood if read literally?",
+      "marks": 2,
+      "reference": "The imagined scene stresses freedom and silence. It expresses frustration with supervision and does not establish her actual family circumstances.",
+      "id": "ARC-V6-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does the rhythm change between the two voices?",
+      "marks": 2,
+      "reference": "Questions and commands give the adult voice a clipped urgency. The imagined scenes unfold more gently, mirroring Amanda’s wish for peace.",
+      "id": "ARC-V6-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What do the bracketed stanzas mainly convey?",
+      "marks": 1,
+      "options": [
+        "Instructions from a teacher",
+        "The adult’s public speech",
+        "Amanda’s private thoughts",
+        "The account of a second family"
+      ],
+      "correct": 2,
+      "reference": "The visual break marks a shift from commands to the child’s imagined world.",
+      "id": "ARC-V6-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does Amanda change in the tower story?",
+      "marks": 1,
+      "options": [
+        "She plans to keep her hair up",
+        "She invites a crowd inside",
+        "She climbs down a rope",
+        "She builds a new tower"
+      ],
+      "correct": 0,
+      "reference": "Amanda wants the solitude of the tower and has no wish for a rescuer to join her.",
+      "id": "ARC-V6-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V7": [
+    {
+      "text": "Support a reading of the poem as a struggle for freedom.",
+      "marks": 3,
+      "reference": "The enclosed space restricts natural growth. The trees work together against physical barriers. The return to the forest suggests reclaiming a place to flourish.",
+      "id": "ARC-V7-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why is the opening image of the forest puzzling?",
+      "marks": 2,
+      "reference": "A forest normally contains trees. Here it is empty while trees are confined indoors.",
+      "id": "ARC-V7-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does the comparison with patients suggest both weakness and hope?",
+      "marks": 2,
+      "reference": "The cramped branches move awkwardly like recovering people. Leaving confinement offers the possibility of renewed life.",
+      "id": "ARC-V7-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is striking about the speaker’s letters?",
+      "marks": 2,
+      "reference": "The departure is transforming the surroundings. The speaker barely mentions this extraordinary event, suggesting silence or detachment.",
+      "id": "ARC-V7-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the speaker doing during the departure?",
+      "marks": 1,
+      "options": [
+        "Cutting branches",
+        "Planting saplings",
+        "Writing letters",
+        "Calling neighbours"
+      ],
+      "correct": 2,
+      "reference": "The domestic activity continues beside the extraordinary movement of the trees.",
+      "id": "ARC-V7-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which device gives the trees the power to act deliberately?",
+      "marks": 1,
+      "options": [
+        "Direct quotation",
+        "An acronym",
+        "Personification",
+        "A pun"
+      ],
+      "correct": 2,
+      "reference": "They struggle and move like beings determined to leave confinement.",
+      "id": "ARC-V7-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V8": [
+    {
+      "text": "Why is the comparison an extended metaphor?",
+      "marks": 2,
+      "reference": "The fog is given a cat’s features without an explicit comparison word. The image continues through arrival, stillness and departure.",
+      "id": "ARC-V8-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does the poet suggest silence through imagery?",
+      "marks": 2,
+      "reference": "Small soft feet suggest a noiseless approach. The animal remains still as it surveys the scene.",
+      "id": "ARC-V8-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Describe what the reader sees from the fog’s imagined viewpoint.",
+      "marks": 2,
+      "reference": "The viewpoint seems elevated above the harbour. It also takes in the built-up city, widening the scene.",
+      "id": "ARC-V8-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How do the poem’s length and ending suit its subject?",
+      "marks": 2,
+      "reference": "The compact form suggests a brief visit. The quick final movement leaves the scene as quietly as it began.",
+      "id": "ARC-V8-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which statement best explains the form of the poem?",
+      "marks": 1,
+      "options": [
+        "A regular refrain imitates thunder",
+        "Rhyming couplets tell a long story",
+        "A strict sonnet develops an argument",
+        "Free verse follows the movement of the fog"
+      ],
+      "correct": 3,
+      "reference": "Short lines without a fixed rhyme scheme allow a quiet arrival, pause and departure.",
+      "id": "ARC-V8-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What happens in the closing movement?",
+      "marks": 1,
+      "options": [
+        "The fog hardens into ice",
+        "The fog moves on",
+        "A cat chases the fog",
+        "The city disappears forever"
+      ],
+      "correct": 1,
+      "reference": "The departure completes the comparison with a restless, independent animal.",
+      "id": "ARC-V8-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V9": [
+    {
+      "text": "Does Custard have to be fearless to be brave? Explain.",
+      "marks": 3,
+      "reference": "His repeated request for safety suggests real anxiety. He still acts to protect the household when danger comes. Courage can therefore be judged by action even when fear exists.",
+      "id": "ARC-V9-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does the dragon’s appearance create an expectation?",
+      "marks": 2,
+      "reference": "Fierce teeth and sharp features suggest a formidable fighter. His wish for safety comically contradicts that image.",
+      "id": "ARC-V9-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does the pirate’s arrival reveal about the household?",
+      "marks": 2,
+      "reference": "The supposedly brave residents flee or hide. The supposedly timid dragon responds decisively.",
+      "id": "ARC-V9-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does the poet create a playful sound?",
+      "marks": 2,
+      "reference": "Rhyming names make the characters memorable. Repeated lines and invented sounds add a bouncing, comic rhythm.",
+      "id": "ARC-V9-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Who actually confronts the pirate?",
+      "marks": 1,
+      "options": [
+        "Custard",
+        "Belinda",
+        "Blink",
+        "Ink"
+      ],
+      "correct": 0,
+      "reference": "The dragon attacks while the others seek safety.",
+      "id": "ARC-V9-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What happens to the others’ claims after the danger passes?",
+      "marks": 1,
+      "options": [
+        "They leave the house immediately",
+        "They all ask for cages",
+        "They explain why they could have been braver",
+        "They refuse to speak again"
+      ],
+      "correct": 2,
+      "reference": "Their excuses restore the comic gap between self-image and behaviour.",
+      "id": "ARC-V9-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "V10": [
+    {
+      "text": "How does the final stanza shift the discussion?",
+      "marks": 3,
+      "reference": "A personal disagreement becomes a question about human love generally. The speaker invokes religious authority. The ending challenges the possibility of affection completely independent of appearance.",
+      "id": "ARC-V10-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain the image of hair as a defensive wall.",
+      "marks": 2,
+      "reference": "The hair surrounds and frames the face. Its beauty may prevent admirers from seeing the person within.",
+      "id": "ARC-V10-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does Anne suggest changing her hair colour?",
+      "marks": 2,
+      "reference": "She treats an admired feature as something temporary and changeable. She hopes a change could redirect attention to her character.",
+      "id": "ARC-V10-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What limitation might there be in Anne’s proposal?",
+      "marks": 2,
+      "reference": "A different colour changes only another outward feature. Admirers could remain preoccupied with appearance.",
+      "id": "ARC-V10-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Who, according to the final speaker’s account, can love a person solely for the self?",
+      "marks": 1,
+      "options": [
+        "Any stranger",
+        "Every young admirer",
+        "A hairdresser",
+        "God"
+      ],
+      "correct": 3,
+      "reference": "The reported religious view reserves completely selfless appreciation for the divine.",
+      "id": "ARC-V10-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which form allows the poem to present competing views of love?",
+      "marks": 1,
+      "options": [
+        "A conversation",
+        "A set of instructions",
+        "A travel diary",
+        "A news report"
+      ],
+      "correct": 0,
+      "reference": "Anne can challenge the first speaker before the closing response.",
+      "id": "ARC-V10-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

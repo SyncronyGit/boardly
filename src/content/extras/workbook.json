@@ -1,0 +1,702 @@
+{
+  "W1": [
+    {
+      "text": "Report this later. Lencho said, “I need help today.”",
+      "marks": 2,
+      "reference": "Use a past reporting clause and shift the pronoun and tense. Lencho said that he needed help that day.",
+      "id": "ARC-W1-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "In two sentences, explain the difference between a shower and a downpour.",
+      "marks": 2,
+      "reference": "A shower is usually a short period of rain. A downpour is a spell of heavy rain.",
+      "id": "ARC-W1-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. By the time the rain began, dark clouds ___ above the hill.",
+      "marks": 1,
+      "options": [
+        "will gather",
+        "are gathering",
+        "had gathered",
+        "gather"
+      ],
+      "correct": 2,
+      "reference": "By the time the rain began, dark clouds had gathered above the hill.",
+      "id": "ARC-W1-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. If the forecast is correct, dark clouds ___ tomorrow.",
+      "marks": 1,
+      "options": [
+        "will gather",
+        "are gathering",
+        "had gathered",
+        "gather"
+      ],
+      "correct": 0,
+      "reference": "If the forecast is correct, dark clouds will gather tomorrow.",
+      "id": "ARC-W1-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Rewrite in the passive voice. The hailstones destroyed the crop.",
+      "marks": 1,
+      "reference": "The crop was destroyed by the hailstones.",
+      "id": "ARC-W1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. Look at the sky! Clouds ___ right now.",
+      "marks": 1,
+      "options": [
+        "gather",
+        "will gather",
+        "had gathered",
+        "are gathering"
+      ],
+      "correct": 3,
+      "reference": "Look at the sky! Clouds are gathering right now.",
+      "id": "ARC-W1-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W2": [
+    {
+      "text": "Correct the agreement error. Each of the guests were seated.",
+      "marks": 2,
+      "reference": "Each is singular. Each of the guests was seated.",
+      "id": "ARC-W2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Change to indirect speech. The guide told us, “Please stand for the anthem.”",
+      "marks": 2,
+      "reference": "Use a reporting verb expressing a request. The guide asked us to stand for the anthem.",
+      "id": "ARC-W2-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Make a noun from “equal” and use it in a sentence about rights.",
+      "marks": 2,
+      "reference": "The noun is equality. For example, the constitution guarantees equality before the law.",
+      "id": "ARC-W2-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. The people celebrated their hard-won ___.",
+      "marks": 1,
+      "options": [
+        "freedom",
+        "freely",
+        "freed",
+        "free"
+      ],
+      "correct": 0,
+      "reference": "The people celebrated their hard-won freedom.",
+      "id": "ARC-W2-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. The country hoped to be ___ from discrimination.",
+      "marks": 1,
+      "options": [
+        "freedom",
+        "freely",
+        "free",
+        "freed"
+      ],
+      "correct": 2,
+      "reference": "The country hoped to be free from discrimination.",
+      "id": "ARC-W2-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Complete the sentence. The visitors could move ___ through the square.",
+      "marks": 1,
+      "options": [
+        "free",
+        "freedom",
+        "freely",
+        "freed"
+      ],
+      "correct": 2,
+      "reference": "The visitors could move freely through the square.",
+      "id": "ARC-W2-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W3": [
+    {
+      "text": "Edit the verb form. The clouds had began to gather.",
+      "marks": 2,
+      "reference": "The past perfect requires a past participle. The clouds had begun to gather.",
+      "id": "ARC-W3-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Write a two-sentence prediction using “might” and “will” to show different degrees of certainty.",
+      "marks": 2,
+      "reference": "Use might for a possibility, for example, the wind might change. Use will for a confident prediction, for example, the crew will check the forecast.",
+      "id": "ARC-W3-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best connector. The pilot turned back ___ the storm blocked his route.",
+      "marks": 1,
+      "options": [
+        "because",
+        "until",
+        "unless",
+        "although"
+      ],
+      "correct": 0,
+      "reference": "The pilot turned back because the storm blocked his route.",
+      "id": "ARC-W3-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best connector. He reached the airport safely ___ the weather was terrible.",
+      "marks": 1,
+      "options": [
+        "unless",
+        "because",
+        "although",
+        "until"
+      ],
+      "correct": 2,
+      "reference": "He reached the airport safely although the weather was terrible.",
+      "id": "ARC-W3-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best connector. The crew stayed on board ___ the doors finally opened.",
+      "marks": 1,
+      "options": [
+        "because",
+        "although",
+        "until",
+        "unless"
+      ],
+      "correct": 2,
+      "reference": "The crew stayed on board until the doors finally opened.",
+      "id": "ARC-W3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best connector. You cannot take off ___ the runway is clear.",
+      "marks": 1,
+      "options": [
+        "because",
+        "unless",
+        "until",
+        "although"
+      ],
+      "correct": 1,
+      "reference": "You cannot take off unless the runway is clear.",
+      "id": "ARC-W3-2",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W4": [
+    {
+      "text": "Report the question. Anne asked me, “Do you keep a diary?”",
+      "marks": 2,
+      "reference": "Introduce the yes-or-no question with if or whether. Anne asked me if I kept a diary.",
+      "id": "ARC-W4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Correct the tense. I have started my diary last Monday.",
+      "marks": 2,
+      "reference": "A finished past time calls for the simple past. I started my diary last Monday.",
+      "id": "ARC-W4-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Write a two-sentence diary entry that moves from an event to a feeling.",
+      "marks": 2,
+      "reference": "Name a specific event in the first person, for example, I read my essay aloud today. Reflect on a feeling, for example, I felt relieved when the class laughed with me.",
+      "id": "ARC-W4-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose a determiner to fit the sentence. Please put ___ two notebooks on the desk.",
+      "marks": 1,
+      "options": [
+        "every",
+        "these",
+        "much",
+        "many"
+      ],
+      "correct": 1,
+      "reference": "Please put these two notebooks on the desk.",
+      "id": "ARC-W4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose a determiner to fit the sentence. How ___ pages are left in the diary?",
+      "marks": 1,
+      "options": [
+        "much",
+        "these",
+        "every",
+        "many"
+      ],
+      "correct": 3,
+      "reference": "How many pages are left in the diary?",
+      "id": "ARC-W4-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose a determiner to fit the sentence. How ___ time do we have before class?",
+      "marks": 1,
+      "options": [
+        "much",
+        "many",
+        "these",
+        "every"
+      ],
+      "correct": 0,
+      "reference": "How much time do we have before class?",
+      "id": "ARC-W4-2",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W7": [
+    {
+      "text": "Form an adjective from “tradition” and use it to describe food.",
+      "marks": 2,
+      "reference": "Traditional is the adjective. For example, the baker prepared traditional bread.",
+      "id": "ARC-W7-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Write one sentence appealing to sight and another to smell in a bakery.",
+      "marks": 2,
+      "reference": "A visual detail could describe the golden crust on a loaf. A second sentence could evoke the warm smell of fresh bread.",
+      "id": "ARC-W7-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the preposition. The bridge stretches ___ the river from bank to bank.",
+      "marks": 1,
+      "options": [
+        "between",
+        "from",
+        "across",
+        "during"
+      ],
+      "correct": 2,
+      "reference": "The bridge stretches across the river from bank to bank.",
+      "id": "ARC-W7-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the preposition. A path runs ___ the two cottages.",
+      "marks": 1,
+      "options": [
+        "during",
+        "from",
+        "between",
+        "across"
+      ],
+      "correct": 2,
+      "reference": "A path runs between the two cottages.",
+      "id": "ARC-W7-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the preposition. The estate stays green ___ the rainy season.",
+      "marks": 1,
+      "options": [
+        "across",
+        "between",
+        "from",
+        "during"
+      ],
+      "correct": 3,
+      "reference": "The estate stays green during the rainy season.",
+      "id": "ARC-W7-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Join with a relative clause. We visited a village. It is famous for pottery.",
+      "marks": 1,
+      "reference": "We visited a village that is famous for pottery.",
+      "id": "ARC-W7-5",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W8": [
+    {
+      "text": "Correct the pronoun. The otter balanced the ball on it’s nose.",
+      "marks": 2,
+      "reference": "A possessive pronoun here takes no apostrophe. The otter balanced the ball on its nose.",
+      "id": "ARC-W8-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Report the instruction. The attendant said to the passenger, “Keep the box upright.”",
+      "marks": 2,
+      "reference": "Use an instruction verb followed by an object and infinitive. The attendant told the passenger to keep the box upright.",
+      "id": "ARC-W8-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. The otter likes to ___ in water.",
+      "marks": 1,
+      "options": [
+        "played",
+        "play",
+        "plays",
+        "playing"
+      ],
+      "correct": 1,
+      "reference": "The otter likes to play in water.",
+      "id": "ARC-W8-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. The otter spent an hour ___ with a ball.",
+      "marks": 1,
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "played"
+      ],
+      "correct": 2,
+      "reference": "The otter spent an hour playing with a ball.",
+      "id": "ARC-W8-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Replace the phrase “again and again” with one adverb. Mij tried again and again.",
+      "marks": 1,
+      "reference": "Mij tried repeatedly.",
+      "id": "ARC-W8-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. The otter ___ with the ball yesterday.",
+      "marks": 1,
+      "options": [
+        "played",
+        "playing",
+        "play",
+        "plays"
+      ],
+      "correct": 0,
+      "reference": "The otter played with the ball yesterday.",
+      "id": "ARC-W8-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W9": [
+    {
+      "text": "Report the question. The passenger asked the driver, “When will we arrive?”",
+      "marks": 2,
+      "reference": "Retain when and use statement word order. The passenger asked the driver when they would arrive.",
+      "id": "ARC-W9-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Correct the verb. Neither the driver nor the passengers was late.",
+      "marks": 2,
+      "reference": "The nearer subject is plural. Neither the driver nor the passengers were late.",
+      "id": "ARC-W9-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Use “first” and “finally” to describe two stages in planning a bus trip.",
+      "marks": 2,
+      "reference": "First, I checked the timetable. Finally, I set aside the fare.",
+      "id": "ARC-W9-8",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct word. The children went to the village ___ to enjoy the rides.",
+      "marks": 1,
+      "options": [
+        "receipt",
+        "route",
+        "fare",
+        "fair"
+      ],
+      "correct": 3,
+      "reference": "The children went to the village fair to enjoy the rides.",
+      "id": "ARC-W9-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct word. The shopkeeper gave her a printed ___ as proof of payment.",
+      "marks": 1,
+      "options": [
+        "fair",
+        "fare",
+        "route",
+        "receipt"
+      ],
+      "correct": 3,
+      "reference": "The shopkeeper gave her a printed receipt as proof of payment.",
+      "id": "ARC-W9-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct word. Valli saved the exact bus ___.",
+      "marks": 1,
+      "options": [
+        "receipt",
+        "fare",
+        "route",
+        "fair"
+      ],
+      "correct": 1,
+      "reference": "Valli saved the exact bus fare.",
+      "id": "ARC-W9-1",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W10": [
+    {
+      "text": "Give an antonym for “temporary” and use it in a sentence.",
+      "marks": 2,
+      "reference": "Permanent is an antonym. For example, the library has found a permanent home.",
+      "id": "ARC-W10-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Edit the sentence. Everyone have a different memory of the village.",
+      "marks": 2,
+      "reference": "Everyone takes a singular verb. Everyone has a different memory of the village.",
+      "id": "ARC-W10-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best word. The loss filled the family with deep ___.",
+      "marks": 1,
+      "options": [
+        "grieved",
+        "grieving",
+        "grieve",
+        "grief"
+      ],
+      "correct": 3,
+      "reference": "The loss filled the family with deep grief.",
+      "id": "ARC-W10-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best word. People need time to ___ after a loss.",
+      "marks": 1,
+      "options": [
+        "grieving",
+        "grief",
+        "grieved",
+        "grieve"
+      ],
+      "correct": 3,
+      "reference": "People need time to grieve after a loss.",
+      "id": "ARC-W10-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Change to the passive voice. The teacher offered wise advice.",
+      "marks": 1,
+      "reference": "Wise advice was offered by the teacher.",
+      "id": "ARC-W10-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the best word. A neighbour comforted the ___ family.",
+      "marks": 1,
+      "options": [
+        "grief",
+        "grieving",
+        "grieve",
+        "grieved"
+      ],
+      "correct": 1,
+      "reference": "A neighbour comforted the grieving family.",
+      "id": "ARC-W10-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "W11": [
+    {
+      "text": "Report the statement. Natalya said, “These fields belong to us.”",
+      "marks": 2,
+      "reference": "Adjust the demonstrative and pronoun for a later account elsewhere. Natalya said that those fields belonged to them.",
+      "id": "ARC-W11-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Punctuate as direct speech. he asked are you certain",
+      "marks": 2,
+      "reference": "Capitalise the opening words and separate the reporting clause. He asked, “Are you certain?”",
+      "id": "ARC-W11-7",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. The neighbours often ___ about the boundary.",
+      "marks": 1,
+      "options": [
+        "argued",
+        "argue",
+        "arguing",
+        "argument"
+      ],
+      "correct": 1,
+      "reference": "The neighbours often argue about the boundary.",
+      "id": "ARC-W11-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. They ___ for an hour yesterday.",
+      "marks": 1,
+      "options": [
+        "arguing",
+        "argument",
+        "argue",
+        "argued"
+      ],
+      "correct": 3,
+      "reference": "They argued for an hour yesterday.",
+      "id": "ARC-W11-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Rewrite as a polite request using “could”. Give me the document.",
+      "marks": 1,
+      "reference": "Could you please give me the document?",
+      "id": "ARC-W11-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Choose the correct form. Please stop ___ and listen.",
+      "marks": 1,
+      "options": [
+        "argued",
+        "argument",
+        "argue",
+        "arguing"
+      ],
+      "correct": 3,
+      "reference": "Please stop arguing and listen.",
+      "id": "ARC-W11-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

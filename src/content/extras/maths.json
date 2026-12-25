@@ -1,0 +1,847 @@
+{
+  "M1": [
+    {
+      "text": "Prove that √2 is irrational.",
+      "marks": 4,
+      "reference": "Suppose √2 = a/b in lowest terms with b nonzero. Then a² = 2b², so the prime 2 divides a. Substituting a = 2k gives b² = 2k², so 2 also divides b. This contradicts lowest terms.",
+      "id": "ARC-M1-1",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Prove that √3 is irrational.",
+      "marks": 4,
+      "reference": "Suppose √3 = a/b in lowest terms with b nonzero. Then a² = 3b², so the prime 3 divides a. Substituting a = 3k gives b² = 3k², so 3 also divides b. This contradicts lowest terms.",
+      "id": "ARC-M1-2",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Prove that √5 is irrational.",
+      "marks": 4,
+      "reference": "Suppose √5 = a/b in lowest terms with b nonzero. Then a² = 5b², so the prime 5 divides a. Substituting a = 5k gives b² = 5k², so 5 also divides b. This contradicts lowest terms.",
+      "id": "ARC-M1-3",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Explain why 3 + 2√2 cannot be rational.",
+      "marks": 2,
+      "reference": "If the expression were a rational r then √2 would equal (r − 3)/2. This is rational, contradicting the irrationality of √2.",
+      "id": "ARC-M1-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why 4 + 2√3 cannot be rational.",
+      "marks": 2,
+      "reference": "If the expression were a rational r then √3 would equal (r − 4)/2. This is rational, contradicting the irrationality of √3.",
+      "id": "ARC-M1-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Explain why 6 + 2√5 cannot be rational.",
+      "marks": 2,
+      "reference": "If the expression were a rational r then √5 would equal (r − 6)/2. This is rational, contradicting the irrationality of √5.",
+      "id": "ARC-M1-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M2": [
+    {
+      "text": "Factor x² + 5x + 6 and verify the zeroes against the coefficient relations.",
+      "marks": 3,
+      "reference": "The factors are (x + 2)(x + 3). The zeroes are −2 and −3. Their sum is −5 = −b/a and product is 6 = c/a.",
+      "id": "ARC-M2-4",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Factor x² + 10x + 21 and verify the zeroes against the coefficient relations.",
+      "marks": 3,
+      "reference": "The factors are (x + 3)(x + 7). The zeroes are −3 and −7. Their sum is −10 = −b/a and product is 21 = c/a.",
+      "id": "ARC-M2-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Factor x² + 7x + 6 and verify the zeroes against the coefficient relations.",
+      "marks": 3,
+      "reference": "The factors are (x + 1)(x + 6). The zeroes are −1 and −6. Their sum is −7 = −b/a and product is 6 = c/a.",
+      "id": "ARC-M2-16",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Factor x² + 9x + 20 and verify the zeroes against the coefficient relations.",
+      "marks": 3,
+      "reference": "The factors are (x + 4)(x + 5). The zeroes are −4 and −5. Their sum is −9 = −b/a and product is 20 = c/a.",
+      "id": "ARC-M2-22",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "One zero of x² − 5x + k is 2. Find k and the other zero.",
+      "marks": 2,
+      "reference": "Substitution gives k = 5 × 2 − 4 = 6. The sum of zeroes is 5, so the other is 3.",
+      "id": "ARC-M2-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Construct the monic quadratic with zeroes 2 and −3.",
+      "marks": 2,
+      "reference": "The product of factors is (x − 2)(x + 3). Expanding gives x² + 1x − 6.",
+      "id": "ARC-M2-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M3": [
+    {
+      "text": "Two pens and three pencils cost ₹16. Three pens and two pencils cost ₹19. Find each price.",
+      "marks": 3,
+      "reference": "Let prices be p and q. Then 2p + 3q = 16 and 3p + 2q = 19. Eliminating q gives 5p = 25. A pen costs ₹5 and a pencil ₹2.",
+      "id": "ARC-M3-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the intersection of x + y = 12 and x − y = 2. Verify the coordinates.",
+      "marks": 3,
+      "reference": "Add the equations to obtain x = 7. Then y = 5, so the intersection is (7, 5). The sum is 12 and the difference is 2.",
+      "id": "ARC-M3-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two pens and three pencils cost ₹25. Three pens and two pencils cost ₹30. Find each price.",
+      "marks": 3,
+      "reference": "Let prices be p and q. Then 2p + 3q = 25 and 3p + 2q = 30. Eliminating q gives 5p = 40. A pen costs ₹8 and a pencil ₹3.",
+      "id": "ARC-M3-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the intersection of x + y = 19 and x − y = 3. Verify the coordinates.",
+      "marks": 3,
+      "reference": "Add the equations to obtain x = 11. Then y = 8, so the intersection is (11, 8). The sum is 19 and the difference is 3.",
+      "id": "ARC-M3-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two pens and three pencils cost ₹39. Three pens and two pencils cost ₹41. Find each price.",
+      "marks": 3,
+      "reference": "Let prices be p and q. Then 2p + 3q = 39 and 3p + 2q = 41. Eliminating q gives 5p = 45. A pen costs ₹9 and a pencil ₹7.",
+      "id": "ARC-M3-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the intersection of x + y = 25 and x − y = 7. Verify the coordinates.",
+      "marks": 3,
+      "reference": "Add the equations to obtain x = 16. Then y = 9, so the intersection is (16, 9). The sum is 25 and the difference is 7.",
+      "id": "ARC-M3-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ],
+  "M4": [
+    {
+      "text": "Use the quadratic formula to solve x² + 5x − 14 = 0.",
+      "marks": 3,
+      "reference": "D = 81. x = (−5 ± 9)/2. The solutions are 2 and −7.",
+      "id": "ARC-M4-4",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A rectangle has area 14 m² and its length exceeds its width by 5 m. Find its dimensions.",
+      "marks": 3,
+      "reference": "Write w(w + 5) = 14. The factors of the resulting quadratic are (w − 2)(w + 7). Reject the negative root. Width = 2 m, length = 7 m.",
+      "id": "ARC-M4-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Use the quadratic formula to solve x² + 1x − 12 = 0.",
+      "marks": 3,
+      "reference": "D = 49. x = (−1 ± 7)/2. The solutions are 3 and −4.",
+      "id": "ARC-M4-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A rectangle has area 12 m² and its length exceeds its width by 1 m. Find its dimensions.",
+      "marks": 3,
+      "reference": "Write w(w + 1) = 12. The factors of the resulting quadratic are (w − 3)(w + 4). Reject the negative root. Width = 3 m, length = 4 m.",
+      "id": "ARC-M4-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Use the quadratic formula to solve x² + 3x − 40 = 0.",
+      "marks": 3,
+      "reference": "D = 169. x = (−3 ± 13)/2. The solutions are 5 and −8.",
+      "id": "ARC-M4-16",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A rectangle has area 40 m² and its length exceeds its width by 3 m. Find its dimensions.",
+      "marks": 3,
+      "reference": "Write w(w + 3) = 40. The factors of the resulting quadratic are (w − 5)(w + 8). Reject the negative root. Width = 5 m, length = 8 m.",
+      "id": "ARC-M4-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ],
+  "M5": [
+    {
+      "text": "An auditorium has 13 seats in row 1 and 5 more in each successive row. Find the total in 20 rows.",
+      "marks": 3,
+      "reference": "The last row has 108 seats. Use the arithmetic series formula, 20 times the average of the first and last. Total = 1210 seats.",
+      "id": "ARC-M5-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "An auditorium has 14 seats in row 1 and 2 more in each successive row. Find the total in 20 rows.",
+      "marks": 3,
+      "reference": "The last row has 52 seats. Use the arithmetic series formula, 20 times the average of the first and last. Total = 660 seats.",
+      "id": "ARC-M5-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "An auditorium has 17 seats in row 1 and 4 more in each successive row. Find the total in 20 rows.",
+      "marks": 3,
+      "reference": "The last row has 93 seats. Use the arithmetic series formula, 20 times the average of the first and last. Total = 1100 seats.",
+      "id": "ARC-M5-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "An auditorium has 19 seats in row 1 and 6 more in each successive row. Find the total in 20 rows.",
+      "marks": 3,
+      "reference": "The last row has 133 seats. Use the arithmetic series formula, 20 times the average of the first and last. Total = 1520 seats.",
+      "id": "ARC-M5-23",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Which term of 3, 8, 13, … equals 63?",
+      "marks": 2,
+      "reference": "Solve 3 + (n − 1) × 5 = 63. n − 1 = 12, giving term 13.",
+      "id": "ARC-M5-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "An AP has third term 13 and eighth term 38. Find the first term and common difference.",
+      "marks": 2,
+      "reference": "Subtract a + 2d from a + 7d to get 5d = 25. d = 5 and a = 3.",
+      "id": "ARC-M5-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M6": [
+    {
+      "text": "Prove the basic proportionality theorem for D on AB and E on AC with DE ∥ BC in triangle ABC.",
+      "marks": 4,
+      "reference": "Using a common altitude from E, area(ADE)/area(BDE) = AD/DB. Using the altitude from D, area(ADE)/area(CDE) = AE/EC. Triangles BDE and CDE have the same base and lie between the same parallels, so have equal areas. Substituting gives AD/DB = AE/EC.",
+      "id": "ARC-M6-25",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A 2 m pole casts a 3 m shadow as a tree casts a 21 m shadow on level ground. Find the tree height.",
+      "marks": 3,
+      "reference": "Right angles and equal sun angles give similar triangles. Height divided by 21 equals 2/3. The height is 14 m.",
+      "id": "ARC-M6-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A 3 m pole casts a 5 m shadow as a tree casts a 35 m shadow on level ground. Find the tree height.",
+      "marks": 3,
+      "reference": "Right angles and equal sun angles give similar triangles. Height divided by 35 equals 3/5. The height is 21 m.",
+      "id": "ARC-M6-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A 4 m pole casts a 7 m shadow as a tree casts a 49 m shadow on level ground. Find the tree height.",
+      "marks": 3,
+      "reference": "Right angles and equal sun angles give similar triangles. Height divided by 49 equals 4/7. The height is 28 m.",
+      "id": "ARC-M6-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A 5 m pole casts a 8 m shadow as a tree casts a 56 m shadow on level ground. Find the tree height.",
+      "marks": 3,
+      "reference": "Right angles and equal sun angles give similar triangles. Height divided by 56 equals 5/8. The height is 35 m.",
+      "id": "ARC-M6-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "D and E lie on AB and AC of triangle ABC. AD = 4, DB = 6, AE = 10, EC = 15. Is DE parallel to BC?",
+      "marks": 2,
+      "reference": "Both AD/DB and AE/EC reduce to 2/3. By the converse of the basic proportionality theorem, DE is parallel to BC.",
+      "id": "ARC-M6-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M7": [
+    {
+      "text": "Find both trisection points of the segment joining (1, 2) and (7, 14).",
+      "marks": 3,
+      "reference": "One third of the displacement is (2, 4). The first point is (3, 6). The second is (5, 10).",
+      "id": "ARC-M7-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find both trisection points of the segment joining (3, 4) and (9, 16).",
+      "marks": 3,
+      "reference": "One third of the displacement is (2, 4). The first point is (5, 8). The second is (7, 12).",
+      "id": "ARC-M7-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find both trisection points of the segment joining (5, 2) and (11, 14).",
+      "marks": 3,
+      "reference": "One third of the displacement is (2, 4). The first point is (7, 6). The second is (9, 10).",
+      "id": "ARC-M7-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find both trisection points of the segment joining (6, 7) and (12, 19).",
+      "marks": 3,
+      "reference": "One third of the displacement is (2, 4). The first point is (8, 11). The second is (10, 15).",
+      "id": "ARC-M7-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the point dividing the segment from (1, 2) to (10, 8) internally in the ratio 2:1.",
+      "marks": 2,
+      "reference": "Use (A + 2B)/3 for the two coordinates. The point is (7, 6).",
+      "id": "ARC-M7-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "The midpoint of AB is (1, 2). If A = (−2, 1), find B.",
+      "marks": 2,
+      "reference": "Solve (x − 2)/2 = 1 and (y + 1)/2 = 2. B = (4, 3).",
+      "id": "ARC-M7-5",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M8": [
+    {
+      "text": "Prove sin² A + cos² A = 1 for acute A.",
+      "marks": 3,
+      "reference": "Let opposite, adjacent and hypotenuse be p, b and h. Then sin² A + cos² A = (p² + b²)/h². By Pythagoras the numerator is h², giving 1.",
+      "id": "ARC-M8-25",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Given tan θ = 3/4 for acute θ, calculate sec θ and cosec θ.",
+      "marks": 2,
+      "reference": "Take legs 3, 4 and find the hypotenuse 5. sec θ = 5/4, cosec θ = 5/3.",
+      "id": "ARC-M8-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "For acute A, sec A = 5/3. Evaluate tan A + cot A.",
+      "marks": 2,
+      "reference": "The remaining leg in a proportional triangle is 4. The sum is 4/3 + 3/4 = 25/12.",
+      "id": "ARC-M8-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Evaluate 3 tan 45° + 8 cos 60° − 10 sin 30°.",
+      "marks": 2,
+      "reference": "Use tan 45° = 1 and cos 60° = sin 30° = 1/2. The result is 3 + 4 − 5 = 2.",
+      "id": "ARC-M8-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Given tan θ = 5/12 for acute θ, calculate sec θ and cosec θ.",
+      "marks": 2,
+      "reference": "Take legs 5, 12 and find the hypotenuse 13. sec θ = 13/12, cosec θ = 13/5.",
+      "id": "ARC-M8-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "For acute A, sec A = 13/5. Evaluate tan A + cot A.",
+      "marks": 2,
+      "reference": "The remaining leg in a proportional triangle is 12. The sum is 12/5 + 5/12 = 169/60.",
+      "id": "ARC-M8-11",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M9": [
+    {
+      "text": "A vertical pole is observed from two points on a horizontal line on the same side of its foot. The points are 10 m apart and the elevations are 60° and 30°. Find its height.",
+      "marks": 3,
+      "reference": "Let the nearer distance be x. Then h = √3 x. Also h = (x + 10)/√3, giving x = 5. The height is 5√3 m.",
+      "id": "ARC-M9-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A vertical pole is observed from two points on a horizontal line on the same side of its foot. The points are 16 m apart and the elevations are 60° and 30°. Find its height.",
+      "marks": 3,
+      "reference": "Let the nearer distance be x. Then h = √3 x. Also h = (x + 16)/√3, giving x = 8. The height is 8√3 m.",
+      "id": "ARC-M9-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A vertical pole is observed from two points on a horizontal line on the same side of its foot. The points are 24 m apart and the elevations are 60° and 30°. Find its height.",
+      "marks": 3,
+      "reference": "Let the nearer distance be x. Then h = √3 x. Also h = (x + 24)/√3, giving x = 12. The height is 12√3 m.",
+      "id": "ARC-M9-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A vertical pole is observed from two points on a horizontal line on the same side of its foot. The points are 40 m apart and the elevations are 60° and 30°. Find its height.",
+      "marks": 3,
+      "reference": "Let the nearer distance be x. Then h = √3 x. Also h = (x + 40)/√3, giving x = 20. The height is 20√3 m.",
+      "id": "ARC-M9-24",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A 15 m lighthouse stands at sea level. A boat is seen at 30° depression from the top. Find the horizontal distance to the foot.",
+      "marks": 2,
+      "reference": "The angle of elevation is 30°, so 15/d = 1/√3. d = 15√3 m.",
+      "id": "ARC-M9-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A person with eye level 1.5 m above the ground sees a building top at 45° from 15 m away on level ground. Find its height.",
+      "marks": 2,
+      "reference": "Height above eye level is 15 tan 45° = 15 m. Add 1.5 m to obtain 16.5 m.",
+      "id": "ARC-M9-5",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M10": [
+    {
+      "text": "Prove that the tangent at A is perpendicular to OA, where O is the centre.",
+      "marks": 3,
+      "reference": "Every other point P on the tangent lies outside the circle. Hence OP exceeds OA, so OA is the shortest distance to the line. The shortest segment from a point to a line is perpendicular to it.",
+      "id": "ARC-M10-25",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Prove that tangents PA and PB from an external point are equal.",
+      "marks": 3,
+      "reference": "Join O to A, B and P. Both contact angles are right angles. OA = OB and OP is common, so the triangles are congruent by RHS. Therefore PA = PB.",
+      "id": "ARC-M10-26",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A tangent from P measures 3 cm and the radius is 4 cm. How far is P from the centre?",
+      "marks": 2,
+      "reference": "The radius and tangent form perpendicular legs of lengths 4 and 3. The hypotenuse is √(16 + 9) = 5 cm.",
+      "id": "ARC-M10-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Tangents from P measure 2x + 3 and x + 7 in centimetres. Find x and the length.",
+      "marks": 2,
+      "reference": "Equating the lengths gives x = 4. Each length is 11 cm.",
+      "id": "ARC-M10-5",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A circle touches all sides of ABCD. If AB = 7, BC = 4 and CD = 5, find DA.",
+      "marks": 2,
+      "reference": "Equal tangents at each vertex imply AB + CD = BC + DA. DA = 7 + 5 − 4 = 8.",
+      "id": "ARC-M10-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A tangent from P measures 5 cm and the radius is 12 cm. How far is P from the centre?",
+      "marks": 2,
+      "reference": "The radius and tangent form perpendicular legs of lengths 12 and 5. The hypotenuse is √(144 + 25) = 13 cm.",
+      "id": "ARC-M10-10",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "M11": [
+    {
+      "text": "Find the area of a minor segment of radius 6 cm with central angle 90°.",
+      "marks": 3,
+      "reference": "Sector area = 9π cm². Triangle area = 18 cm². Subtract for (9π − 18) cm².",
+      "id": "ARC-M11-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the area of a minor segment of radius 12 cm with central angle 90°.",
+      "marks": 3,
+      "reference": "Sector area = 36π cm². Triangle area = 72 cm². Subtract for (36π − 72) cm².",
+      "id": "ARC-M11-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the area of a minor segment of radius 18 cm with central angle 90°.",
+      "marks": 3,
+      "reference": "Sector area = 81π cm². Triangle area = 162 cm². Subtract for (81π − 162) cm².",
+      "id": "ARC-M11-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the area of a minor segment of radius 24 cm with central angle 90°.",
+      "marks": 3,
+      "reference": "Sector area = 144π cm². Triangle area = 288 cm². Subtract for (144π − 288) cm².",
+      "id": "ARC-M11-23",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the area of a 120° minor segment of radius 6 cm.",
+      "marks": 3,
+      "reference": "The sector covers one third of the circle, so its area is 12π cm². The triangle has area ½r² sin 120° = 9√3 cm². The segment area is (12π − 9√3) cm².",
+      "id": "ARC-M11-25",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the area of a 120° minor segment of radius 12 cm.",
+      "marks": 3,
+      "reference": "The sector covers one third of the circle, so its area is 48π cm². The triangle has area ½r² sin 120° = 36√3 cm². The segment area is (48π − 36√3) cm².",
+      "id": "ARC-M11-27",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ],
+  "M12": [
+    {
+      "text": "A toy consists of a hemisphere on a cylinder, both of radius 3 cm. The cylinder is 10 cm tall. Find the external area including the bottom.",
+      "marks": 3,
+      "reference": "Cylinder curved area = 60π and base area = 9π in cm². Hemisphere curved area = 18π cm². Exclude the joint. Total area = 87π cm².",
+      "id": "ARC-M12-4",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the volume of a capsule with cylindrical length 8 cm and two hemispherical ends, all of radius 3 cm.",
+      "marks": 3,
+      "reference": "The cylinder contributes 72π cm³. The ends form a sphere with volume 36π cm³. Combined volume is 108π cm³.",
+      "id": "ARC-M12-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A toy consists of a hemisphere on a cylinder, both of radius 6 cm. The cylinder is 10 cm tall. Find the external area including the bottom.",
+      "marks": 3,
+      "reference": "Cylinder curved area = 120π and base area = 36π in cm². Hemisphere curved area = 72π cm². Exclude the joint. Total area = 228π cm².",
+      "id": "ARC-M12-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the volume of a capsule with cylindrical length 8 cm and two hemispherical ends, all of radius 6 cm.",
+      "marks": 3,
+      "reference": "The cylinder contributes 288π cm³. The ends form a sphere with volume 288π cm³. Combined volume is 576π cm³.",
+      "id": "ARC-M12-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "A toy consists of a hemisphere on a cylinder, both of radius 9 cm. The cylinder is 10 cm tall. Find the external area including the bottom.",
+      "marks": 3,
+      "reference": "Cylinder curved area = 180π and base area = 81π in cm². Hemisphere curved area = 162π cm². Exclude the joint. Total area = 423π cm².",
+      "id": "ARC-M12-16",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the volume of a capsule with cylindrical length 8 cm and two hemispherical ends, all of radius 9 cm.",
+      "marks": 3,
+      "reference": "The cylinder contributes 648π cm³. The ends form a sphere with volume 972π cm³. Combined volume is 1620π cm³.",
+      "id": "ARC-M12-18",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ],
+  "M13": [
+    {
+      "text": "Find the grouped mean for 0–10, 10–20, 20–30 with frequencies 1, 3, 6.",
+      "marks": 3,
+      "reference": "Class marks are 5, 15, 25. Weighted sum is 200 and total frequency is 10. Mean = 20.",
+      "id": "ARC-M13-4",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the grouped median for 0–10, 10–20, 20–30 with frequencies 3, 10, 5.",
+      "marks": 3,
+      "reference": "N/2 = 9, so the second interval is the median class. Use 10 + (9 − 3) × 10/10. Median = 16.",
+      "id": "ARC-M13-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Calculate the grouped mode for 0–10, 10–20, 20–30 with frequencies 2, 8, 4.",
+      "marks": 3,
+      "reference": "The modal class begins at 10. Use L + (8 − 2) × 10/(16 − 2 − 4). Mode = 16.",
+      "id": "ARC-M13-6",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the grouped mean for 10–20, 20–30, 30–40 with frequencies 1, 3, 6.",
+      "marks": 3,
+      "reference": "Class marks are 15, 25, 35. Weighted sum is 300 and total frequency is 10. Mean = 30.",
+      "id": "ARC-M13-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Find the grouped median for 10–20, 20–30, 30–40 with frequencies 3, 10, 5.",
+      "marks": 3,
+      "reference": "N/2 = 9, so the second interval is the median class. Use 20 + (9 − 3) × 10/10. Median = 26.",
+      "id": "ARC-M13-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Calculate the grouped mode for 10–20, 20–30, 30–40 with frequencies 2, 8, 4.",
+      "marks": 3,
+      "reference": "The modal class begins at 20. Use L + (8 − 2) × 10/(16 − 2 − 4). Mode = 26.",
+      "id": "ARC-M13-12",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    }
+  ],
+  "M14": [
+    {
+      "text": "Two fair dice are rolled. Find the probability of getting a total of 4.",
+      "marks": 3,
+      "reference": "There are 36 equally likely ordered pairs. 3 pairs have the required sum. The probability is 3/36.",
+      "id": "ARC-M14-5",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two fair dice are rolled. Find the probability of getting a total of 5.",
+      "marks": 3,
+      "reference": "There are 36 equally likely ordered pairs. 4 pairs have the required sum. The probability is 4/36.",
+      "id": "ARC-M14-11",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two fair dice are rolled. Find the probability of getting a total of 6.",
+      "marks": 3,
+      "reference": "There are 36 equally likely ordered pairs. 5 pairs have the required sum. The probability is 5/36.",
+      "id": "ARC-M14-17",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Two fair dice are rolled. Find the probability of getting a total of 7.",
+      "marks": 3,
+      "reference": "There are 36 equally likely ordered pairs. 6 pairs have the required sum. The probability is 6/36.",
+      "id": "ARC-M14-23",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "One card numbered 1 to 12 is chosen uniformly. Find the probability that the number is a multiple of 2.",
+      "marks": 2,
+      "reference": "There are six favourable numbers among 12. Probability = 6/12 = 1/2.",
+      "id": "ARC-M14-4",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A box contains 2 defective items among 25. If one is picked uniformly, find the probability it is good using a complement.",
+      "marks": 2,
+      "reference": "Probability of a defect is 2/25. Probability of a good item is 1 − 2/25 = 23/25.",
+      "id": "ARC-M14-6",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

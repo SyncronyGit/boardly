@@ -119,9 +119,9 @@ test("each source type supports review and grading", async () => {
       if (q.source.kind) {
         assert(citation(q).length);
         const links = supplement(q);
-        if (q.source.kind === "original") {
+        if (q.source.kind === "original" || q.source.kind === "archive") {
           assert.equal(links, undefined);
-          assert(q.reference && q.challenge);
+          assert(q.reference && (q.challenge || q.extra));
         } else {
           assert(links);
           assert.equal(new URL(links.pdf).hostname, "cbseacademic.nic.in");
@@ -136,7 +136,7 @@ test("each source type supports review and grading", async () => {
         continue;
       }
       assert(!q.points && !q.reference && !q.options);
-      assert.match(citation(q), /^CBSE 202[56] · /);
+      assert.match(citation(q), /^CBSE 202[3-6] · /);
       const { paper, scheme } = archives(q);
       assert(
         paper.url.includes("/" + q.source.year + "/X/") &&
@@ -144,7 +144,7 @@ test("each source type supports review and grading", async () => {
       );
       assert.equal(new URL(scheme).hostname, "www.cbse.gov.in");
       assert(!scheme.includes("undefined"));
-      if (i) assert(q.marks <= bank[i - 1].marks);
+      if (i && i !== c.regularCount) assert(q.marks <= bank[i - 1].marks);
       draft.answers[q.id] = "Attempt";
     }
     let a = submit(draft, base);
@@ -156,7 +156,7 @@ test("each source type supports review and grading", async () => {
       for (const id of ids) assert(prompt.includes(id));
       a = importMarks(
         a,
-        makeCode(a, i, Object.fromEntries(ids.map((id) => [id, "1.5"]))),
+        makeCode(a, i, Object.fromEntries(ids.map((id) => [id, "1"]))),
         "Manual",
       );
     }
@@ -166,4 +166,29 @@ test("each source type supports review and grading", async () => {
 test("attempts stay inside a single chapter", async () => {
   const qs = await Promise.all(chapters.slice(0, 2).map(questions));
   assert.throws(() => newAttempt("mix", qs.flat()), /one chapter/);
+});
+test("every chapter offers separate extras while regular counts stay intact", async () => {
+  assert.equal(chapters.length, 102);
+  assert.equal(
+    chapters.reduce((n, c) => n + c.regularCount, 0),
+    331,
+  );
+  const sst = chapters.filter((c) => c.subject === "Social Science");
+  assert.equal(sst.length, 22);
+  assert.equal(sst.flatMap((c) => c.ids).length, 1000);
+  for (const chapter of chapters) {
+    const bank = await questions(chapter);
+    assert(chapter.extraCount > 0);
+    assert(bank.slice(0, chapter.regularCount).every((q) => !q.extra));
+    assert(
+      bank
+        .slice(chapter.regularCount)
+        .every(
+          (q) =>
+            q.extra &&
+            (q.source.kind === "archive" ||
+              (!q.source.kind && [2023, 2024].includes(q.source.year))),
+        ),
+    );
+  }
 });

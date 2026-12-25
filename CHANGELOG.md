@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+
+- Added optional extra sets for all 102 chapters and units. Regular practice keeps its existing 331 items.
+- Expanded Social Science to 1,000 items with 245 earlier board questions and 609 optional Boardly archive exercises. Added six archive items per chapter in other subjects.
+- Added separate extra progress, unanswered-first ordering and filters for exam and archive sources.
+
 ## 0.4.0
 
 - Added 70 CBSE sample items, 11 English question bank prompts and 10 original challenges. All 240 past exam questions remain available.

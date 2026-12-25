@@ -160,17 +160,23 @@ export function Dashboard({
   const pending = stats.done.find((a) => tally(a).pending);
   const [loading, busy] = useState(false);
   const [error, fail] = useState(false);
-  const count = current.ids.filter((id) => stats.covered.has(id)).length;
+  const count = current.ids
+    .slice(0, current.regularCount)
+    .filter((id) => stats.covered.has(id)).length;
   async function launch(short = false) {
     if (loading) return;
     if (!short && resume) {
       go("study/" + resume.id);
       return;
     }
+    if (!current.regularCount) {
+      go("extra/" + current.id);
+      return;
+    }
     busy(true);
     fail(false);
     try {
-      const all = await questions(current);
+      const all = (await questions(current)).filter((q) => !q.extra);
       if (!short) return await start(current.title, all);
       // Give less recently answered questions priority within this chapter.
       const lastSeen = new Map<string, number>();
@@ -206,10 +212,17 @@ export function Dashboard({
           </h2>
           <div className="meta">
             <BookOpen />
-            {current.ids.length} question
-            {current.ids.length === 1 ? "" : "s"} <i />
+            {current.regularCount
+              ? current.regularCount +
+                " question" +
+                (current.regularCount === 1 ? "" : "s")
+              : current.extraCount + " extras"}{" "}
+            <i />
             <Layers />
-            {count} done
+            {current.regularCount
+              ? count
+              : current.ids.filter((id) => stats.covered.has(id)).length}{" "}
+            done
           </div>
           {current.note && <div className="assessment">{current.note}</div>}
           <button
@@ -220,8 +233,12 @@ export function Dashboard({
             {loading
               ? "Loading…"
               : resume
-                ? "Resume practice"
-                : "Start practice"}
+                ? resume.items[0].extra
+                  ? "Resume extras"
+                  : "Resume practice"
+                : current.regularCount
+                  ? "Start practice"
+                  : "Extra questions"}
             <ArrowRight size={20} />
           </button>
         </div>
@@ -247,23 +264,35 @@ export function Dashboard({
           <Goal stats={stats} goal={goal} setGoal={setGoal} />
           <section className="panel quick">
             <h2>Quick practice</h2>
-            <button disabled={loading} onClick={() => launch(true)}>
+            <a href={"#/extra/" + current.id}>
               <span>
-                <Zap size={20} />
+                <Layers size={19} />
               </span>
-              Quick quiz <ChevronRight />
-            </button>
-            <a
-              href={
-                current.challenges ? "#/practice/challenge" : "#/practice/high"
-              }
-            >
-              <span>
-                <PenLine size={19} />
-              </span>
-              {current.challenges ? "Challenge set" : "Highest marks"}{" "}
-              <ChevronRight />
+              Extra questions <ChevronRight />
             </a>
+            {current.regularCount > 0 && (
+              <>
+                <button disabled={loading} onClick={() => launch(true)}>
+                  <span>
+                    <Zap size={20} />
+                  </span>
+                  Quick quiz <ChevronRight />
+                </button>
+                <a
+                  href={
+                    current.challenges
+                      ? "#/practice/challenge"
+                      : "#/practice/high"
+                  }
+                >
+                  <span>
+                    <PenLine size={19} />
+                  </span>
+                  {current.challenges ? "Challenge set" : "Highest marks"}{" "}
+                  <ChevronRight />
+                </a>
+              </>
+            )}
             <a href="#/practice/mix">
               <span>
                 <Shuffle size={19} />

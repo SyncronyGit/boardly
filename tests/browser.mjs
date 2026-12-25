@@ -262,6 +262,20 @@ try {
     await select("Question type", "MCQ");
     await click("Start 2 questions");
     await p.getByText(/CBSE sample paper 2025/).waitFor();
+    await p.goto(root + "#/chapter/H1");
+    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await select("Source", "Board exams");
+    await click("Start 5 questions");
+    await p.getByText(/CBSE 202[34] · 32/).waitFor();
+    await p.goto(root + "#/chapter/H4");
+    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await p.getByText(/original Boardly archive exercises/).waitFor();
+    await check(p, "extras");
+    await click("Start 5 questions");
+    await p.getByText("Boardly archive · Original practice").waitFor();
+    await p.goto(root + "#/chapter/M14");
+    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await p.getByText(/6 original Boardly archive exercises/).waitFor();
     await ctx.close();
     console.log("Passed practice, persistence, import and review at", width);
   }

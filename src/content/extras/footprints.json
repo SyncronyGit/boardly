@@ -1,0 +1,642 @@
+{
+  "B1": [
+    {
+      "text": "Is Mrs Pumphrey an uncaring owner? Use evidence.",
+      "marks": 3,
+      "reference": "She worries about Tricki and sends supplies for him. Her affection leads her to ignore sensible limits. Responsible care requires understanding the animal’s actual needs.",
+      "id": "ARC-B1-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does Mrs Pumphrey keep making the situation worse?",
+      "marks": 2,
+      "reference": "She interprets sluggishness as a need for nourishment. Extra rich food adds to the very problem causing his inactivity.",
+      "id": "ARC-B1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does the author use the departure scene to create comedy?",
+      "marks": 2,
+      "reference": "The household reacts as if a great calamity has occurred. The staff assemble a comically large collection of the pet’s belongings.",
+      "id": "ARC-B1-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does Tricki’s relationship with the dogs change?",
+      "marks": 2,
+      "reference": "At first he lies almost motionless while they investigate him. Gradually he follows them, plays and competes at mealtimes.",
+      "id": "ARC-B1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What initially helps the patient recover at the surgery?",
+      "marks": 1,
+      "options": [
+        "More rich supplements",
+        "Continuous confinement in a basket",
+        "Rest and water followed by a normal routine",
+        "An operation"
+      ],
+      "correct": 2,
+      "reference": "A break from overfeeding and a return to activity restore his health.",
+      "id": "ARC-B1-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is especially ironic about the title?",
+      "marks": 1,
+      "options": [
+        "The operation fails",
+        "The owner dislikes the result",
+        "The dog becomes a surgeon",
+        "Recovery takes place without surgery"
+      ],
+      "correct": 3,
+      "reference": "The owner credits a medical miracle although simple care has worked.",
+      "id": "ARC-B1-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B2": [
+    {
+      "text": "What does the railway platform represent?",
+      "marks": 3,
+      "reference": "The train offers an immediate escape. Hesitation reveals a conflict between old habits and a new attachment. Letting the train leave marks a step towards change.",
+      "id": "ARC-B2-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How does Anil respond when Hari proves a poor cook?",
+      "marks": 2,
+      "reference": "He is initially displeased and tells Hari to leave. He relents and offers to teach him to cook.",
+      "id": "ARC-B2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is Anil’s likely reaction painful for Hari to imagine?",
+      "marks": 2,
+      "reference": "Hari expects sadness over broken trust. That disappointment troubles him more than ordinary anger over money.",
+      "id": "ARC-B2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does Anil give Hari a chance to regain dignity?",
+      "marks": 2,
+      "reference": "He offers a payment and continued lessons. He avoids an accusation despite signs that he understands what happened.",
+      "id": "ARC-B2-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What makes the money a clue to Anil’s knowledge the next morning?",
+      "marks": 1,
+      "options": [
+        "The note is still damp",
+        "It bears a written confession",
+        "It is a foreign note",
+        "It has been cut in half"
+      ],
+      "correct": 0,
+      "reference": "The rain has left evidence that the notes were taken outside.",
+      "id": "ARC-B2-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What lasting opportunity draws Hari back?",
+      "marks": 1,
+      "options": [
+        "A promised journey",
+        "A job at the station",
+        "Learning to read and write well",
+        "A reward from the police"
+      ],
+      "correct": 2,
+      "reference": "Education offers prospects beyond the immediate value of the money.",
+      "id": "ARC-B2-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B3": [
+    {
+      "text": "Why is the knock a turning point?",
+      "marks": 3,
+      "reference": "Ausable claims the police have arrived to protect the report. Max fears discovery and acts on the invented balcony story. The waiter’s arrival reveals how calmly Ausable used an ordinary event.",
+      "id": "ARC-B3-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does Ausable appear an unlikely secret agent to Fowler?",
+      "marks": 2,
+      "reference": "His ordinary appearance differs from the glamorous stereotype. A quiet evening in a modest hotel seems uneventful.",
+      "id": "ARC-B3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does Ausable make the imaginary balcony sound convincing?",
+      "marks": 2,
+      "reference": "He describes its supposed connection to a neighbouring room. He complains as if previous incidents have already annoyed him.",
+      "id": "ARC-B3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which quality proves more decisive than physical strength?",
+      "marks": 2,
+      "reference": "Ausable keeps his composure under pressure. He improvises a convincing account while Max reacts impulsively.",
+      "id": "ARC-B3-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which feature of the room exists only in Ausable’s story?",
+      "marks": 1,
+      "options": [
+        "A bed",
+        "A window",
+        "A balcony below the window",
+        "A door"
+      ],
+      "correct": 2,
+      "reference": "The invented balcony becomes essential to the unexpected ending.",
+      "id": "ARC-B3-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is Fowler’s main role in shaping the reader’s response?",
+      "marks": 1,
+      "options": [
+        "He narrates Max’s childhood",
+        "His expectations and surprise mirror the reader’s",
+        "He delivers the secret report",
+        "He explains the trick before it begins"
+      ],
+      "correct": 1,
+      "reference": "His initial disappointment sets up the reversal.",
+      "id": "ARC-B3-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B4": [
+    {
+      "text": "Why is the conversation with the woman a test of judgement?",
+      "marks": 3,
+      "reference": "Her confident manner creates an impression of authority. Horace’s fear of consequences makes him eager to believe her. He discovers too late that appearances have misled him.",
+      "id": "ARC-B4-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does the opening description of Horace invite a second look?",
+      "marks": 2,
+      "reference": "He has a respectable occupation and ordinary social reputation. His periodic thefts contradict the impression of complete honesty.",
+      "id": "ARC-B4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does Horace justify wrongdoing to himself?",
+      "marks": 2,
+      "reference": "He treats expensive books as a special need. He minimises the harm of taking valuables from wealthy people.",
+      "id": "ARC-B4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does talk of honour among thieves irritate Horace?",
+      "marks": 2,
+      "reference": "Another thief exploited his confidence. He is punished while the person who took the jewels escapes.",
+      "id": "ARC-B4-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which physical discomfort repeatedly troubles Horace?",
+      "marks": 1,
+      "options": [
+        "A sprained ankle",
+        "Hay fever",
+        "A broken arm",
+        "Toothache"
+      ],
+      "correct": 1,
+      "reference": "The flowers aggravate his hay fever and interrupt his concentration.",
+      "id": "ARC-B4-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is the title ironic?",
+      "marks": 1,
+      "options": [
+        "Every character keeps a promise",
+        "Horace confesses voluntarily",
+        "The owner lends Horace a book",
+        "Someone who deceives others is himself deceived"
+      ],
+      "correct": 3,
+      "reference": "The story reverses the usual position of the deceiver.",
+      "id": "ARC-B4-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B5": [
+    {
+      "text": "Assess Griffin’s claim to admiration as a scientist.",
+      "marks": 3,
+      "reference": "His achievement shows exceptional ingenuity. He uses it to pursue revenge and ignores others’ rights. Scientific ability alone does not establish moral responsibility.",
+      "id": "ARC-B5-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does invisibility fail to provide ordinary comfort?",
+      "marks": 2,
+      "reference": "Griffin still feels cold and hunger. Ordinary clothing and shelter complicate his efforts to remain unseen.",
+      "id": "ARC-B5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What do Mrs Hall’s first reactions reveal about her?",
+      "marks": 2,
+      "reference": "She finds the visitor eccentric. His willingness to pay makes her initially tolerant.",
+      "id": "ARC-B5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why do villagers form supernatural explanations?",
+      "marks": 2,
+      "reference": "They witness apparently unaccountable movement of furniture. They lack knowledge of Griffin’s discovery.",
+      "id": "ARC-B5-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does the stranger’s arrival at Iping attract attention?",
+      "marks": 1,
+      "options": [
+        "He arrives with a school party",
+        "A festival fills every room",
+        "He announces his discovery publicly",
+        "A visitor in winter is unusual"
+      ],
+      "correct": 3,
+      "reference": "The season and his odd appearance make the visitor conspicuous.",
+      "id": "ARC-B5-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is the opening scene effective?",
+      "marks": 1,
+      "options": [
+        "It reveals the ending at once",
+        "It gives a full explanation of the discovery",
+        "It begins with a lecture",
+        "A visible effect appears without an obvious cause"
+      ],
+      "correct": 3,
+      "reference": "Footprints without a visible walker introduce the mystery.",
+      "id": "ARC-B5-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B6": [
+    {
+      "text": "Which qualities does the chapter associate with a good scientist?",
+      "marks": 3,
+      "reference": "Curiosity motivates sustained questioning. A capable mind helps interpret evidence. The desire to excel is directed towards doing the work well.",
+      "id": "ARC-B6-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How did Ebright’s mother turn curiosity into opportunity?",
+      "marks": 2,
+      "reference": "She provided books and materials that extended his interests. She spent time taking him on trips and helping him find new challenges.",
+      "id": "ARC-B6-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What did collecting butterflies teach the young Ebright?",
+      "marks": 2,
+      "reference": "It required close observation and classification. It prepared him to ask more ambitious questions about the insects.",
+      "id": "ARC-B6-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why can an investigation be valuable even if the original idea proves wrong?",
+      "marks": 2,
+      "reference": "Evidence can rule out an explanation. The resulting questions can direct further inquiry.",
+      "id": "ARC-B6-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does Ebright learn from his first science fair disappointment?",
+      "marks": 1,
+      "options": [
+        "The best project must be expensive",
+        "Scientists must work entirely alone",
+        "A display differs from an investigation that tests an idea",
+        "Collecting is always pointless"
+      ],
+      "correct": 2,
+      "reference": "The winning projects ask and investigate questions.",
+      "id": "ARC-B6-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which book changes the direction of his interest?",
+      "marks": 1,
+      "options": [
+        "A guide to debating",
+        "A history of astronomy",
+        "The Travels of Monarch X",
+        "A dictionary of rocks"
+      ],
+      "correct": 2,
+      "reference": "The book introduces the migration research programme.",
+      "id": "ARC-B6-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B7": [
+    {
+      "text": "How does hardship change Matilda?",
+      "marks": 3,
+      "reference": "She does demanding household work and bargains over expenses. Her appearance alters with labour. She develops endurance while still recalling her evening of triumph.",
+      "id": "ARC-B7-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "How might an honest conversation have altered the ending?",
+      "marks": 3,
+      "reference": "The couple could have reported the loss immediately. Mme Forestier might then have explained the necklace’s true value. Their fear of embarrassment helps turn a modest loss into years of debt.",
+      "id": "ARC-B7-10",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why does the invitation distress Matilda at first?",
+      "marks": 2,
+      "reference": "She wants to appear equal to wealthy guests. She believes she has nothing suitable to wear.",
+      "id": "ARC-B7-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "In what ways does her husband support her?",
+      "marks": 2,
+      "reference": "He gives her money for a dress. He searches for the lost necklace and shares the burden of repayment.",
+      "id": "ARC-B7-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does Matilda learn about the original necklace at the end?",
+      "marks": 1,
+      "options": [
+        "It was an imitation",
+        "It belonged to the minister",
+        "It had been sold at auction",
+        "It had never been lost"
+      ],
+      "correct": 0,
+      "reference": "Its low value makes the years spent replacing it especially tragic.",
+      "id": "ARC-B7-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How long does the couple spend repaying their debts?",
+      "marks": 1,
+      "options": [
+        "Ten years",
+        "Twenty years",
+        "Two years",
+        "One month"
+      ],
+      "correct": 0,
+      "reference": "The debt turns one evening of pleasure into a decade of hardship.",
+      "id": "ARC-B7-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B8": [
+    {
+      "text": "What makes her final decision an act of independence?",
+      "marks": 3,
+      "reference": "She recognises and names the groom’s greed. She resists intense family and public pressure. She proposes a future of teaching and caring for her parents.",
+      "id": "ARC-B8-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "What helps Bholi feel hopeful on her first day at school?",
+      "marks": 2,
+      "reference": "Pictures and familiar objects catch her attention. Her teacher responds to her speech with patience and encouragement.",
+      "id": "ARC-B8-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How do the family’s reasons for sending her to school become ironic?",
+      "marks": 2,
+      "reference": "They regard her prospects as limited and see little to lose. Education gives her precisely the confidence to challenge their low expectations.",
+      "id": "ARC-B8-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What is the effect of the narrator’s use of Sulekha near the end?",
+      "marks": 2,
+      "reference": "Her given name recognises an identity beyond a belittling nickname. It marks the emergence of her confidence and judgement.",
+      "id": "ARC-B8-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does Bholi initially fear when she is taken away from home?",
+      "marks": 1,
+      "options": [
+        "She might be sent away like the family cow",
+        "She will lose her schoolbooks",
+        "She must travel abroad",
+        "She must take an examination"
+      ],
+      "correct": 0,
+      "reference": "Her memory of the cow being sold shapes her fear.",
+      "id": "ARC-B8-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What triggers her public refusal at the wedding?",
+      "marks": 1,
+      "options": [
+        "A missed train",
+        "The groom’s humiliating demand for money",
+        "A change of venue",
+        "The loss of a necklace"
+      ],
+      "correct": 1,
+      "reference": "She refuses to accept a marriage based on greed and humiliation.",
+      "id": "ARC-B8-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "B9": [
+    {
+      "text": "How do nursery rhymes save Earth in the play?",
+      "marks": 3,
+      "reference": "The crew decodes a book of rhymes but reads the images literally. Think-Tank interprets nonsense as evidence of danger to Mars. Fear causes him to abandon the invasion.",
+      "id": "ARC-B9-9",
+      "source": {
+        "kind": "archive"
+      },
+      "challenge": true
+    },
+    {
+      "text": "Why is the setting of a public library effective?",
+      "marks": 2,
+      "reference": "The audience recognises familiar books immediately. The Martians’ ignorance of ordinary objects produces dramatic irony.",
+      "id": "ARC-B9-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How does Noodle manage disagreement with Think-Tank?",
+      "marks": 2,
+      "reference": "He presents corrections as tentative suggestions. He allows the leader to take credit and preserve his pride.",
+      "id": "ARC-B9-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What does the change of leadership suggest about intelligence?",
+      "marks": 2,
+      "reference": "Think-Tank’s vanity prevents him from correcting mistaken assumptions. Noodle’s willingness to learn supports a friendlier relationship with Earth.",
+      "id": "ARC-B9-10",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "What do the Martians first mistake books for?",
+      "marks": 1,
+      "options": [
+        "Musical instruments",
+        "Windows",
+        "Sandwiches",
+        "Shoes"
+      ],
+      "correct": 2,
+      "reference": "They use the appearance of the covers and pages to make an absurd guess.",
+      "id": "ARC-B9-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which nursery-rhyme figure especially alarms the Martian leader because of a resemblance?",
+      "marks": 1,
+      "options": [
+        "Humpty Dumpty",
+        "Miss Muffet",
+        "Little Bo-Peep",
+        "Little Jack Horner"
+      ],
+      "correct": 0,
+      "reference": "Think-Tank imagines that the picture and the fall predict his own fate.",
+      "id": "ARC-B9-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}

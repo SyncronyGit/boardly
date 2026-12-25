@@ -1,0 +1,352 @@
+{
+  "U1": [
+    {
+      "text": "Contrast verbal and non-verbal communication with an example of each.",
+      "marks": 2,
+      "reference": "Verbal communication uses words, as in a written notice or a speech. Non-verbal communication can use expression or gesture, as in a nod.",
+      "id": "ARC-U1-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "A poster needs improvement. Write one specific, constructive comment about its readability.",
+      "marks": 2,
+      "reference": "Identify an observable issue, for example, the grey text fades into the background. Propose a change such as using darker lettering.",
+      "id": "ARC-U1-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can a speaker check that instructions have been understood?",
+      "marks": 2,
+      "reference": "Invite the listener to explain the task in their own words. Use the response to clarify misunderstandings.",
+      "id": "ARC-U1-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Turn “meeting tomorrow” into a complete, clear message for a school club.",
+      "marks": 2,
+      "reference": "Include a subject, verb and specific purpose. For example, the art club will meet in Room 4 at 10 am on Monday to plan its exhibition.",
+      "id": "ARC-U1-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which part of the communication cycle is described? The librarian who initiates a reminder.",
+      "marks": 1,
+      "options": [
+        "Sender",
+        "Channel",
+        "Message",
+        "Feedback"
+      ],
+      "correct": 0,
+      "reference": "Sender — The librarian who initiates a reminder.",
+      "id": "ARC-U1-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which quality of communication does this edit most directly improve? Deleting three repetitions of the same request.",
+      "marks": 1,
+      "options": [
+        "Conciseness",
+        "Correctness",
+        "Courtesy",
+        "Completeness"
+      ],
+      "correct": 0,
+      "reference": "Conciseness — Deleting three repetitions of the same request.",
+      "id": "ARC-U1-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "U2": [
+    {
+      "text": "Give two healthy ways to manage ordinary study stress.",
+      "marks": 2,
+      "reference": "Take regular movement or relaxation breaks. Maintain a consistent sleep routine.",
+      "id": "ARC-U2-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Turn “I will get better at Maths” into a measurable, time-bound goal.",
+      "marks": 2,
+      "reference": "Specify a realistic task such as solving five linear equation problems. Give a deadline and a check, for example, check the solutions by Friday.",
+      "id": "ARC-U2-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can self-awareness help when choosing a study routine?",
+      "marks": 2,
+      "reference": "Identify when concentration is strongest or what causes distraction. Schedule difficult work for a suitable period and review the result.",
+      "id": "ARC-U2-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Describe a way to handle a missed goal constructively.",
+      "marks": 2,
+      "reference": "Identify a specific obstacle without treating one setback as permanent. Adjust the next step and set a realistic review time.",
+      "id": "ARC-U2-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which skill is most directly illustrated? Recognising that tiredness makes it harder to concentrate.",
+      "marks": 1,
+      "options": [
+        "Time management",
+        "Emotional regulation",
+        "Self-motivation",
+        "Self-awareness"
+      ],
+      "correct": 3,
+      "reference": "Self-awareness — Recognising that tiredness makes it harder to concentrate.",
+      "id": "ARC-U2-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which is the best example of intrinsic motivation?",
+      "marks": 1,
+      "options": [
+        "Working solely to avoid a penalty",
+        "Joining only for a certificate",
+        "Solving puzzles because the process is enjoyable",
+        "Finishing only for a prize"
+      ],
+      "correct": 2,
+      "reference": "Enjoyment of the activity itself is an internal source of motivation.",
+      "id": "ARC-U2-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "U3": [
+    {
+      "text": "Suggest a clear path and file name for a student’s second draft of a Science report.",
+      "marks": 2,
+      "reference": "Use a meaningful folder hierarchy such as Class10/Science. Use a descriptive filename with a version such as LightReport-v2.odt.",
+      "id": "ARC-U3-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why should you save work before shutting down properly?",
+      "marks": 2,
+      "reference": "Saving writes recent edits to storage. Orderly shutdown gives applications time to close files correctly.",
+      "id": "ARC-U3-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two precautions when caring for a computer’s exterior.",
+      "marks": 2,
+      "reference": "Switch off and disconnect power before cleaning. Use a suitable soft cloth and avoid spraying liquid into openings.",
+      "id": "ARC-U3-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why is renaming a file extension unreliable as a way to convert a document?",
+      "marks": 2,
+      "reference": "The extension is part of the name and does not rewrite the data. Use the application’s export or save-as feature for a real conversion.",
+      "id": "ARC-U3-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which term fits the description? Software that manages hardware and runs applications.",
+      "marks": 1,
+      "options": [
+        "Folder",
+        "Operating system",
+        "File extension",
+        "File"
+      ],
+      "correct": 1,
+      "reference": "Operating system — Software that manages hardware and runs applications.",
+      "id": "ARC-U3-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which operation fits the task? Keep the original and create a second instance in another folder.",
+      "marks": 1,
+      "options": [
+        "Restore",
+        "Copy",
+        "Rename",
+        "Move"
+      ],
+      "correct": 1,
+      "reference": "Copy — Keep the original and create a second instance in another folder.",
+      "id": "ARC-U3-2",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "U4": [
+    {
+      "text": "Distinguish an entrepreneur from an enterprise.",
+      "marks": 2,
+      "reference": "An entrepreneur is a person who initiates and organises a venture and bears its risks. An enterprise is the venture itself.",
+      "id": "ARC-U4-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How can customer feedback guide a new stationery service?",
+      "marks": 2,
+      "reference": "Feedback can reveal missing products or inconvenient hours. The owner can test a suitable change and observe demand.",
+      "id": "ARC-U4-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Give two ways a small enterprise can support the local economy.",
+      "marks": 2,
+      "reference": "It can offer work to residents. It can purchase materials or services from local suppliers.",
+      "id": "ARC-U4-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why does a good idea alone rarely guarantee a successful venture?",
+      "marks": 2,
+      "reference": "Customers must need the product and be willing to pay for it. Resources, costs and delivery must also be managed.",
+      "id": "ARC-U4-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which entrepreneurial quality is most apparent? Starting a repair service after noticing an unmet local need.",
+      "marks": 1,
+      "options": [
+        "Calculated risk-taking",
+        "Persistence",
+        "Initiative",
+        "Creativity"
+      ],
+      "correct": 2,
+      "reference": "Initiative — Starting a repair service after noticing an unmet local need.",
+      "id": "ARC-U4-1",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which is an example of wage employment?",
+      "marks": 1,
+      "options": [
+        "A designer starts a small firm",
+        "A potter owns and runs a studio",
+        "A technician receives a monthly salary from a workshop",
+        "A gardener runs her own nursery"
+      ],
+      "correct": 2,
+      "reference": "A wage employee works for an employer in return for pay.",
+      "id": "ARC-U4-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ],
+  "U5": [
+    {
+      "text": "Define sustainable development in terms of two generations.",
+      "marks": 2,
+      "reference": "It meets the needs of people today. It preserves the ability of future generations to meet their own needs.",
+      "id": "ARC-U5-3",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Suggest two measurable actions for a school water conservation plan.",
+      "marks": 2,
+      "reference": "Record water use weekly and check for unusual increases. Count leaking taps and track how many are repaired.",
+      "id": "ARC-U5-6",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "How could a shared textbook scheme support both society and the environment?",
+      "marks": 2,
+      "reference": "Reusing copies can lower costs for families. It can reduce demand for new paper and other materials.",
+      "id": "ARC-U5-9",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Why should an environmental project consider local livelihoods?",
+      "marks": 2,
+      "reference": "Resource use can be tied to employment and daily needs. Involving residents helps develop fair alternatives and lasting support.",
+      "id": "ARC-U5-12",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which sustainable development goal is the closest match? Improving access to safe drinking water.",
+      "marks": 1,
+      "options": [
+        "Clean Water and Sanitation",
+        "Responsible Consumption and Production",
+        "Life Below Water",
+        "Affordable and Clean Energy"
+      ],
+      "correct": 0,
+      "reference": "Clean Water and Sanitation — Improving access to safe drinking water.",
+      "id": "ARC-U5-2",
+      "source": {
+        "kind": "archive"
+      }
+    },
+    {
+      "text": "Which environmental issue is most directly associated with this observation? Wells run dry as withdrawals outpace recharge.",
+      "marks": 1,
+      "options": [
+        "Water scarcity",
+        "Soil erosion",
+        "Air pollution",
+        "Biodiversity loss"
+      ],
+      "correct": 0,
+      "reference": "Water scarcity — Wells run dry as withdrawals outpace recharge.",
+      "id": "ARC-U5-4",
+      "source": {
+        "kind": "archive"
+      }
+    }
+  ]
+}
