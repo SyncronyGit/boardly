@@ -1,3 +1,4 @@
+import unavailable from "./content/unavailable.json";
 import { useEffect, useState } from "react";
 import {
   BookOpen,
@@ -9,6 +10,7 @@ import {
   Bookmark,
 } from "lucide-react";
 import {
+  citation,
   chapters,
   subjects,
   books,
@@ -161,7 +163,7 @@ export function ChapterList({
                 <strong>{c.title}</strong>
                 <small>
                   {active ? c.book + " · " : ""}
-                  {c.ids.length} questions
+                  {c.ids.length} question{c.ids.length === 1 ? "" : "s"}
                 </small>
                 {c.note && <small className="note">{c.note}</small>}
               </span>
@@ -209,8 +211,13 @@ export function Subjects({
     );
   return (
     <div className="stack directory">
+      <p>
+        Selected CBSE board papers · 2025 and 2026. Chapters without board
+        questions are listed separately.
+      </p>
       {subjects.map((s) => {
         const list = chapters.filter((c) => c.subject === s);
+        const missing = unavailable.filter((c) => c.subject === s);
         const ids = list.flatMap((c) => c.ids);
         return (
           <section key={s}>
@@ -231,9 +238,10 @@ export function Subjects({
                     onClick={() => choose(batch[0])}
                   >
                     <BookOpen />
-                    {b === s ? "All chapters" : b}
+                    {b === s ? "Available chapters" : b}
                     <small className="ml-auto">
-                      {batch.length} {batch[0].unit ? "units" : "chapters"}
+                      {batch.length} {batch[0].unit ? "unit" : "chapter"}
+                      {batch.length === 1 ? "" : "s"}
                       {b === s && <span className="sr-only"> in {s}</span>}
                     </small>
                     <ChevronRight size={18} />
@@ -241,6 +249,18 @@ export function Subjects({
                 );
               })}
             </div>
+            {!!missing.length && (
+              <details className="mt-3">
+                <summary>Without board questions ({missing.length})</summary>
+                <ul className="stack mt-3">
+                  {missing.map((c) => (
+                    <li key={c.id}>
+                      {c.book} · {c.number}. {c.title}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            )}
           </section>
         );
       })}
@@ -306,6 +326,7 @@ export function Bookmarks({
                   className="flex-1 text-left"
                   onClick={() => start(c.title, [q])}
                 >
+                  <small className="block">{citation(q)}</small>
                   {q.text}
                 </button>
                 <button

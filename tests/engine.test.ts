@@ -18,7 +18,14 @@ const items = ["a", "b", "c"].map((id, i) => ({
   chapter: "Water Resources",
   subject: "Social Science",
   text: "Test",
-  difficulty: "Easy",
+  source: {
+    year: 2026,
+    paper: "32/4/1",
+    number: id,
+    page: 1,
+    file: "fixture",
+    schemeFile: "fixture",
+  },
   marks: i + 1,
   reference: "Example",
   ...(i ? { points: ["credit"] } : { options: ["A", "B"], correct: 1 }),
@@ -88,74 +95,49 @@ import {
   findChapters,
   total,
 } from "../src/content/index.ts";
-test("chapter library, loading and grading context", async () => {
-  assert.equal(
-    chapters.filter((c) => c.subject === "Social Science").length,
-    22,
-  );
+import { archives, citation, subjects } from "../src/content/index.ts";
+test("every active question cites a board paper and supports marking", async () => {
+  assert.equal(subjects.length, 5);
   assert.equal(new Set(chapters.flatMap((c) => c.ids)).size, total);
+  assert(findChapters("maths probability").length === 1);
+  assert(findChapters("AI project cycle").length === 1);
   for (const c of chapters) {
     const bank = await questions(c);
+    assert(bank.length);
     assert.deepEqual(
       bank.map((q) => q.id),
       c.ids,
     );
-    assert(bank.every((q) => q.chapterId === c.id && q.chapter === c.title));
-    const written = bank.find((q) => !q.options)!;
-    const a = newAttempt(c.title, [written]);
-    a.answers[written.id] = "Test";
-    const p = promptFor(submit(a, base), 0, base);
-    assert(p.includes(c.subject) && p.includes(c.title) && p.includes(c.book));
-  }
-  assert.equal(findChapters("NATIONALISM india")[0].id, "H2");
-  assert.equal(findChapters("a non-existent chapter").length, 0);
-  assert.throws(() =>
-    newAttempt("Mixed", [items[0], { ...items[1], chapterId: "C2" }]),
-  );
-});
-test("all chapter choices and rubrics can be marked, without mixing chapters", async () => {
-  const seen = new Set<string>();
-  for (const c of chapters) {
-    const items = await questions(c);
-    const a = newAttempt(c.title, items);
-    for (const q of items) {
-      assert(!seen.has(q.text), q.id);
-      seen.add(q.text);
-      assert(!("topic" in q));
-      a.answers[q.id] = q.options?.[q.correct!] ?? "Test";
-    }
-    let marked = submit(a, base);
-    assert.equal(tally(marked).pending, items.length - c.objectives);
-    for (const [index, ids] of marked.batches.entries()) {
-      const marks = Object.fromEntries(
-        ids.map((id) => [id, String(items.find((q) => q.id === id)!.marks)]),
+    const draft = newAttempt(c.title, bank);
+    for (const [i, q] of bank.entries()) {
+      assert.equal(q.chapterId, c.id);
+      assert(!q.points && !q.reference && !q.options);
+      assert.match(citation(q), /^CBSE 202[56] · /);
+      const { paper, scheme } = archives(q);
+      assert(
+        paper.url.includes("/" + q.source.year + "/X/") &&
+          scheme.includes("/" + q.source.year + "/X/"),
       );
-      marked = importMarks(marked, makeCode(marked, index, marks), "Manual");
+      assert.equal(new URL(scheme).hostname, "www.cbse.gov.in");
+      assert(!scheme.includes("undefined"));
+      if (i) assert(q.marks <= bank[i - 1].marks);
+      draft.answers[q.id] = "Attempt";
     }
-    assert.equal(tally(marked).percent, 100);
+    let a = submit(draft, base);
+    for (const [i, ids] of a.batches.entries()) {
+      const prompt = promptFor(a, i, base);
+      assert.match(prompt, /official marking scheme is not included/);
+      for (const id of ids) assert(prompt.includes(id));
+      a = importMarks(
+        a,
+        makeCode(a, i, Object.fromEntries(ids.map((id) => [id, "1.5"]))),
+        "Manual",
+      );
+    }
+    assert.equal(tally(a).pending, 0);
   }
-  assert.equal(seen.size, total);
 });
-test("all five subjects and the workbook numbering are available", () => {
-  const subjects = [...new Set(chapters.map((c) => c.subject))];
-  assert.deepEqual(subjects, [
-    "Social Science",
-    "Mathematics",
-    "Science",
-    "English",
-    "AI (417)",
-  ]);
-  assert.deepEqual(
-    subjects.map((s) => chapters.filter((c) => c.subject === s).length),
-    [22, 14, 14, 40, 12],
-  );
-  assert.deepEqual(
-    chapters.filter((c) => c.id.startsWith("W")).map((c) => c.number),
-    [1, 2, 3, 4, 7, 8, 9, 10, 11],
-  );
-  assert.equal(findChapters("maths chapter 3")[0].id, "M3");
-  assert.equal(findChapters("civics federalism")[0].id, "C2");
-  assert.equal(findChapters("AI").length, 12);
-  assert.equal(findChapters("AI project cycle")[0].id, "A1");
-  assert.equal(findChapters("thief's story")[0].id, "B2");
+test("attempts stay inside a single chapter", async () => {
+  const qs = await Promise.all(chapters.slice(0, 2).map(questions));
+  assert.throws(() => newAttempt("mix", qs.flat()), /one chapter/);
 });

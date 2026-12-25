@@ -52,58 +52,67 @@ try {
     await p.getByRole("spinbutton").fill("3");
     await click("Save goal");
     await click("Quick quiz");
-    await p.getByRole("button", { name: /Community/ }).click();
-    await click("Check answer");
+    await p.getByText(/CBSE 2025 · 32\/2\/1 · Set 1 · Q26 · p. 17/).waitFor();
+    await p.getByText(/Story of Rinjha/).waitFor();
     await click("Bookmark");
     await click("Flag for review");
-    await check(p, "choice");
-    await click("Next");
-    await p.locator("textarea").fill("Potential wind power, install turbines.");
+    await p.locator("textarea").fill("Reviewing case study.");
     await p.getByText(/answered · Saved/).waitFor();
     await p.reload();
-    assert.match(await p.locator("textarea").inputValue(), /wind/);
+    assert.match(await p.locator("textarea").inputValue(), /case study/);
     await click("Pause");
     await p.getByText("Save and exit", { exact: true }).click();
     await click("Resume practice");
     await check(p, "write");
     await click("Next");
-    await p.locator("textarea").fill("Affordable and accessible.");
+    await click("Next");
     await click("Submit");
     await click("Submit answers");
     const link = await p
       .getByRole("link", { name: "Evaluate with ChatGPT" })
       .getAttribute("href");
     const prompt = new URL(link).searchParams.get("q");
-    assert.match(prompt, /Potential wind power/);
+    assert.match(prompt, /Reviewing case study/);
     const url = prompt
       .split("with results](")[1]
       .split(")")[0]
       .replace("SCORE", "1.5")
       .replace("SCORE", "2");
     assert.ok(url.startsWith(root + "#/results?code="));
+    assert.match(
+      await p
+        .getByText(/CBSE marking scheme · ZIP/)
+        .first()
+        .getAttribute("href"),
+      /Marking-Scheme\/2025/,
+    );
     await check(p, "pending");
     const foreign = await browser.newPage();
     await foreign.goto(url);
     await foreign.getByText(/Attempt not found/).waitFor();
     await foreign.close();
     const r = await ctx.newPage();
-    await r.goto(url.replace("R3:1.5", "R3:9"));
+    await r.goto(url.replace("CB25-32-2-1-26:1.5", "CB25-32-2-1-26:9"));
     await r.getByText(/half-mark steps/).waitFor();
     await r.goto(url);
-    await r.getByText("4.5 / 6 · 75%").waitFor();
+    await r.getByText("1.5 / 9 · 17%").waitFor();
     await check(r, "result");
     await r.goto(url);
     await r.getByText(/already saved/).waitFor();
     await r.close();
     await p.goto(root + "#/progress");
     await p.reload();
-    await p.getByRole("heading", { name: "75%", exact: true }).waitFor();
+    await p.getByRole("heading", { name: "17%", exact: true }).waitFor();
     await check(p, "progress");
     await p.goto(root + "#/bookmarks");
     await p.getByText(/Practise saved/).waitFor();
-    await p.goto(root + "#/practice/write");
+    await p.goto(root + "#/");
+    await p.getByRole("link", { name: "Challenge set" }).click();
+    assert(
+      await p.getByRole("checkbox", { name: /Challenge set/ }).isChecked(),
+    );
     await check(p, "custom");
-    await p.getByRole("combobox", { name: /Questions/ }).selectOption("1");
+
     await p.getByRole("combobox", { name: /Mode/ }).selectOption("Exam");
     await click("Start 1 question");
     await p.locator("textarea").fill("Test");
@@ -133,18 +142,22 @@ try {
     assert.equal(await p.locator(".chapterRow").count(), 14);
     await p.locator(".chapterRow").filter({ hasText: "Probability" }).click();
     await click("Start practice");
-    await p.getByText("Question 1 of 30", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 1", { exact: true }).waitFor();
     await click("Bookmark");
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await p.reload();
     await p.locator(".heroCopy").getByText("Probability").waitFor();
     await click("Resume practice");
-    await p.getByRole("heading", { name: "Probability" }).waitFor();
+    await p
+      .getByRole("heading", { name: "Probability", exact: true })
+      .waitFor();
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await p.goto(root + "#/bookmarks");
-    await p.getByRole("heading", { name: "Probability" }).waitFor();
+    await p
+      .getByRole("heading", { name: "Probability", exact: true })
+      .waitFor();
     assert.equal(
       await p.getByRole("button", { name: /Practise saved questions/ }).count(),
       2,
@@ -153,31 +166,27 @@ try {
     await select("Subject", "Science");
     await select("Chapter", "S11");
     await p.getByText(/See CBSE Unit IV/).waitFor();
-    assert.equal(
-      await p.getByRole("combobox", { name: "Question type" }).inputValue(),
-      "Written",
-    );
-    await click("Start 5 questions");
+    await click("Start 1 question");
     await p.locator("textarea").waitFor();
     await p.getByRole("heading", { name: "Electricity" }).waitFor();
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await select("Subject", "English");
-    await select("Book", "Words and Expressions II");
+    await select("Book", "First Flight · Prose");
     await p
       .locator(".chapterRow")
       .filter({ hasText: "Glimpses of India" })
       .click();
-    await p.getByText(/Words and Expressions II · Unit 7/).waitFor();
+    await p.getByText(/First Flight · Prose · Chapter 5/).waitFor();
     await click("Start practice");
-    await p.getByText("Question 1 of 8", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 4", { exact: true }).waitFor();
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await click("Search all chapters");
     await p.getByRole("searchbox").fill("AI project cycle");
     await p.locator(".chapterRow").filter({ hasText: "Revisiting AI" }).click();
     await click("Start practice");
-    await p.getByText("Question 1 of 18", { exact: true }).waitFor();
+    await p.getByText("Question 1 of 2", { exact: true }).waitFor();
     await check(p, "longChapter");
     await click("Save and exit");
     await p.waitForURL("**/#/");
@@ -216,13 +225,25 @@ try {
       localStorage.setItem("boardly-prefs", JSON.stringify(prefs));
     });
     await p.reload();
-    await click("Resume practice");
-    await p
-      .getByRole("heading", { name: "Resources and Development" })
-      .waitFor();
-    await p.getByRole("button", { name: /Community/, pressed: true }).waitFor();
-    await click("Save and exit");
-    await p.waitForURL("**/#/");
+    await p.getByText("Start practice", { exact: true }).waitFor();
+    assert.equal(await p.getByText("Resume practice").count(), 0);
+    await p.goto(root + "#/chapter/M10");
+    await click("Start practice");
+    await p.waitForFunction(
+      () => document.querySelector("img.diagram")?.naturalWidth > 0,
+    );
+    assert(
+      await p
+        .locator("img.diagram")
+        .evaluate((img) => img.complete && img.naturalWidth > 0),
+    );
+    await check(p, "geometry");
+    await p.goto(root + "#/chapter/M13");
+    await click("Start practice");
+    await p.locator("table tbody").waitFor();
+    assert.equal(await p.locator("table tbody tr").count(), 7);
+    assert.equal(await p.locator("table tbody td").last().textContent(), "10");
+    await check(p, "statistics");
     await ctx.close();
     console.log("Passed practice, persistence, import and review at", width);
   }

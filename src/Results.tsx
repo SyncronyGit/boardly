@@ -1,3 +1,4 @@
+import { Paper, PrintedQuestion } from "./Paper";
 import { useState } from "react";
 import {
   ArrowRight,
@@ -10,7 +11,6 @@ import {
 import { motion } from "motion/react";
 import {
   chatLink,
-  explanation,
   makeCode,
   parseCode,
   promptFor,
@@ -192,6 +192,7 @@ function Batch({
             return (
               <label key={id}>
                 {id} · {q.text}
+                <Paper q={q} review />
                 <small>Out of {q.marks} · half marks allowed</small>
                 <input
                   value={values[id] ?? ""}
@@ -231,7 +232,7 @@ export function Results({
     <div className="stack">
       <Back />
       <div className="panel pad stack resultHead">
-        <small>{a.items[0].book} · Original practice</small>
+        <small>{a.items[0].book} · CBSE board papers</small>
         <h2>{a.items[0].chapter}</h2>
         <motion.div
           className="score"
@@ -284,9 +285,11 @@ export function Results({
           {!!pending && (
             <>
               <p>
-                ChatGPT receives your answers, questions, rubric, attempt ID and
-                return link. Remove personal details before sharing. Prompts may
-                appear in browser history.
+                AI marks are estimates. The official marking scheme and figures
+                stay out of the prompt. ChatGPT receives your answers,
+                questions, source details, attempt ID and return link. Remove
+                personal details before sharing. Prompts may appear in browser
+                history.
               </p>
               <p>
                 Press Send if needed, then open the return link in this browser.
@@ -337,29 +340,14 @@ export function Results({
             </button>
           </div>
           {q.context && <blockquote>{q.context}</blockquote>}
-          <h3>{q.text}</h3>
+          <PrintedQuestion q={q} review />
           <p className="answer">{a.answers[q.id]?.trim() || "Unanswered"}</p>
 
-          <details open={!pending && a.scores[q.id]?.value < q.marks}>
-            <summary>
-              Reference answer {q.points ? "and marking points" : ""}
-            </summary>
-            {q.points
-              ?.map((point) => point.replace(/^1 mark · /, ""))
-              .join(" ") !== q.reference && (
-              <p>
-                {q.options && <b>{q.options[q.correct!]} </b>}
-                {explanation(q)}
-              </p>
-            )}
-            {q.points?.map((pt) => (
-              <p key={pt}>• {pt}</p>
-            ))}
-          </details>
+          <Paper q={q} review />
         </article>
       ))}
       <small>
-        Original practice · {a.items[0].book} · {a.items[0].chapter}
+        CBSE board papers · {a.items[0].book} · {a.items[0].chapter}
       </small>
     </div>
   );

@@ -36,18 +36,25 @@ export function Practice({
     };
   }, [current]);
   const bank = poolData.filter((q) => q.chapterId === current.id);
-  const [kind, chooseKind] = useState(
-    preset === "write" ? "Written" : preset === "mcq" ? "MCQ" : "All",
-  );
+  const [year, setYear] = useState("All");
   const [count, amount] = useState(full ? "all" : "5");
   const [mode, setMode] = useState<Attempt["mode"]>("Practice");
   const [time, timer] = useState("0");
-  const [difficulty, level] = useState("Any");
-  const [shuffle, mix] = useState(!full);
-  const pool = bank.filter(
+  const [marks, level] = useState(preset === "high" ? "Highest" : "Any");
+  const [challenge, harder] = useState(
+    preset === "challenge" && current.challenges > 0,
+  );
+  const [shuffle, mix] = useState(false);
+  const eligible = bank
+    .filter((q) => !challenge || q.challenge)
+    .filter((q) => year === "All" || String(q.source.year) === year);
+  const values = [...new Set(eligible.map((q) => q.marks))].sort(
+    (a, b) => b - a,
+  );
+  const pool = eligible.filter(
     (q) =>
-      (kind === "All" || (kind === "MCQ") === !!q.options) &&
-      (difficulty === "Any" || q.difficulty === difficulty),
+      marks === "Any" ||
+      q.marks === (marks === "Highest" ? values[0] : Number(marks)),
   );
   const size =
     count === "all" ? pool.length : Math.min(pool.length, Number(count));
@@ -69,15 +76,17 @@ export function Practice({
           current={current}
           choose={(c) => {
             choose(c);
-            level("Any");
+            harder(preset === "challenge" && c.challenges > 0);
+            setYear("All");
+            level(preset === "high" ? "Highest" : "Any");
           }}
           chapter
         />
       )}
       <section className="panel pad stack">
         <small>
-          {subtitle(current)} · {current.ids.length} questions · Original
-          practice
+          {subtitle(current)} · {current.ids.length} CBSE board question
+          {current.ids.length === 1 ? "" : "s"}
         </small>
         <h2>{current.title}</h2>
         {current.note && <p className="notice">{current.note}</p>}
@@ -87,11 +96,43 @@ export function Practice({
           </p>
         )}
         {!bank.length && !error && <p role="status">Loading questions…</p>}
+        {current.challenges > 0 && (
+          <label className="challengeOption">
+            <input
+              type="checkbox"
+              checked={challenge}
+              onChange={(e) => {
+                harder(e.target.checked);
+                level("Any");
+                setYear("All");
+              }}
+            />
+            <span>
+              Challenge set · {current.challenges}
+              <small className="block">
+                Boardly picks for analysis, application or multi-step work
+              </small>
+            </span>
+          </label>
+        )}
         <div className="formgrid">
           <label>
-            <Layers3 /> Question type
-            <select value={kind} onChange={(e) => chooseKind(e.target.value)}>
-              {["All", "MCQ", "Written"].map((x) => (
+            <Layers3 /> Exam year
+            <select
+              value={year}
+              onChange={(e) => {
+                setYear(e.target.value);
+                if (marks !== "Highest") level("Any");
+              }}
+            >
+              {[
+                "All",
+                ...new Set(
+                  bank
+                    .filter((q) => !challenge || q.challenge)
+                    .map((q) => q.source.year),
+                ),
+              ].map((x) => (
                 <option key={x}>{x}</option>
               ))}
             </select>
@@ -113,9 +154,9 @@ export function Practice({
             </select>
           </label>
           <label>
-            <ChevronDown /> Difficulty
-            <select value={difficulty} onChange={(e) => level(e.target.value)}>
-              {["Any", ...new Set(bank.map((q) => q.difficulty))].map((x) => (
+            <ChevronDown /> Marks per question
+            <select value={marks} onChange={(e) => level(e.target.value)}>
+              {["Any", "Highest", ...values].map((x) => (
                 <option key={x}>{x}</option>
               ))}
             </select>
@@ -151,8 +192,8 @@ export function Practice({
         </div>
         <p>
           {mode === "Practice"
-            ? "Check each MCQ as you go."
-            : "Answers and explanations stay hidden until submission."}{" "}
+            ? "Higher marks come first unless you shuffle."
+            : "Review the official marking scheme after submission."}{" "}
           {bank.length > 0 &&
             (pool.length === 1
               ? "1 question matches your choices."

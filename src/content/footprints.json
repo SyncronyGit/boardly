@@ -5,133 +5,45 @@
     "note": "",
     "questions": [
       {
-        "text": "Who gives Tricki extra treats because she fears he lacks energy?",
-        "marks": 1,
-        "options": [
-          "The other dogs",
-          "Tricki",
-          "Herriot",
-          "Mrs Pumphrey"
-        ],
-        "correct": 3,
-        "reference": "Mrs Pumphrey.",
-        "difficulty": "Easy",
-        "id": "B1-1"
+        "id": "CB26-2-4-1-11a",
+        "text": "Evaluate the elements of humour and endearment in “A Triumph of Surgery”.",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/1",
+          "number": "11(a)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_1 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "What initially helps the patient recover at the surgery?",
-        "marks": 1,
-        "options": [
-          "More rich supplements",
-          "Continuous confinement in a basket",
-          "Rest and water followed by a normal routine",
-          "An operation"
-        ],
-        "correct": 2,
-        "reference": "A break from overfeeding and a return to activity restore his health.",
-        "difficulty": "Moderate",
-        "id": "B1-2"
-      },
-      {
-        "text": "Why does Mrs Pumphrey keep making the situation worse?",
-        "marks": 2,
-        "points": [
-          "1 mark · She interprets sluggishness as a need for nourishment.",
-          "1 mark · Extra rich food adds to the very problem causing his inactivity."
-        ],
-        "reference": "She interprets sluggishness as a need for nourishment. Extra rich food adds to the very problem causing his inactivity.",
-        "difficulty": "Moderate",
-        "id": "B1-3"
-      },
-      {
-        "text": "What is especially ironic about the title?",
-        "marks": 1,
-        "options": [
-          "The operation fails",
-          "The owner dislikes the result",
-          "The dog becomes a surgeon",
-          "Recovery takes place without surgery"
-        ],
-        "correct": 3,
-        "reference": "The owner credits a medical miracle although simple care has worked.",
-        "difficulty": "Moderate",
-        "id": "B1-4"
-      },
-      {
-        "text": "Who decides that a change of surroundings is essential?",
-        "marks": 1,
-        "options": [
-          "Herriot",
-          "Tricki",
-          "The other dogs",
-          "Mrs Pumphrey"
-        ],
-        "correct": 0,
-        "reference": "Herriot.",
-        "difficulty": "Easy",
-        "id": "B1-5"
-      },
-      {
-        "text": "How does the author use the departure scene to create comedy?",
-        "marks": 2,
-        "points": [
-          "1 mark · The household reacts as if a great calamity has occurred.",
-          "1 mark · The staff assemble a comically large collection of the pet’s belongings."
-        ],
-        "reference": "The household reacts as if a great calamity has occurred. The staff assemble a comically large collection of the pet’s belongings.",
-        "difficulty": "Moderate",
-        "id": "B1-6"
-      },
-      {
-        "text": "Who becomes too listless to enjoy walks?",
-        "marks": 1,
-        "options": [
-          "Mrs Pumphrey",
-          "The other dogs",
-          "Herriot",
-          "Tricki"
-        ],
-        "correct": 3,
-        "reference": "Tricki.",
-        "difficulty": "Easy",
-        "id": "B1-7"
-      },
-      {
-        "text": "Who encourage the patient to compete for food and play?",
-        "marks": 1,
-        "options": [
-          "The other dogs",
-          "Herriot",
-          "Mrs Pumphrey",
-          "Tricki"
-        ],
-        "correct": 0,
-        "reference": "The other dogs.",
-        "difficulty": "Easy",
-        "id": "B1-8"
-      },
-      {
-        "text": "How does Tricki’s relationship with the dogs change?",
-        "marks": 2,
-        "points": [
-          "1 mark · At first he lies almost motionless while they investigate him.",
-          "1 mark · Gradually he follows them, plays and competes at mealtimes."
-        ],
-        "reference": "At first he lies almost motionless while they investigate him. Gradually he follows them, plays and competes at mealtimes.",
-        "difficulty": "Moderate",
-        "id": "B1-9"
-      },
-      {
-        "text": "Is Mrs Pumphrey an uncaring owner? Use evidence.",
+        "id": "CB26-2-5-1-9iii",
+        "text": "In ‘A Triumph of Surgery’, how does Tricki’s condition reflect the consequences of pampering pets excessively ? What does this suggest about human attachment ?",
         "marks": 3,
-        "points": [
-          "1 mark · She worries about Tricki and sends supplies for him.",
-          "1 mark · Her affection leads her to ignore sensible limits.",
-          "1 mark · Responsible care requires understanding the animal’s actual needs."
-        ],
-        "reference": "She worries about Tricki and sends supplies for him. Her affection leads her to ignore sensible limits. Responsible care requires understanding the animal’s actual needs.",
-        "difficulty": "Challenging",
-        "id": "B1-10"
+        "source": {
+          "year": 2026,
+          "paper": "2/5/1",
+          "number": "9(iii)",
+          "page": 15,
+          "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-2-4-3-9iii",
+        "text": "Why was Dr. Herriot really worried about Tricki ? (A Triumph of Surgery)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/3",
+          "number": "9(iii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-3_2-4-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_3 English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -141,133 +53,45 @@
     "note": "",
     "questions": [
       {
-        "text": "Who narrates the story under an assumed name?",
-        "marks": 1,
-        "options": [
-          "Anil",
-          "A wrestling match",
-          "Hari Singh",
-          "Lucknow Express"
-        ],
-        "correct": 2,
-        "reference": "Hari Singh.",
-        "difficulty": "Easy",
-        "id": "B2-1"
+        "id": "CB26-2-3-1-11a",
+        "text": "Anil’s love, trust and compassion influenced Hari Singh’s inner conflict and played a crucial role in transforming him. Elucidate.",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/3/1",
+          "number": "11(a)",
+          "page": 19,
+          "file": "English_Language_Literature/2-3-1 (1).pdf",
+          "schemeFile": "184 2_3_1 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "What makes the money a clue to Anil’s knowledge the next morning?",
-        "marks": 1,
-        "options": [
-          "The note is still damp",
-          "It bears a written confession",
-          "It is a foreign note",
-          "It has been cut in half"
-        ],
-        "correct": 0,
-        "reference": "The rain has left evidence that the notes were taken outside.",
-        "difficulty": "Moderate",
-        "id": "B2-2"
-      },
-      {
-        "text": "How does Anil respond when Hari proves a poor cook?",
-        "marks": 2,
-        "points": [
-          "1 mark · He is initially displeased and tells Hari to leave.",
-          "1 mark · He relents and offers to teach him to cook."
-        ],
-        "reference": "He is initially displeased and tells Hari to leave. He relents and offers to teach him to cook.",
-        "difficulty": "Moderate",
-        "id": "B2-3"
-      },
-      {
-        "text": "What lasting opportunity draws Hari back?",
-        "marks": 1,
-        "options": [
-          "A promised journey",
-          "A job at the station",
-          "Learning to read and write well",
-          "A reward from the police"
-        ],
-        "correct": 2,
-        "reference": "Education offers prospects beyond the immediate value of the money.",
-        "difficulty": "Moderate",
-        "id": "B2-4"
-      },
-      {
-        "text": "Who offers food, shelter and an education?",
-        "marks": 1,
-        "options": [
-          "A wrestling match",
-          "Lucknow Express",
-          "Anil",
-          "Hari Singh"
-        ],
-        "correct": 2,
-        "reference": "Anil.",
-        "difficulty": "Easy",
-        "id": "B2-5"
-      },
-      {
-        "text": "Why is Anil’s likely reaction painful for Hari to imagine?",
-        "marks": 2,
-        "points": [
-          "1 mark · Hari expects sadness over broken trust.",
-          "1 mark · That disappointment troubles him more than ordinary anger over money."
-        ],
-        "reference": "Hari expects sadness over broken trust. That disappointment troubles him more than ordinary anger over money.",
-        "difficulty": "Moderate",
-        "id": "B2-6"
-      },
-      {
-        "text": "Where do the two main characters meet?",
-        "marks": 1,
-        "options": [
-          "A wrestling match",
-          "Lucknow Express",
-          "Anil",
-          "Hari Singh"
-        ],
-        "correct": 0,
-        "reference": "A wrestling match.",
-        "difficulty": "Easy",
-        "id": "B2-7"
-      },
-      {
-        "text": "Which train could have taken the narrator away?",
-        "marks": 1,
-        "options": [
-          "Hari Singh",
-          "Lucknow Express",
-          "A wrestling match",
-          "Anil"
-        ],
-        "correct": 1,
-        "reference": "Lucknow Express.",
-        "difficulty": "Easy",
-        "id": "B2-8"
-      },
-      {
-        "text": "What does the railway platform represent?",
+        "id": "CB26-2-5-2-9iii",
+        "text": "Had Anil really forgiven Hari Singh ? Support your answer with evidence from the text. (The Thief ’s Story)",
         "marks": 3,
-        "points": [
-          "1 mark · The train offers an immediate escape.",
-          "1 mark · Hesitation reveals a conflict between old habits and a new attachment.",
-          "1 mark · Letting the train leave marks a step towards change."
-        ],
-        "reference": "The train offers an immediate escape. Hesitation reveals a conflict between old habits and a new attachment. Letting the train leave marks a step towards change.",
-        "difficulty": "Challenging",
-        "id": "B2-9"
+        "source": {
+          "year": 2026,
+          "paper": "2/5/2",
+          "number": "9(iii)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-2_2-5-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_2_English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "How does Anil give Hari a chance to regain dignity?",
-        "marks": 2,
-        "points": [
-          "1 mark · He offers a payment and continued lessons.",
-          "1 mark · He avoids an accusation despite signs that he understands what happened."
-        ],
-        "reference": "He offers a payment and continued lessons. He avoids an accusation despite signs that he understands what happened.",
-        "difficulty": "Moderate",
-        "id": "B2-10"
+        "id": "CB26-2-4-2-9ii",
+        "text": "Why did Hari Singh approach Anil ? (The Thief ’s Story)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/2",
+          "number": "9(ii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-2_2-4-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_2 English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -277,133 +101,31 @@
     "note": "",
     "questions": [
       {
-        "text": "Which secret agent disappoints a writer’s romantic expectations?",
-        "marks": 1,
-        "options": [
-          "Henry",
-          "Max",
-          "Ausable",
-          "Fowler"
-        ],
-        "correct": 2,
-        "reference": "Ausable.",
-        "difficulty": "Easy",
-        "id": "B3-1"
-      },
-      {
-        "text": "Which feature of the room exists only in Ausable’s story?",
-        "marks": 1,
-        "options": [
-          "A bed",
-          "A window",
-          "A balcony below the window",
-          "A door"
-        ],
-        "correct": 2,
-        "reference": "The invented balcony becomes essential to the unexpected ending.",
-        "difficulty": "Moderate",
-        "id": "B3-2"
-      },
-      {
-        "text": "Why does Ausable appear an unlikely secret agent to Fowler?",
-        "marks": 2,
-        "points": [
-          "1 mark · His ordinary appearance differs from the glamorous stereotype.",
-          "1 mark · A quiet evening in a modest hotel seems uneventful."
-        ],
-        "reference": "His ordinary appearance differs from the glamorous stereotype. A quiet evening in a modest hotel seems uneventful.",
-        "difficulty": "Moderate",
-        "id": "B3-3"
-      },
-      {
-        "text": "What is Fowler’s main role in shaping the reader’s response?",
-        "marks": 1,
-        "options": [
-          "He narrates Max’s childhood",
-          "His expectations and surprise mirror the reader’s",
-          "He delivers the secret report",
-          "He explains the trick before it begins"
-        ],
-        "correct": 1,
-        "reference": "His initial disappointment sets up the reversal.",
-        "difficulty": "Moderate",
-        "id": "B3-4"
-      },
-      {
-        "text": "Who hopes to witness the exciting world of espionage?",
-        "marks": 1,
-        "options": [
-          "Fowler",
-          "Ausable",
-          "Max",
-          "Henry"
-        ],
-        "correct": 0,
-        "reference": "Fowler.",
-        "difficulty": "Easy",
-        "id": "B3-5"
-      },
-      {
-        "text": "How does Ausable make the imaginary balcony sound convincing?",
-        "marks": 2,
-        "points": [
-          "1 mark · He describes its supposed connection to a neighbouring room.",
-          "1 mark · He complains as if previous incidents have already annoyed him."
-        ],
-        "reference": "He describes its supposed connection to a neighbouring room. He complains as if previous incidents have already annoyed him.",
-        "difficulty": "Moderate",
-        "id": "B3-6"
-      },
-      {
-        "text": "Who is already in the room waiting for a report?",
-        "marks": 1,
-        "options": [
-          "Max",
-          "Ausable",
-          "Fowler",
-          "Henry"
-        ],
-        "correct": 0,
-        "reference": "Max.",
-        "difficulty": "Easy",
-        "id": "B3-7"
-      },
-      {
-        "text": "Who actually knocks at the door with refreshments?",
-        "marks": 1,
-        "options": [
-          "Ausable",
-          "Fowler",
-          "Max",
-          "Henry"
-        ],
-        "correct": 3,
-        "reference": "Henry.",
-        "difficulty": "Easy",
-        "id": "B3-8"
-      },
-      {
-        "text": "Why is the knock a turning point?",
+        "id": "CB26-2-5-3-9ii",
+        "text": "How does the setting of the hotel room become a tool in Ausable’s plan to defeat Max ? (The Midnight Visitor)",
         "marks": 3,
-        "points": [
-          "1 mark · Ausable claims the police have arrived to protect the report.",
-          "1 mark · Max fears discovery and acts on the invented balcony story.",
-          "1 mark · The waiter’s arrival reveals how calmly Ausable used an ordinary event."
-        ],
-        "reference": "Ausable claims the police have arrived to protect the report. Max fears discovery and acts on the invented balcony story. The waiter’s arrival reveals how calmly Ausable used an ordinary event.",
-        "difficulty": "Challenging",
-        "id": "B3-9"
+        "source": {
+          "year": 2026,
+          "paper": "2/5/3",
+          "number": "9(ii)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-3_2-5-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_3_English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which quality proves more decisive than physical strength?",
-        "marks": 2,
-        "points": [
-          "1 mark · Ausable keeps his composure under pressure.",
-          "1 mark · He improvises a convincing account while Max reacts impulsively."
-        ],
-        "reference": "Ausable keeps his composure under pressure. He improvises a convincing account while Max reacts impulsively.",
-        "difficulty": "Moderate",
-        "id": "B3-10"
+        "id": "CB26-2-4-1-9i",
+        "text": "Why was Fowler interested in meeting Ausable ? (The Midnight Visitor)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/1",
+          "number": "9(i)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_1 English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -413,133 +135,45 @@
     "note": "",
     "questions": [
       {
-        "text": "Who appears respectable and collects rare books?",
-        "marks": 1,
-        "options": [
-          "Horace Danby",
-          "The actual owner’s wife",
-          "Shotover Grange",
-          "A young woman in red"
-        ],
-        "correct": 0,
-        "reference": "Horace Danby.",
-        "difficulty": "Easy",
-        "id": "B4-1"
-      },
-      {
-        "text": "Which physical discomfort repeatedly troubles Horace?",
-        "marks": 1,
-        "options": [
-          "A sprained ankle",
-          "Hay fever",
-          "A broken arm",
-          "Toothache"
-        ],
-        "correct": 1,
-        "reference": "The flowers aggravate his hay fever and interrupt his concentration.",
-        "difficulty": "Moderate",
-        "id": "B4-2"
-      },
-      {
-        "text": "Why does the opening description of Horace invite a second look?",
-        "marks": 2,
-        "points": [
-          "1 mark · He has a respectable occupation and ordinary social reputation.",
-          "1 mark · His periodic thefts contradict the impression of complete honesty."
-        ],
-        "reference": "He has a respectable occupation and ordinary social reputation. His periodic thefts contradict the impression of complete honesty.",
-        "difficulty": "Moderate",
-        "id": "B4-3"
-      },
-      {
-        "text": "Why is the title ironic?",
-        "marks": 1,
-        "options": [
-          "Every character keeps a promise",
-          "Horace confesses voluntarily",
-          "The owner lends Horace a book",
-          "Someone who deceives others is himself deceived"
-        ],
-        "correct": 3,
-        "reference": "The story reverses the usual position of the deceiver.",
-        "difficulty": "Moderate",
-        "id": "B4-4"
-      },
-      {
-        "text": "Which house is the setting of the central deception?",
-        "marks": 1,
-        "options": [
-          "A young woman in red",
-          "Shotover Grange",
-          "The actual owner’s wife",
-          "Horace Danby"
-        ],
-        "correct": 1,
-        "reference": "Shotover Grange.",
-        "difficulty": "Easy",
-        "id": "B4-5"
-      },
-      {
-        "text": "How does Horace justify wrongdoing to himself?",
-        "marks": 2,
-        "points": [
-          "1 mark · He treats expensive books as a special need.",
-          "1 mark · He minimises the harm of taking valuables from wealthy people."
-        ],
-        "reference": "He treats expensive books as a special need. He minimises the harm of taking valuables from wealthy people.",
-        "difficulty": "Moderate",
-        "id": "B4-6"
-      },
-      {
-        "text": "Who pretends to belong to the household?",
-        "marks": 1,
-        "options": [
-          "Horace Danby",
-          "The actual owner’s wife",
-          "A young woman in red",
-          "Shotover Grange"
-        ],
-        "correct": 2,
-        "reference": "A young woman in red.",
-        "difficulty": "Easy",
-        "id": "B4-7"
-      },
-      {
-        "text": "Who later rejects Horace’s account of being given permission?",
-        "marks": 1,
-        "options": [
-          "The actual owner’s wife",
-          "Horace Danby",
-          "A young woman in red",
-          "Shotover Grange"
-        ],
-        "correct": 0,
-        "reference": "The actual owner’s wife.",
-        "difficulty": "Easy",
-        "id": "B4-8"
-      },
-      {
-        "text": "Why is the conversation with the woman a test of judgement?",
+        "id": "CB26-2-4-2-9iii",
+        "text": "Horace Danky’s final arrest was a blessing in disguise. Explain. (A Question of Trust)",
         "marks": 3,
-        "points": [
-          "1 mark · Her confident manner creates an impression of authority.",
-          "1 mark · Horace’s fear of consequences makes him eager to believe her.",
-          "1 mark · He discovers too late that appearances have misled him."
-        ],
-        "reference": "Her confident manner creates an impression of authority. Horace’s fear of consequences makes him eager to believe her. He discovers too late that appearances have misled him.",
-        "difficulty": "Challenging",
-        "id": "B4-9"
+        "source": {
+          "year": 2026,
+          "paper": "2/4/2",
+          "number": "9(iii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-2_2-4-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_2 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Why does talk of honour among thieves irritate Horace?",
-        "marks": 2,
-        "points": [
-          "1 mark · Another thief exploited his confidence.",
-          "1 mark · He is punished while the person who took the jewels escapes."
-        ],
-        "reference": "Another thief exploited his confidence. He is punished while the person who took the jewels escapes.",
-        "difficulty": "Moderate",
-        "id": "B4-10"
+        "id": "CB26-2-5-1-9ii",
+        "text": "Why does Horace Danby consider himself an honest man despite being a thief ? How does this self-perception affect his decision in the story ? (A Question of Trust)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/1",
+          "number": "9(ii)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-2-5-3-9iii",
+        "text": "What was the passion of Horace Danby and how did he satisfy it ? (A Question of Trust)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/3",
+          "number": "9(iii)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-3_2-5-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_3_English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -549,133 +183,32 @@
     "note": "",
     "questions": [
       {
-        "text": "Which scientist discovers a way to become invisible?",
-        "marks": 1,
-        "options": [
-          "Griffin",
-          "Mrs Hall",
-          "Jaffers",
-          "Two boys"
-        ],
-        "correct": 0,
-        "reference": "Griffin.",
-        "difficulty": "Easy",
-        "id": "B5-1"
-      },
-      {
-        "text": "Why does the stranger’s arrival at Iping attract attention?",
-        "marks": 1,
-        "options": [
-          "He arrives with a school party",
-          "A festival fills every room",
-          "He announces his discovery publicly",
-          "A visitor in winter is unusual"
-        ],
-        "correct": 3,
-        "reference": "The season and his odd appearance make the visitor conspicuous.",
-        "difficulty": "Moderate",
-        "id": "B5-2"
-      },
-      {
-        "text": "Why does invisibility fail to provide ordinary comfort?",
-        "marks": 2,
-        "points": [
-          "1 mark · Griffin still feels cold and hunger.",
-          "1 mark · Ordinary clothing and shelter complicate his efforts to remain unseen."
-        ],
-        "reference": "Griffin still feels cold and hunger. Ordinary clothing and shelter complicate his efforts to remain unseen.",
-        "difficulty": "Moderate",
-        "id": "B5-3"
-      },
-      {
-        "text": "Why is the opening scene effective?",
-        "marks": 1,
-        "options": [
-          "It reveals the ending at once",
-          "It gives a full explanation of the discovery",
-          "It begins with a lecture",
-          "A visible effect appears without an obvious cause"
-        ],
-        "correct": 3,
-        "reference": "Footprints without a visible walker introduce the mystery.",
-        "difficulty": "Moderate",
-        "id": "B5-4"
-      },
-      {
-        "text": "Who first follow the unexplained muddy prints?",
-        "marks": 1,
-        "options": [
-          "Mrs Hall",
-          "Griffin",
-          "Two boys",
-          "Jaffers"
-        ],
-        "correct": 2,
-        "reference": "Two boys.",
-        "difficulty": "Easy",
-        "id": "B5-5"
-      },
-      {
-        "text": "What do Mrs Hall’s first reactions reveal about her?",
-        "marks": 2,
-        "points": [
-          "1 mark · She finds the visitor eccentric.",
-          "1 mark · His willingness to pay makes her initially tolerant."
-        ],
-        "reference": "She finds the visitor eccentric. His willingness to pay makes her initially tolerant.",
-        "difficulty": "Moderate",
-        "id": "B5-6"
-      },
-      {
-        "text": "Which innkeeper is puzzled by her guest’s behaviour?",
-        "marks": 1,
-        "options": [
-          "Two boys",
-          "Griffin",
-          "Jaffers",
-          "Mrs Hall"
-        ],
-        "correct": 3,
-        "reference": "Mrs Hall.",
-        "difficulty": "Easy",
-        "id": "B5-7"
-      },
-      {
-        "text": "Which constable tries to carry out his duty despite the extraordinary circumstances?",
-        "marks": 1,
-        "options": [
-          "Jaffers",
-          "Two boys",
-          "Mrs Hall",
-          "Griffin"
-        ],
-        "correct": 0,
-        "reference": "Jaffers.",
-        "difficulty": "Moderate",
-        "id": "B5-8"
-      },
-      {
-        "text": "Why do villagers form supernatural explanations?",
-        "marks": 2,
-        "points": [
-          "1 mark · They witness apparently unaccountable movement of furniture.",
-          "1 mark · They lack knowledge of Griffin’s discovery."
-        ],
-        "reference": "They witness apparently unaccountable movement of furniture. They lack knowledge of Griffin’s discovery.",
-        "difficulty": "Moderate",
-        "id": "B5-9"
-      },
-      {
-        "text": "Assess Griffin’s claim to admiration as a scientist.",
+        "id": "CB26-2-4-2-9i",
+        "text": "How do Griffin’s attributes as a great scientist fade before his darker traits ? (Foot prints without Feet)",
         "marks": 3,
-        "points": [
-          "1 mark · His achievement shows exceptional ingenuity.",
-          "1 mark · He uses it to pursue revenge and ignores others’ rights.",
-          "1 mark · Scientific ability alone does not establish moral responsibility."
-        ],
-        "reference": "His achievement shows exceptional ingenuity. He uses it to pursue revenge and ignores others’ rights. Scientific ability alone does not establish moral responsibility.",
-        "difficulty": "Challenging",
-        "id": "B5-10"
+        "source": {
+          "year": 2026,
+          "paper": "2/4/2",
+          "number": "9(i)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-2_2-4-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_2 English (Lang & Lit).pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-2-5-1-9i",
+        "text": "Why does Griffin, despite his scientific genius, end up leading a destructive life ? (Footprints Without Feet)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/1",
+          "number": "9(i)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
+        },
+        "challenge": true
       }
     ]
   },
@@ -685,133 +218,44 @@
     "note": "",
     "questions": [
       {
-        "text": "Who develops a childhood collecting habit into scientific research?",
-        "marks": 1,
-        "options": [
-          "Richard Ebright",
-          "Dr Urquhart",
-          "Mr Weiherer",
-          "His mother"
-        ],
-        "correct": 0,
-        "reference": "Richard Ebright.",
-        "difficulty": "Easy",
-        "id": "B6-1"
-      },
-      {
-        "text": "What does Ebright learn from his first science fair disappointment?",
-        "marks": 1,
-        "options": [
-          "The best project must be expensive",
-          "Scientists must work entirely alone",
-          "A display differs from an investigation that tests an idea",
-          "Collecting is always pointless"
-        ],
-        "correct": 2,
-        "reference": "The winning projects ask and investigate questions.",
-        "difficulty": "Moderate",
-        "id": "B6-2"
-      },
-      {
-        "text": "How did Ebright’s mother turn curiosity into opportunity?",
-        "marks": 2,
-        "points": [
-          "1 mark · She provided books and materials that extended his interests.",
-          "1 mark · She spent time taking him on trips and helping him find new challenges."
-        ],
-        "reference": "She provided books and materials that extended his interests. She spent time taking him on trips and helping him find new challenges.",
-        "difficulty": "Moderate",
-        "id": "B6-3"
-      },
-      {
-        "text": "Which book changes the direction of his interest?",
-        "marks": 1,
-        "options": [
-          "A guide to debating",
-          "A history of astronomy",
-          "The Travels of Monarch X",
-          "A dictionary of rocks"
-        ],
-        "correct": 2,
-        "reference": "The book introduces the migration research programme.",
-        "difficulty": "Moderate",
-        "id": "B6-4"
-      },
-      {
-        "text": "Who encourages his interests with trips, equipment and reading?",
-        "marks": 1,
-        "options": [
-          "Dr Urquhart",
-          "His mother",
-          "Mr Weiherer",
-          "Richard Ebright"
-        ],
-        "correct": 1,
-        "reference": "His mother.",
-        "difficulty": "Easy",
-        "id": "B6-5"
-      },
-      {
-        "text": "What did collecting butterflies teach the young Ebright?",
-        "marks": 2,
-        "points": [
-          "1 mark · It required close observation and classification.",
-          "1 mark · It prepared him to ask more ambitious questions about the insects."
-        ],
-        "reference": "It required close observation and classification. It prepared him to ask more ambitious questions about the insects.",
-        "difficulty": "Moderate",
-        "id": "B6-6"
-      },
-      {
-        "text": "Whose research programme involves tagging migrating monarchs?",
-        "marks": 1,
-        "options": [
-          "His mother",
-          "Dr Urquhart",
-          "Richard Ebright",
-          "Mr Weiherer"
-        ],
-        "correct": 1,
-        "reference": "Dr Urquhart.",
-        "difficulty": "Easy",
-        "id": "B6-7"
-      },
-      {
-        "text": "Which teacher admires his drive and interest in debate?",
-        "marks": 1,
-        "options": [
-          "Mr Weiherer",
-          "Richard Ebright",
-          "Dr Urquhart",
-          "His mother"
-        ],
-        "correct": 0,
-        "reference": "Mr Weiherer.",
-        "difficulty": "Easy",
-        "id": "B6-8"
-      },
-      {
-        "text": "Why can an investigation be valuable even if the original idea proves wrong?",
-        "marks": 2,
-        "points": [
-          "1 mark · Evidence can rule out an explanation.",
-          "1 mark · The resulting questions can direct further inquiry."
-        ],
-        "reference": "Evidence can rule out an explanation. The resulting questions can direct further inquiry.",
-        "difficulty": "Moderate",
-        "id": "B6-9"
-      },
-      {
-        "text": "Which qualities does the chapter associate with a good scientist?",
+        "id": "CB26-2-5-2-9ii",
+        "text": "Richard Ebright’s mother gifted him a book which became the turning point in his life. Discuss. (Making of a Scientist)",
         "marks": 3,
-        "points": [
-          "1 mark · Curiosity motivates sustained questioning.",
-          "1 mark · A capable mind helps interpret evidence.",
-          "1 mark · The desire to excel is directed towards doing the work well."
-        ],
-        "reference": "Curiosity motivates sustained questioning. A capable mind helps interpret evidence. The desire to excel is directed towards doing the work well.",
-        "difficulty": "Challenging",
-        "id": "B6-10"
+        "source": {
+          "year": 2026,
+          "paper": "2/5/2",
+          "number": "9(ii)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-2_2-5-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_2_English (Lang & Lit).pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-2-4-1-9iii",
+        "text": "What vision did Ebright have in raising a flock of butterflies ? (The Making of a Scientist)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/1",
+          "number": "9(iii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_1 English (Lang & Lit).pdf"
+        }
+      },
+      {
+        "id": "CB26-2-5-3-9i",
+        "text": "In what way was Richard Ebright’s scientific journey enhanced by the support of his mother ? (The Making of a Scientist)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/3",
+          "number": "9(i)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-3_2-5-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_3_English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -821,134 +265,32 @@
     "note": "",
     "questions": [
       {
-        "text": "Who longs for a life of luxury?",
-        "marks": 1,
-        "options": [
-          "Matilda Loisel",
-          "Mme Forestier",
-          "The minister’s ball",
-          "Monsieur Loisel"
-        ],
-        "correct": 0,
-        "reference": "Matilda Loisel.",
-        "difficulty": "Easy",
-        "id": "B7-1"
+        "id": "CB26-2-5-1-11A",
+        "text": "In ‘The Necklace’, Madam Loisel spends years repaying a debt for a necklace that was never valuable. How does this irony expose the illusion of wealth and the consequences of chasing appearances ?",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/1",
+          "number": "11(A)",
+          "page": 15,
+          "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "What does Matilda learn about the original necklace at the end?",
-        "marks": 1,
-        "options": [
-          "It was an imitation",
-          "It belonged to the minister",
-          "It had been sold at auction",
-          "It had never been lost"
-        ],
-        "correct": 0,
-        "reference": "Its low value makes the years spent replacing it especially tragic.",
-        "difficulty": "Moderate",
-        "id": "B7-2"
-      },
-      {
-        "text": "Why does the invitation distress Matilda at first?",
-        "marks": 2,
-        "points": [
-          "1 mark · She wants to appear equal to wealthy guests.",
-          "1 mark · She believes she has nothing suitable to wear."
-        ],
-        "reference": "She wants to appear equal to wealthy guests. She believes she has nothing suitable to wear.",
-        "difficulty": "Moderate",
-        "id": "B7-3"
-      },
-      {
-        "text": "How long does the couple spend repaying their debts?",
-        "marks": 1,
-        "options": [
-          "Ten years",
-          "Twenty years",
-          "Two years",
-          "One month"
-        ],
-        "correct": 0,
-        "reference": "The debt turns one evening of pleasure into a decade of hardship.",
-        "difficulty": "Moderate",
-        "id": "B7-4"
-      },
-      {
-        "text": "Who gives up savings intended for his own purchase?",
-        "marks": 1,
-        "options": [
-          "Monsieur Loisel",
-          "Mme Forestier",
-          "The minister’s ball",
-          "Matilda Loisel"
-        ],
-        "correct": 0,
-        "reference": "Monsieur Loisel.",
-        "difficulty": "Easy",
-        "id": "B7-5"
-      },
-      {
-        "text": "In what ways does her husband support her?",
-        "marks": 2,
-        "points": [
-          "1 mark · He gives her money for a dress.",
-          "1 mark · He searches for the lost necklace and shares the burden of repayment."
-        ],
-        "reference": "He gives her money for a dress. He searches for the lost necklace and shares the burden of repayment.",
-        "difficulty": "Moderate",
-        "id": "B7-6"
-      },
-      {
-        "text": "Who lends a necklace for the evening?",
-        "marks": 1,
-        "options": [
-          "Monsieur Loisel",
-          "Matilda Loisel",
-          "Mme Forestier",
-          "The minister’s ball"
-        ],
-        "correct": 2,
-        "reference": "Mme Forestier.",
-        "difficulty": "Easy",
-        "id": "B7-7"
-      },
-      {
-        "text": "At which event does Matilda enjoy the admiration she desires?",
-        "marks": 1,
-        "options": [
-          "Mme Forestier",
-          "Matilda Loisel",
-          "The minister’s ball",
-          "Monsieur Loisel"
-        ],
-        "correct": 2,
-        "reference": "The minister’s ball.",
-        "difficulty": "Easy",
-        "id": "B7-8"
-      },
-      {
-        "text": "How does hardship change Matilda?",
-        "marks": 3,
-        "points": [
-          "1 mark · She does demanding household work and bargains over expenses.",
-          "1 mark · Her appearance alters with labour.",
-          "1 mark · She develops endurance while still recalling her evening of triumph."
-        ],
-        "reference": "She does demanding household work and bargains over expenses. Her appearance alters with labour. She develops endurance while still recalling her evening of triumph.",
-        "difficulty": "Challenging",
-        "id": "B7-9"
-      },
-      {
-        "text": "How might an honest conversation have altered the ending?",
-        "marks": 3,
-        "points": [
-          "1 mark · The couple could have reported the loss immediately.",
-          "1 mark · Mme Forestier might then have explained the necklace’s true value.",
-          "1 mark · Their fear of embarrassment helps turn a modest loss into years of debt."
-        ],
-        "reference": "The couple could have reported the loss immediately. Mme Forestier might then have explained the necklace’s true value. Their fear of embarrassment helps turn a modest loss into years of debt.",
-        "difficulty": "Challenging",
-        "id": "B7-10"
+        "id": "CB26-2-3-1-11b",
+        "text": "Analyze, how the theme of appearance versus reality is developed in ‘The Necklace’ through Matilda’s life choices and their consequences.",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/3/1",
+          "number": "11(b)",
+          "page": 19,
+          "file": "English_Language_Literature/2-3-1 (1).pdf",
+          "schemeFile": "184 2_3_1 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       }
     ]
   },
@@ -958,133 +300,45 @@
     "note": "",
     "questions": [
       {
-        "text": "What is Bholi’s given name?",
-        "marks": 1,
-        "options": [
-          "Bishamber",
-          "Sulekha",
-          "Ramlal",
-          "Bholi’s teacher"
-        ],
-        "correct": 1,
-        "reference": "Sulekha.",
-        "difficulty": "Easy",
-        "id": "B8-1"
-      },
-      {
-        "text": "What does Bholi initially fear when she is taken away from home?",
-        "marks": 1,
-        "options": [
-          "She might be sent away like the family cow",
-          "She will lose her schoolbooks",
-          "She must travel abroad",
-          "She must take an examination"
-        ],
-        "correct": 0,
-        "reference": "Her memory of the cow being sold shapes her fear.",
-        "difficulty": "Moderate",
-        "id": "B8-2"
-      },
-      {
-        "text": "What helps Bholi feel hopeful on her first day at school?",
-        "marks": 2,
-        "points": [
-          "1 mark · Pictures and familiar objects catch her attention.",
-          "1 mark · Her teacher responds to her speech with patience and encouragement."
-        ],
-        "reference": "Pictures and familiar objects catch her attention. Her teacher responds to her speech with patience and encouragement.",
-        "difficulty": "Moderate",
-        "id": "B8-3"
-      },
-      {
-        "text": "What triggers her public refusal at the wedding?",
-        "marks": 1,
-        "options": [
-          "A missed train",
-          "The groom’s humiliating demand for money",
-          "A change of venue",
-          "The loss of a necklace"
-        ],
-        "correct": 1,
-        "reference": "She refuses to accept a marriage based on greed and humiliation.",
-        "difficulty": "Moderate",
-        "id": "B8-4"
-      },
-      {
-        "text": "Who is asked to set an example by sending a daughter to school?",
-        "marks": 1,
-        "options": [
-          "Bishamber",
-          "Bholi’s teacher",
-          "Sulekha",
-          "Ramlal"
-        ],
-        "correct": 3,
-        "reference": "Ramlal.",
-        "difficulty": "Easy",
-        "id": "B8-5"
-      },
-      {
-        "text": "How do the family’s reasons for sending her to school become ironic?",
-        "marks": 2,
-        "points": [
-          "1 mark · They regard her prospects as limited and see little to lose.",
-          "1 mark · Education gives her precisely the confidence to challenge their low expectations."
-        ],
-        "reference": "They regard her prospects as limited and see little to lose. Education gives her precisely the confidence to challenge their low expectations.",
-        "difficulty": "Moderate",
-        "id": "B8-6"
-      },
-      {
-        "text": "Which prospective groom demands money during the wedding?",
-        "marks": 1,
-        "options": [
-          "Bishamber",
-          "Bholi’s teacher",
-          "Sulekha",
-          "Ramlal"
-        ],
-        "correct": 0,
-        "reference": "Bishamber.",
-        "difficulty": "Easy",
-        "id": "B8-7"
-      },
-      {
-        "text": "Who gives her time to speak and encourages her on her first day?",
-        "marks": 1,
-        "options": [
-          "Bholi’s teacher",
-          "Bishamber",
-          "Ramlal",
-          "Sulekha"
-        ],
-        "correct": 0,
-        "reference": "Bholi’s teacher.",
-        "difficulty": "Easy",
-        "id": "B8-8"
-      },
-      {
-        "text": "What makes her final decision an act of independence?",
+        "id": "CB26-2-4-1-9ii",
+        "text": "Based on your understanding of the story, how do you assess Bholi’s father ? (Bholi)",
         "marks": 3,
-        "points": [
-          "1 mark · She recognises and names the groom’s greed.",
-          "1 mark · She resists intense family and public pressure.",
-          "1 mark · She proposes a future of teaching and caring for her parents."
-        ],
-        "reference": "She recognises and names the groom’s greed. She resists intense family and public pressure. She proposes a future of teaching and caring for her parents.",
-        "difficulty": "Challenging",
-        "id": "B8-9"
+        "source": {
+          "year": 2026,
+          "paper": "2/4/1",
+          "number": "9(ii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_1 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "What is the effect of the narrator’s use of Sulekha near the end?",
-        "marks": 2,
-        "points": [
-          "1 mark · Her given name recognises an identity beyond a belittling nickname.",
-          "1 mark · It marks the emergence of her confidence and judgement."
-        ],
-        "reference": "Her given name recognises an identity beyond a belittling nickname. It marks the emergence of her confidence and judgement.",
-        "difficulty": "Moderate",
-        "id": "B8-10"
+        "id": "CB26-2-4-3-9ii",
+        "text": "Bholi had many apprehensions about going to school yet she knew that she was going to a better place than her home. Explain. (Bholi)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/3",
+          "number": "9(ii)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-3_2-4-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_3 English (Lang & Lit).pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-2-5-2-9i",
+        "text": "How did education change Bholi’s personality ? (Bholi)",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/2",
+          "number": "9(i)",
+          "page": 14,
+          "file": "English_Language_Literature/1161-2_2-5-2 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_2_English (Lang & Lit).pdf"
+        }
       }
     ]
   },
@@ -1094,133 +348,45 @@
     "note": "",
     "questions": [
       {
-        "text": "Who boasts of supreme intelligence while directing the mission?",
-        "marks": 1,
-        "options": [
-          "Omega",
-          "Think-Tank",
-          "A Historian",
-          "Noodle"
-        ],
-        "correct": 1,
-        "reference": "Think-Tank.",
-        "difficulty": "Easy",
-        "id": "B9-1"
+        "id": "CB26-2-4-1-11b",
+        "text": "Discuss how the play “The Book that Saved the Earth” depicts how misunderstanding of cultural differences and lack of awareness about other races cause confusion and conflict.",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/4/1",
+          "number": "11(b)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-1_2-4-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_1 English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "What do the Martians first mistake books for?",
-        "marks": 1,
-        "options": [
-          "Musical instruments",
-          "Windows",
-          "Sandwiches",
-          "Shoes"
-        ],
-        "correct": 2,
-        "reference": "They use the appearance of the covers and pages to make an absurd guess.",
-        "difficulty": "Moderate",
-        "id": "B9-2"
+        "id": "CB26-2-5-1-11B",
+        "text": "In ‘The Book That Saved the Earth’, how does the play use humour and irony to comment on both futuristic technology and human assumptions ? What message do you think the author conveys through the Martians’ misinterpretation of a nursery rhyme ?",
+        "marks": 6,
+        "source": {
+          "year": 2026,
+          "paper": "2/5/1",
+          "number": "11(B)",
+          "page": 15,
+          "file": "English_Language_Literature/1161-1_2-5-1 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_5_1_English (Lang & Lit).pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Why is the setting of a public library effective?",
-        "marks": 2,
-        "points": [
-          "1 mark · The audience recognises familiar books immediately.",
-          "1 mark · The Martians’ ignorance of ordinary objects produces dramatic irony."
-        ],
-        "reference": "The audience recognises familiar books immediately. The Martians’ ignorance of ordinary objects produces dramatic irony.",
-        "difficulty": "Moderate",
-        "id": "B9-3"
-      },
-      {
-        "text": "Which nursery-rhyme figure especially alarms the Martian leader because of a resemblance?",
-        "marks": 1,
-        "options": [
-          "Humpty Dumpty",
-          "Miss Muffet",
-          "Little Bo-Peep",
-          "Little Jack Horner"
-        ],
-        "correct": 0,
-        "reference": "Think-Tank imagines that the picture and the fall predict his own fate.",
-        "difficulty": "Moderate",
-        "id": "B9-4"
-      },
-      {
-        "text": "Who tactfully offers better interpretations to the leader?",
-        "marks": 1,
-        "options": [
-          "Think-Tank",
-          "Noodle",
-          "A Historian",
-          "Omega"
-        ],
-        "correct": 1,
-        "reference": "Noodle.",
-        "difficulty": "Easy",
-        "id": "B9-5"
-      },
-      {
-        "text": "How does Noodle manage disagreement with Think-Tank?",
-        "marks": 2,
-        "points": [
-          "1 mark · He presents corrections as tentative suggestions.",
-          "1 mark · He allows the leader to take credit and preserve his pride."
-        ],
-        "reference": "He presents corrections as tentative suggestions. He allows the leader to take credit and preserve his pride.",
-        "difficulty": "Moderate",
-        "id": "B9-6"
-      },
-      {
-        "text": "Who captains the expedition on Earth?",
-        "marks": 1,
-        "options": [
-          "Omega",
-          "Think-Tank",
-          "Noodle",
-          "A Historian"
-        ],
-        "correct": 0,
-        "reference": "Omega.",
-        "difficulty": "Easy",
-        "id": "B9-7"
-      },
-      {
-        "text": "Who presents the episode to an audience in the future?",
-        "marks": 1,
-        "options": [
-          "Think-Tank",
-          "Noodle",
-          "Omega",
-          "A Historian"
-        ],
-        "correct": 3,
-        "reference": "A Historian.",
-        "difficulty": "Easy",
-        "id": "B9-8"
-      },
-      {
-        "text": "How do nursery rhymes save Earth in the play?",
+        "id": "CB26-2-4-3-9i",
+        "text": "How does Noodle deal with Think Tank mistakes without openly contradicting him ? (The Book that Saved the Earth)",
         "marks": 3,
-        "points": [
-          "1 mark · The crew decodes a book of rhymes but reads the images literally.",
-          "1 mark · Think-Tank interprets nonsense as evidence of danger to Mars.",
-          "1 mark · Fear causes him to abandon the invasion."
-        ],
-        "reference": "The crew decodes a book of rhymes but reads the images literally. Think-Tank interprets nonsense as evidence of danger to Mars. Fear causes him to abandon the invasion.",
-        "difficulty": "Challenging",
-        "id": "B9-9"
-      },
-      {
-        "text": "What does the change of leadership suggest about intelligence?",
-        "marks": 2,
-        "points": [
-          "1 mark · Think-Tank’s vanity prevents him from correcting mistaken assumptions.",
-          "1 mark · Noodle’s willingness to learn supports a friendlier relationship with Earth."
-        ],
-        "reference": "Think-Tank’s vanity prevents him from correcting mistaken assumptions. Noodle’s willingness to learn supports a friendlier relationship with Earth.",
-        "difficulty": "Moderate",
-        "id": "B9-10"
+        "source": {
+          "year": 2026,
+          "paper": "2/4/3",
+          "number": "9(i)",
+          "page": 15,
+          "file": "English_Language_Literature/1160-3_2-4-3 English (Lang. & Lit.) (1).pdf",
+          "schemeFile": "184_2_4_3 English (Lang & Lit).pdf"
+        }
       }
     ]
   }

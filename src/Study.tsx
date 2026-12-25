@@ -1,3 +1,4 @@
+import { Paper, PrintedQuestion } from "./Paper";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -169,6 +170,7 @@ export function Study({
         <div className="line">
           <span className="flex-1">
             {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
+            {q.challenge && <small className="block">Boardly challenge</small>}
           </span>
           <button
             aria-label="Flag for review"
@@ -187,8 +189,9 @@ export function Study({
             <Bookmark size={20} />
           </button>
         </div>
+        <Paper q={q} />
         {q.context && <blockquote>{q.context}</blockquote>}
-        <h2 id="question">{q.text}</h2>
+        <PrintedQuestion q={q} />
         {q.options ? (
           <div className="choices">
             {q.options.map((o, i) => (

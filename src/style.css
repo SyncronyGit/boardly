@@ -1611,3 +1611,74 @@ code {
     grid-area: 1/2/3/3;
   }
 }
+
+.paperInfo {
+  display: grid;
+  gap: 0.35rem;
+  overflow-wrap: anywhere;
+}
+.paperInfo a {
+  width: fit-content;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.paperInfo small {
+  line-height: 1.45;
+}
+.paperInfo img {
+  width: min(100%, 22rem);
+  border-radius: 0.6rem;
+  margin-top: 0.5rem;
+}
+.boardText {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+  font-size: 1.14rem;
+}
+
+.challengeOption {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 0.85rem 1rem;
+}
+.challengeOption input {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--ink);
+}
+.challengeOption span {
+  font-weight: 700;
+}
+.challengeOption:has(:checked) {
+  border-color: var(--ink);
+  background: var(--soft);
+}
+.boardText {
+  font-family: DM, sans-serif;
+  font-weight: 550;
+  letter-spacing: normal;
+}
+.distribution {
+  width: min(100%, 28rem);
+  margin-block: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+.distribution th,
+.distribution td {
+  border: 1px solid var(--line);
+  text-align: center;
+  padding: 0.3rem;
+}
+.distribution thead {
+  background: var(--soft);
+}
+.distribution tbody th {
+  font-weight: 500;
+}

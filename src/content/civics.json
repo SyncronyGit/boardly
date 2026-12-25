@@ -5,400 +5,17 @@
     "note": "",
     "questions": [
       {
-        "text": "Which Belgian group or region fits the Dutch-speaking north?",
-        "marks": 1,
-        "options": [
-          "Wallonia",
-          "Brussels",
-          "German-speaking community",
-          "Flemish region"
-        ],
-        "correct": 3,
-        "reference": "Flemish region — the Dutch-speaking north.",
-        "difficulty": "Easy",
-        "id": "C1-1"
-      },
-      {
-        "text": "Which approximate share describes Dutch speakers nationwide in the NCERT account of Belgium?",
-        "marks": 1,
-        "options": [
-          "80%",
-          "20%",
-          "40%",
-          "59%"
-        ],
-        "correct": 3,
-        "reference": "59% — Dutch speakers nationwide.",
-        "difficulty": "Moderate",
-        "id": "C1-2"
-      },
-      {
-        "text": "Explain why the Dutch speakers’ position in Brussels was unusual.",
-        "marks": 2,
-        "points": [
-          "1 mark · They formed a majority nationally.",
-          "1 mark · They formed a minority in the capital."
-        ],
-        "reference": "They formed a majority nationally. They formed a minority in the capital.",
-        "difficulty": "Moderate",
-        "id": "C1-3"
-      },
-      {
-        "text": "Which example illustrates power sharing among different organs?",
-        "marks": 1,
-        "options": [
-          "Judicial review of a law",
-          "A cabinet formed by several parties",
-          "Reserved seats for disadvantaged groups",
-          "A state choosing its farm policy"
-        ],
-        "correct": 0,
-        "reference": "Judicial review of a law — among different organs.",
-        "difficulty": "Easy",
-        "id": "C1-4"
-      },
-      {
-        "text": "Which term best describes a belief that a majority community may rule without regard for minorities?",
-        "marks": 1,
-        "options": [
-          "Majoritarianism",
-          "Coalition",
-          "Civil war",
-          "Accommodation"
-        ],
-        "correct": 0,
-        "reference": "Majoritarianism — a belief that a majority community may rule without regard for minorities.",
-        "difficulty": "Moderate",
-        "id": "C1-5"
-      },
-      {
-        "text": "What was the effect of Sri Lanka’s 1956 language law on Tamil speakers?",
-        "marks": 2,
-        "points": [
-          "1 mark · Sinhala became the sole official language under that law.",
-          "1 mark · Tamil speakers felt excluded from equal public opportunities."
-        ],
-        "reference": "Sinhala became the sole official language under that law. Tamil speakers felt excluded from equal public opportunities.",
-        "difficulty": "Moderate",
-        "id": "C1-6"
-      },
-      {
-        "text": "Identify the institution responsible for debating and passing laws.",
-        "marks": 1,
-        "options": [
-          "Judiciary",
-          "Executive",
-          "Legislature",
-          "Belgian community government"
-        ],
-        "correct": 2,
-        "reference": "Legislature — debating and passing laws.",
-        "difficulty": "Easy",
-        "id": "C1-7"
-      },
-      {
-        "text": "Which Belgian group or region fits the mainly French-speaking south?",
-        "marks": 1,
-        "options": [
-          "German-speaking community",
-          "Wallonia",
-          "Brussels",
-          "Flemish region"
-        ],
-        "correct": 1,
-        "reference": "Wallonia — the mainly French-speaking south.",
-        "difficulty": "Easy",
-        "id": "C1-8"
-      },
-      {
-        "text": "Give a prudential argument and a moral argument for sharing power.",
-        "marks": 2,
-        "points": [
-          "1 mark · Sharing reduces conflict and promotes stability.",
-          "1 mark · Participation is a democratic right of those affected."
-        ],
-        "reference": "Sharing reduces conflict and promotes stability. Participation is a democratic right of those affected.",
-        "difficulty": "Moderate",
-        "id": "C1-9"
-      },
-      {
-        "text": "Which approximate share describes French speakers nationwide in the NCERT account of Belgium?",
-        "marks": 1,
-        "options": [
-          "20%",
-          "40%",
-          "59%",
-          "80%"
-        ],
-        "correct": 1,
-        "reference": "40% — French speakers nationwide.",
-        "difficulty": "Moderate",
-        "id": "C1-10"
-      },
-      {
-        "text": "Which example illustrates power sharing among levels of government?",
-        "marks": 1,
-        "options": [
-          "A cabinet formed by several parties",
-          "Judicial review of a law",
-          "Reserved seats for disadvantaged groups",
-          "A state choosing its farm policy"
-        ],
-        "correct": 3,
-        "reference": "A state choosing its farm policy — among levels of government.",
-        "difficulty": "Easy",
-        "id": "C1-11"
-      },
-      {
-        "text": "How is horizontal sharing different from vertical sharing?",
-        "marks": 2,
-        "points": [
-          "1 mark · Horizontal sharing distributes authority among organs at one level.",
-          "1 mark · Vertical sharing divides authority among levels."
-        ],
-        "reference": "Horizontal sharing distributes authority among organs at one level. Vertical sharing divides authority among levels.",
-        "difficulty": "Moderate",
-        "id": "C1-12"
-      },
-      {
-        "text": "Which term best describes adjusting institutions to respect different communities?",
-        "marks": 1,
-        "options": [
-          "Majoritarianism",
-          "Accommodation",
-          "Coalition",
-          "Civil war"
-        ],
-        "correct": 1,
-        "reference": "Accommodation — adjusting institutions to respect different communities.",
-        "difficulty": "Moderate",
-        "id": "C1-13"
-      },
-      {
-        "text": "Identify the institution responsible for implementing enacted policies.",
-        "marks": 1,
-        "options": [
-          "Judiciary",
-          "Legislature",
-          "Executive",
-          "Belgian community government"
-        ],
-        "correct": 2,
-        "reference": "Executive — implementing enacted policies.",
-        "difficulty": "Easy",
-        "id": "C1-14"
-      },
-      {
-        "text": "Why does equal representation in Belgium’s central cabinet matter?",
-        "marks": 2,
-        "points": [
-          "1 mark · Dutch and French-speaking ministers have equal numbers.",
-          "1 mark · One language group cannot simply dominate through its greater population."
-        ],
-        "reference": "Dutch and French-speaking ministers have equal numbers. One language group cannot simply dominate through its greater population.",
-        "difficulty": "Moderate",
-        "id": "C1-15"
-      },
-      {
-        "text": "Which Belgian group or region fits the capital with a French-speaking majority?",
-        "marks": 1,
-        "options": [
-          "Brussels",
-          "German-speaking community",
-          "Flemish region",
-          "Wallonia"
-        ],
-        "correct": 0,
-        "reference": "Brussels — the capital with a French-speaking majority.",
-        "difficulty": "Easy",
-        "id": "C1-16"
-      },
-      {
-        "text": "Which approximate share describes French speakers in Brussels in the NCERT account of Belgium?",
-        "marks": 1,
-        "options": [
-          "20%",
-          "80%",
-          "40%",
-          "59%"
-        ],
-        "correct": 1,
-        "reference": "80% — French speakers in Brussels.",
-        "difficulty": "Moderate",
-        "id": "C1-17"
-      },
-      {
-        "text": "How can opposition parties share power without taking office?",
-        "marks": 2,
-        "points": [
-          "1 mark · They scrutinise government and raise alternatives.",
-          "1 mark · The prospect of electoral change pressures rulers to respond."
-        ],
-        "reference": "They scrutinise government and raise alternatives. The prospect of electoral change pressures rulers to respond.",
-        "difficulty": "Moderate",
-        "id": "C1-18"
-      },
-      {
-        "text": "Which example illustrates power sharing among political parties?",
-        "marks": 1,
-        "options": [
-          "A cabinet formed by several parties",
-          "Reserved seats for disadvantaged groups",
-          "A state choosing its farm policy",
-          "Judicial review of a law"
-        ],
-        "correct": 0,
-        "reference": "A cabinet formed by several parties — among political parties.",
-        "difficulty": "Easy",
-        "id": "C1-19"
-      },
-      {
-        "text": "Which term best describes violent conflict between groups within a country on a large scale?",
-        "marks": 1,
-        "options": [
-          "Civil war",
-          "Majoritarianism",
-          "Accommodation",
-          "Coalition"
-        ],
-        "correct": 0,
-        "reference": "Civil war — violent conflict between groups within a country on a large scale.",
-        "difficulty": "Moderate",
-        "id": "C1-20"
-      },
-      {
-        "text": "A town has two language groups. Propose three ways to share local power.",
+        "id": "CB25-32-2-3-27",
+        "text": "Why is power sharing essential for the success of democracy ? Explain.",
         "marks": 3,
-        "points": [
-          "1 mark · Provide bilingual public services.",
-          "1 mark · Include both groups on the governing committee.",
-          "1 mark · Require agreement from both groups on major language rules."
-        ],
-        "reference": "Provide bilingual public services. Include both groups on the governing committee. Require agreement from both groups on major language rules.",
-        "difficulty": "Challenging",
-        "id": "C1-21"
-      },
-      {
-        "text": "Identify the institution responsible for settling disputes by interpreting the law.",
-        "marks": 1,
-        "options": [
-          "Executive",
-          "Legislature",
-          "Judiciary",
-          "Belgian community government"
-        ],
-        "correct": 2,
-        "reference": "Judiciary — settling disputes by interpreting the law.",
-        "difficulty": "Moderate",
-        "id": "C1-22"
-      },
-      {
-        "text": "Which Belgian group or region fits the smallest of the three language communities?",
-        "marks": 1,
-        "options": [
-          "Brussels",
-          "Flemish region",
-          "German-speaking community",
-          "Wallonia"
-        ],
-        "correct": 2,
-        "reference": "German-speaking community — the smallest of the three language communities.",
-        "difficulty": "Moderate",
-        "id": "C1-23"
-      },
-      {
-        "text": "Why did many Sri Lankan Tamils demand autonomy?",
-        "marks": 3,
-        "points": [
-          "1 mark · Language policy marginalised Tamil speakers.",
-          "1 mark · Preferential policies reduced their confidence in equal opportunities.",
-          "1 mark · Regional self-government offered a way to protect their interests."
-        ],
-        "reference": "Language policy marginalised Tamil speakers. Preferential policies reduced their confidence in equal opportunities. Regional self-government offered a way to protect their interests.",
-        "difficulty": "Challenging",
-        "id": "C1-24"
-      },
-      {
-        "text": "Which approximate share describes Dutch speakers in Brussels in the NCERT account of Belgium?",
-        "marks": 1,
-        "options": [
-          "20%",
-          "59%",
-          "40%",
-          "80%"
-        ],
-        "correct": 0,
-        "reference": "20% — Dutch speakers in Brussels.",
-        "difficulty": "Moderate",
-        "id": "C1-25"
-      },
-      {
-        "text": "Which example illustrates power sharing among social groups?",
-        "marks": 1,
-        "options": [
-          "Judicial review of a law",
-          "Reserved seats for disadvantaged groups",
-          "A state choosing its farm policy",
-          "A cabinet formed by several parties"
-        ],
-        "correct": 1,
-        "reference": "Reserved seats for disadvantaged groups — among social groups.",
-        "difficulty": "Easy",
-        "id": "C1-26"
-      },
-      {
-        "text": "Explain checks and balances with an example involving all three organs.",
-        "marks": 3,
-        "points": [
-          "1 mark · The legislature passes a law.",
-          "1 mark · The executive implements it within legal limits.",
-          "1 mark · Courts can invalidate action that violates the constitution."
-        ],
-        "reference": "The legislature passes a law. The executive implements it within legal limits. Courts can invalidate action that violates the constitution.",
-        "difficulty": "Challenging",
-        "id": "C1-27"
-      },
-      {
-        "text": "Which term best describes an alliance of parties governing together?",
-        "marks": 1,
-        "options": [
-          "Accommodation",
-          "Coalition",
-          "Majoritarianism",
-          "Civil war"
-        ],
-        "correct": 1,
-        "reference": "Coalition — an alliance of parties governing together.",
-        "difficulty": "Easy",
-        "id": "C1-28"
-      },
-      {
-        "text": "Identify the institution responsible for language, education and cultural matters for a language community.",
-        "marks": 1,
-        "options": [
-          "Executive",
-          "Belgian community government",
-          "Legislature",
-          "Judiciary"
-        ],
-        "correct": 1,
-        "reference": "Belgian community government — language, education and cultural matters for a language community.",
-        "difficulty": "Moderate",
-        "id": "C1-29"
-      },
-      {
-        "text": "Compare Belgian and Sri Lankan responses to diversity and their consequences.",
-        "marks": 5,
-        "points": [
-          "1 mark · Belgium negotiated constitutional changes.",
-          "1 mark · It guaranteed representation and community powers.",
-          "1 mark · This reduced risks of division.",
-          "1 mark · Sri Lankan majoritarian measures favoured Sinhala interests.",
-          "1 mark · Exclusion deepened distrust and contributed to prolonged conflict."
-        ],
-        "reference": "Belgium negotiated constitutional changes. It guaranteed representation and community powers. This reduced risks of division. Sri Lankan majoritarian measures favoured Sinhala interests. Exclusion deepened distrust and contributed to prolonged conflict.",
-        "difficulty": "Challenging",
-        "id": "C1-30"
+        "source": {
+          "year": 2025,
+          "paper": "32/2/3",
+          "number": "27",
+          "page": 19,
+          "file": "087_Social_Science/32-2-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-3 E.pdf"
+        }
       }
     ]
   },
@@ -408,400 +25,72 @@
     "note": "",
     "questions": [
       {
-        "text": "Which category includes defence and foreign affairs in India?",
-        "marks": 1,
-        "options": [
-          "Residuary subjects",
-          "Union List",
-          "Concurrent List",
-          "State List"
-        ],
-        "correct": 1,
-        "reference": "Union List — defence and foreign affairs.",
-        "difficulty": "Easy",
-        "id": "C2-1"
-      },
-      {
-        "text": "Which institution fits all registered voters in a village area?",
-        "marks": 1,
-        "options": [
-          "Zilla Parishad",
-          "Gram Sabha",
-          "Panchayat Samiti",
-          "Gram Panchayat"
-        ],
-        "correct": 1,
-        "reference": "Gram Sabha — all registered voters in a village area.",
-        "difficulty": "Easy",
-        "id": "C2-2"
-      },
-      {
-        "text": "Why can the Union not abolish state powers through an ordinary order?",
-        "marks": 2,
-        "points": [
-          "1 mark · The Constitution guarantees the division of powers.",
-          "1 mark · Changing core federal provisions needs a special process including state approval."
-        ],
-        "reference": "The Constitution guarantees the division of powers. Changing core federal provisions needs a special process including state approval.",
-        "difficulty": "Moderate",
-        "id": "C2-3"
-      },
-      {
-        "text": "Which example illustrates independent states pooling sovereignty to form a larger union?",
-        "marks": 1,
-        "options": [
-          "Decentralisation",
-          "Unitary system",
-          "Coming together federation",
-          "Holding together federation"
-        ],
-        "correct": 2,
-        "reference": "Coming together federation — independent states pooling sovereignty to form a larger union.",
-        "difficulty": "Moderate",
-        "id": "C2-4"
-      },
-      {
-        "text": "Which office or body has this role — conducts local body elections?",
-        "marks": 1,
-        "options": [
-          "Supreme Court",
-          "Mayor",
-          "State Election Commission",
-          "Sarpanch"
-        ],
-        "correct": 2,
-        "reference": "State Election Commission — conducts local body elections.",
-        "difficulty": "Easy",
-        "id": "C2-5"
-      },
-      {
-        "text": "If state and parliamentary laws conflict on a Concurrent List matter, what is the general rule and why is it needed?",
-        "marks": 2,
-        "points": [
-          "1 mark · The Union law generally prevails, subject to constitutional exceptions.",
-          "1 mark · The rule resolves competing requirements on a shared subject."
-        ],
-        "reference": "The Union law generally prevails, subject to constitutional exceptions. The rule resolves competing requirements on a shared subject.",
-        "difficulty": "Moderate",
-        "id": "C2-6"
-      },
-      {
-        "text": "Identify the country from the clue — a coming-together federation of cantons.",
-        "marks": 1,
-        "options": [
-          "Switzerland",
-          "India",
-          "Belgium",
-          "Australia"
-        ],
-        "correct": 0,
-        "reference": "Switzerland — a coming-together federation of cantons.",
-        "difficulty": "Easy",
-        "id": "C2-7"
-      },
-      {
-        "text": "Which category includes police and agriculture in India?",
-        "marks": 1,
-        "options": [
-          "Concurrent List",
-          "Union List",
-          "Residuary subjects",
-          "State List"
-        ],
-        "correct": 3,
-        "reference": "State List — police and agriculture.",
-        "difficulty": "Easy",
-        "id": "C2-8"
-      },
-      {
-        "text": "Distinguish official language from national language in India.",
-        "marks": 2,
-        "points": [
-          "1 mark · Official status concerns government business.",
-          "1 mark · India has no constitutionally declared national language."
-        ],
-        "reference": "Official status concerns government business. India has no constitutionally declared national language.",
-        "difficulty": "Moderate",
-        "id": "C2-9"
-      },
-      {
-        "text": "Which institution fits a village-level elected council?",
-        "marks": 1,
-        "options": [
-          "Panchayat Samiti",
-          "Zilla Parishad",
-          "Gram Panchayat",
-          "Gram Sabha"
-        ],
-        "correct": 2,
-        "reference": "Gram Panchayat — a village-level elected council.",
-        "difficulty": "Easy",
-        "id": "C2-10"
-      },
-      {
-        "text": "Which example illustrates a large country dividing powers between central and regional governments?",
-        "marks": 1,
-        "options": [
-          "Decentralisation",
-          "Coming together federation",
-          "Holding together federation",
-          "Unitary system"
-        ],
-        "correct": 2,
-        "reference": "Holding together federation — a large country dividing powers between central and regional governments.",
-        "difficulty": "Moderate",
-        "id": "C2-11"
-      },
-      {
-        "text": "Why were linguistic states initially resisted and later accepted?",
-        "marks": 2,
-        "points": [
-          "1 mark · Leaders feared linguistic division would weaken unity.",
-          "1 mark · Recognition of identities helped people participate and strengthened unity."
-        ],
-        "reference": "Leaders feared linguistic division would weaken unity. Recognition of identities helped people participate and strengthened unity.",
-        "difficulty": "Moderate",
-        "id": "C2-12"
-      },
-      {
-        "text": "Which office or body has this role — settles certain constitutional disputes between the Union and states?",
-        "marks": 1,
-        "options": [
-          "Mayor",
-          "Supreme Court",
-          "State Election Commission",
-          "Sarpanch"
-        ],
-        "correct": 1,
-        "reference": "Supreme Court — settles certain constitutional disputes between the Union and states.",
-        "difficulty": "Moderate",
-        "id": "C2-13"
-      },
-      {
-        "text": "Identify the country from the clue — a holding-together federation with linguistic states in South Asia.",
-        "marks": 1,
-        "options": [
-          "Australia",
-          "Switzerland",
-          "Belgium",
-          "India"
-        ],
-        "correct": 3,
-        "reference": "India — a holding-together federation with linguistic states in South Asia.",
-        "difficulty": "Moderate",
-        "id": "C2-14"
-      },
-      {
-        "text": "How can coalition politics improve Centre–state relations?",
-        "marks": 2,
-        "points": [
-          "1 mark · Regional parties may become essential partners.",
-          "1 mark · National leaders must consult them over policy."
-        ],
-        "reference": "Regional parties may become essential partners. National leaders must consult them over policy.",
-        "difficulty": "Moderate",
-        "id": "C2-15"
-      },
-      {
-        "text": "Which category includes education and forests in India?",
-        "marks": 1,
-        "options": [
-          "State List",
-          "Concurrent List",
-          "Union List",
-          "Residuary subjects"
-        ],
-        "correct": 1,
-        "reference": "Concurrent List — education and forests.",
-        "difficulty": "Easy",
-        "id": "C2-16"
-      },
-      {
-        "text": "Which institution fits the intermediate block tier?",
-        "marks": 1,
-        "options": [
-          "Zilla Parishad",
-          "Gram Panchayat",
-          "Panchayat Samiti",
-          "Gram Sabha"
-        ],
-        "correct": 2,
-        "reference": "Panchayat Samiti — the intermediate block tier.",
-        "difficulty": "Easy",
-        "id": "C2-17"
-      },
-      {
-        "text": "Why should local bodies have independent funds as well as duties?",
-        "marks": 2,
-        "points": [
-          "1 mark · Services require money for staff and materials.",
-          "1 mark · Dependence on higher tiers can weaken local autonomy."
-        ],
-        "reference": "Services require money for staff and materials. Dependence on higher tiers can weaken local autonomy.",
-        "difficulty": "Moderate",
-        "id": "C2-18"
-      },
-      {
-        "text": "Which example illustrates subnational governments exercising only powers delegated by the centre?",
-        "marks": 1,
-        "options": [
-          "Decentralisation",
-          "Coming together federation",
-          "Unitary system",
-          "Holding together federation"
-        ],
-        "correct": 2,
-        "reference": "Unitary system — subnational governments exercising only powers delegated by the centre.",
-        "difficulty": "Moderate",
-        "id": "C2-19"
-      },
-      {
-        "text": "Which office or body has this role — political head of a municipal corporation?",
-        "marks": 1,
-        "options": [
-          "Supreme Court",
-          "State Election Commission",
-          "Sarpanch",
-          "Mayor"
-        ],
-        "correct": 3,
-        "reference": "Mayor — political head of a municipal corporation.",
-        "difficulty": "Easy",
-        "id": "C2-20"
-      },
-      {
-        "text": "Give three features of the 1992 constitutional changes for local government.",
+        "id": "CB26-32-4-1-26",
+        "text": "How does the Indian Constitution define the distribution of powers between the centre and the states ? Explain with examples.",
         "marks": 3,
-        "points": [
-          "1 mark · Regular local elections became mandatory.",
-          "1 mark · Seats were reserved for disadvantaged groups and women.",
-          "1 mark · Independent State Election Commissions were established."
-        ],
-        "reference": "Regular local elections became mandatory. Seats were reserved for disadvantaged groups and women. Independent State Election Commissions were established.",
-        "difficulty": "Challenging",
-        "id": "C2-21"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "26",
+          "page": 23,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Identify the country from the clue — a federation of former colonies in Oceania.",
-        "marks": 1,
-        "options": [
-          "Switzerland",
-          "Australia",
-          "India",
-          "Belgium"
-        ],
-        "correct": 1,
-        "reference": "Australia — a federation of former colonies in Oceania.",
-        "difficulty": "Easy",
-        "id": "C2-22"
-      },
-      {
-        "text": "Which category includes new subjects assigned to none of the three lists in India?",
-        "marks": 1,
-        "options": [
-          "State List",
-          "Concurrent List",
-          "Union List",
-          "Residuary subjects"
-        ],
-        "correct": 3,
-        "reference": "Residuary subjects — new subjects assigned to none of the three lists.",
-        "difficulty": "Moderate",
-        "id": "C2-23"
-      },
-      {
-        "text": "Explain three ways India accommodated linguistic diversity.",
+        "id": "CB26-32-5-1-26",
+        "text": "How does the ‘system of three lists’ function in Indian federalism ? Explain with examples.",
         "marks": 3,
-        "points": [
-          "1 mark · States may choose official languages.",
-          "1 mark · Hindi was not imposed as a sole language throughout India.",
-          "1 mark · English continued for official purposes alongside Hindi."
-        ],
-        "reference": "States may choose official languages. Hindi was not imposed as a sole language throughout India. English continued for official purposes alongside Hindi.",
-        "difficulty": "Challenging",
-        "id": "C2-24"
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "26",
+          "page": 23,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which institution fits the rural district tier?",
-        "marks": 1,
-        "options": [
-          "Gram Panchayat",
-          "Gram Sabha",
-          "Zilla Parishad",
-          "Panchayat Samiti"
-        ],
-        "correct": 2,
-        "reference": "Zilla Parishad — the rural district tier.",
-        "difficulty": "Easy",
-        "id": "C2-25"
-      },
-      {
-        "text": "Which example illustrates transferring decision-making authority to local bodies?",
-        "marks": 1,
-        "options": [
-          "Coming together federation",
-          "Holding together federation",
-          "Decentralisation",
-          "Unitary system"
-        ],
-        "correct": 2,
-        "reference": "Decentralisation — transferring decision-making authority to local bodies.",
-        "difficulty": "Moderate",
-        "id": "C2-26"
-      },
-      {
-        "text": "A village needs a drinking-water plan. Describe a role for the assembly, council and district tier.",
+        "id": "CB25-32-3-2-28",
+        "text": "How does the Indian Constitution ensure the division of powers between the Union and State Governments ? Explain.",
         "marks": 3,
-        "points": [
-          "1 mark · The Gram Sabha identifies needs.",
-          "1 mark · The Gram Panchayat plans and implements local works.",
-          "1 mark · The district tier coordinates resources across villages."
-        ],
-        "reference": "The Gram Sabha identifies needs. The Gram Panchayat plans and implements local works. The district tier coordinates resources across villages.",
-        "difficulty": "Challenging",
-        "id": "C2-27"
+        "source": {
+          "year": 2025,
+          "paper": "32/3/2",
+          "number": "28",
+          "page": 15,
+          "file": "087_Social_Science/32-3-2_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-2 E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which office or body has this role — heads a village panchayat?",
-        "marks": 1,
-        "options": [
-          "State Election Commission",
-          "Supreme Court",
-          "Mayor",
-          "Sarpanch"
-        ],
-        "correct": 3,
-        "reference": "Sarpanch — heads a village panchayat.",
-        "difficulty": "Easy",
-        "id": "C2-28"
+        "id": "CB25-32-2-2-27",
+        "text": "Explain the vertical distribution of power given in the Indian Constitution.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/2",
+          "number": "27",
+          "page": 17,
+          "file": "087_Social_Science/32-2-2_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-2 E.pdf"
+        }
       },
       {
-        "text": "Identify the country from the clue — a European federation with language community governments.",
-        "marks": 1,
-        "options": [
-          "Belgium",
-          "India",
-          "Australia",
-          "Switzerland"
-        ],
-        "correct": 0,
-        "reference": "Belgium — a European federation with language community governments.",
-        "difficulty": "Moderate",
-        "id": "C2-29"
-      },
-      {
-        "text": "Identify five constitutional features that make a system federal.",
-        "marks": 5,
-        "points": [
-          "1 mark · There are multiple levels of government.",
-          "1 mark · Each has its own jurisdiction.",
-          "1 mark · The constitution protects the division.",
-          "1 mark · Courts interpret boundaries of power.",
-          "1 mark · Revenue sources support the autonomy of each level."
-        ],
-        "reference": "There are multiple levels of government. Each has its own jurisdiction. The constitution protects the division. Courts interpret boundaries of power. Revenue sources support the autonomy of each level.",
-        "difficulty": "Challenging",
-        "id": "C2-30"
+        "id": "CB25-32-3-3-29",
+        "text": "Explain the main features of the Indian federal system.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/3/3",
+          "number": "29",
+          "page": 15,
+          "file": "087_Social_Science/32-3-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
+        }
       }
     ]
   },
@@ -811,400 +100,30 @@
     "note": "",
     "questions": [
       {
-        "text": "Identify the concept described by a social system privileging male authority.",
-        "marks": 1,
-        "options": [
-          "Sexual division of labour",
-          "Political representation",
-          "Patriarchy",
-          "Feminism"
-        ],
-        "correct": 2,
-        "reference": "Patriarchy — a social system privileging male authority.",
-        "difficulty": "Easy",
-        "id": "C3-1"
-      },
-      {
-        "text": "Which concept best fits the state treating religious communities equally without an official religion?",
-        "marks": 1,
-        "options": [
-          "Secularism",
-          "Communalism",
-          "Caste hierarchy",
-          "Occupational mobility"
-        ],
-        "correct": 0,
-        "reference": "Secularism — the state treating religious communities equally without an official religion.",
-        "difficulty": "Moderate",
-        "id": "C3-2"
-      },
-      {
-        "text": "Why can paid employment create a double burden for women?",
+        "id": "CB26-32-4-1-24",
+        "text": "Suggest any two ways to promote Women’s Entrepreneurship in the economy.",
         "marks": 2,
-        "points": [
-          "1 mark · Paid work takes time and effort.",
-          "1 mark · Unequal responsibility for unpaid care may remain unchanged."
-        ],
-        "reference": "Paid work takes time and effort. Unequal responsibility for unpaid care may remain unchanged.",
-        "difficulty": "Moderate",
-        "id": "C3-3"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "24",
+          "page": 23,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
       },
       {
-        "text": "Which action exemplifies a constitutional minimum for women’s participation locally?",
-        "marks": 1,
-        "options": [
-          "Abolition of untouchability",
-          "Equal remuneration",
-          "Reserved council seats",
-          "Universal adult franchise"
-        ],
-        "correct": 2,
-        "reference": "Reserved council seats — a constitutional minimum for women’s participation locally.",
-        "difficulty": "Moderate",
-        "id": "C3-4"
-      },
-      {
-        "text": "Which observation provides direct evidence of a gender gap in education?",
-        "marks": 1,
-        "options": [
-          "Fewer girls finishing school",
-          "Unpaid care excluded from a wage survey",
-          "One caste excluded from a public well",
-          "A campaign demanding votes against a faith"
-        ],
-        "correct": 0,
-        "reference": "Fewer girls finishing school — a gender gap in education.",
-        "difficulty": "Easy",
-        "id": "C3-5"
-      },
-      {
-        "text": "Why is the division of labour by gender largely social? Give an example.",
+        "id": "CB26-32-4-2-24",
+        "text": "Suggest two measures to ensure equal opportunities for women in all professions.",
         "marks": 2,
-        "points": [
-          "1 mark · Customs assign different duties rather than inherent ability.",
-          "1 mark · For example men may cook professionally while cooking at home is assigned to women."
-        ],
-        "reference": "Customs assign different duties rather than inherent ability. For example men may cook professionally while cooking at home is assigned to women.",
-        "difficulty": "Moderate",
-        "id": "C3-6"
-      },
-      {
-        "text": "Which democratic response best addresses unequal burdens of unpaid care?",
-        "marks": 1,
-        "options": [
-          "Interfaith dialogue",
-          "Shared domestic duties",
-          "Enforcing access to public facilities",
-          "Transparent candidate selection"
-        ],
-        "correct": 1,
-        "reference": "Shared domestic duties — unequal burdens of unpaid care.",
-        "difficulty": "Easy",
-        "id": "C3-7"
-      },
-      {
-        "text": "Identify the concept described by advocacy of equal rights and opportunities across genders.",
-        "marks": 1,
-        "options": [
-          "Feminism",
-          "Patriarchy",
-          "Political representation",
-          "Sexual division of labour"
-        ],
-        "correct": 0,
-        "reference": "Feminism — advocacy of equal rights and opportunities across genders.",
-        "difficulty": "Moderate",
-        "id": "C3-8"
-      },
-      {
-        "text": "Can a demand by a religious minority be secular? Explain with an example.",
-        "marks": 2,
-        "points": [
-          "1 mark · A demand for equal treatment can uphold secularism.",
-          "1 mark · Seeking equal access to schools protects rights without claiming supremacy."
-        ],
-        "reference": "A demand for equal treatment can uphold secularism. Seeking equal access to schools protects rights without claiming supremacy.",
-        "difficulty": "Moderate",
-        "id": "C3-9"
-      },
-      {
-        "text": "Which concept best fits treating a religious group as having a single political interest opposed to others?",
-        "marks": 1,
-        "options": [
-          "Occupational mobility",
-          "Secularism",
-          "Communalism",
-          "Caste hierarchy"
-        ],
-        "correct": 2,
-        "reference": "Communalism — treating a religious group as having a single political interest opposed to others.",
-        "difficulty": "Moderate",
-        "id": "C3-10"
-      },
-      {
-        "text": "Which action exemplifies the same pay for the same work regardless of gender?",
-        "marks": 1,
-        "options": [
-          "Equal remuneration",
-          "Abolition of untouchability",
-          "Reserved council seats",
-          "Universal adult franchise"
-        ],
-        "correct": 0,
-        "reference": "Equal remuneration — the same pay for the same work regardless of gender.",
-        "difficulty": "Easy",
-        "id": "C3-11"
-      },
-      {
-        "text": "How does communal politics misrepresent members of a religion?",
-        "marks": 2,
-        "points": [
-          "1 mark · It assumes a common political interest for all members.",
-          "1 mark · It overlooks differences such as region, class and personal opinion."
-        ],
-        "reference": "It assumes a common political interest for all members. It overlooks differences such as region, class and personal opinion.",
-        "difficulty": "Moderate",
-        "id": "C3-12"
-      },
-      {
-        "text": "Which observation provides direct evidence of the invisibility of household work in earnings data?",
-        "marks": 1,
-        "options": [
-          "A campaign demanding votes against a faith",
-          "Fewer girls finishing school",
-          "One caste excluded from a public well",
-          "Unpaid care excluded from a wage survey"
-        ],
-        "correct": 3,
-        "reference": "Unpaid care excluded from a wage survey — the invisibility of household work in earnings data.",
-        "difficulty": "Moderate",
-        "id": "C3-13"
-      },
-      {
-        "text": "Which democratic response best addresses mistrust across religious groups?",
-        "marks": 1,
-        "options": [
-          "Transparent candidate selection",
-          "Shared domestic duties",
-          "Enforcing access to public facilities",
-          "Interfaith dialogue"
-        ],
-        "correct": 3,
-        "reference": "Interfaith dialogue — mistrust across religious groups.",
-        "difficulty": "Easy",
-        "id": "C3-14"
-      },
-      {
-        "text": "A council has 60 seats. Using the constitutional minimum of one-third, calculate the minimum reserved for women and give a purpose.",
-        "marks": 2,
-        "points": [
-          "1 mark · At least 20 seats.",
-          "1 mark · Reservation improves access to decision-making."
-        ],
-        "reference": "At least 20 seats. Reservation improves access to decision-making.",
-        "difficulty": "Moderate",
-        "id": "C3-15"
-      },
-      {
-        "text": "Identify the concept described by assigning work on the basis of gender.",
-        "marks": 1,
-        "options": [
-          "Feminism",
-          "Patriarchy",
-          "Political representation",
-          "Sexual division of labour"
-        ],
-        "correct": 3,
-        "reference": "Sexual division of labour — assigning work on the basis of gender.",
-        "difficulty": "Easy",
-        "id": "C3-16"
-      },
-      {
-        "text": "Which concept best fits ranking birth groups as superior and inferior?",
-        "marks": 1,
-        "options": [
-          "Secularism",
-          "Communalism",
-          "Caste hierarchy",
-          "Occupational mobility"
-        ],
-        "correct": 2,
-        "reference": "Caste hierarchy — ranking birth groups as superior and inferior.",
-        "difficulty": "Easy",
-        "id": "C3-17"
-      },
-      {
-        "text": "How can urbanisation loosen traditional caste boundaries?",
-        "marks": 2,
-        "points": [
-          "1 mark · Urban occupations can be independent of hereditary trades.",
-          "1 mark · Shared spaces bring people of different backgrounds together."
-        ],
-        "reference": "Urban occupations can be independent of hereditary trades. Shared spaces bring people of different backgrounds together.",
-        "difficulty": "Moderate",
-        "id": "C3-18"
-      },
-      {
-        "text": "Which action exemplifies equal voting rights for adult citizens under the law?",
-        "marks": 1,
-        "options": [
-          "Reserved council seats",
-          "Abolition of untouchability",
-          "Equal remuneration",
-          "Universal adult franchise"
-        ],
-        "correct": 3,
-        "reference": "Universal adult franchise — equal voting rights for adult citizens under the law.",
-        "difficulty": "Easy",
-        "id": "C3-19"
-      },
-      {
-        "text": "Which observation provides direct evidence of discrimination by birth?",
-        "marks": 1,
-        "options": [
-          "A campaign demanding votes against a faith",
-          "Unpaid care excluded from a wage survey",
-          "Fewer girls finishing school",
-          "One caste excluded from a public well"
-        ],
-        "correct": 3,
-        "reference": "One caste excluded from a public well — discrimination by birth.",
-        "difficulty": "Easy",
-        "id": "C3-20"
-      },
-      {
-        "text": "Explain why the biggest caste in a constituency cannot guarantee an election win.",
-        "marks": 3,
-        "points": [
-          "1 mark · Its members can support different parties.",
-          "1 mark · Several candidates may compete for the same group.",
-          "1 mark · Voters also consider performance and policy."
-        ],
-        "reference": "Its members can support different parties. Several candidates may compete for the same group. Voters also consider performance and policy.",
-        "difficulty": "Challenging",
-        "id": "C3-21"
-      },
-      {
-        "text": "Which democratic response best addresses discriminatory bans on entry?",
-        "marks": 1,
-        "options": [
-          "Enforcing access to public facilities",
-          "Interfaith dialogue",
-          "Shared domestic duties",
-          "Transparent candidate selection"
-        ],
-        "correct": 0,
-        "reference": "Enforcing access to public facilities — discriminatory bans on entry.",
-        "difficulty": "Easy",
-        "id": "C3-22"
-      },
-      {
-        "text": "Identify the concept described by having a voice through elected decision-makers.",
-        "marks": 1,
-        "options": [
-          "Sexual division of labour",
-          "Political representation",
-          "Feminism",
-          "Patriarchy"
-        ],
-        "correct": 1,
-        "reference": "Political representation — having a voice through elected decision-makers.",
-        "difficulty": "Moderate",
-        "id": "C3-23"
-      },
-      {
-        "text": "Explain three safeguards for religious equality in India.",
-        "marks": 3,
-        "points": [
-          "1 mark · There is no official state religion.",
-          "1 mark · People have freedom of conscience and religion subject to constitutional limits.",
-          "1 mark · Discrimination on religious grounds is prohibited."
-        ],
-        "reference": "There is no official state religion. People have freedom of conscience and religion subject to constitutional limits. Discrimination on religious grounds is prohibited.",
-        "difficulty": "Challenging",
-        "id": "C3-24"
-      },
-      {
-        "text": "Which concept best fits moving beyond an inherited profession?",
-        "marks": 1,
-        "options": [
-          "Caste hierarchy",
-          "Communalism",
-          "Occupational mobility",
-          "Secularism"
-        ],
-        "correct": 2,
-        "reference": "Occupational mobility — moving beyond an inherited profession.",
-        "difficulty": "Easy",
-        "id": "C3-25"
-      },
-      {
-        "text": "Which action exemplifies a constitutional ban on a particular form of caste exclusion?",
-        "marks": 1,
-        "options": [
-          "Equal remuneration",
-          "Reserved council seats",
-          "Universal adult franchise",
-          "Abolition of untouchability"
-        ],
-        "correct": 3,
-        "reference": "Abolition of untouchability — a constitutional ban on a particular form of caste exclusion.",
-        "difficulty": "Moderate",
-        "id": "C3-26"
-      },
-      {
-        "text": "A workplace has equal recruitment but very few women supervisors. Suggest three checks.",
-        "marks": 3,
-        "points": [
-          "1 mark · Compare promotion rates for equivalent performance.",
-          "1 mark · Review access to training.",
-          "1 mark · Check whether working arrangements penalise care responsibilities."
-        ],
-        "reference": "Compare promotion rates for equivalent performance. Review access to training. Check whether working arrangements penalise care responsibilities.",
-        "difficulty": "Challenging",
-        "id": "C3-27"
-      },
-      {
-        "text": "Which observation provides direct evidence of communal mobilisation?",
-        "marks": 1,
-        "options": [
-          "Fewer girls finishing school",
-          "A campaign demanding votes against a faith",
-          "One caste excluded from a public well",
-          "Unpaid care excluded from a wage survey"
-        ],
-        "correct": 1,
-        "reference": "A campaign demanding votes against a faith — communal mobilisation.",
-        "difficulty": "Easy",
-        "id": "C3-28"
-      },
-      {
-        "text": "Which democratic response best addresses closed party nominations that exclude qualified women?",
-        "marks": 1,
-        "options": [
-          "Interfaith dialogue",
-          "Shared domestic duties",
-          "Transparent candidate selection",
-          "Enforcing access to public facilities"
-        ],
-        "correct": 2,
-        "reference": "Transparent candidate selection — closed party nominations that exclude qualified women.",
-        "difficulty": "Moderate",
-        "id": "C3-29"
-      },
-      {
-        "text": "Evaluate the role of caste in democracy with benefits and risks.",
-        "marks": 5,
-        "points": [
-          "1 mark · Political organisation can give excluded groups a voice.",
-          "1 mark · Demands can improve equal access to opportunities.",
-          "1 mark · Coalitions can connect groups.",
-          "1 mark · Exclusive appeals can deepen conflict.",
-          "1 mark · Caste-only campaigning can displace debate on public services."
-        ],
-        "reference": "Political organisation can give excluded groups a voice. Demands can improve equal access to opportunities. Coalitions can connect groups. Exclusive appeals can deepen conflict. Caste-only campaigning can displace debate on public services.",
-        "difficulty": "Challenging",
-        "id": "C3-30"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/2",
+          "number": "24",
+          "page": 23,
+          "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
+          "schemeFile": "087_32_4_2_E.pdf"
+        }
       }
     ]
   },
@@ -1214,400 +133,193 @@
     "note": "",
     "questions": [
       {
-        "text": "Which term describes a person strongly committed to a party?",
-        "marks": 1,
-        "options": [
-          "Defection",
-          "Affidavit",
-          "Partisan",
-          "Manifesto"
-        ],
-        "correct": 2,
-        "reference": "Partisan — a person strongly committed to a party.",
-        "difficulty": "Easy",
-        "id": "C4-1"
-      },
-      {
-        "text": "Which role is illustrated by questioning ministers over a policy failure?",
-        "marks": 1,
-        "options": [
-          "Ruling alliance",
-          "Election Commission",
-          "Opposition",
-          "Pressure group"
-        ],
-        "correct": 2,
-        "reference": "Opposition — questioning ministers over a policy failure.",
-        "difficulty": "Easy",
-        "id": "C4-2"
-      },
-      {
-        "text": "What makes a political party different from a temporary protest crowd?",
-        "marks": 2,
-        "points": [
-          "1 mark · Its organisation supports a shared programme.",
-          "1 mark · It contests elections to exercise political power."
-        ],
-        "reference": "Its organisation supports a shared programme. It contests elections to exercise political power.",
-        "difficulty": "Moderate",
-        "id": "C4-3"
-      },
-      {
-        "text": "Which party is associated with Kanshi Ram and the cause of the Bahujan Samaj?",
-        "marks": 1,
-        "options": [
-          "Bahujan Samaj Party",
-          "Indian National Congress",
-          "National People’s Party",
-          "Bharatiya Janata Party"
-        ],
-        "correct": 0,
-        "reference": "Bahujan Samaj Party — Kanshi Ram and the cause of the Bahujan Samaj.",
-        "difficulty": "Easy",
-        "id": "C4-4"
-      },
-      {
-        "text": "Which system matches only one party permitted to control government?",
-        "marks": 1,
-        "options": [
-          "Two-party system",
-          "Non-party contest",
-          "Multi-party system",
-          "One-party system"
-        ],
-        "correct": 3,
-        "reference": "One-party system — only one party permitted to control government.",
-        "difficulty": "Easy",
-        "id": "C4-5"
-      },
-      {
-        "text": "How can a party shape public opinion outside elections?",
-        "marks": 2,
-        "points": [
-          "1 mark · It runs campaigns on public issues.",
-          "1 mark · Its members organise debates and mobilise citizens."
-        ],
-        "reference": "It runs campaigns on public issues. Its members organise debates and mobilise citizens.",
-        "difficulty": "Moderate",
-        "id": "C4-6"
-      },
-      {
-        "text": "Which challenge is most directly shown by leadership passing repeatedly to a leader’s relatives?",
-        "marks": 1,
-        "options": [
-          "Dynastic succession",
-          "Lack of internal democracy",
-          "Money power",
-          "Lack of meaningful choice"
-        ],
-        "correct": 0,
-        "reference": "Dynastic succession — leadership passing repeatedly to a leader’s relatives.",
-        "difficulty": "Moderate",
-        "id": "C4-7"
-      },
-      {
-        "text": "Which term describes an elected representative switching political allegiance?",
-        "marks": 1,
-        "options": [
-          "Partisan",
-          "Defection",
-          "Affidavit",
-          "Manifesto"
-        ],
-        "correct": 1,
-        "reference": "Defection — an elected representative switching political allegiance.",
-        "difficulty": "Easy",
-        "id": "C4-8"
-      },
-      {
-        "text": "Why does the Election Commission reserve symbols for recognised parties?",
-        "marks": 2,
-        "points": [
-          "1 mark · Symbols help voters identify candidates.",
-          "1 mark · Reservation prevents competing parties from using the same symbol in the relevant jurisdiction."
-        ],
-        "reference": "Symbols help voters identify candidates. Reservation prevents competing parties from using the same symbol in the relevant jurisdiction.",
-        "difficulty": "Moderate",
-        "id": "C4-9"
-      },
-      {
-        "text": "Which role is illustrated by several parties jointly running the government?",
-        "marks": 1,
-        "options": [
-          "Pressure group",
-          "Opposition",
-          "Ruling alliance",
-          "Election Commission"
-        ],
-        "correct": 2,
-        "reference": "Ruling alliance — several parties jointly running the government.",
-        "difficulty": "Easy",
-        "id": "C4-10"
-      },
-      {
-        "text": "Which party is associated with formation in 1980 and cultural nationalism?",
-        "marks": 1,
-        "options": [
-          "National People’s Party",
-          "Indian National Congress",
-          "Bharatiya Janata Party",
-          "Bahujan Samaj Party"
-        ],
-        "correct": 2,
-        "reference": "Bharatiya Janata Party — formation in 1980 and cultural nationalism.",
-        "difficulty": "Easy",
-        "id": "C4-11"
-      },
-      {
-        "text": "Why is India suited to a multi-party system?",
-        "marks": 2,
-        "points": [
-          "1 mark · Its regions and social groups have diverse interests.",
-          "1 mark · Several parties can express these differences more effectively."
-        ],
-        "reference": "Its regions and social groups have diverse interests. Several parties can express these differences more effectively.",
-        "difficulty": "Moderate",
-        "id": "C4-12"
-      },
-      {
-        "text": "Which system matches two principal parties usually alternating in power despite smaller competitors?",
-        "marks": 1,
-        "options": [
-          "Multi-party system",
-          "Non-party contest",
-          "Two-party system",
-          "One-party system"
-        ],
-        "correct": 2,
-        "reference": "Two-party system — two principal parties usually alternating in power despite smaller competitors.",
-        "difficulty": "Moderate",
-        "id": "C4-13"
-      },
-      {
-        "text": "Which challenge is most directly shown by office-bearers refusing to hold internal elections?",
-        "marks": 1,
-        "options": [
-          "Money power",
-          "Lack of meaningful choice",
-          "Dynastic succession",
-          "Lack of internal democracy"
-        ],
-        "correct": 3,
-        "reference": "Lack of internal democracy — office-bearers refusing to hold internal elections.",
-        "difficulty": "Moderate",
-        "id": "C4-14"
-      },
-      {
-        "text": "State one aim and one limitation of anti-defection rules.",
-        "marks": 2,
-        "points": [
-          "1 mark · They discourage legislators from changing sides for personal advantage.",
-          "1 mark · Strict party discipline can limit independent debate."
-        ],
-        "reference": "They discourage legislators from changing sides for personal advantage. Strict party discipline can limit independent debate.",
-        "difficulty": "Moderate",
-        "id": "C4-15"
-      },
-      {
-        "text": "Which term describes a sworn statement submitted by a candidate?",
-        "marks": 1,
-        "options": [
-          "Affidavit",
-          "Manifesto",
-          "Defection",
-          "Partisan"
-        ],
-        "correct": 0,
-        "reference": "Affidavit — a sworn statement submitted by a candidate.",
-        "difficulty": "Easy",
-        "id": "C4-16"
-      },
-      {
-        "text": "Which role is illustrated by an association influencing policy without seeking to form the government?",
-        "marks": 1,
-        "options": [
-          "Opposition",
-          "Pressure group",
-          "Ruling alliance",
-          "Election Commission"
-        ],
-        "correct": 1,
-        "reference": "Pressure group — an association influencing policy without seeking to form the government.",
-        "difficulty": "Moderate",
-        "id": "C4-17"
-      },
-      {
-        "text": "How can citizens influence parties without contesting elections?",
-        "marks": 2,
-        "points": [
-          "1 mark · They can use public campaigns to demand reform.",
-          "1 mark · They can join parties and press for changes from within."
-        ],
-        "reference": "They can use public campaigns to demand reform. They can join parties and press for changes from within.",
-        "difficulty": "Moderate",
-        "id": "C4-18"
-      },
-      {
-        "text": "Which party is associated with formation in 1885 and a leading role in the independence movement?",
-        "marks": 1,
-        "options": [
-          "Bharatiya Janata Party",
-          "Bahujan Samaj Party",
-          "National People’s Party",
-          "Indian National Congress"
-        ],
-        "correct": 3,
-        "reference": "Indian National Congress — formation in 1885 and a leading role in the independence movement.",
-        "difficulty": "Moderate",
-        "id": "C4-19"
-      },
-      {
-        "text": "Which system matches several parties with a realistic chance of sharing power?",
-        "marks": 1,
-        "options": [
-          "Multi-party system",
-          "One-party system",
-          "Non-party contest",
-          "Two-party system"
-        ],
-        "correct": 0,
-        "reference": "Multi-party system — several parties with a realistic chance of sharing power.",
-        "difficulty": "Easy",
-        "id": "C4-20"
-      },
-      {
-        "text": "Distinguish the work of party leaders, active members and followers.",
-        "marks": 3,
-        "points": [
-          "1 mark · Leaders shape decisions.",
-          "1 mark · Active members organise campaigns.",
-          "1 mark · Followers provide support and votes."
-        ],
-        "reference": "Leaders shape decisions. Active members organise campaigns. Followers provide support and votes.",
-        "difficulty": "Challenging",
-        "id": "C4-21"
-      },
-      {
-        "text": "Which challenge is most directly shown by wealthy donors winning disproportionate influence?",
-        "marks": 1,
-        "options": [
-          "Lack of internal democracy",
-          "Money power",
-          "Lack of meaningful choice",
-          "Dynastic succession"
-        ],
-        "correct": 1,
-        "reference": "Money power — wealthy donors winning disproportionate influence.",
-        "difficulty": "Moderate",
-        "id": "C4-22"
-      },
-      {
-        "text": "Which term describes a statement of a party’s electoral promises?",
-        "marks": 1,
-        "options": [
-          "Affidavit",
-          "Manifesto",
-          "Defection",
-          "Partisan"
-        ],
-        "correct": 1,
-        "reference": "Manifesto — a statement of a party’s electoral promises.",
-        "difficulty": "Easy",
-        "id": "C4-23"
-      },
-      {
-        "text": "Why would a legislature of only independents face difficulties?",
-        "marks": 3,
-        "points": [
-          "1 mark · Candidates may lack a common policy programme.",
-          "1 mark · Stable majorities may be difficult to maintain.",
-          "1 mark · Voters may struggle to assign responsibility for national policy."
-        ],
-        "reference": "Candidates may lack a common policy programme. Stable majorities may be difficult to maintain. Voters may struggle to assign responsibility for national policy.",
-        "difficulty": "Challenging",
-        "id": "C4-24"
-      },
-      {
-        "text": "Which role is illustrated by recognition of political parties and allocation of reserved symbols?",
-        "marks": 1,
-        "options": [
-          "Ruling alliance",
-          "Opposition",
-          "Election Commission",
-          "Pressure group"
-        ],
-        "correct": 2,
-        "reference": "Election Commission — recognition of political parties and allocation of reserved symbols.",
-        "difficulty": "Moderate",
-        "id": "C4-25"
-      },
-      {
-        "text": "Which party is associated with P. A. Sangma and origins in the Northeast?",
-        "marks": 1,
-        "options": [
-          "Indian National Congress",
-          "National People’s Party",
-          "Bahujan Samaj Party",
-          "Bharatiya Janata Party"
-        ],
-        "correct": 1,
-        "reference": "National People’s Party — P. A. Sangma and origins in the Northeast.",
-        "difficulty": "Easy",
-        "id": "C4-26"
-      },
-      {
-        "text": "Suggest three reforms to make party organisation more democratic.",
-        "marks": 3,
-        "points": [
-          "1 mark · Hold regular internal elections.",
-          "1 mark · Maintain accessible membership records.",
-          "1 mark · Use transparent rules for candidate selection."
-        ],
-        "reference": "Hold regular internal elections. Maintain accessible membership records. Use transparent rules for candidate selection.",
-        "difficulty": "Challenging",
-        "id": "C4-27"
-      },
-      {
-        "text": "Which system matches all candidates running as independents?",
-        "marks": 1,
-        "options": [
-          "Non-party contest",
-          "One-party system",
-          "Multi-party system",
-          "Two-party system"
-        ],
-        "correct": 0,
-        "reference": "Non-party contest — all candidates running as independents.",
-        "difficulty": "Easy",
-        "id": "C4-28"
-      },
-      {
-        "text": "Which challenge is most directly shown by rivals offering nearly identical programmes?",
-        "marks": 1,
-        "options": [
-          "Money power",
-          "Dynastic succession",
-          "Lack of meaningful choice",
-          "Lack of internal democracy"
-        ],
-        "correct": 2,
-        "reference": "Lack of meaningful choice — rivals offering nearly identical programmes.",
-        "difficulty": "Moderate",
-        "id": "C4-29"
-      },
-      {
-        "text": "Explain five functions political parties perform in a democracy.",
+        "id": "CB26-32-4-2-27a",
+        "text": "“Political parties are one of the most visible institutions in a democracy.” Examine the statement.",
         "marks": 5,
-        "points": [
-          "1 mark · They nominate candidates.",
-          "1 mark · They offer policy choices.",
-          "1 mark · Their representatives make laws.",
-          "1 mark · Majorities form governments.",
-          "1 mark · Opposition parties scrutinise those in power."
-        ],
-        "reference": "They nominate candidates. They offer policy choices. Their representatives make laws. Majorities form governments. Opposition parties scrutinise those in power.",
-        "difficulty": "Challenging",
-        "id": "C4-30"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/2",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
+          "schemeFile": "087_32_4_2_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-2-27b",
+        "text": "“There are many challenges before the political parties.” Examine the statement.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/2",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
+          "schemeFile": "087_32_4_2_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-3-27b",
+        "text": "Examine the role of opposition parties in a Parliamentary democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/3",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1165-3_32-4-3_Social Sc..pdf",
+          "schemeFile": "087_32_4_3_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-2-27a",
+        "text": "Analyse the role of the Party System in Indian democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/2",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1183-2_32-5-2_Social Sc..pdf",
+          "schemeFile": "32-5-2-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-2-27b",
+        "text": "Analyse how political parties contribute to democratic political participations.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/2",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1183-2_32-5-2_Social Sc..pdf",
+          "schemeFile": "32-5-2-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-3-27a",
+        "text": "Analyse the role of political parties in ensuring good governance.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/3",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1183-3_32-5-3_Social Sc..pdf",
+          "schemeFile": "32-5-3-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-1-27a",
+        "text": "Examine the role of political parties in a democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-4-1-27b",
+        "text": "Examine the need of the political parties in a democratic government.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-4-3-27a",
+        "text": "Examine the role of political parties in strengthening democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/3",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1165-3_32-4-3_Social Sc..pdf",
+          "schemeFile": "087_32_4_3_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-1-27a",
+        "text": "Explain the importance of political parties in Indian democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "27(a)",
+          "page": 23,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-1-27b",
+        "text": "Explain the challenges faced by the political parties in India.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-3-27b",
+        "text": "Analyse the need of Political Parties in India.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/3",
+          "number": "27(b)",
+          "page": 23,
+          "file": "Social_Science/1183-3_32-5-3_Social Sc..pdf",
+          "schemeFile": "32-5-3-E.pdf"
+        }
+      },
+      {
+        "id": "CB25-32-1-1-28b",
+        "text": "Why did India adopt the multiparty system ? Explain with suitable arguments.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/1/1",
+          "number": "28(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-1-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-1-1 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-1-28b",
+        "text": "Describe three major challenges faced by the political parties in India.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "28(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        }
       }
     ]
   },
@@ -1617,400 +329,72 @@
     "note": "",
     "questions": [
       {
-        "text": "Which democratic outcome is most directly illustrated by officials having to justify spending to representatives?",
-        "marks": 1,
-        "options": [
-          "Responsiveness",
-          "Transparency",
-          "Legitimacy",
-          "Accountability"
-        ],
-        "correct": 3,
-        "reference": "Accountability — officials having to justify spending to representatives.",
-        "difficulty": "Moderate",
-        "id": "C5-1"
-      },
-      {
-        "text": "Which measure best tests average economic growth per person?",
-        "marks": 1,
-        "options": [
-          "Turnout by social group",
-          "Income share of the poorest fifth",
-          "Real income per person over time",
-          "Average grievance response time"
-        ],
-        "correct": 2,
-        "reference": "Real income per person over time — average economic growth per person.",
-        "difficulty": "Easy",
-        "id": "C5-2"
-      },
-      {
-        "text": "Can a slow decision still be a good democratic decision? Give two reasons.",
-        "marks": 2,
-        "points": [
-          "1 mark · Consultation can reveal overlooked problems.",
-          "1 mark · Participation can improve acceptance and implementation."
-        ],
-        "reference": "Consultation can reveal overlooked problems. Participation can improve acceptance and implementation.",
-        "difficulty": "Moderate",
-        "id": "C5-3"
-      },
-      {
-        "text": "Identify the democratic principle in each adult voter having a vote of equal value.",
-        "marks": 1,
-        "options": [
-          "Dignity",
-          "Freedom of expression",
-          "Political equality",
-          "Accommodation"
-        ],
-        "correct": 2,
-        "reference": "Political equality — each adult voter having a vote of equal value.",
-        "difficulty": "Moderate",
-        "id": "C5-4"
-      },
-      {
-        "text": "Which limitation is clearest in rising national income concentrated among a few families?",
-        "marks": 1,
-        "options": [
-          "Secrecy",
-          "Delay",
-          "Exclusion",
-          "Economic inequality"
-        ],
-        "correct": 3,
-        "reference": "Economic inequality — rising national income concentrated among a few families.",
-        "difficulty": "Moderate",
-        "id": "C5-5"
-      },
-      {
-        "text": "Explain why holding an election alone cannot guarantee accountability.",
-        "marks": 2,
-        "points": [
-          "1 mark · Voters need reliable information to judge performance.",
-          "1 mark · They must have genuine alternatives and freedom to criticise."
-        ],
-        "reference": "Voters need reliable information to judge performance. They must have genuine alternatives and freedom to criticise.",
-        "difficulty": "Moderate",
-        "id": "C5-6"
-      },
-      {
-        "text": "Which mechanism lets citizens replace an unpopular government peacefully?",
-        "marks": 1,
-        "options": [
-          "Right to information",
-          "Public deliberation",
-          "Competitive elections",
-          "Judicial remedy"
-        ],
-        "correct": 2,
-        "reference": "Competitive elections — replace an unpopular government peacefully.",
-        "difficulty": "Easy",
-        "id": "C5-7"
-      },
-      {
-        "text": "Which democratic outcome is most directly illustrated by a council changing bus routes after residents explain their needs?",
-        "marks": 1,
-        "options": [
-          "Accountability",
-          "Legitimacy",
-          "Transparency",
-          "Responsiveness"
-        ],
-        "correct": 3,
-        "reference": "Responsiveness — a council changing bus routes after residents explain their needs.",
-        "difficulty": "Moderate",
-        "id": "C5-8"
-      },
-      {
-        "text": "How can equal votes coexist with unequal incomes?",
-        "marks": 2,
-        "points": [
-          "1 mark · Voting equality is a political rule.",
-          "1 mark · Property and earning opportunities can remain unequally distributed."
-        ],
-        "reference": "Voting equality is a political rule. Property and earning opportunities can remain unequally distributed.",
-        "difficulty": "Moderate",
-        "id": "C5-9"
-      },
-      {
-        "text": "Which measure best tests how much income reaches the lowest earners?",
-        "marks": 1,
-        "options": [
-          "Income share of the poorest fifth",
-          "Turnout by social group",
-          "Real income per person over time",
-          "Average grievance response time"
-        ],
-        "correct": 0,
-        "reference": "Income share of the poorest fifth — how much income reaches the lowest earners.",
-        "difficulty": "Easy",
-        "id": "C5-10"
-      },
-      {
-        "text": "Identify the democratic principle in treating a historically excluded person with equal respect.",
-        "marks": 1,
-        "options": [
-          "Dignity",
-          "Political equality",
-          "Freedom of expression",
-          "Accommodation"
-        ],
-        "correct": 0,
-        "reference": "Dignity — treating a historically excluded person with equal respect.",
-        "difficulty": "Moderate",
-        "id": "C5-11"
-      },
-      {
-        "text": "Why might more complaints signal growing confidence in democracy?",
-        "marks": 2,
-        "points": [
-          "1 mark · Citizens recognise their rights.",
-          "1 mark · They expect authorities to listen and act."
-        ],
-        "reference": "Citizens recognise their rights. They expect authorities to listen and act.",
-        "difficulty": "Moderate",
-        "id": "C5-12"
-      },
-      {
-        "text": "Which limitation is clearest in refusing a minority group access to a hearing?",
-        "marks": 1,
-        "options": [
-          "Exclusion",
-          "Secrecy",
-          "Economic inequality",
-          "Delay"
-        ],
-        "correct": 0,
-        "reference": "Exclusion — refusing a minority group access to a hearing.",
-        "difficulty": "Easy",
-        "id": "C5-13"
-      },
-      {
-        "text": "Which mechanism lets citizens obtain public records under the law?",
-        "marks": 1,
-        "options": [
-          "Right to information",
-          "Public deliberation",
-          "Competitive elections",
-          "Judicial remedy"
-        ],
-        "correct": 0,
-        "reference": "Right to information — obtain public records under the law.",
-        "difficulty": "Easy",
-        "id": "C5-14"
-      },
-      {
-        "text": "Why is majority rule different from rule by a majority community?",
-        "marks": 2,
-        "points": [
-          "1 mark · Issue-based majorities can change.",
-          "1 mark · A fixed community monopoly can permanently exclude minorities."
-        ],
-        "reference": "Issue-based majorities can change. A fixed community monopoly can permanently exclude minorities.",
-        "difficulty": "Moderate",
-        "id": "C5-15"
-      },
-      {
-        "text": "Which democratic outcome is most directly illustrated by public acceptance of the government’s right to govern?",
-        "marks": 1,
-        "options": [
-          "Accountability",
-          "Legitimacy",
-          "Transparency",
-          "Responsiveness"
-        ],
-        "correct": 1,
-        "reference": "Legitimacy — public acceptance of the government’s right to govern.",
-        "difficulty": "Moderate",
-        "id": "C5-16"
-      },
-      {
-        "text": "Which measure best tests breadth of electoral participation?",
-        "marks": 1,
-        "options": [
-          "Turnout by social group",
-          "Real income per person over time",
-          "Average grievance response time",
-          "Income share of the poorest fifth"
-        ],
-        "correct": 0,
-        "reference": "Turnout by social group — breadth of electoral participation.",
-        "difficulty": "Easy",
-        "id": "C5-17"
-      },
-      {
-        "text": "Why is economic growth alone insufficient to compare political systems?",
-        "marks": 2,
-        "points": [
-          "1 mark · Growth depends on factors such as resources and global conditions.",
-          "1 mark · It omits freedoms and the distribution of benefits."
-        ],
-        "reference": "Growth depends on factors such as resources and global conditions. It omits freedoms and the distribution of benefits.",
-        "difficulty": "Moderate",
-        "id": "C5-18"
-      },
-      {
-        "text": "Identify the democratic principle in allowing peaceful criticism of public policy.",
-        "marks": 1,
-        "options": [
-          "Accommodation",
-          "Dignity",
-          "Political equality",
-          "Freedom of expression"
-        ],
-        "correct": 3,
-        "reference": "Freedom of expression — allowing peaceful criticism of public policy.",
-        "difficulty": "Moderate",
-        "id": "C5-19"
-      },
-      {
-        "text": "Which limitation is clearest in months spent consulting committees before a decision?",
-        "marks": 1,
-        "options": [
-          "Exclusion",
-          "Secrecy",
-          "Delay",
-          "Economic inequality"
-        ],
-        "correct": 2,
-        "reference": "Delay — months spent consulting committees before a decision.",
-        "difficulty": "Moderate",
-        "id": "C5-20"
-      },
-      {
-        "text": "A district’s revenue doubles but its poorest settlements lack water. Suggest three tests of inclusive development.",
-        "marks": 3,
-        "points": [
-          "1 mark · Compare access to safe water by locality.",
-          "1 mark · Examine spending per resident in underserved areas.",
-          "1 mark · Check whether low-income households can afford the service."
-        ],
-        "reference": "Compare access to safe water by locality. Examine spending per resident in underserved areas. Check whether low-income households can afford the service.",
-        "difficulty": "Challenging",
-        "id": "C5-21"
-      },
-      {
-        "text": "Which mechanism lets citizens discuss conflicting views before a decision?",
-        "marks": 1,
-        "options": [
-          "Public deliberation",
-          "Judicial remedy",
-          "Right to information",
-          "Competitive elections"
-        ],
-        "correct": 0,
-        "reference": "Public deliberation — discuss conflicting views before a decision.",
-        "difficulty": "Easy",
-        "id": "C5-22"
-      },
-      {
-        "text": "Which democratic outcome is most directly illustrated by publication of tender criteria and decisions?",
-        "marks": 1,
-        "options": [
-          "Legitimacy",
-          "Transparency",
-          "Accountability",
-          "Responsiveness"
-        ],
-        "correct": 1,
-        "reference": "Transparency — publication of tender criteria and decisions.",
-        "difficulty": "Moderate",
-        "id": "C5-23"
-      },
-      {
-        "text": "Explain three ways democracy can advance women’s dignity.",
-        "marks": 3,
-        "points": [
-          "1 mark · Equal citizenship provides a legal basis for claims.",
-          "1 mark · Political participation makes unequal treatment visible.",
-          "1 mark · Public campaigns can challenge discriminatory practices."
-        ],
-        "reference": "Equal citizenship provides a legal basis for claims. Political participation makes unequal treatment visible. Public campaigns can challenge discriminatory practices.",
-        "difficulty": "Challenging",
-        "id": "C5-24"
-      },
-      {
-        "text": "Which measure best tests speed of government response to complaints?",
-        "marks": 1,
-        "options": [
-          "Turnout by social group",
-          "Real income per person over time",
-          "Average grievance response time",
-          "Income share of the poorest fifth"
-        ],
-        "correct": 2,
-        "reference": "Average grievance response time — speed of government response to complaints.",
-        "difficulty": "Easy",
-        "id": "C5-25"
-      },
-      {
-        "text": "Identify the democratic principle in adjusting rules after listening to minority concerns.",
-        "marks": 1,
-        "options": [
-          "Dignity",
-          "Political equality",
-          "Freedom of expression",
-          "Accommodation"
-        ],
-        "correct": 3,
-        "reference": "Accommodation — adjusting rules after listening to minority concerns.",
-        "difficulty": "Moderate",
-        "id": "C5-26"
-      },
-      {
-        "text": "Give three conditions for peaceful management of diversity.",
-        "marks": 3,
-        "points": [
-          "1 mark · Protect equal citizenship.",
-          "1 mark · Consult minorities before decisions.",
-          "1 mark · Allow shifting majorities and peaceful negotiation."
-        ],
-        "reference": "Protect equal citizenship. Consult minorities before decisions. Allow shifting majorities and peaceful negotiation.",
-        "difficulty": "Challenging",
-        "id": "C5-27"
-      },
-      {
-        "text": "Which limitation is clearest in withholding the reasons for a public contract?",
-        "marks": 1,
-        "options": [
-          "Delay",
-          "Exclusion",
-          "Economic inequality",
-          "Secrecy"
-        ],
-        "correct": 3,
-        "reference": "Secrecy — withholding the reasons for a public contract.",
-        "difficulty": "Easy",
-        "id": "C5-28"
-      },
-      {
-        "text": "Which mechanism lets citizens seek a court order to enforce a right?",
-        "marks": 1,
-        "options": [
-          "Judicial remedy",
-          "Right to information",
-          "Public deliberation",
-          "Competitive elections"
-        ],
-        "correct": 0,
-        "reference": "Judicial remedy — seek a court order to enforce a right.",
-        "difficulty": "Easy",
-        "id": "C5-29"
-      },
-      {
-        "text": "Assess a democracy with competitive elections but secret budgets and rising inequality.",
+        "id": "CB25-32-2-1-32a",
+        "text": "How is democracy better than other types of government ? Analyse.",
         "marks": 5,
-        "points": [
-          "1 mark · Electoral competition allows peaceful replacement.",
-          "1 mark · Secrecy weakens public scrutiny.",
-          "1 mark · Unequal benefits undermine economic inclusion.",
-          "1 mark · Budget disclosure could strengthen accountability.",
-          "1 mark · Targeted services could improve outcomes for excluded households."
-        ],
-        "reference": "Electoral competition allows peaceful replacement. Secrecy weakens public scrutiny. Unequal benefits undermine economic inclusion. Budget disclosure could strengthen accountability. Targeted services could improve outcomes for excluded households.",
-        "difficulty": "Challenging",
-        "id": "C5-30"
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "32(a)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-1-32b",
+        "text": "Analyse the role of democracy in reducing inequality and poverty.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "32(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-1-1-32a",
+        "text": "Explain any five bases for assessing the outcomes of democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/1/1",
+          "number": "32(a)",
+          "page": 19,
+          "file": "087_Social_Science/32-1-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-1-1 E.pdf"
+        }
+      },
+      {
+        "id": "CB25-32-1-1-32b",
+        "text": "Explain any five values of democracy.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/1/1",
+          "number": "32(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-1-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-1-1 E.pdf"
+        }
+      },
+      {
+        "id": "CB25-32-3-1-27",
+        "text": "How does democracy establish an accountable, responsible and legitimate governance ? Explain.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/3/1",
+          "number": "27",
+          "page": 15,
+          "file": "087_Social_Science/32-3-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
+        },
+        "challenge": true
       }
     ]
   }

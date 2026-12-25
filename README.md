@@ -1,34 +1,33 @@
 # Boardly
 
-[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.2.0
+[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.3.0
 
-Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select a chapter for its full set. **Quick quiz** uses one MCQ and two written questions from the selected chapter, prioritising less recently answered questions.
+Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Each question comes from a [CBSE board exam](https://www.cbse.gov.in/cbsenew/question-paper.html) in 2025 or 2026. The question links to the paper archive. Use its paper code, set, question number and page to find the source. Answer review links to [CBSE marking schemes](https://www.cbse.gov.in/cbsenew/marking-scheme.html) and names the matching PDF.
 
-## Class 10 library · 2026–27
+## Board paper selection
 
-| Subject | Chapters and units | Questions |
+| Subject | Available chapters and units | Questions |
 | --- | ---: | ---: |
-| Social Science | 22 | 660 |
-| Mathematics | 14 | 420 |
-| Science | 14 | 280 |
-| English Language and Literature | 40 | 434 |
-| Artificial Intelligence (417) | 12 | 206 |
-| **Total** | **102** | **2,000** |
+| Social Science | 19 | 122 |
+| Mathematics Standard | 14 | 26 |
+| Science | 13 | 20 |
+| English Language and Literature | 29 | 65 |
+| Artificial Intelligence (417) | 5 | 7 |
+| **Total** | **80** | **240** |
 
-Boardly contains 1,161 original multiple-choice questions and 839 original written tasks with marking points. Some Maths exercises give you several versions of a problem to practise the same method with different values. English includes 28 literature chapters and poems, nine workbook units and three language skills sets. Science includes a formative supplement. AI includes employability and practical units.
-
-Check assessment notes on the chapter screen. [Help & info](https://syncronygit.github.io/boardly/#/help) links to CBSE syllabuses, the Science assessment caveat and the official 2025 and 2026 papers for all five subjects. The in-app exercises are independent practice material. They do not reproduce all NCERT exercises or claim previous-year status.
+The library contains selected written questions from 35 papers. A separately offered alternative or literature subquestion counts as one item. Some multi-part questions retain an internal choice. Line breaks, symbols, tables and spacing are formatted for the screen. Comparisons between two texts stay intact under one chapter. Subjects lists 22 further chapters and units without questions. This selection does not cover every board question or guarantee current assessment scope. Check the [2026–27 syllabus links](https://syncronygit.github.io/boardly/#/help).
 
 ## Practise
 
-- Choose one chapter per attempt and customise length, difficulty, type, timer and shuffle. Practice mode offers immediate MCQ feedback. Exam mode waits for submission.
+- Choose **Challenge set** for the 152 questions selected across 70 chapters for analysis, application or multi-step work. Boardly makes these selections. Marks come from CBSE.
+- Use **Quick quiz** for up to three questions, prioritising less recently answered items. Customise the length, exam year, marks, timer and shuffle for a single chapter. Higher marks come first by default.
 - Bookmark questions, flag answers, pause, or pick up a draft from Progress. Alt + Left and Alt + Right move between questions.
 - Submitted answers count towards the daily goal. Only the first answer to a distinct question earns XP. Scores do not grant rewards.
-- Review reference answers and marking points. Retry missed questions or the whole set.
+- Review the official marking scheme and retry missed questions or the whole set. Earlier generated sets are excluded from practice, results, XP and bookmarks. Settings exports the saved archive along with current progress.
 
 ## Written answers
 
-After submission, preview each batch and choose **Evaluate with ChatGPT** or enter marks locally. The outgoing URL may be stored in browser history. Remove personal details from your answers. ChatGPT may require sign-in, limit usage or ignore the URL prompt. If needed, copy the prompt or download it and send it yourself.
+AI scoring is an estimate. The prompt omits the marking scheme and diagrams. After submission, preview each batch and choose **Evaluate with ChatGPT** or enter marks locally. The outgoing URL may be stored in browser history. Remove personal details from your answers. ChatGPT may require sign-in, limit usage or ignore the URL prompt. If needed, copy the prompt or download it and send it yourself.
 
 Read the feedback in ChatGPT. Open its return link in the same browser profile on the same device, or paste the B1 code in Progress. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
 
@@ -52,8 +51,8 @@ The default base is /boardly/. Set VITE_BASE=/ for a root deployment. Navigation
 
 [books.json](src/content/books.json) maps subjects and books to JSON files in src/content. Each file holds an ordered chapter array. Use a stable chapter ID, title, assessment note and questions. Supply a numeric unit for a workbook or AI unit to retain its published numbering. See [geography.json](src/content/geography.json) for examples.
 
-Keep question IDs stable and globally unique. Include text, marks, reference and difficulty. MCQs need four distinct options and a zero-based correct index. Written tasks need marking points. Keep at least one MCQ and two written items per chapter for Quick quiz. The catalogue script validates the banks and prepares chapter files automatically before dev, build and test. Restart the dev server after content edits. Avoid editing generated files.
+Use only genuine exam items. Exclude sample, adapted, generated and textbook-only material. Check the printed page, including symbols, diagrams, subparts, choices and marks. Copy the wording and preserve original numbers. Use the stable ID pattern in the existing JSON and provide source.year, paper, number, page, file and schemeFile. Match both archive members on CBSE’s website. Register any new year and subject links in src/content/index.ts and update the catalogue checks. Set challenge to true only after reviewing the reasoning required. Keep empty chapters in the subject file. Restart the dev server after edits.
 
 Keep official papers and textbooks outside the repository. See [PROJECT.md](PROJECT.md) for decisions and [CHANGELOG.md](CHANGELOG.md) for release notes.
 
-MIT licence. Bundled fonts and libraries have [separate notices](public/third-party-notices.txt).
+The MIT licence covers project code. CBSE retains rights to its exam content. Bundled fonts and libraries have [separate notices](public/third-party-notices.txt).

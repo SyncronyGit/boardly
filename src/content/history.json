@@ -5,400 +5,236 @@
     "note": "",
     "questions": [
       {
-        "text": "Who is best associated with founding Young Italy?",
-        "marks": 1,
-        "options": [
-          "Cavour",
-          "Giuseppe Mazzini",
-          "Garibaldi",
-          "Otto von Bismarck"
-        ],
-        "correct": 1,
-        "reference": "Giuseppe Mazzini — founding Young Italy.",
-        "difficulty": "Easy",
-        "id": "H1-1"
-      },
-      {
-        "text": "Which event took place in 1804?",
-        "marks": 1,
-        "options": [
-          "Frankfurt Parliament convenes",
-          "Adoption of the Napoleonic Civil Code",
-          "Congress of Vienna settlement",
-          "Proclamation of the German Empire at Versailles"
-        ],
-        "correct": 1,
-        "reference": "Adoption of the Napoleonic Civil Code — 1804.",
-        "difficulty": "Easy",
-        "id": "H1-2"
-      },
-      {
-        "text": "How did the French Revolution change the source of sovereignty?",
-        "marks": 2,
-        "points": [
-          "1 mark · Authority shifted away from the absolute monarch.",
-          "1 mark · Citizens collectively came to embody the nation."
-        ],
-        "reference": "Authority shifted away from the absolute monarch. Citizens collectively came to embody the nation.",
-        "difficulty": "Moderate",
-        "id": "H1-3"
-      },
-      {
-        "text": "In the Germania allegory, what symbol represented heroism?",
-        "marks": 1,
-        "options": [
-          "Breastplate with eagle",
-          "Oak leaves",
-          "Olive branch around a sword",
-          "Broken chains"
-        ],
-        "correct": 1,
-        "reference": "Oak leaves — heroism.",
-        "difficulty": "Easy",
-        "id": "H1-4"
-      },
-      {
-        "text": "Which location fits this clue — venue of the Frankfurt assembly?",
-        "marks": 1,
-        "options": [
-          "Marseilles",
-          "St Paul’s Church",
-          "Vienna",
-          "Versailles"
-        ],
-        "correct": 1,
-        "reference": "St Paul’s Church — venue of the Frankfurt assembly.",
-        "difficulty": "Easy",
-        "id": "H1-5"
-      },
-      {
-        "text": "Give two changes that encouraged a common French identity.",
-        "marks": 2,
-        "points": [
-          "1 mark · The tricolour supplied a common symbol.",
-          "1 mark · Standardised laws linked citizens across regions."
-        ],
-        "reference": "The tricolour supplied a common symbol. Standardised laws linked citizens across regions.",
-        "difficulty": "Moderate",
-        "id": "H1-6"
-      },
-      {
-        "text": "Identify the concept described by a direct vote by people on a proposal.",
-        "marks": 1,
-        "options": [
-          "Plebiscite",
-          "Romanticism",
-          "Conservatism",
-          "Zollverein"
-        ],
-        "correct": 0,
-        "reference": "Plebiscite — a direct vote by people on a proposal.",
-        "difficulty": "Easy",
-        "id": "H1-7"
-      },
-      {
-        "text": "Who is best associated with diplomacy for Piedmont-Sardinia?",
-        "marks": 1,
-        "options": [
-          "Cavour",
-          "Garibaldi",
-          "Giuseppe Mazzini",
-          "Otto von Bismarck"
-        ],
-        "correct": 0,
-        "reference": "Cavour — diplomacy for Piedmont-Sardinia.",
-        "difficulty": "Easy",
-        "id": "H1-8"
-      },
-      {
-        "text": "Why might a merchant welcome Napoleon while a recruit resented him?",
-        "marks": 2,
-        "points": [
-          "1 mark · Uniform measures simplified trade.",
-          "1 mark · Forced military service imposed a personal cost."
-        ],
-        "reference": "Uniform measures simplified trade. Forced military service imposed a personal cost.",
-        "difficulty": "Moderate",
-        "id": "H1-9"
-      },
-      {
-        "text": "Which event took place in 1815?",
-        "marks": 1,
-        "options": [
-          "Congress of Vienna settlement",
-          "Frankfurt Parliament convenes",
-          "Proclamation of the German Empire at Versailles",
-          "Adoption of the Napoleonic Civil Code"
-        ],
-        "correct": 0,
-        "reference": "Congress of Vienna settlement — 1815.",
-        "difficulty": "Easy",
-        "id": "H1-10"
-      },
-      {
-        "text": "In the Germania allegory, what symbol represented freedom from bondage?",
-        "marks": 1,
-        "options": [
-          "Broken chains",
-          "Oak leaves",
-          "Olive branch around a sword",
-          "Breastplate with eagle"
-        ],
-        "correct": 0,
-        "reference": "Broken chains — freedom from bondage.",
-        "difficulty": "Easy",
-        "id": "H1-11"
-      },
-      {
-        "text": "How did railways reinforce the economic effect of the Zollverein?",
-        "marks": 2,
-        "points": [
-          "1 mark · Fewer customs barriers reduced delays.",
-          "1 mark · Railways moved goods more quickly across the integrated market."
-        ],
-        "reference": "Fewer customs barriers reduced delays. Railways moved goods more quickly across the integrated market.",
-        "difficulty": "Moderate",
-        "id": "H1-12"
-      },
-      {
-        "text": "Which location fits this clue — city where Metternich hosted the 1815 congress?",
-        "marks": 1,
-        "options": [
-          "Vienna",
-          "St Paul’s Church",
-          "Versailles",
-          "Marseilles"
-        ],
-        "correct": 0,
-        "reference": "Vienna — city where Metternich hosted the 1815 congress.",
-        "difficulty": "Easy",
-        "id": "H1-13"
-      },
-      {
-        "text": "Identify the concept described by a customs union led by Prussia.",
-        "marks": 1,
-        "options": [
-          "Plebiscite",
-          "Romanticism",
-          "Conservatism",
-          "Zollverein"
-        ],
-        "correct": 3,
-        "reference": "Zollverein — a customs union led by Prussia.",
-        "difficulty": "Easy",
-        "id": "H1-14"
-      },
-      {
-        "text": "How did language become resistance in partitioned Poland?",
-        "marks": 2,
-        "points": [
-          "1 mark · Russian authorities imposed Russian in schools.",
-          "1 mark · Using Polish in religious instruction preserved collective identity."
-        ],
-        "reference": "Russian authorities imposed Russian in schools. Using Polish in religious instruction preserved collective identity.",
-        "difficulty": "Moderate",
-        "id": "H1-15"
-      },
-      {
-        "text": "Who is best associated with the Red Shirts in southern Italy?",
-        "marks": 1,
-        "options": [
-          "Garibaldi",
-          "Cavour",
-          "Otto von Bismarck",
-          "Giuseppe Mazzini"
-        ],
-        "correct": 0,
-        "reference": "Garibaldi — the Red Shirts in southern Italy.",
-        "difficulty": "Easy",
-        "id": "H1-16"
-      },
-      {
-        "text": "Which event took place in 1848?",
-        "marks": 1,
-        "options": [
-          "Adoption of the Napoleonic Civil Code",
-          "Congress of Vienna settlement",
-          "Proclamation of the German Empire at Versailles",
-          "Frankfurt Parliament convenes"
-        ],
-        "correct": 3,
-        "reference": "Frankfurt Parliament convenes — 1848.",
-        "difficulty": "Easy",
-        "id": "H1-17"
-      },
-      {
-        "text": "What contradiction did women face during the Frankfurt Parliament?",
-        "marks": 2,
-        "points": [
-          "1 mark · Women organised associations and participated in politics.",
-          "1 mark · They could only observe the assembly from the visitors’ gallery."
-        ],
-        "reference": "Women organised associations and participated in politics. They could only observe the assembly from the visitors’ gallery.",
-        "difficulty": "Moderate",
-        "id": "H1-18"
-      },
-      {
-        "text": "In the Germania allegory, what symbol represented strength of the German Empire?",
-        "marks": 1,
-        "options": [
-          "Oak leaves",
-          "Breastplate with eagle",
-          "Broken chains",
-          "Olive branch around a sword"
-        ],
-        "correct": 1,
-        "reference": "Breastplate with eagle — strength of the German Empire.",
-        "difficulty": "Easy",
-        "id": "H1-19"
-      },
-      {
-        "text": "Which location fits this clue — palace where William I was proclaimed German Emperor?",
-        "marks": 1,
-        "options": [
-          "Versailles",
-          "Marseilles",
-          "St Paul’s Church",
-          "Vienna"
-        ],
-        "correct": 0,
-        "reference": "Versailles — palace where William I was proclaimed German Emperor.",
-        "difficulty": "Moderate",
-        "id": "H1-20"
-      },
-      {
-        "text": "Why did the Frankfurt attempt at unification fail? Give three reasons.",
-        "marks": 3,
-        "points": [
-          "1 mark · The Prussian king rejected the offered crown.",
-          "1 mark · Monarchs and armies regained strength.",
-          "1 mark · Middle-class liberals lost support among workers and artisans."
-        ],
-        "reference": "The Prussian king rejected the offered crown. Monarchs and armies regained strength. Middle-class liberals lost support among workers and artisans.",
-        "difficulty": "Challenging",
-        "id": "H1-21"
-      },
-      {
-        "text": "Identify the concept described by a cultural movement emphasising emotion and folk traditions.",
-        "marks": 1,
-        "options": [
-          "Zollverein",
-          "Romanticism",
-          "Conservatism",
-          "Plebiscite"
-        ],
-        "correct": 1,
-        "reference": "Romanticism — a cultural movement emphasising emotion and folk traditions.",
-        "difficulty": "Moderate",
-        "id": "H1-22"
-      },
-      {
-        "text": "Who is best associated with Prussian leadership of German unification?",
-        "marks": 1,
-        "options": [
-          "Cavour",
-          "Giuseppe Mazzini",
-          "Garibaldi",
-          "Otto von Bismarck"
-        ],
-        "correct": 3,
-        "reference": "Otto von Bismarck — Prussian leadership of German unification.",
-        "difficulty": "Easy",
-        "id": "H1-23"
-      },
-      {
-        "text": "Explain three aims or outcomes of the Vienna settlement.",
-        "marks": 3,
-        "points": [
-          "1 mark · Restore the Bourbon monarchy in France.",
-          "1 mark · Create buffer states to restrain France.",
-          "1 mark · Reinforce a conservative balance of power."
-        ],
-        "reference": "Restore the Bourbon monarchy in France. Create buffer states to restrain France. Reinforce a conservative balance of power.",
-        "difficulty": "Challenging",
-        "id": "H1-24"
-      },
-      {
-        "text": "Which event took place in 1871?",
-        "marks": 1,
-        "options": [
-          "Adoption of the Napoleonic Civil Code",
-          "Congress of Vienna settlement",
-          "Proclamation of the German Empire at Versailles",
-          "Frankfurt Parliament convenes"
-        ],
-        "correct": 2,
-        "reference": "Proclamation of the German Empire at Versailles — 1871.",
-        "difficulty": "Easy",
-        "id": "H1-25"
-      },
-      {
-        "text": "In the Germania allegory, what symbol represented willingness to make peace?",
-        "marks": 1,
-        "options": [
-          "Olive branch around a sword",
-          "Broken chains",
-          "Oak leaves",
-          "Breastplate with eagle"
-        ],
-        "correct": 0,
-        "reference": "Olive branch around a sword — willingness to make peace.",
-        "difficulty": "Easy",
-        "id": "H1-26"
-      },
-      {
-        "text": "Give three ways the formation of Britain differed from a single popular revolution.",
-        "marks": 3,
-        "points": [
-          "1 mark · England gradually extended political influence.",
-          "1 mark · The 1707 Act of Union incorporated Scotland into Great Britain.",
-          "1 mark · Ireland was forcibly incorporated into the United Kingdom in 1801."
-        ],
-        "reference": "England gradually extended political influence. The 1707 Act of Union incorporated Scotland into Great Britain. Ireland was forcibly incorporated into the United Kingdom in 1801.",
-        "difficulty": "Challenging",
-        "id": "H1-27"
-      },
-      {
-        "text": "Which location fits this clue — city where Mazzini founded Young Italy?",
-        "marks": 1,
-        "options": [
-          "Versailles",
-          "Marseilles",
-          "Vienna",
-          "St Paul’s Church"
-        ],
-        "correct": 1,
-        "reference": "Marseilles — city where Mazzini founded Young Italy.",
-        "difficulty": "Easy",
-        "id": "H1-28"
-      },
-      {
-        "text": "Identify the concept described by an outlook favouring established institutions and gradual change.",
-        "marks": 1,
-        "options": [
-          "Romanticism",
-          "Plebiscite",
-          "Zollverein",
-          "Conservatism"
-        ],
-        "correct": 3,
-        "reference": "Conservatism — an outlook favouring established institutions and gradual change.",
-        "difficulty": "Moderate",
-        "id": "H1-29"
-      },
-      {
-        "text": "Explain how nationalism and imperial rivalry made the Balkans unstable.",
+        "id": "CB26-32-4-2-7a",
+        "text": "Describe the role of Balkans in the outbreak of World War – I.",
         "marks": 5,
-        "points": [
-          "1 mark · The weakening Ottoman Empire left room for new states.",
-          "1 mark · Romantic nationalism encouraged independence.",
-          "1 mark · Groups claimed territory using competing histories.",
-          "1 mark · New states competed to expand.",
-          "1 mark · Great powers intervened for strategic influence, widening conflicts."
-        ],
-        "reference": "The weakening Ottoman Empire left room for new states. Romantic nationalism encouraged independence. Groups claimed territory using competing histories. New states competed to expand. Great powers intervened for strategic influence, widening conflicts.",
-        "difficulty": "Challenging",
-        "id": "H1-30"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/2",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
+          "schemeFile": "087_32_4_2_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-2-7b",
+        "text": "Describe the role of European artists in promoting nationalism during nineteenth century.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/2",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1165-2_32-4-2_Social Sc..pdf",
+          "schemeFile": "087_32_4_2_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-3-7a",
+        "text": "Describe the various measures that French revolutionaries introduced to create a sense of collective identity among the French people.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/3",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1165-3_32-4-3_Social Sc..pdf",
+          "schemeFile": "087_32_4_3_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-1-7a",
+        "text": "Examine the nationalist tensions emerged in the Balkan region by the end of nineteenth century.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-2-7a",
+        "text": "Examine the social, political and economic aspects of liberalism in the early nineteenth century Europe.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/2",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1183-2_32-5-2_Social Sc..pdf",
+          "schemeFile": "32-5-2-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-2-7b",
+        "text": "Examine the extent to which conservatism shaped European politics following Napoleon’s defeat in 1815.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/2",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1183-2_32-5-2_Social Sc..pdf",
+          "schemeFile": "32-5-2-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-1-30a",
+        "text": "How did the French Revolution spread the spirit of nationalism in Europe ? Explain with suitable arguments.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "30(a)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-1-30b",
+        "text": "How did the Greek freedom struggle arouse nationalist sentiments in Europe ? Explain with suitable arguments.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "30(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-2-30a",
+        "text": "How did tension in the Balkan region lead to the First World War ? Explain.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/2",
+          "number": "30(a)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-2_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-2 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-3-30a",
+        "text": "How did the decade of the 1830s bring great difficulties to Europe ? Explain.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/3",
+          "number": "30(a)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-3 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-2-3-30b",
+        "text": "How did Romanticism contribute to the development of nationalism in Europe in the early 19th century ? Explain.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/2/3",
+          "number": "30(b)",
+          "page": 19,
+          "file": "087_Social_Science/32-2-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-3 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-1-7a",
+        "text": "Describe the process of unification of Germany.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-4-1-7b",
+        "text": "Describe the process of unification of Italy.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-4-3-7b",
+        "text": "Describe the role of Giuseppe Mazzini in the Italian unification.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/3",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1165-3_32-4-3_Social Sc..pdf",
+          "schemeFile": "087_32_4_3_E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-1-7b",
+        "text": "Examine the role of Giuseppe Mazzini in the unification of Italy during the nineteenth century.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-3-7a",
+        "text": "Explain the process of the formation of the United Kingdom of Great Britain.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/3",
+          "number": "7(a)",
+          "page": 9,
+          "file": "Social_Science/1183-3_32-5-3_Social Sc..pdf",
+          "schemeFile": "32-5-3-E.pdf"
+        }
+      },
+      {
+        "id": "CB26-32-5-3-7b",
+        "text": "Explain the process of German Unification during the nineteenth century.",
+        "marks": 5,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/3",
+          "number": "7(b)",
+          "page": 9,
+          "file": "Social_Science/1183-3_32-5-3_Social Sc..pdf",
+          "schemeFile": "32-5-3-E.pdf"
+        }
       }
     ]
   },
@@ -408,400 +244,74 @@
     "note": "",
     "questions": [
       {
-        "text": "Which place is associated with Gandhi and indigo cultivators in Bihar?",
-        "marks": 1,
-        "options": [
-          "Dandi",
-          "Ahmedabad",
-          "Champaran",
-          "Kheda"
-        ],
-        "correct": 2,
-        "reference": "Champaran — indigo cultivators in Bihar.",
-        "difficulty": "Easy",
-        "id": "H2-1"
-      },
-      {
-        "text": "Which city belongs at the map point for the September 1920 special Congress session?",
-        "marks": 1,
-        "options": [
-          "Amritsar",
-          "Calcutta",
-          "Nagpur",
-          "Madras"
-        ],
-        "correct": 1,
-        "reference": "Calcutta — the September 1920 special Congress session.",
-        "difficulty": "Moderate",
-        "id": "H2-2"
-      },
-      {
-        "text": "How did the First World War create hardship in Indian villages?",
-        "marks": 2,
-        "points": [
-          "1 mark · Forced recruitment disrupted rural households.",
-          "1 mark · Rising prices strained household budgets."
-        ],
-        "reference": "Forced recruitment disrupted rural households. Rising prices strained household budgets.",
-        "difficulty": "Moderate",
-        "id": "H2-3"
-      },
-      {
-        "text": "Identify the leader linked to peasants in Awadh.",
-        "marks": 1,
-        "options": [
-          "Jawaharlal Nehru",
-          "Baba Ramchandra",
-          "Alluri Sitarama Raju",
-          "B. R. Ambedkar"
-        ],
-        "correct": 1,
-        "reference": "Baba Ramchandra — peasants in Awadh.",
-        "difficulty": "Easy",
-        "id": "H2-4"
-      },
-      {
-        "text": "Which development is associated with detention of political prisoners without trial?",
-        "marks": 1,
-        "options": [
-          "Gandhi-Irwin Pact",
-          "Rowlatt Act",
-          "Inland Emigration Act",
-          "Poona Pact"
-        ],
-        "correct": 1,
-        "reference": "Rowlatt Act — detention of political prisoners without trial.",
-        "difficulty": "Moderate",
-        "id": "H2-5"
-      },
-      {
-        "text": "Why was satyagraha different from armed resistance?",
-        "marks": 2,
-        "points": [
-          "1 mark · It relied on truth and non-violence.",
-          "1 mark · It sought to persuade opponents through moral pressure."
-        ],
-        "reference": "It relied on truth and non-violence. It sought to persuade opponents through moral pressure.",
-        "difficulty": "Moderate",
-        "id": "H2-6"
-      },
-      {
-        "text": "Which year saw the Jallianwala Bagh massacre?",
-        "marks": 1,
-        "options": [
-          "1919",
-          "1930",
-          "1932",
-          "1922"
-        ],
-        "correct": 0,
-        "reference": "1919 — the Jallianwala Bagh massacre.",
-        "difficulty": "Easy",
-        "id": "H2-7"
-      },
-      {
-        "text": "Which place is associated with Gandhi and Gujarat peasants seeking revenue relief after crop failure?",
-        "marks": 1,
-        "options": [
-          "Dandi",
-          "Ahmedabad",
-          "Champaran",
-          "Kheda"
-        ],
-        "correct": 3,
-        "reference": "Kheda — Gujarat peasants seeking revenue relief after crop failure.",
-        "difficulty": "Moderate",
-        "id": "H2-8"
-      },
-      {
-        "text": "Why did Gandhi support the Khilafat cause?",
-        "marks": 2,
-        "points": [
-          "1 mark · He saw the opportunity to bring Muslims into a wider movement.",
-          "1 mark · Joint action could strengthen Hindu-Muslim unity against colonial rule."
-        ],
-        "reference": "He saw the opportunity to bring Muslims into a wider movement. Joint action could strengthen Hindu-Muslim unity against colonial rule.",
-        "difficulty": "Moderate",
-        "id": "H2-9"
-      },
-      {
-        "text": "Which city belongs at the map point for the December 1920 Congress session?",
-        "marks": 1,
-        "options": [
-          "Calcutta",
-          "Madras",
-          "Nagpur",
-          "Amritsar"
-        ],
-        "correct": 2,
-        "reference": "Nagpur — the December 1920 Congress session.",
-        "difficulty": "Easy",
-        "id": "H2-10"
-      },
-      {
-        "text": "Identify the leader linked to a guerrilla struggle in the Gudem Hills.",
-        "marks": 1,
-        "options": [
-          "Alluri Sitarama Raju",
-          "Jawaharlal Nehru",
-          "Baba Ramchandra",
-          "B. R. Ambedkar"
-        ],
-        "correct": 0,
-        "reference": "Alluri Sitarama Raju — a guerrilla struggle in the Gudem Hills.",
-        "difficulty": "Easy",
-        "id": "H2-11"
-      },
-      {
-        "text": "Why did the school boycott become difficult to sustain?",
-        "marks": 2,
-        "points": [
-          "1 mark · Alternative national institutions were slow to develop.",
-          "1 mark · Many students needed to return to government schools to continue education."
-        ],
-        "reference": "Alternative national institutions were slow to develop. Many students needed to return to government schools to continue education.",
-        "difficulty": "Moderate",
-        "id": "H2-12"
-      },
-      {
-        "text": "Which development is associated with reserved seats for the Depressed Classes within joint electorates?",
-        "marks": 1,
-        "options": [
-          "Gandhi-Irwin Pact",
-          "Rowlatt Act",
-          "Poona Pact",
-          "Inland Emigration Act"
-        ],
-        "correct": 2,
-        "reference": "Poona Pact — reserved seats for the Depressed Classes within joint electorates.",
-        "difficulty": "Moderate",
-        "id": "H2-13"
-      },
-      {
-        "text": "Which year saw withdrawal of Non-Cooperation after Chauri Chaura?",
-        "marks": 1,
-        "options": [
-          "1932",
-          "1919",
-          "1922",
-          "1930"
-        ],
-        "correct": 2,
-        "reference": "1922 — withdrawal of Non-Cooperation after Chauri Chaura.",
-        "difficulty": "Easy",
-        "id": "H2-14"
-      },
-      {
-        "text": "How did Civil Disobedience extend Non-Cooperation?",
-        "marks": 2,
-        "points": [
-          "1 mark · Non-Cooperation withdrew support from colonial institutions.",
-          "1 mark · Civil Disobedience also openly violated laws such as the salt law."
-        ],
-        "reference": "Non-Cooperation withdrew support from colonial institutions. Civil Disobedience also openly violated laws such as the salt law.",
-        "difficulty": "Moderate",
-        "id": "H2-15"
-      },
-      {
-        "text": "Which place is associated with Gandhi and textile mill workers in a wage dispute?",
-        "marks": 1,
-        "options": [
-          "Kheda",
-          "Ahmedabad",
-          "Champaran",
-          "Dandi"
-        ],
-        "correct": 1,
-        "reference": "Ahmedabad — textile mill workers in a wage dispute.",
-        "difficulty": "Easy",
-        "id": "H2-16"
-      },
-      {
-        "text": "Which city belongs at the map point for the prescribed 1927 Congress session?",
-        "marks": 1,
-        "options": [
-          "Nagpur",
-          "Calcutta",
-          "Amritsar",
-          "Madras"
-        ],
-        "correct": 3,
-        "reference": "Madras — the prescribed 1927 Congress session.",
-        "difficulty": "Easy",
-        "id": "H2-17"
-      },
-      {
-        "text": "Why did rich peasants join the movement and later become disappointed?",
-        "marks": 2,
-        "points": [
-          "1 mark · Falling crop prices made fixed revenue demands burdensome.",
-          "1 mark · The suspension of agitation without reduced assessments disappointed them."
-        ],
-        "reference": "Falling crop prices made fixed revenue demands burdensome. The suspension of agitation without reduced assessments disappointed them.",
-        "difficulty": "Moderate",
-        "id": "H2-18"
-      },
-      {
-        "text": "Identify the leader linked to the Depressed Classes Association of 1930.",
-        "marks": 1,
-        "options": [
-          "Jawaharlal Nehru",
-          "B. R. Ambedkar",
-          "Alluri Sitarama Raju",
-          "Baba Ramchandra"
-        ],
-        "correct": 1,
-        "reference": "B. R. Ambedkar — the Depressed Classes Association of 1930.",
-        "difficulty": "Easy",
-        "id": "H2-19"
-      },
-      {
-        "text": "Which development is associated with Congress participation in the Second Round Table Conference?",
-        "marks": 1,
-        "options": [
-          "Gandhi-Irwin Pact",
-          "Poona Pact",
-          "Rowlatt Act",
-          "Inland Emigration Act"
-        ],
-        "correct": 0,
-        "reference": "Gandhi-Irwin Pact — Congress participation in the Second Round Table Conference.",
-        "difficulty": "Moderate",
-        "id": "H2-20"
-      },
-      {
-        "text": "Explain why salt united groups with different economic interests.",
+        "id": "CB25-32-2-1-25",
+        "text": "Why did Mahatma Gandhi decide to withdraw the Non-Cooperation Movement ? Analyse any three reasons.",
         "marks": 3,
-        "points": [
-          "1 mark · Everyone used salt.",
-          "1 mark · Its tax affected rich and poor alike.",
-          "1 mark · Breaking the monopoly gave ordinary people a simple form of protest."
-        ],
-        "reference": "Everyone used salt. Its tax affected rich and poor alike. Breaking the monopoly gave ordinary people a simple form of protest.",
-        "difficulty": "Challenging",
-        "id": "H2-21"
+        "source": {
+          "year": 2025,
+          "paper": "32/2/1",
+          "number": "25",
+          "page": 17,
+          "file": "087_Social_Science/32-2-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which year saw the beginning of the Salt March?",
-        "marks": 1,
-        "options": [
-          "1932",
-          "1930",
-          "1919",
-          "1922"
-        ],
-        "correct": 1,
-        "reference": "1930 — the beginning of the Salt March.",
-        "difficulty": "Easy",
-        "id": "H2-22"
-      },
-      {
-        "text": "Which place is associated with Gandhi and the coastal culmination of the Salt March?",
-        "marks": 1,
-        "options": [
-          "Kheda",
-          "Champaran",
-          "Dandi",
-          "Ahmedabad"
-        ],
-        "correct": 2,
-        "reference": "Dandi — the coastal culmination of the Salt March.",
-        "difficulty": "Moderate",
-        "id": "H2-23"
-      },
-      {
-        "text": "Explain three ways women took part in Civil Disobedience.",
+        "id": "CB25-32-2-2-25",
+        "text": "Analyse the role of women in the Civil Disobedience Movement .",
         "marks": 3,
-        "points": [
-          "1 mark · They marched in protests.",
-          "1 mark · They made salt in defiance of law.",
-          "1 mark · They picketed shops selling foreign cloth."
-        ],
-        "reference": "They marched in protests. They made salt in defiance of law. They picketed shops selling foreign cloth.",
-        "difficulty": "Challenging",
-        "id": "H2-24"
+        "source": {
+          "year": 2025,
+          "paper": "32/2/2",
+          "number": "25",
+          "page": 17,
+          "file": "087_Social_Science/32-2-2_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-2 E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which city belongs at the map point for Jallianwala Bagh?",
-        "marks": 1,
-        "options": [
-          "Amritsar",
-          "Nagpur",
-          "Madras",
-          "Calcutta"
-        ],
-        "correct": 0,
-        "reference": "Amritsar — Jallianwala Bagh.",
-        "difficulty": "Easy",
-        "id": "H2-25"
-      },
-      {
-        "text": "Identify the leader linked to presiding over the Lahore Congress of 1929.",
-        "marks": 1,
-        "options": [
-          "Alluri Sitarama Raju",
-          "Baba Ramchandra",
-          "Jawaharlal Nehru",
-          "B. R. Ambedkar"
-        ],
-        "correct": 2,
-        "reference": "Jawaharlal Nehru — presiding over the Lahore Congress of 1929.",
-        "difficulty": "Easy",
-        "id": "H2-26"
-      },
-      {
-        "text": "Give three examples of cultural work that fostered collective belonging.",
+        "id": "CB25-32-2-3-25",
+        "text": "Analyse the role of peasant communities in the Civil Disobedience Movement .",
         "marks": 3,
-        "points": [
-          "1 mark · Images of Bharat Mata personified India.",
-          "1 mark · Folk songs and legends recalled shared traditions.",
-          "1 mark · National flags offered a visible symbol of unity."
-        ],
-        "reference": "Images of Bharat Mata personified India. Folk songs and legends recalled shared traditions. National flags offered a visible symbol of unity.",
-        "difficulty": "Challenging",
-        "id": "H2-27"
+        "source": {
+          "year": 2025,
+          "paper": "32/2/3",
+          "number": "25",
+          "page": 17,
+          "file": "087_Social_Science/32-2-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-2-3 E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which development is associated with restrictions on Assam plantation workers leaving their estates?",
-        "marks": 1,
-        "options": [
-          "Inland Emigration Act",
-          "Gandhi-Irwin Pact",
-          "Rowlatt Act",
-          "Poona Pact"
-        ],
-        "correct": 0,
-        "reference": "Inland Emigration Act — restrictions on Assam plantation workers leaving their estates.",
-        "difficulty": "Moderate",
-        "id": "H2-28"
+        "id": "CB25-32-3-1-25a",
+        "text": "Analyse the impacts of Gandhi-Irwin pact on the Indian freedom struggle.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/3/1",
+          "number": "25(a)",
+          "page": 15,
+          "file": "087_Social_Science/32-3-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
+        },
+        "challenge": true
       },
       {
-        "text": "Which year saw the Poona Pact?",
-        "marks": 1,
-        "options": [
-          "1932",
-          "1919",
-          "1922",
-          "1930"
-        ],
-        "correct": 0,
-        "reference": "1932 — the Poona Pact.",
-        "difficulty": "Easy",
-        "id": "H2-29"
-      },
-      {
-        "text": "Explain why swaraj meant different things to five groups.",
-        "marks": 5,
-        "points": [
-          "1 mark · Awadh tenants sought rent relief.",
-          "1 mark · Forest communities sought access to forests.",
-          "1 mark · Plantation workers wanted freedom of movement.",
-          "1 mark · Business groups wanted protection from imports.",
-          "1 mark · Many disadvantaged communities sought an end to social exclusion."
-        ],
-        "reference": "Awadh tenants sought rent relief. Forest communities sought access to forests. Plantation workers wanted freedom of movement. Business groups wanted protection from imports. Many disadvantaged communities sought an end to social exclusion.",
-        "difficulty": "Challenging",
-        "id": "H2-30"
+        "id": "CB25-32-3-1-25b",
+        "text": "Analyse the role of Alluri Sitaram Raju in the Indian National Movement.",
+        "marks": 3,
+        "source": {
+          "year": 2025,
+          "paper": "32/3/1",
+          "number": "25(b)",
+          "page": 15,
+          "file": "087_Social_Science/32-3-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
+        },
+        "challenge": true
       }
     ]
   },
@@ -811,400 +321,30 @@
     "note": "Board sections 1–1.3 only",
     "questions": [
       {
-        "text": "Which place is linked with cowrie shells used as currency elsewhere in the history of global exchange?",
-        "marks": 1,
-        "options": [
-          "Maldives",
-          "Ireland",
-          "China",
-          "Peru"
-        ],
-        "correct": 0,
-        "reference": "Maldives — cowrie shells used as currency elsewhere.",
-        "difficulty": "Moderate",
-        "id": "H3-1"
-      },
-      {
-        "text": "Choose the item that matches a disease that devastated indigenous communities after European arrival.",
-        "marks": 1,
-        "options": [
-          "Silver",
-          "Cowries",
-          "Smallpox",
-          "Potato"
-        ],
-        "correct": 2,
-        "reference": "Smallpox — a disease that devastated indigenous communities after European arrival.",
-        "difficulty": "Moderate",
-        "id": "H3-2"
-      },
-      {
-        "text": "Why do historians speak of silk routes in the plural?",
+        "id": "CB26-32-4-1-5b",
+        "text": "“Trade and cultural exchange went hand-in-hand during pre-modern times.” Explain the statement with any two examples.",
         "marks": 2,
-        "points": [
-          "1 mark · Several overland and sea paths existed.",
-          "1 mark · Different branches connected Asia, Europe and North Africa."
-        ],
-        "reference": "Several overland and sea paths existed. Different branches connected Asia, Europe and North Africa.",
-        "difficulty": "Moderate",
-        "id": "H3-3"
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "5(b)",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
       },
       {
-        "text": "Identify the pattern of movement described by people settling across a sea to escape persecution.",
-        "marks": 1,
-        "options": [
-          "Biological exchange",
-          "Trade",
-          "Migration",
-          "Cultural diffusion"
-        ],
-        "correct": 2,
-        "reference": "Migration — people settling across a sea to escape persecution.",
-        "difficulty": "Moderate",
-        "id": "H3-4"
-      },
-      {
-        "text": "Which region was the source of maize and tomatoes in exchanges after Atlantic contact?",
-        "marks": 1,
-        "options": [
-          "Europe",
-          "West Asia",
-          "South Asia",
-          "The Americas"
-        ],
-        "correct": 3,
-        "reference": "The Americas — the source of maize and tomatoes in exchanges after Atlantic contact.",
-        "difficulty": "Moderate",
-        "id": "H3-5"
-      },
-      {
-        "text": "Why is the name silk routes an incomplete description?",
+        "id": "CB26-32-5-1-5b",
+        "text": "How did trade and long distance travel contribute to the spread of diseases during ancient period ? Explain.",
         "marks": 2,
-        "points": [
-          "1 mark · Porcelain, spices and textiles also travelled.",
-          "1 mark · The routes carried beliefs and artistic practices as well as goods."
-        ],
-        "reference": "Porcelain, spices and textiles also travelled. The routes carried beliefs and artistic practices as well as goods.",
-        "difficulty": "Moderate",
-        "id": "H3-6"
-      },
-      {
-        "text": "Which traveller or group is linked to the 1492 Atlantic voyage described in the text?",
-        "marks": 1,
-        "options": [
-          "Buddhist missionaries",
-          "Christopher Columbus",
-          "Spanish conquistadors",
-          "European refugees"
-        ],
-        "correct": 1,
-        "reference": "Christopher Columbus — the 1492 Atlantic voyage described in the text.",
-        "difficulty": "Moderate",
-        "id": "H3-7"
-      },
-      {
-        "text": "Which place is linked with silk exports and fine porcelain in the history of global exchange?",
-        "marks": 1,
-        "options": [
-          "China",
-          "Ireland",
-          "Maldives",
-          "Peru"
-        ],
-        "correct": 0,
-        "reference": "China — silk exports and fine porcelain.",
-        "difficulty": "Moderate",
-        "id": "H3-8"
-      },
-      {
-        "text": "What does finding Maldivian cowries far from their source suggest?",
-        "marks": 2,
-        "points": [
-          "1 mark · People moved goods across long distances.",
-          "1 mark · Shared acceptance of shells supported exchange."
-        ],
-        "reference": "People moved goods across long distances. Shared acceptance of shells supported exchange.",
-        "difficulty": "Moderate",
-        "id": "H3-9"
-      },
-      {
-        "text": "Choose the item that matches an American tuber that helped feed Europe’s poor.",
-        "marks": 1,
-        "options": [
-          "Cowries",
-          "Smallpox",
-          "Silver",
-          "Potato"
-        ],
-        "correct": 3,
-        "reference": "Potato — an American tuber that helped feed Europe’s poor.",
-        "difficulty": "Easy",
-        "id": "H3-10"
-      },
-      {
-        "text": "Identify the pattern of movement described by textiles exchanged for precious metals.",
-        "marks": 1,
-        "options": [
-          "Cultural diffusion",
-          "Migration",
-          "Biological exchange",
-          "Trade"
-        ],
-        "correct": 3,
-        "reference": "Trade — textiles exchanged for precious metals.",
-        "difficulty": "Moderate",
-        "id": "H3-11"
-      },
-      {
-        "text": "How can a modern Indian dish containing chillies and potatoes illustrate global history?",
-        "marks": 2,
-        "points": [
-          "1 mark · Both ingredients originated in the Americas.",
-          "1 mark · Their widespread use reflects movement of crops across continents."
-        ],
-        "reference": "Both ingredients originated in the Americas. Their widespread use reflects movement of crops across continents.",
-        "difficulty": "Moderate",
-        "id": "H3-12"
-      },
-      {
-        "text": "Which region was the origin of Buddhism before its journeys along Asian routes?",
-        "marks": 1,
-        "options": [
-          "Europe",
-          "West Asia",
-          "South Asia",
-          "The Americas"
-        ],
-        "correct": 2,
-        "reference": "South Asia — the origin of Buddhism before its journeys along Asian routes.",
-        "difficulty": "Easy",
-        "id": "H3-13"
-      },
-      {
-        "text": "Which traveller or group is linked to conquest in the Americas aided by epidemics?",
-        "marks": 1,
-        "options": [
-          "Christopher Columbus",
-          "European refugees",
-          "Buddhist missionaries",
-          "Spanish conquistadors"
-        ],
-        "correct": 3,
-        "reference": "Spanish conquistadors — conquest in the Americas aided by epidemics.",
-        "difficulty": "Moderate",
-        "id": "H3-14"
-      },
-      {
-        "text": "Why should we be cautious about claiming a single origin for noodles?",
-        "marks": 2,
-        "points": [
-          "1 mark · Similar foods can emerge in different regions.",
-          "1 mark · Travel and exchange can modify recipes, making one direct origin hard to prove."
-        ],
-        "reference": "Similar foods can emerge in different regions. Travel and exchange can modify recipes, making one direct origin hard to prove.",
-        "difficulty": "Moderate",
-        "id": "H3-15"
-      },
-      {
-        "text": "Which place is linked with silver mines that financed overseas trade in South America in the history of global exchange?",
-        "marks": 1,
-        "options": [
-          "Peru",
-          "Maldives",
-          "Ireland",
-          "China"
-        ],
-        "correct": 0,
-        "reference": "Peru — silver mines that financed overseas trade in South America.",
-        "difficulty": "Moderate",
-        "id": "H3-16"
-      },
-      {
-        "text": "Choose the item that matches a precious metal from Mexico that expanded European purchasing power.",
-        "marks": 1,
-        "options": [
-          "Silver",
-          "Cowries",
-          "Smallpox",
-          "Potato"
-        ],
-        "correct": 0,
-        "reference": "Silver — a precious metal from Mexico that expanded European purchasing power.",
-        "difficulty": "Moderate",
-        "id": "H3-17"
-      },
-      {
-        "text": "How could American silver affect trade in Asia?",
-        "marks": 2,
-        "points": [
-          "1 mark · Silver increased European purchasing power.",
-          "1 mark · Merchants used it to obtain Asian goods."
-        ],
-        "reference": "Silver increased European purchasing power. Merchants used it to obtain Asian goods.",
-        "difficulty": "Moderate",
-        "id": "H3-18"
-      },
-      {
-        "text": "Identify the pattern of movement described by religious ideas spreading along caravan paths.",
-        "marks": 1,
-        "options": [
-          "Migration",
-          "Trade",
-          "Cultural diffusion",
-          "Biological exchange"
-        ],
-        "correct": 2,
-        "reference": "Cultural diffusion — religious ideas spreading along caravan paths.",
-        "difficulty": "Moderate",
-        "id": "H3-19"
-      },
-      {
-        "text": "Which region was a major crossroads between the Mediterranean and Asia?",
-        "marks": 1,
-        "options": [
-          "Europe",
-          "South Asia",
-          "The Americas",
-          "West Asia"
-        ],
-        "correct": 3,
-        "reference": "West Asia — a major crossroads between the Mediterranean and Asia.",
-        "difficulty": "Easy",
-        "id": "H3-20"
-      },
-      {
-        "text": "Why were isolated American communities particularly vulnerable to imported disease?",
-        "marks": 3,
-        "points": [
-          "1 mark · Long separation limited earlier exposure.",
-          "1 mark · Many people lacked immunity.",
-          "1 mark · Epidemics weakened communities facing conquest."
-        ],
-        "reference": "Long separation limited earlier exposure. Many people lacked immunity. Epidemics weakened communities facing conquest.",
-        "difficulty": "Challenging",
-        "id": "H3-21"
-      },
-      {
-        "text": "Which traveller or group is linked to carrying teachings east from the Indian subcontinent?",
-        "marks": 1,
-        "options": [
-          "Buddhist missionaries",
-          "European refugees",
-          "Christopher Columbus",
-          "Spanish conquistadors"
-        ],
-        "correct": 0,
-        "reference": "Buddhist missionaries — carrying teachings east from the Indian subcontinent.",
-        "difficulty": "Moderate",
-        "id": "H3-22"
-      },
-      {
-        "text": "Which place is linked with a devastating dependence on the potato crop in the 1840s in the history of global exchange?",
-        "marks": 1,
-        "options": [
-          "Maldives",
-          "China",
-          "Peru",
-          "Ireland"
-        ],
-        "correct": 3,
-        "reference": "Ireland — a devastating dependence on the potato crop in the 1840s.",
-        "difficulty": "Moderate",
-        "id": "H3-23"
-      },
-      {
-        "text": "Explain the Irish potato experience as both opportunity and risk.",
-        "marks": 3,
-        "points": [
-          "1 mark · Potatoes made food more accessible to the poor.",
-          "1 mark · Reliance on a single crop increased vulnerability.",
-          "1 mark · Blight destroyed harvests, causing hunger and emigration."
-        ],
-        "reference": "Potatoes made food more accessible to the poor. Reliance on a single crop increased vulnerability. Blight destroyed harvests, causing hunger and emigration.",
-        "difficulty": "Challenging",
-        "id": "H3-24"
-      },
-      {
-        "text": "Choose the item that matches shells used as money.",
-        "marks": 1,
-        "options": [
-          "Smallpox",
-          "Silver",
-          "Cowries",
-          "Potato"
-        ],
-        "correct": 2,
-        "reference": "Cowries — shells used as money.",
-        "difficulty": "Easy",
-        "id": "H3-25"
-      },
-      {
-        "text": "Identify the pattern of movement described by plants and pathogens moving across continents.",
-        "marks": 1,
-        "options": [
-          "Biological exchange",
-          "Migration",
-          "Trade",
-          "Cultural diffusion"
-        ],
-        "correct": 0,
-        "reference": "Biological exchange — plants and pathogens moving across continents.",
-        "difficulty": "Moderate",
-        "id": "H3-26"
-      },
-      {
-        "text": "Why did many Europeans leave for America before the nineteenth century? Give three reasons.",
-        "marks": 3,
-        "points": [
-          "1 mark · Poverty limited opportunities.",
-          "1 mark · Food shortages threatened livelihoods.",
-          "1 mark · Religious persecution forced groups to seek refuge."
-        ],
-        "reference": "Poverty limited opportunities. Food shortages threatened livelihoods. Religious persecution forced groups to seek refuge.",
-        "difficulty": "Challenging",
-        "id": "H3-27"
-      },
-      {
-        "text": "Which region was the destination of westbound Chinese silk described in the chapter?",
-        "marks": 1,
-        "options": [
-          "The Americas",
-          "Europe",
-          "West Asia",
-          "South Asia"
-        ],
-        "correct": 1,
-        "reference": "Europe — the destination of westbound Chinese silk described in the chapter.",
-        "difficulty": "Moderate",
-        "id": "H3-28"
-      },
-      {
-        "text": "Which traveller or group is linked to seeking freedom from religious persecution across the Atlantic?",
-        "marks": 1,
-        "options": [
-          "Buddhist missionaries",
-          "Spanish conquistadors",
-          "Christopher Columbus",
-          "European refugees"
-        ],
-        "correct": 3,
-        "reference": "European refugees — seeking freedom from religious persecution across the Atlantic.",
-        "difficulty": "Moderate",
-        "id": "H3-29"
-      },
-      {
-        "text": "Use five different kinds of evidence to challenge the view that global connections began with factories.",
-        "marks": 5,
-        "points": [
-          "1 mark · Ancient coastal trade linked regions.",
-          "1 mark · Cowries circulated far from their source.",
-          "1 mark · Silk routes moved valuable goods.",
-          "1 mark · Missionaries carried religious ideas.",
-          "1 mark · Crops crossed oceans after contact with the Americas."
-        ],
-        "reference": "Ancient coastal trade linked regions. Cowries circulated far from their source. Silk routes moved valuable goods. Missionaries carried religious ideas. Crops crossed oceans after contact with the Americas.",
-        "difficulty": "Challenging",
-        "id": "H3-30"
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "5(b)",
+          "page": 7,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        }
       }
     ]
   },
@@ -1212,404 +352,7 @@
     "id": "H4",
     "title": "The Age of Industrialisation",
     "note": "Periodic assessment only",
-    "questions": [
-      {
-        "text": "Who or what is associated with the spinning jenny?",
-        "marks": 1,
-        "options": [
-          "Mathew Boulton",
-          "James Hargreaves",
-          "Richard Arkwright",
-          "James Watt"
-        ],
-        "correct": 1,
-        "reference": "James Hargreaves — the spinning jenny.",
-        "difficulty": "Easy",
-        "id": "H4-1"
-      },
-      {
-        "text": "Which role fits a Company agent supervising weavers?",
-        "marks": 1,
-        "options": [
-          "Guild",
-          "Gomastha",
-          "Merchant clothier",
-          "Jobber"
-        ],
-        "correct": 1,
-        "reference": "Gomastha — a Company agent supervising weavers.",
-        "difficulty": "Easy",
-        "id": "H4-2"
-      },
-      {
-        "text": "Why did European merchants turn to rural households?",
-        "marks": 2,
-        "points": [
-          "1 mark · Guilds restricted entry to urban trades.",
-          "1 mark · Poor rural families needed supplementary earnings."
-        ],
-        "reference": "Guilds restricted entry to urban trades. Poor rural families needed supplementary earnings.",
-        "difficulty": "Moderate",
-        "id": "H4-3"
-      },
-      {
-        "text": "Which early industrial centre fits this clue — a cotton mill established in 1854?",
-        "marks": 1,
-        "options": [
-          "Kanpur",
-          "Madras",
-          "Bombay",
-          "Bengal"
-        ],
-        "correct": 2,
-        "reference": "Bombay — a cotton mill established in 1854.",
-        "difficulty": "Moderate",
-        "id": "H4-4"
-      },
-      {
-        "text": "Identify the term for market-oriented production in households before factories.",
-        "marks": 1,
-        "options": [
-          "Proto-industrialisation",
-          "Mechanisation",
-          "Deindustrialisation",
-          "Industrialisation"
-        ],
-        "correct": 0,
-        "reference": "Proto-industrialisation — market-oriented production in households before factories.",
-        "difficulty": "Easy",
-        "id": "H4-5"
-      },
-      {
-        "text": "Why did peasants accept orders from merchants even when they farmed?",
-        "marks": 2,
-        "points": [
-          "1 mark · Small plots provided insufficient income.",
-          "1 mark · Family members could produce goods during quieter agricultural periods."
-        ],
-        "reference": "Small plots provided insufficient income. Family members could produce goods during quieter agricultural periods.",
-        "difficulty": "Moderate",
-        "id": "H4-6"
-      },
-      {
-        "text": "Which market practice is illustrated by giving weavers funds before production?",
-        "marks": 1,
-        "options": [
-          "Branding",
-          "Swadeshi boycott",
-          "Advance payment",
-          "Monopoly buying"
-        ],
-        "correct": 2,
-        "reference": "Advance payment — giving weavers funds before production.",
-        "difficulty": "Easy",
-        "id": "H4-7"
-      },
-      {
-        "text": "Who or what is associated with improvements to the steam engine?",
-        "marks": 1,
-        "options": [
-          "Richard Arkwright",
-          "James Watt",
-          "Mathew Boulton",
-          "James Hargreaves"
-        ],
-        "correct": 1,
-        "reference": "James Watt — improvements to the steam engine.",
-        "difficulty": "Easy",
-        "id": "H4-8"
-      },
-      {
-        "text": "How did factories change supervision of cloth production?",
-        "marks": 2,
-        "points": [
-          "1 mark · Workers and machines gathered under one roof.",
-          "1 mark · Managers could regulate quality and pace more closely."
-        ],
-        "reference": "Workers and machines gathered under one roof. Managers could regulate quality and pace more closely.",
-        "difficulty": "Moderate",
-        "id": "H4-9"
-      },
-      {
-        "text": "Which role fits an intermediary finding factory workers?",
-        "marks": 1,
-        "options": [
-          "Guild",
-          "Gomastha",
-          "Jobber",
-          "Merchant clothier"
-        ],
-        "correct": 2,
-        "reference": "Jobber — an intermediary finding factory workers.",
-        "difficulty": "Easy",
-        "id": "H4-10"
-      },
-      {
-        "text": "Which early industrial centre fits this clue — the first Indian jute mill near Calcutta?",
-        "marks": 1,
-        "options": [
-          "Madras",
-          "Kanpur",
-          "Bengal",
-          "Bombay"
-        ],
-        "correct": 2,
-        "reference": "Bengal — the first Indian jute mill near Calcutta.",
-        "difficulty": "Moderate",
-        "id": "H4-11"
-      },
-      {
-        "text": "Why did some women workers oppose the spinning jenny?",
-        "marks": 2,
-        "points": [
-          "1 mark · Many depended on hand spinning for wages.",
-          "1 mark · A labour-saving machine threatened their employment."
-        ],
-        "reference": "Many depended on hand spinning for wages. A labour-saving machine threatened their employment.",
-        "difficulty": "Moderate",
-        "id": "H4-12"
-      },
-      {
-        "text": "Identify the term for machines taking over work previously done by hand.",
-        "marks": 1,
-        "options": [
-          "Proto-industrialisation",
-          "Deindustrialisation",
-          "Mechanisation",
-          "Industrialisation"
-        ],
-        "correct": 2,
-        "reference": "Mechanisation — machines taking over work previously done by hand.",
-        "difficulty": "Easy",
-        "id": "H4-13"
-      },
-      {
-        "text": "Which market practice is illustrated by forcing producers to sell to a single purchaser?",
-        "marks": 1,
-        "options": [
-          "Monopoly buying",
-          "Advance payment",
-          "Branding",
-          "Swadeshi boycott"
-        ],
-        "correct": 0,
-        "reference": "Monopoly buying — forcing producers to sell to a single purchaser.",
-        "difficulty": "Moderate",
-        "id": "H4-14"
-      },
-      {
-        "text": "Why did steam power spread slowly at first?",
-        "marks": 2,
-        "points": [
-          "1 mark · Engines were costly to buy and maintain.",
-          "1 mark · Cheap labour made mechanisation less attractive."
-        ],
-        "reference": "Engines were costly to buy and maintain. Cheap labour made mechanisation less attractive.",
-        "difficulty": "Moderate",
-        "id": "H4-15"
-      },
-      {
-        "text": "Who or what is associated with creation of the cotton mill in the chapter?",
-        "marks": 1,
-        "options": [
-          "James Watt",
-          "Mathew Boulton",
-          "Richard Arkwright",
-          "James Hargreaves"
-        ],
-        "correct": 2,
-        "reference": "Richard Arkwright — creation of the cotton mill in the chapter.",
-        "difficulty": "Easy",
-        "id": "H4-16"
-      },
-      {
-        "text": "Which role fits an urban producers’ association controlling entry?",
-        "marks": 1,
-        "options": [
-          "Guild",
-          "Gomastha",
-          "Merchant clothier",
-          "Jobber"
-        ],
-        "correct": 0,
-        "reference": "Guild — an urban producers’ association controlling entry.",
-        "difficulty": "Easy",
-        "id": "H4-17"
-      },
-      {
-        "text": "Why did some wealthy buyers prefer handmade goods?",
-        "marks": 2,
-        "points": [
-          "1 mark · Hand finishing allowed intricate customised designs.",
-          "1 mark · Craft products signalled distinction and refinement."
-        ],
-        "reference": "Hand finishing allowed intricate customised designs. Craft products signalled distinction and refinement.",
-        "difficulty": "Moderate",
-        "id": "H4-18"
-      },
-      {
-        "text": "Which early industrial centre fits this clue — a northern industrial centre known for the Elgin Mill?",
-        "marks": 1,
-        "options": [
-          "Bengal",
-          "Kanpur",
-          "Madras",
-          "Bombay"
-        ],
-        "correct": 1,
-        "reference": "Kanpur — a northern industrial centre known for the Elgin Mill.",
-        "difficulty": "Moderate",
-        "id": "H4-19"
-      },
-      {
-        "text": "Identify the term for decline in traditional manufacturing employment and output.",
-        "marks": 1,
-        "options": [
-          "Proto-industrialisation",
-          "Mechanisation",
-          "Industrialisation",
-          "Deindustrialisation"
-        ],
-        "correct": 3,
-        "reference": "Deindustrialisation — decline in traditional manufacturing employment and output.",
-        "difficulty": "Moderate",
-        "id": "H4-20"
-      },
-      {
-        "text": "How did the Company’s advance system restrict weavers?",
-        "marks": 3,
-        "points": [
-          "1 mark · Advances tied them to Company orders.",
-          "1 mark · They could not freely sell to other buyers.",
-          "1 mark · Loss of competition reduced bargaining power."
-        ],
-        "reference": "Advances tied them to Company orders. They could not freely sell to other buyers. Loss of competition reduced bargaining power.",
-        "difficulty": "Challenging",
-        "id": "H4-21"
-      },
-      {
-        "text": "Which market practice is illustrated by labels distinguishing one mill’s cloth?",
-        "marks": 1,
-        "options": [
-          "Advance payment",
-          "Branding",
-          "Swadeshi boycott",
-          "Monopoly buying"
-        ],
-        "correct": 1,
-        "reference": "Branding — labels distinguishing one mill’s cloth.",
-        "difficulty": "Easy",
-        "id": "H4-22"
-      },
-      {
-        "text": "Who or what is associated with manufacture of Watt’s improved engine?",
-        "marks": 1,
-        "options": [
-          "Richard Arkwright",
-          "James Hargreaves",
-          "Mathew Boulton",
-          "James Watt"
-        ],
-        "correct": 2,
-        "reference": "Mathew Boulton — manufacture of Watt’s improved engine.",
-        "difficulty": "Easy",
-        "id": "H4-23"
-      },
-      {
-        "text": "Explain three pressures on Indian weavers during the nineteenth century.",
-        "marks": 3,
-        "points": [
-          "1 mark · Imported machine-made cloth competed on price.",
-          "1 mark · Export markets shrank behind tariffs.",
-          "1 mark · Raw cotton became costlier during the American Civil War."
-        ],
-        "reference": "Imported machine-made cloth competed on price. Export markets shrank behind tariffs. Raw cotton became costlier during the American Civil War.",
-        "difficulty": "Challenging",
-        "id": "H4-24"
-      },
-      {
-        "text": "Which role fits a trader coordinating cloth production across rural households?",
-        "marks": 1,
-        "options": [
-          "Gomastha",
-          "Jobber",
-          "Guild",
-          "Merchant clothier"
-        ],
-        "correct": 3,
-        "reference": "Merchant clothier — a trader coordinating cloth production across rural households.",
-        "difficulty": "Easy",
-        "id": "H4-25"
-      },
-      {
-        "text": "Which early industrial centre fits this clue — the presidency where a spinning and weaving mill was established in 1874?",
-        "marks": 1,
-        "options": [
-          "Bombay",
-          "Madras",
-          "Bengal",
-          "Kanpur"
-        ],
-        "correct": 1,
-        "reference": "Madras — the presidency where a spinning and weaving mill was established in 1874.",
-        "difficulty": "Moderate",
-        "id": "H4-26"
-      },
-      {
-        "text": "How did the First World War support industrial expansion in India?",
-        "marks": 3,
-        "points": [
-          "1 mark · British imports declined as mills served war needs.",
-          "1 mark · Indian mills supplied military orders.",
-          "1 mark · Factories hired more workers and ran longer shifts."
-        ],
-        "reference": "British imports declined as mills served war needs. Indian mills supplied military orders. Factories hired more workers and ran longer shifts.",
-        "difficulty": "Challenging",
-        "id": "H4-27"
-      },
-      {
-        "text": "Identify the term for expansion of industry as a major part of the economy.",
-        "marks": 1,
-        "options": [
-          "Mechanisation",
-          "Deindustrialisation",
-          "Proto-industrialisation",
-          "Industrialisation"
-        ],
-        "correct": 3,
-        "reference": "Industrialisation — expansion of industry as a major part of the economy.",
-        "difficulty": "Easy",
-        "id": "H4-28"
-      },
-      {
-        "text": "Which market practice is illustrated by consumers rejecting imported goods to support domestic products?",
-        "marks": 1,
-        "options": [
-          "Monopoly buying",
-          "Branding",
-          "Advance payment",
-          "Swadeshi boycott"
-        ],
-        "correct": 3,
-        "reference": "Swadeshi boycott — consumers rejecting imported goods to support domestic products.",
-        "difficulty": "Moderate",
-        "id": "H4-29"
-      },
-      {
-        "text": "Explain five reasons factory expansion did not eliminate hand production.",
-        "marks": 5,
-        "points": [
-          "1 mark · Seasonal trades valued flexible labour.",
-          "1 mark · Machines required capital.",
-          "1 mark · Skilled workers supplied varied designs.",
-          "1 mark · Some buyers preferred handmade goods.",
-          "1 mark · Small producers adopted productivity improvements such as the fly shuttle."
-        ],
-        "reference": "Seasonal trades valued flexible labour. Machines required capital. Skilled workers supplied varied designs. Some buyers preferred handmade goods. Small producers adopted productivity improvements such as the fly shuttle.",
-        "difficulty": "Challenging",
-        "id": "H4-30"
-      }
-    ]
+    "questions": []
   },
   {
     "id": "H5",
@@ -1617,400 +360,87 @@
     "note": "",
     "questions": [
       {
-        "text": "Which figure is linked to a European press using movable metal type?",
-        "marks": 1,
-        "options": [
-          "Menocchio",
-          "Martin Luther",
-          "Marco Polo",
-          "Johann Gutenberg"
-        ],
-        "correct": 3,
-        "reference": "Johann Gutenberg — a European press using movable metal type.",
-        "difficulty": "Easy",
-        "id": "H5-1"
-      },
-      {
-        "text": "Which publication matches a dated Buddhist printed book from 868 CE?",
-        "marks": 1,
-        "options": [
-          "Sambad Kaumudi",
-          "Gulamgiri",
-          "Bengal Gazette",
-          "Diamond Sutra"
-        ],
-        "correct": 3,
-        "reference": "Diamond Sutra — a dated Buddhist printed book from 868 CE.",
-        "difficulty": "Easy",
-        "id": "H5-2"
-      },
-      {
-        "text": "How did civil service examinations encourage printing in imperial China?",
-        "marks": 2,
-        "points": [
-          "1 mark · Many candidates needed the same texts.",
-          "1 mark · The state sponsored large-scale textbook printing."
-        ],
-        "reference": "Many candidates needed the same texts. The state sponsored large-scale textbook printing.",
-        "difficulty": "Moderate",
-        "id": "H5-3"
-      },
-      {
-        "text": "Which author wrote Amar Jiban?",
-        "marks": 1,
-        "options": [
-          "Tarabai Shinde",
-          "Kashibaba",
-          "Rashsundari Debi",
-          "Pandita Ramabai"
-        ],
-        "correct": 2,
-        "reference": "Rashsundari Debi — Amar Jiban.",
-        "difficulty": "Easy",
-        "id": "H5-4"
-      },
-      {
-        "text": "Which printed form fits cheap pocket books sold by travelling pedlars in England?",
-        "marks": 1,
-        "options": [
-          "Almanacs",
-          "Penny magazines",
-          "Chapbooks",
-          "Bibliothèque Bleue"
-        ],
-        "correct": 2,
-        "reference": "Chapbooks — cheap pocket books sold by travelling pedlars in England.",
-        "difficulty": "Moderate",
-        "id": "H5-5"
-      },
-      {
-        "text": "Why were manuscripts expensive and hard to circulate?",
-        "marks": 2,
-        "points": [
-          "1 mark · Scribes copied them slowly by hand.",
-          "1 mark · Fragile materials required careful handling."
-        ],
-        "reference": "Scribes copied them slowly by hand. Fragile materials required careful handling.",
-        "difficulty": "Moderate",
-        "id": "H5-6"
-      },
-      {
-        "text": "Which year belongs to Luther’s challenge to Church practices?",
-        "marks": 1,
-        "options": [
-          "1558",
-          "1878",
-          "1780",
-          "1517"
-        ],
-        "correct": 3,
-        "reference": "1517 — Luther’s challenge to Church practices.",
-        "difficulty": "Easy",
-        "id": "H5-7"
-      },
-      {
-        "text": "Which figure is linked to the Ninety-Five Theses?",
-        "marks": 1,
-        "options": [
-          "Johann Gutenberg",
-          "Marco Polo",
-          "Martin Luther",
-          "Menocchio"
-        ],
-        "correct": 2,
-        "reference": "Martin Luther — the Ninety-Five Theses.",
-        "difficulty": "Easy",
-        "id": "H5-8"
-      },
-      {
-        "text": "How did early printers make printed books resemble manuscripts?",
-        "marks": 2,
-        "points": [
-          "1 mark · Type imitated handwriting.",
-          "1 mark · Decorators added borders and illuminated initials by hand."
-        ],
-        "reference": "Type imitated handwriting. Decorators added borders and illuminated initials by hand.",
-        "difficulty": "Moderate",
-        "id": "H5-9"
-      },
-      {
-        "text": "Which publication matches James Augustus Hickey’s English weekly?",
-        "marks": 1,
-        "options": [
-          "Sambad Kaumudi",
-          "Diamond Sutra",
-          "Gulamgiri",
-          "Bengal Gazette"
-        ],
-        "correct": 3,
-        "reference": "Bengal Gazette — James Augustus Hickey’s English weekly.",
-        "difficulty": "Easy",
-        "id": "H5-10"
-      },
-      {
-        "text": "Which author wrote Stri Purush Tulana?",
-        "marks": 1,
-        "options": [
-          "Pandita Ramabai",
-          "Rashsundari Debi",
-          "Kashibaba",
-          "Tarabai Shinde"
-        ],
-        "correct": 3,
-        "reference": "Tarabai Shinde — Stri Purush Tulana.",
-        "difficulty": "Easy",
-        "id": "H5-11"
-      },
-      {
-        "text": "How could a person who could not read learn from print?",
-        "marks": 2,
-        "points": [
-          "1 mark · Ballads or stories were printed cheaply.",
-          "1 mark · Public readings and performances carried them to listeners."
-        ],
-        "reference": "Ballads or stories were printed cheaply. Public readings and performances carried them to listeners.",
-        "difficulty": "Moderate",
-        "id": "H5-12"
-      },
-      {
-        "text": "Which printed form fits inexpensive French books with blue covers?",
-        "marks": 1,
-        "options": [
-          "Chapbooks",
-          "Bibliothèque Bleue",
-          "Penny magazines",
-          "Almanacs"
-        ],
-        "correct": 1,
-        "reference": "Bibliothèque Bleue — inexpensive French books with blue covers.",
-        "difficulty": "Easy",
-        "id": "H5-13"
-      },
-      {
-        "text": "Which year belongs to the start of the Roman Church’s Index of Prohibited Books in the NCERT account?",
-        "marks": 1,
-        "options": [
-          "1558",
-          "1878",
-          "1517",
-          "1780"
-        ],
-        "correct": 0,
-        "reference": "1558 — the start of the Roman Church’s Index of Prohibited Books in the NCERT account.",
-        "difficulty": "Moderate",
-        "id": "H5-14"
-      },
-      {
-        "text": "Why did religious authorities fear cheap pamphlets?",
-        "marks": 2,
-        "points": [
-          "1 mark · Readers could encounter interpretations outside official control.",
-          "1 mark · Dissent could spread rapidly to large audiences."
-        ],
-        "reference": "Readers could encounter interpretations outside official control. Dissent could spread rapidly to large audiences.",
-        "difficulty": "Moderate",
-        "id": "H5-15"
-      },
-      {
-        "text": "Which figure is linked to bringing knowledge of woodblock printing from China to Italy in 1295 in the textbook account?",
-        "marks": 1,
-        "options": [
-          "Johann Gutenberg",
-          "Menocchio",
-          "Martin Luther",
-          "Marco Polo"
-        ],
-        "correct": 3,
-        "reference": "Marco Polo — bringing knowledge of woodblock printing from China to Italy in 1295 in the textbook account.",
-        "difficulty": "Moderate",
-        "id": "H5-16"
-      },
-      {
-        "text": "Which publication matches Rammohun Roy’s reformist newspaper?",
-        "marks": 1,
-        "options": [
-          "Sambad Kaumudi",
-          "Bengal Gazette",
-          "Gulamgiri",
-          "Diamond Sutra"
-        ],
-        "correct": 0,
-        "reference": "Sambad Kaumudi — Rammohun Roy’s reformist newspaper.",
-        "difficulty": "Easy",
-        "id": "H5-17"
-      },
-      {
-        "text": "How did print support debate over social reform in India?",
-        "marks": 2,
-        "points": [
-          "1 mark · Reformers circulated arguments in local languages.",
-          "1 mark · Opponents published replies, widening public discussion."
-        ],
-        "reference": "Reformers circulated arguments in local languages. Opponents published replies, widening public discussion.",
-        "difficulty": "Moderate",
-        "id": "H5-18"
-      },
-      {
-        "text": "Which author wrote The High-Caste Hindu Woman?",
-        "marks": 1,
-        "options": [
-          "Rashsundari Debi",
-          "Kashibaba",
-          "Tarabai Shinde",
-          "Pandita Ramabai"
-        ],
-        "correct": 3,
-        "reference": "Pandita Ramabai — The High-Caste Hindu Woman.",
-        "difficulty": "Easy",
-        "id": "H5-19"
-      },
-      {
-        "text": "Which printed form fits nineteenth-century periodicals for a wide readership?",
-        "marks": 1,
-        "options": [
-          "Bibliothèque Bleue",
-          "Almanacs",
-          "Penny magazines",
-          "Chapbooks"
-        ],
-        "correct": 2,
-        "reference": "Penny magazines — nineteenth-century periodicals for a wide readership.",
-        "difficulty": "Easy",
-        "id": "H5-20"
-      },
-      {
-        "text": "Explain three effects of Gutenberg’s production method.",
-        "marks": 3,
-        "points": [
-          "1 mark · Reusable type allowed many layouts.",
-          "1 mark · Multiple copies were produced faster than hand copying.",
-          "1 mark · Larger runs reduced cost per book."
-        ],
-        "reference": "Reusable type allowed many layouts. Multiple copies were produced faster than hand copying. Larger runs reduced cost per book.",
-        "difficulty": "Challenging",
-        "id": "H5-21"
-      },
-      {
-        "text": "Which year belongs to the launch of Hickey’s weekly?",
-        "marks": 1,
-        "options": [
-          "1558",
-          "1780",
-          "1517",
-          "1878"
-        ],
-        "correct": 1,
-        "reference": "1780 — the launch of Hickey’s weekly.",
-        "difficulty": "Easy",
-        "id": "H5-22"
-      },
-      {
-        "text": "Which figure is linked to a miller tried for unorthodox religious interpretations?",
-        "marks": 1,
-        "options": [
-          "Menocchio",
-          "Johann Gutenberg",
-          "Martin Luther",
-          "Marco Polo"
-        ],
-        "correct": 0,
-        "reference": "Menocchio — a miller tried for unorthodox religious interpretations.",
-        "difficulty": "Moderate",
-        "id": "H5-23"
-      },
-      {
-        "text": "Why did women’s reading expand despite resistance in nineteenth-century India?",
-        "marks": 3,
-        "points": [
-          "1 mark · Some families supported education at home.",
-          "1 mark · Journals offered writing for women.",
-          "1 mark · Some women taught themselves to read despite restrictions."
-        ],
-        "reference": "Some families supported education at home. Journals offered writing for women. Some women taught themselves to read despite restrictions.",
-        "difficulty": "Challenging",
-        "id": "H5-24"
-      },
-      {
-        "text": "Which publication matches Jyotiba Phule’s critique of caste oppression?",
-        "marks": 1,
-        "options": [
-          "Bengal Gazette",
-          "Diamond Sutra",
-          "Gulamgiri",
-          "Sambad Kaumudi"
-        ],
-        "correct": 2,
-        "reference": "Gulamgiri — Jyotiba Phule’s critique of caste oppression.",
-        "difficulty": "Easy",
-        "id": "H5-25"
-      },
-      {
-        "text": "Which author wrote Chhote Aur Bade Ka Sawal?",
-        "marks": 1,
-        "options": [
-          "Rashsundari Debi",
-          "Tarabai Shinde",
-          "Pandita Ramabai",
-          "Kashibaba"
-        ],
-        "correct": 3,
-        "reference": "Kashibaba — Chhote Aur Bade Ka Sawal.",
-        "difficulty": "Easy",
-        "id": "H5-26"
-      },
-      {
-        "text": "How did the Vernacular Press Act constrain newspapers?",
-        "marks": 3,
-        "points": [
-          "1 mark · It targeted Indian-language publications.",
-          "1 mark · Officials could warn editors over reports deemed seditious.",
-          "1 mark · Continued publication risked seizure of presses."
-        ],
-        "reference": "It targeted Indian-language publications. Officials could warn editors over reports deemed seditious. Continued publication risked seizure of presses.",
-        "difficulty": "Challenging",
-        "id": "H5-27"
-      },
-      {
-        "text": "Which printed form fits annual calendars including astronomical information?",
-        "marks": 1,
-        "options": [
-          "Chapbooks",
-          "Bibliothèque Bleue",
-          "Almanacs",
-          "Penny magazines"
-        ],
-        "correct": 2,
-        "reference": "Almanacs — annual calendars including astronomical information.",
-        "difficulty": "Easy",
-        "id": "H5-28"
-      },
-      {
-        "text": "Which year belongs to the Vernacular Press Act?",
-        "marks": 1,
-        "options": [
-          "1780",
-          "1878",
-          "1517",
-          "1558"
-        ],
-        "correct": 1,
-        "reference": "1878 — the Vernacular Press Act.",
-        "difficulty": "Easy",
-        "id": "H5-29"
-      },
-      {
-        "text": "Assess the claim that print alone caused the French Revolution.",
+        "id": "CB25-32-3-3-30a",
+        "text": "Analyse the contribution of Johann Gutenberg in the development of the printing press.",
         "marks": 5,
-        "points": [
-          "1 mark · Enlightenment ideas circulated more widely.",
-          "1 mark · Debate weakened unquestioned authority.",
-          "1 mark · Satire challenged the monarchy.",
-          "1 mark · Readers interpreted publications differently.",
-          "1 mark · Political and economic tensions also shaped the revolution."
-        ],
-        "reference": "Enlightenment ideas circulated more widely. Debate weakened unquestioned authority. Satire challenged the monarchy. Readers interpreted publications differently. Political and economic tensions also shaped the revolution.",
-        "difficulty": "Challenging",
-        "id": "H5-30"
+        "source": {
+          "year": 2025,
+          "paper": "32/3/3",
+          "number": "30(a)",
+          "page": 15,
+          "file": "087_Social_Science/32-3-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB25-32-3-3-30b",
+        "text": "Analyse the development journey of print culture in India.",
+        "marks": 5,
+        "source": {
+          "year": 2025,
+          "paper": "32/3/3",
+          "number": "30(b)",
+          "page": 15,
+          "file": "087_Social_Science/32-3-3_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-1-6a",
+        "text": "Evaluate the role of print in the French Revolution.",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "6(a)",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-1-6a",
+        "text": "“Print culture created the favourable conditions for the French Revolution.” Explain the statement with examples.",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "6(a)",
+          "page": 9,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-5-1-6b",
+        "text": "“Throughout the nineteenth century, there were a series of innovations in printing technology.” Explain the statement with examples.",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "6(b)",
+          "page": 9,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "challenge": true
+      },
+      {
+        "id": "CB26-32-4-1-6b",
+        "text": "Evaluate the role of Buddhist Missionaries in printing culture.",
+        "marks": 3,
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "6(b)",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        }
       }
     ]
   }

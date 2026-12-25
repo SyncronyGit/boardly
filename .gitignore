@@ -159,3 +159,5 @@ vite.config.ts.timestamp-*
 # Chapter manifest and lazy question chunks built by scripts/catalog.mjs
 /src/content/generated/
 /src/content/catalog.json
+
+/src/content/unavailable.json

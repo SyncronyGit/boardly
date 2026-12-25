@@ -183,10 +183,7 @@ export function Dashboard({
       const order = all
         .slice()
         .sort((a, b) => (lastSeen.get(a.id) ?? 0) - (lastSeen.get(b.id) ?? 0));
-      const quiz = [
-        order.find((q) => q.options)!,
-        ...order.filter((q) => !q.options).slice(0, 2),
-      ];
+      const quiz = order.slice(0, 3);
       await start(current.title, quiz);
     } catch {
       fail(true);
@@ -209,7 +206,8 @@ export function Dashboard({
           </h2>
           <div className="meta">
             <BookOpen />
-            {current.ids.length} questions <i />
+            {current.ids.length} board question
+            {current.ids.length === 1 ? "" : "s"} <i />
             <Layers />
             {count} done
           </div>
@@ -255,11 +253,16 @@ export function Dashboard({
               </span>
               Quick quiz <ChevronRight />
             </button>
-            <a href="#/practice/write">
+            <a
+              href={
+                current.challenges ? "#/practice/challenge" : "#/practice/high"
+              }
+            >
               <span>
                 <PenLine size={19} />
               </span>
-              Written answers <ChevronRight />
+              {current.challenges ? "Challenge set" : "Highest marks"}{" "}
+              <ChevronRight />
             </a>
             <a href="#/practice/mix">
               <span>

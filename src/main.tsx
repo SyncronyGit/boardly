@@ -262,20 +262,32 @@ function App() {
             <h2>Local data</h2>
             <p>
               Drafts, marks and bookmarks live in this browser. Clearing site
-              data removes them. Your download includes written answers. Keep it
-              private.
+              data removes them. Only board attempts count toward progress. Your
+              download includes written answers and archived attempts from
+              earlier versions. Keep it private.
             </p>
             <div className="flex gap-3 flex-wrap">
-              <a
+              <button
                 className="button ghost"
-                download="boardly-progress.json"
-                href={
-                  "data:application/json;charset=utf-8," +
-                  encodeURIComponent(JSON.stringify({ attempts, prefs }))
-                }
+                onClick={async () => {
+                  try {
+                    const link = document.createElement("a");
+                    link.download = "boardly-progress.json";
+                    link.href = URL.createObjectURL(
+                      new Blob(
+                        [JSON.stringify({ attempts: await all(true), prefs })],
+                        { type: "application/json" },
+                      ),
+                    );
+                    link.click();
+                    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+                  } catch {
+                    fail("Export failed. Check your browser storage.");
+                  }
+                }}
               >
                 Export progress
-              </a>
+              </button>
               <button className="button ghost" onClick={() => reset(true)}>
                 Clear local data
               </button>
@@ -308,9 +320,9 @@ function App() {
           <div className="panel pad stack">
             <h2>Boardly · Class 10 CBSE</h2>
             <p>
-              Start with Quick quiz for a three-question introduction, or use
-              Practice to choose a chapter, timer and difficulty. Resume any
-              draft from Progress.
+              Quick quiz picks up to three questions from one chapter. Use
+              Practice to choose a chapter, timer, exam year and marks. Resume
+              any draft from Progress.
             </p>
             <h3>How do I mark written work?</h3>
             <p>
@@ -320,7 +332,8 @@ function App() {
               include personal details. Read the feedback there and follow the
               return link in the original browser. If it fails, paste the B1
               code under Progress. You can also mark your work yourself using
-              Answer review.
+              the CBSE marking scheme linked in Answer review. Find the paper
+              code and question number in the downloaded archive.
             </p>
             <h3>What counts toward progress?</h3>
             <p>
@@ -330,10 +343,15 @@ function App() {
             </p>
             <h3>Content and privacy</h3>
             <p>
-              Version {__VERSION__} offers original practice questions for CBSE
-              Class 10 (2026–27). Boardly is independent of CBSE and NCERT.
-              Marks are estimates for revision. Your attempts stay in this
-              browser unless you share or export them.
+              Version {__VERSION__} includes selected questions from CBSE Class
+              10 board papers from 2025 and 2026. Only chapters with sourced
+              questions appear in practice. Each side of a printed choice can be
+              practised separately. Higher marks come first by default. Choose
+              Challenge set where available for questions selected by Boardly
+              for analysis, application or multi-step work. CBSE does not assign
+              these labels. Boardly is independent of CBSE and NCERT. Marks are
+              estimates for revision. Your attempts stay in this browser unless
+              you share or export them.
             </p>
             <h3>What should I revise for Science?</h3>
             <p>

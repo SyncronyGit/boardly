@@ -53,6 +53,12 @@ export async function questions(c: Chapter): Promise<Question[]> {
   });
   return list.default.map((q: Question) => ({
     ...q,
+    context:
+      c.subject === "English" && [3, 6].includes(q.marks)
+        ? q.marks === 6
+          ? "100–120 words"
+          : "40–50 words"
+        : undefined,
     chapterId: c.id,
     chapter: c.title,
     book: c.book,
@@ -109,3 +115,56 @@ export const papers = [
   url: "https://www.cbse.gov.in/cbsenew/question-paper/" + path,
   size,
 }));
+
+const schemes: Record<number, Record<string, string>> = {
+  2025: {
+    "Social Science": "Social%20Science",
+    English: "English",
+    Mathematics: "Math",
+  },
+  2026: {
+    "Social Science": "087_SOCIAL_SCIENCE",
+    English: "184_ENGLISH_LANGUAGE_AND_LITERATURE",
+    Mathematics: "041_MATHEMATICS_STANDARD",
+    Science: "086_SCIENCE",
+    "AI (417)": "417_ARTIFICIAL_INTELLIGENCE",
+  },
+};
+export function archives(q: Question) {
+  const { year } = q.source;
+  const paper = papers.find(
+    (p) =>
+      p.year === String(year) &&
+      p.subject.startsWith(q.subject) &&
+      !p.subject.endsWith("Basic"),
+  );
+  const name = schemes[year]?.[q.subject];
+  if (!name || !paper) throw Error("Missing CBSE archive for " + q.id);
+  const dir = year === 2025 ? "Marking-Scheme" : "marking-scheme";
+  return {
+    paper,
+    scheme:
+      "https://www.cbse.gov.in/cbsenew/" +
+      dir +
+      "/" +
+      year +
+      "/X/" +
+      name +
+      ".zip",
+  };
+}
+export function citation(q: Question) {
+  const { year, paper, number, page } = q.source;
+  return (
+    "CBSE " +
+    year +
+    " · " +
+    paper +
+    " · Set " +
+    paper.slice(-1) +
+    " · Q" +
+    number +
+    " · p. " +
+    page
+  );
+}

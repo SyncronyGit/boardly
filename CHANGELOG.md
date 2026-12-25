@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Replaced generated practice with 240 written items from 35 CBSE board papers across 80 chapters and units. Listed 22 gaps in Subjects.
+- Added 152 challenge selections, year and marks filters, paper citations, diagram and statistics support, and links to matching CBSE marking schemes.
+- Excluded older practice from active attempts and progress while preserving local export. AI feedback is an estimate and supplied without an official rubric.
+- Added catalogue validation and browser checks for board-only practice, archived attempts, review, diagrams and tables.
+
 ## 0.2.0
 
 - Organised the dashboard, search, custom practice, bookmarks, attempts and progress by chapter. Each set stays in a single chapter.
