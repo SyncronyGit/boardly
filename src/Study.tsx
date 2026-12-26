@@ -7,6 +7,8 @@ import {
   ArrowRight,
   Bookmark,
   Check,
+  CircleCheck,
+  CircleX,
   Clock,
   Flag,
   Maximize,
@@ -230,8 +232,14 @@ export function Study({
                   >
                     <b>{"ABCD"[i]}</b>
                     {o}
-                    {answer === o && (
-                      <Check className="ml-auto shrink-0" size={18} />
+                    {checked && o === correct ? (
+                      <CircleCheck className="ml-auto" size={20} />
+                    ) : checked && o === answer ? (
+                      <CircleX className="ml-auto" size={20} />
+                    ) : (
+                      answer === o && (
+                        <Check className="ml-auto shrink-0" size={18} />
+                      )
                     )}
                   </button>
                 ))}
@@ -277,7 +285,7 @@ export function Study({
           <div className="flex flex-wrap gap-2">
             {a.mode === "Practice" && q.options && !checked && answer && (
               <button
-                className="button gold"
+                className="button primary"
                 onClick={() => update({ checked: [...a.checked, q.id] })}
               >
                 Check answer

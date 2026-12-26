@@ -29,3 +29,7 @@ Students may switch tabs, refresh or lose their place. Protect unfinished work l
 ## Capabilities and Constraints
 
 Use verified CBSE 2026–27 and NCERT sources. Distinguish assessment types and question provenance. Show only real progress. Keep imported results unverified. Exclude personal identifiers from prompts. Support keyboard access, readable contrast, adjustable text, system themes and reduced motion. Keep Mapsy independent until integration is requested.
+
+## Brand Commitments
+
+Keep the Boardly name and book symbol. Carry Mapsy's monochrome typography, chapter lists and feedback patterns into written and objective practice. Give the student's answer the most space. Explain each deduction in words and keep the next action easy to find. Share visual conventions only. Keep data, accounts and scoring independent.

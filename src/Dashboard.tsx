@@ -1,11 +1,13 @@
 import { MapsLink } from "./Cases";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
   ChevronRight,
   ClipboardCheck,
-  Globe2,
+  ChevronLeft,
+  ChevronDown,
+  FileText,
   Layers,
   PenLine,
   Pencil,
@@ -13,8 +15,15 @@ import {
   Zap,
 } from "lucide-react";
 import { motion } from "motion/react";
-import { questions, subtitle } from "./content";
-import { tally, type Attempt } from "./engine";
+import {
+  chapters,
+  subjects,
+  questions,
+  citation,
+  subtitle,
+  type Chapter,
+} from "./content";
+import { tally, type Question, type Attempt } from "./engine";
 import { details, date } from "./stats";
 import { ChapterList, type Start, type Selection } from "./Chapters";
 import { asset, go, Modal } from "./ui";
@@ -56,15 +65,15 @@ function Goal({
               r="38"
               fill="none"
               stroke="var(--track)"
-              strokeWidth="10"
+              strokeWidth="6"
             />
             <motion.circle
               cx="45"
               cy="45"
               r="38"
               fill="none"
-              stroke="#27ba86"
-              strokeWidth="10"
+              stroke="var(--ink)"
+              strokeWidth="6"
               pathLength="1"
               strokeDasharray="1"
               initial={{ strokeDashoffset: 1 }}
@@ -76,9 +85,9 @@ function Goal({
           <svg className="bolt" viewBox="0 0 42 46" aria-hidden>
             <path
               d="M25 3L5 27H18L15 43 37 18H23Z"
-              stroke="#261f1a"
+              stroke="currentColor"
               strokeWidth="2.8"
-              fill="#ffca2b"
+              fill="currentColor"
               strokeLinejoin="round"
             />
           </svg>
@@ -141,6 +150,107 @@ function Goal({
     </section>
   );
 }
+function Preview({ chapter }: { chapter: Chapter }) {
+  const [items, setItems] = useState<Question[]>([]);
+  const [index, setIndex] = useState(0);
+  const [failed, fail] = useState(false);
+  useEffect(() => {
+    let live = true;
+    const timer = setTimeout(() => {
+      questions(chapter)
+        .then((list) => {
+          if (live)
+            setItems(
+              list.filter((q) => (chapter.regularCount ? !q.extra : q.extra)),
+            );
+        })
+        .catch(() => {
+          if (live) fail(true);
+        });
+    }, 80);
+    return () => {
+      live = false;
+      clearTimeout(timer);
+    };
+  }, [chapter]);
+  const q = items[index];
+  return (
+    <>
+      <article className="sheet" key={index}>
+        <div className="line">
+          <small>{subtitle(chapter)}</small>
+          <FileText size={18} />
+        </div>
+        <h2>{chapter.title}</h2>
+        {q ? (
+          <div
+            className="sample"
+            key={q.id}
+            tabIndex={0}
+            role="region"
+            aria-label="Question preview"
+          >
+            <div className="line">
+              <strong>
+                {q.parts
+                  ? "Case study"
+                  : q.options
+                    ? "Multiple choice"
+                    : "Written answer"}
+              </strong>
+              <small>
+                {q.marks} {q.marks === 1 ? "mark" : "marks"}
+              </small>
+            </div>
+            <h3>{q.text}</h3>
+            {q.figure && <img src={asset(q.figure)} alt="Question diagram" />}
+            {q.passage && <p>{q.passage}</p>}
+            {q.parts?.map((part) => (
+              <p key={part.label}>
+                <strong>{part.label}</strong> {part.text}
+                {part.alternative && " OR " + part.alternative}
+              </p>
+            ))}
+            {q.options?.map((o, i) => (
+              <p key={i}>
+                <strong>{"ABCD"[i]}.</strong> {o}
+              </p>
+            ))}
+          </div>
+        ) : (
+          <p role="status">
+            {failed
+              ? "Preview unavailable. Check your connection."
+              : "Loading preview…"}
+          </p>
+        )}
+        {q && <small className="source">{citation(q)}</small>}
+      </article>
+      <div className="pager">
+        <button
+          className="icon"
+          aria-label="Previous preview"
+          disabled={!index}
+          onClick={() => setIndex(index - 1)}
+        >
+          <ChevronLeft />
+        </button>
+        <output>
+          {items.length ? index + 1 : 0} / {items.length}
+        </output>
+        <button
+          className="icon"
+          aria-label="Next preview"
+          disabled={index + 1 >= items.length}
+          onClick={() => setIndex(index + 1)}
+        >
+          <ChevronRight />
+        </button>
+      </div>
+    </>
+  );
+}
+
 export function Dashboard({
   attempts,
   start,
@@ -161,9 +271,8 @@ export function Dashboard({
   const pending = stats.done.find((a) => tally(a).pending);
   const [loading, busy] = useState(false);
   const [error, fail] = useState(false);
-  const count = current.ids
-    .slice(0, current.regularCount)
-    .filter((id) => stats.covered.has(id)).length;
+  const [preview, show] = useState<Chapter>();
+  const visible = preview ?? current;
   async function launch(short = false) {
     if (loading) return;
     if (!short && resume) {
@@ -200,32 +309,34 @@ export function Dashboard({
   }
   return (
     <>
-      <div className="hero">
-        <img className="valley" src={asset("valley.svg")} alt="" />
-        <img className="tiger" src={asset("tiger.svg")} alt="" />
-        <div className="heroCopy">
-          <a href={"#/chapter/" + current.id}>
-            <Globe2 size={18} />
-            {subtitle(current)}
-          </a>
-          <h2 className={current.title.length > 36 ? "longTitle" : ""}>
-            {current.title}
-          </h2>
-          <div className="meta">
-            <BookOpen />
-            {current.regularCount
-              ? current.regularCount +
-                " question" +
-                (current.regularCount === 1 ? "" : "s")
-              : current.extraCount + " extras"}{" "}
-            <i />
-            <Layers />
-            {current.regularCount
-              ? count
-              : current.ids.filter((id) => stats.covered.has(id)).length}{" "}
-            done
-          </div>
-          {current.note && <div className="assessment">{current.note}</div>}
+      <section className="canvas" aria-label="Chapter preview">
+        <div className="caption">
+          <BookOpen size={18} />
+          {current.subject}
+          <ChevronDown size={16} />
+          <select
+            aria-label="Subject"
+            value={current.subject}
+            onChange={(e) =>
+              choose(chapters.find((c) => c.subject === e.target.value)!)
+            }
+          >
+            {subjects.map((s) => (
+              <option key={s}>{s}</option>
+            ))}
+          </select>
+        </div>
+        <Preview chapter={visible} key={visible.id} />
+      </section>
+      <div className="library">
+        <ChapterList
+          key={current.subject}
+          current={current}
+          choose={choose}
+          covered={stats.covered}
+          preview={show}
+        />
+        <div className="launch">
           <button
             disabled={loading}
             className="button primary"
@@ -242,25 +353,19 @@ export function Dashboard({
                   : "Extra questions"}
             <ArrowRight size={20} />
           </button>
+          <small>{current.title}</small>
         </div>
-      </div>
-      {error && (
-        <p role="alert">
-          Questions couldn’t load. Check your connection and retry.
-        </p>
-      )}
-      {pending && (
-        <a href={"#/results/" + pending.id} className="notice">
-          <ClipboardCheck /> Finish marking · {pending.items[0].chapter}
-          <ChevronRight className="ml-auto" />
-        </a>
-      )}
-      <div className="dashgrid">
-        <ChapterList
-          current={current}
-          choose={choose}
-          covered={stats.covered}
-        />
+        {error && (
+          <p role="alert">
+            Questions couldn’t load. Check your connection and retry.
+          </p>
+        )}
+        {pending && (
+          <a href={"#/results/" + pending.id} className="notice">
+            <ClipboardCheck /> Finish marking · {pending.items[0].chapter}
+            <ChevronRight className="ml-auto" />
+          </a>
+        )}
         <aside aria-label="Daily practice" className="stack">
           <Goal stats={stats} goal={goal} setGoal={setGoal} />
           <section className="panel quick">

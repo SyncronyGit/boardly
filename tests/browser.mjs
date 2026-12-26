@@ -7,6 +7,15 @@ const browser = await chromium.launch({
 const errors = [];
 async function check(page, name) {
   await page.waitForTimeout(350);
+  // The last chapter enters after a 280 ms stagger. Audit its final contrast.
+  await page.evaluate(() =>
+    Promise.allSettled(
+      document
+        .getAnimations()
+        .filter((animation) => animation.animationName === "row-in")
+        .map((animation) => animation.finished),
+    ),
+  );
   if (process.env.CAPTURE)
     await page.screenshot({
       path:
@@ -48,6 +57,28 @@ try {
     await p.goto(root);
     await p.getByText("Quick quiz", { exact: true }).waitFor();
     await check(p, "dashboard");
+    await click("Next preview");
+    await p.locator(".pager output").getByText("2 / 6").waitFor();
+    await click("Previous preview");
+    if (width > 860) {
+      await p.locator(".chapterRow").nth(1).hover();
+      await p
+        .locator(".sheet h2")
+        .getByText("Forest and Wildlife Resources")
+        .waitFor();
+      await p.mouse.move(0, 0);
+      await p.keyboard.press("Tab");
+      await p.locator(".chapterRow").nth(1).focus();
+      await p
+        .locator(".sheet h2")
+        .getByText("Forest and Wildlife Resources")
+        .waitFor();
+      await p.keyboard.press("Escape");
+      await p
+        .locator(".sheet h2")
+        .getByText("Resources and Development")
+        .waitFor();
+    }
     await click("Edit daily goal");
     await p.getByRole("spinbutton").fill("3");
     await click("Save goal");
@@ -151,7 +182,7 @@ try {
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await p.reload();
-    await p.locator(".heroCopy").getByText("Probability").waitFor();
+    await p.locator(".sheet").getByText("Probability").waitFor();
     await click("Resume practice");
     await p
       .getByRole("heading", { name: "Probability", exact: true })
@@ -281,10 +312,12 @@ try {
     await p.getByRole("link", { name: /Extra questions/ }).click();
     await p.getByText(/6 original Boardly archive exercises/).waitFor();
     await p.goto(root + "#/cases");
+    await click("Menu");
     assert.equal(
       await p.locator('a[aria-label="Maps"]').first().getAttribute("href"),
       "https://mapsy-maps.vercel.app/",
     );
+    await p.keyboard.press("Escape");
     await p.locator('a[href="#/cases/S2"]').click();
     await click("Start 1 question");
     await p.locator(".caseOr").waitFor();
