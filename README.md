@@ -2,7 +2,7 @@
 
 [Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.7.0
 
-Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select **Board exams** under Source for past papers only, or choose from the other sources available in your chapter. Choose **MCQ** under Question type for automatically scored questions.
+Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select a chapter icon to preview its questions and change which chapter starts. Choose **Full question** to read the complete prompt, or select the chapter title to customise practice. Select **Board exams** under Source for past papers only, or choose from the other sources available in your chapter. Choose **MCQ** under Question type for automatically scored questions.
 
 Open [Case studies](https://syncronygit.github.io/boardly/#/cases) to practise 23 cases across 16 chapters. Each passage stays with its numbered parts and mark values. For an OR choice, both drafts are saved locally and only the selected answer goes into the grading prompt. A case counts once. The dashboard and study menu also link to [Maps](https://mapsy-maps.vercel.app/).
 
@@ -41,6 +41,8 @@ A separately offered alternative or literature subquestion counts as one item. S
 ## Written answers
 
 AI scoring is an estimate. The prompt omits the marking scheme and diagrams. After submission, preview each batch and choose **Evaluate with ChatGPT** or enter marks locally. The outgoing URL may be stored in browser history. Remove personal details from your answers. ChatGPT may require sign-in, limit usage or ignore the URL prompt. If needed, copy the prompt or download it and send it yourself.
+
+The first time you choose **Evaluate with ChatGPT**, Boardly explains what is shared and how to save marks. Choose **Open ChatGPT** to continue. Boardly remembers this choice in this browser. Closing the guide keeps it available for next time.
 
 Read the feedback in ChatGPT. Open its return link in the same browser profile on the same device, or paste the B1 code in Progress. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
 

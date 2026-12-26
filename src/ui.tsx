@@ -1,6 +1,5 @@
-import { useEffect, useRef, type ReactNode } from "react";
+import { useLayoutEffect, useRef, type ReactNode } from "react";
 import { X, ArrowLeft, ChevronRight } from "lucide-react";
-import { motion } from "motion/react";
 export const asset = (file: string) => import.meta.env.BASE_URL + file;
 export function go(path: string) {
   location.hash = "/" + path;
@@ -22,11 +21,7 @@ export function Back({
 export function Bar({ value }: { value: number }) {
   return (
     <div className="bar" aria-hidden>
-      <motion.div
-        initial={{ width: 0 }}
-        animate={{ width: value + "%" }}
-        transition={{ duration: 0.4 }}
-      />
+      <div style={{ width: value + "%" }} />
     </div>
   );
 }
@@ -40,14 +35,14 @@ export function Modal({
   close: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current!;
     el.showModal();
     return () => el.close();
   }, []);
   return (
     <dialog ref={ref} onCancel={close} aria-label={title}>
-      <div className="flex items-center justify-between gap-4 mb-4">
+      <div className="dialogHead line">
         <h2>{title}</h2>
         <button className="icon" onClick={close} aria-label="Close">
           <X />

@@ -44,7 +44,9 @@ export function Study({
   const q = a.items[a.index];
   const count = a.items.filter((t) => answered(a, t)).length;
   const answer = a.answers[q.id] || "";
+  const words = answer.trim() ? answer.trim().split(/\s+/).length : 0;
   const checked = a.checked.includes(q.id);
+  const canCheck = a.mode === "Practice" && q.options && !checked && !!answer;
   const correct = q.options?.[q.correct!];
   const last = a.index === a.items.length - 1;
   const expired = !!a.limit && a.elapsed >= a.limit;
@@ -171,31 +173,33 @@ export function Study({
       </div>
       {error && <p role="alert">{error}</p>}
       <article key={q.id} className="panel pad stack">
-        <div className="line">
-          <span className="flex-1">
-            {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
-            {q.challenge && q.source.kind !== "original" && (
-              <small className="block">Boardly challenge</small>
-            )}
-          </span>
-          <button
-            aria-label="Flag for review"
-            aria-pressed={a.flags.includes(q.id)}
-            className="icon"
-            onClick={() => update({ flags: toggle(a.flags, q.id) })}
-          >
-            <Flag size={20} />
-          </button>
-          <button
-            aria-label="Bookmark"
-            aria-pressed={saved.includes(q.id)}
-            className="icon"
-            onClick={() => mark(q.id)}
-          >
-            <Bookmark size={20} />
-          </button>
+        <div className="questionMeta">
+          <div className="line">
+            <span className="flex-1">
+              {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
+              {q.challenge && q.source.kind !== "original" && (
+                <small className="block">Boardly challenge</small>
+              )}
+            </span>
+            <button
+              aria-label="Flag for review"
+              aria-pressed={a.flags.includes(q.id)}
+              className="icon"
+              onClick={() => update({ flags: toggle(a.flags, q.id) })}
+            >
+              <Flag size={20} />
+            </button>
+            <button
+              aria-label="Bookmark"
+              aria-pressed={saved.includes(q.id)}
+              className="icon"
+              onClick={() => mark(q.id)}
+            >
+              <Bookmark size={20} />
+            </button>
+          </div>
+          <Paper q={q} />
         </div>
-        <Paper q={q} />
         {q.context && <blockquote>{q.context}</blockquote>}
         {q.parts ? (
           <CaseSheet
@@ -245,9 +249,16 @@ export function Study({
                 ))}
               </div>
             ) : (
-              <div>
+              <div className="answerField">
+                <div className="line">
+                  <label htmlFor="written">Your answer</label>
+                  <small>
+                    {words} {words === 1 ? "word" : "words"}
+                  </small>
+                </div>
                 <textarea
-                  aria-labelledby="question"
+                  id="written"
+                  aria-describedby="question"
                   disabled={expired}
                   ref={field}
                   rows={6}
@@ -259,9 +270,6 @@ export function Study({
                     })
                   }
                 />
-                <small>
-                  {answer.trim() ? answer.trim().split(/\s+/).length : 0} words
-                </small>
               </div>
             )}
           </>
@@ -274,7 +282,7 @@ export function Study({
             {explanation(q) && <p>{explanation(q).replace(/^— /, "")}</p>}
           </div>
         )}
-        <div className="line flex-wrap">
+        <div className="line flex-wrap studyActions">
           <button
             className="button ghost"
             disabled={!a.index}
@@ -282,28 +290,27 @@ export function Study({
           >
             <ArrowLeft /> Previous
           </button>
-          <div className="flex flex-wrap gap-2">
-            {a.mode === "Practice" && q.options && !checked && answer && (
-              <button
-                className="button primary"
-                onClick={() => update({ checked: [...a.checked, q.id] })}
-              >
-                Check answer
-              </button>
-            )}
+          {canCheck && (
             <button
               className="button primary"
-              onClick={() => (last ? ask(true) : move(a.index + 1))}
+              onClick={() => update({ checked: [...a.checked, q.id] })}
             >
-              {last ? "Submit" : "Next"} <ArrowRight />
+              Check answer
             </button>
-          </div>
+          )}
+          <button
+            className={canCheck ? "button ghost" : "button primary"}
+            onClick={() => (last ? ask(true) : move(a.index + 1))}
+          >
+            {last ? "Submit" : "Next"} <ArrowRight />
+          </button>
         </div>
       </article>
       <div className="flex gap-2 flex-wrap">
         {a.items.map((t, i) => (
           <button
             key={t.id}
+            aria-current={a.index === i ? "step" : undefined}
             aria-label={
               "Question " +
               (i + 1) +
@@ -337,7 +344,9 @@ export function Study({
             <button className="button primary" onClick={() => paused(false)}>
               <Play /> Resume
             </button>
-            <button onClick={leave}>Save and exit</button>
+            <button className="button ghost" onClick={leave}>
+              Save and exit
+            </button>
           </div>
         </Modal>
       )}
@@ -352,7 +361,9 @@ export function Study({
             <button className="button primary" onClick={finish}>
               Submit answers
             </button>
-            <button onClick={() => ask(false)}>Keep working</button>
+            <button className="button ghost" onClick={() => ask(false)}>
+              Keep working
+            </button>
           </div>
         </Modal>
       )}

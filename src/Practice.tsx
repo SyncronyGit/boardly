@@ -1,17 +1,8 @@
 import { useState, useEffect } from "react";
-import {
-  ArrowRight,
-  Clock3,
-  Layers3,
-  NotebookPen,
-  Shuffle,
-  ChevronDown,
-  ListChecks,
-} from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import { Selectors, type Selection, type Start } from "./Chapters";
 import { questions, subtitle } from "./content";
 import { interleaveExtras } from "./engine";
-import { Back } from "./ui";
 import type { Attempt, Question } from "./engine";
 const questionType = (q: Question) =>
   q.parts ? "Case-based" : q.options ? "MCQ" : "Written";
@@ -92,6 +83,13 @@ export function Practice({
   );
   const size =
     count === "all" ? pool.length : Math.min(pool.length, Number(count));
+  function resetFilters() {
+    changeSource("All");
+    changeFormat("All");
+    harder(false);
+    setYear("All");
+    level("Any");
+  }
   function launch() {
     const items = extra && !shuffle ? interleaveExtras(pool) : [...pool];
     if (shuffle)
@@ -103,34 +101,27 @@ export function Practice({
   }
   return (
     <div className="stack">
-      {full ? (
-        preset === "cases" ? (
-          <Back path="cases" title="Case studies" />
-        ) : (
-          <Back />
-        )
-      ) : (
+      {!full && (
         <Selectors
           current={current}
           choose={(c) => {
             choose(c);
-            changeSource("All");
-            changeFormat("All");
+            resetFilters();
             harder(preset === "challenge" && c.challenges > 0);
-            setYear("All");
             level(preset === "high" ? "Highest" : "Any");
           }}
           chapter
         />
       )}
-      <section className="panel pad stack">
-        <small>
-          {subtitle(current)} · {countInSet} question
-          {countInSet === 1 ? "" : "s"}
-        </small>
-        <h2>{current.title}</h2>
-        {current.note && <p className="notice">{current.note}</p>}
-        <div className="practiceSwitch">
+      <section className="panel stack setup">
+        <div className="line flex-wrap">
+          <div className="chapterSummary">
+            <h2>{current.title}</h2>
+            <small>
+              {subtitle(current)} · {countInSet} question
+              {countInSet === 1 ? "" : "s"}
+            </small>
+          </div>
           {current.caseIds.length > 0 && (
             <a
               className={
@@ -138,17 +129,15 @@ export function Practice({
               }
               href={"#/cases/" + current.id}
               onClick={() => {
+                resetFilters();
                 changeFormat("Case-based");
-                changeSource("All");
-                setYear("All");
-                level("Any");
-                harder(false);
               }}
             >
-              Case-based · {current.caseIds.length}
+              <FileText /> Case-based · {current.caseIds.length}
             </a>
           )}
         </div>
+        {current.note && <p className="notice">{current.note}</p>}
         <label className="challengeOption">
           <input
             type="checkbox"
@@ -224,7 +213,7 @@ export function Practice({
             )}
             <div className="formgrid">
               <label>
-                <Layers3 /> Source
+                Source
                 <select
                   value={source}
                   onChange={(e) => {
@@ -284,7 +273,7 @@ export function Practice({
                 </label>
               )}
               <label>
-                <ListChecks /> Questions
+                Questions
                 <select
                   value={size === pool.length ? "all" : count}
                   onChange={(e) => amount(e.target.value)}
@@ -300,7 +289,7 @@ export function Practice({
                 </select>
               </label>
               <label>
-                <ChevronDown /> Marks per question
+                Marks per question
                 <select value={marks} onChange={(e) => level(e.target.value)}>
                   {["Any", "Highest", ...values].map((x) => (
                     <option key={x}>{x}</option>
@@ -308,7 +297,7 @@ export function Practice({
                 </select>
               </label>
               <label>
-                <Clock3 /> Timer
+                Timer
                 <select value={time} onChange={(e) => timer(e.target.value)}>
                   {[0, 5, 10, 15, 30, 60, 90].map((n) => (
                     <option key={n} value={n}>
@@ -318,7 +307,7 @@ export function Practice({
                 </select>
               </label>
               <label>
-                <NotebookPen /> Mode
+                Mode
                 <select
                   value={mode}
                   onChange={(e) => setMode(e.target.value as Attempt["mode"])}
@@ -327,44 +316,50 @@ export function Practice({
                   <option>Exam</option>
                 </select>
               </label>
-              <label>
-                <Shuffle /> Shuffle questions
+              <label className="checkLine wide">
                 <input
                   type="checkbox"
                   checked={shuffle}
                   onChange={(e) => mix(e.target.checked)}
                 />
+                Shuffle questions
               </label>
             </div>
-            <p>
-              {extra
-                ? "Regular and extra questions alternate when both are available, unless you shuffle."
-                : mode === "Practice"
-                  ? "Check MCQs as you go. Higher marks come first unless you shuffle."
-                  : "Review your work after submission."}{" "}
-              {bank.length > 0 &&
-                (pool.length === 1
-                  ? "1 question matches your choices."
-                  : pool.length + " questions match your choices.")}
-            </p>
-            <button
-              className="primary button self-start"
-              disabled={!size}
-              onClick={launch}
-            >
-              {!bank.length
-                ? error
-                  ? "Unavailable"
-                  : "Loading…"
-                : full && size === countInSet
-                  ? "Start practice"
-                  : size
-                    ? "Start " +
-                      size +
-                      (size === 1 ? " question" : " questions")
-                    : "No matching questions"}{" "}
-              <ArrowRight />
-            </button>
+            <div className="setupAction">
+              <p role="status">
+                {extra
+                  ? "Regular and extra questions alternate when both are available, unless you shuffle."
+                  : mode === "Practice"
+                    ? "Check MCQs as you go. Higher marks come first unless you shuffle."
+                    : "Review your work after submission."}{" "}
+                {bank.length > 0 &&
+                  (pool.length === 1
+                    ? "1 question matches your choices."
+                    : pool.length + " questions match your choices.")}
+              </p>
+              {bank.length > 0 && !size ? (
+                <button className="button ghost" onClick={resetFilters}>
+                  Reset filters
+                </button>
+              ) : (
+                <button
+                  className="primary button"
+                  disabled={!size}
+                  onClick={launch}
+                >
+                  {!bank.length
+                    ? error
+                      ? "Unavailable"
+                      : "Loading…"
+                    : full && size === countInSet
+                      ? "Start practice"
+                      : "Start " +
+                        size +
+                        (size === 1 ? " question" : " questions")}
+                  <ArrowRight />
+                </button>
+              )}
+            </div>
           </>
         )}
       </section>

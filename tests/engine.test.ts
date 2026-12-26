@@ -12,6 +12,7 @@ import {
   importMarks,
   makeCode,
   chatLink,
+  evaluationLink,
 } from "../src/engine.ts";
 const base = "https://example.org/boardly/";
 const items = ["a", "b", "c"].map((id, i) => ({
@@ -86,6 +87,11 @@ test("batches long answers and counts blanks locally", () => {
     base,
   );
   assert.equal(large.batches.length, 2);
+  assert.equal(evaluationLink(promptFor(large, 0, base)), null);
+  assert.equal(
+    evaluationLink(promptFor(large, 1, base)),
+    chatLink(promptFor(large, 1, base)),
+  );
   assert.equal(large.scores.a.value, 0);
   assert.equal(
     tally(importMarks(large, makeCode(large, 1, { c: "2" }), "Manual")).pending,

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { date, type details } from "./stats";
-import { Modal, Bar, Back } from "./ui";
+import { Check } from "lucide-react";
+import { Modal, Bar } from "./ui";
 
 type Stats = ReturnType<typeof details>;
 const days = (n: number) => n + (n === 1 ? " day" : " days");
@@ -33,7 +34,7 @@ export function Streak({ stats, close }: { stats: Stats; close: () => void }) {
                   {d.toLocaleDateString(undefined, { weekday: "narrow" })}
                 </span>
                 <i aria-hidden className={count ? "active" : ""}>
-                  {count ? "✓" : d.getDate()}
+                  {count ? <Check size={16} /> : d.getDate()}
                 </i>
               </span>
             );
@@ -65,7 +66,6 @@ export function XP({ stats }: { stats: Stats }) {
   const y = (xp: number) => 100 - (xp * 100) / peak;
   return (
     <div className="stack">
-      <Back />
       <section className="panel pad stack">
         <div className="line flex-wrap">
           <h2>{stats.xp} XP earned</h2>

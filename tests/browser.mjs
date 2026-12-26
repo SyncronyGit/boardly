@@ -44,6 +44,12 @@ try {
       colorScheme: width === 390 ? "light" : "dark",
     });
     ctx.setDefaultTimeout(10000);
+    // Exercise the handoff without sending the test answers outside the browser.
+    const opened = [];
+    await ctx.route("https://chatgpt.com/**", (route) => {
+      opened.push(route.request().url());
+      return route.fulfill({ contentType: "text/html", body: "Test tab" });
+    });
     const p = await ctx.newPage();
     ctx.on("page", (page) =>
       page.on("pageerror", (e) => errors.push(e.message)),
@@ -58,6 +64,16 @@ try {
     await p.getByText("Quick quiz", { exact: true }).waitFor();
     await check(p, "dashboard");
     await click("Next preview");
+    await p.locator(".pager output").getByText("2 / 6").waitFor();
+    await click("Full question");
+    await p
+      .getByRole("dialog")
+      .getByRole("heading", { name: "Resources and Development" })
+      .waitFor();
+    await p.keyboard.press("Escape");
+    await click("Preview Forest and Wildlife Resources");
+    assert.match(await p.locator(".launch").innerText(), /Forest and Wildlife/);
+    await click("Preview Resources and Development");
     await p.locator(".pager output").getByText("2 / 6").waitFor();
     await click("Previous preview");
     if (width > 860) {
@@ -121,6 +137,31 @@ try {
       /Marking-Scheme\/2024/,
     );
     await check(p, "pending");
+    const evaluate = p.getByRole("link", { name: "Evaluate with ChatGPT" });
+    const guide = p.getByRole("dialog", { name: "How evaluation works" });
+    await evaluate.click();
+    await guide.getByText(/B1 code/).waitFor();
+    await check(p, "evaluationGuide");
+    assert.equal(opened.length, 0);
+    await p.keyboard.press("Escape");
+    await guide.waitFor({ state: "hidden" });
+    assert.ok(await evaluate.evaluate((el) => el === document.activeElement));
+    await evaluate.press("Enter");
+    await guide.getByText("Preview evaluation prompt").click();
+    assert.equal(await guide.getByLabel("Prompt").inputValue(), prompt);
+    const openTab = async (trigger) => {
+      const tab = ctx.waitForEvent("page");
+      await trigger.click();
+      const chat = await tab;
+      await chat.getByText("Test tab").waitFor();
+      await chat.close();
+    };
+    await openTab(guide.getByRole("link", { name: "Open ChatGPT" }));
+    assert.deepEqual(opened, [link]);
+    await p.reload();
+    await openTab(evaluate);
+    assert.deepEqual(opened, [link, link]);
+    assert.equal(await guide.count(), 0);
     await click("1 day streak");
     await p
       .getByRole("dialog", { name: "Study streak" })
@@ -368,6 +409,36 @@ try {
     ).searchParams.get("q");
     assert.match(casePrompt, /First draft/);
     assert.doesNotMatch(casePrompt, /Alternate draft/);
+    // A fresh browser preference and an answer too long for a URL.
+    await p.evaluate(() => localStorage.removeItem("boardly-prefs"));
+    await p.reload();
+    await click("Retry set");
+    await p.locator("textarea").first().fill("Long answer ".repeat(500));
+    await click("Finish practice");
+    await click("Submit answers");
+    await p.getByRole("link", { name: "Open ChatGPT" }).click();
+    await guide.getByText(/too long/).waitFor();
+    await check(p, "longPrompt");
+    assert.equal(
+      await guide
+        .getByRole("link", { name: "Open ChatGPT" })
+        .getAttribute("href"),
+      "https://chatgpt.com/",
+    );
+    assert.ok(
+      await guide.getByRole("link", { name: "Download prompt" }).isVisible(),
+    );
+    await click("Close");
+    assert.equal(opened.length, 2);
+    await p.goto(root + "#/cases");
+    const completedCase = p.locator('a[href="#/cases/S2"]');
+    await completedCase.getByText("1 / 1 done").waitFor();
+    assert.equal(
+      await completedCase
+        .locator(".bar > div")
+        .evaluate((el) => el.style.width),
+      "100%",
+    );
     await ctx.close();
     console.log("Passed practice, persistence, import and review at", width);
   }

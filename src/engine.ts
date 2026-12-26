@@ -129,10 +129,7 @@ export function submit(a: Attempt, base: string) {
       const prev = result.batches.at(-1);
       if (prev && prev.length < 3) {
         prev.push(q.id);
-        if (
-          chatLink(promptFor(result, result.batches.length - 1, base)).length <=
-          5200
-        )
+        if (evaluationLink(promptFor(result, result.batches.length - 1, base)))
           continue;
         prev.pop();
       }
@@ -154,6 +151,10 @@ export function tally(a: Attempt) {
 }
 export const chatLink = (p: string) =>
   "https://chatgpt.com/?q=" + encodeURIComponent(p.toWellFormed());
+export function evaluationLink(prompt: string) {
+  const url = chatLink(prompt);
+  return url.length <= 5200 ? url : null;
+}
 const prefix = (a: Attempt, i: number) => "B1." + a.id + "." + (i + 1) + ".";
 export function promptFor(a: Attempt, i: number, base: string) {
   const data = a.batches[i].map((id) => {
