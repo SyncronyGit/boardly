@@ -33,17 +33,40 @@ for (const [subject, books] of Object.entries(read("books"))) {
       writeFileSync(target + id + ".json", JSON.stringify(combined));
       const prompts = new Set();
       for (const q of combined) {
+        if (q.parts || q.passage) {
+          assert(!q.options && hasText(q.passage) && q.parts?.length, q.id);
+          assert.equal(
+            new Set(q.parts.map((p) => p.label)).size,
+            q.parts.length,
+          );
+          assert(
+            q.parts.every(
+              (p) =>
+                hasText(p.text) &&
+                hasText(p.label) &&
+                Number.isInteger(p.marks) &&
+                p.marks > 0 &&
+                (!("alternative" in p) || hasText(p.alternative)),
+            ),
+            q.id,
+          );
+          assert.equal(
+            q.parts.reduce((n, p) => n + p.marks, 0),
+            q.marks,
+            q.id,
+          );
+        }
         if (q.source?.kind) {
           const { kind, page, file, number } = q.source;
           assert(
             !ids.has(q.id) &&
               /^[a-zA-Z0-9-]+$/.test(q.id) &&
               hasText(q.text) &&
-              !prompts.has(q.text),
+              !prompts.has(q.passage ?? q.text),
             q.id,
           );
           ids.add(q.id);
-          prompts.add(q.text);
+          prompts.add(q.passage ?? q.text);
           assert(
             Number.isInteger(q.marks) && q.marks >= 1 && q.marks <= 6,
             q.id,
@@ -110,7 +133,7 @@ for (const [subject, books] of Object.entries(read("books"))) {
         }[subject];
         assert(
           (year < 2025
-            ? q.extra &&
+            ? (q.extra || q.parts) &&
               subject === "Social Science" &&
               [2023, 2024].includes(year)
             : [2025, 2026].includes(year)) &&
@@ -142,7 +165,7 @@ for (const [subject, books] of Object.entries(read("books"))) {
         ids.add(key);
         assert(
           hasText(q.text) &&
-            !prompts.has(q.text) &&
+            !prompts.has(q.passage ?? q.text) &&
             !/[\uE000-\uF8FF\uFFFD]|P\.T\.O\./.test(q.text),
           q.id,
         );
@@ -160,7 +183,7 @@ for (const [subject, books] of Object.entries(read("books"))) {
           assert(readFileSync("public/" + q.figure).length);
         }
         assert(q.challenge === undefined || q.challenge === true);
-        prompts.add(q.text);
+        prompts.add(q.passage ?? q.text);
       }
       const item = {
         id,
@@ -172,6 +195,7 @@ for (const [subject, books] of Object.entries(read("books"))) {
         note,
         mcqs: questions.filter((q) => q.options).length,
         challenges: questions.filter((q) => q.challenge).length,
+        caseIds: questions.filter((q) => q.parts).map((q) => q.id),
         regularCount: questions.length,
         extraCount: extra.length,
         extraChallenges: extra.filter((q) => q.challenge).length,

@@ -1,3 +1,27 @@
+export type CaseDraft = Record<
+  string,
+  { first: string; second: string; useAlt: boolean }
+>;
+export function caseAnswer(q: Question, draft: CaseDraft) {
+  return q
+    .parts!.flatMap((p) => {
+      const part = draft[p.label];
+      const text = part?.[part.useAlt ? "second" : "first"]?.trim();
+      return text
+        ? [
+            p.label +
+              (p.alternative
+                ? part.useAlt
+                  ? " (second option)"
+                  : " (first option)"
+                : "") +
+              " " +
+              text,
+          ]
+        : [];
+    })
+    .join("\n");
+}
 export type Question = {
   id: string;
   chapterId: string;
@@ -9,6 +33,13 @@ export type Question = {
   options?: string[];
   correct?: number;
   extra?: boolean;
+  passage?: string;
+  parts?: {
+    label: string;
+    text: string;
+    marks: number;
+    alternative?: string;
+  }[];
   source:
     | { kind: "original" }
     | { kind: "archive" }
@@ -43,6 +74,7 @@ export type Attempt = {
   items: Question[];
   mode: "Practice" | "Exam";
   answers: Record<string, string>;
+  cases?: Record<string, CaseDraft>;
   flags: string[];
   checked: string[];
   index: number;
@@ -129,6 +161,11 @@ export function promptFor(a: Attempt, i: number, base: string) {
     return {
       id,
       question: q.text,
+      passage: q.passage,
+      parts: q.parts,
+      instructions: q.parts
+        ? "Mark each part within its marks, blanks zero. Grade only the selected OR option. Return one combined score for this case."
+        : undefined,
       context: q.context,
       max: q.marks,
       source: q.source,

@@ -28,7 +28,20 @@
         },
         "marks": 4,
         "challenge": true,
-        "text": "Read the case study below and answer the following questions: A school develops an AI system to shortlist students for a competitive scholarship. The algorithm is trained to prioritize students who complete online application forms quickly — assuming that faster completion reflects confidence, competence, and tech-savviness. However, students who are not fluent in English, or who do not have access to a computer at home, take longer to fill out the form. As a result, many deserving students are unfairly rejected by the algorithm. a) Identify two reasons why the algorithm gave biased results. b) Mention two bioethics principles that can help solve such a problem and explain how they apply."
+        "text": "Scholarship selection",
+        "passage": "Read the case study below and answer the following questions: A school develops an AI system to shortlist students for a competitive scholarship. The algorithm is trained to prioritize students who complete online application forms quickly — assuming that faster completion reflects confidence, competence, and tech-savviness. However, students who are not fluent in English, or who do not have access to a computer at home, take longer to fill out the form. As a result, many deserving students are unfairly rejected by the algorithm.",
+        "parts": [
+          {
+            "label": "a)",
+            "text": "Identify two reasons why the algorithm gave biased results.",
+            "marks": 2
+          },
+          {
+            "label": "b)",
+            "text": "Mention two bioethics principles that can help solve such a problem and explain how they apply.",
+            "marks": 2
+          }
+        ]
       },
       {
         "id": "CB26-104-11",
@@ -132,7 +145,7 @@
     "questions": [
       {
         "id": "CB26-104-19",
-        "text": "Read the following paragraph and answer the questions that follow : PQR Security Solutions has designed an AI Model to detect cyber attacks on E-Commerce websites. For this, various network activities were monitored and analyzed on one of the websites. The model was tested on a dataset of 1500 network activities. Out of these, the model correctly predicted that 1000 were cyber attacks. It also correctly identified that 250 were not cyber attacks. However, the model predicted that 200 were cyber attacks but actually they were not. Additionally, it predicted that 50 were not cyber attacks but they actually were.\n(A) Draw the confusion matrix based on the given scenario.\n(B) How many total cases are True Negative in the above scenario ?\n(C) Calculate Precision.",
+        "text": "Evaluating a detection model",
         "marks": 4,
         "source": {
           "year": 2026,
@@ -142,7 +155,25 @@
           "file": "Artificial_Intelleigence.pdf",
           "schemeFile": "417-CBSE-MS-ClassX-AI-2026.pdf"
         },
-        "challenge": true
+        "challenge": true,
+        "passage": "PQR Security Solutions has designed an AI Model to detect cyber attacks on E-Commerce websites. For this, various network activities were monitored and analyzed on one of the websites. The model was tested on a dataset of 1500 network activities. Out of these, the model correctly predicted that 1000 were cyber attacks. It also correctly identified that 250 were not cyber attacks. However, the model predicted that 200 were cyber attacks but actually they were not. Additionally, it predicted that 50 were not cyber attacks but they actually were.",
+        "parts": [
+          {
+            "label": "(A)",
+            "text": "Draw the confusion matrix based on the given scenario.",
+            "marks": 2
+          },
+          {
+            "label": "(B)",
+            "text": "How many total cases are True Negative in the above scenario ?",
+            "marks": 1
+          },
+          {
+            "label": "(C)",
+            "text": "Calculate Precision.",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "SP26-a-20",
@@ -154,7 +185,25 @@
         },
         "marks": 4,
         "challenge": true,
-        "text": "Read the following paragraph and answer the questions that follow: A school recently tested an AI model designed to predict whether students would pass or fail their final exams. Out of 100 students, the model correctly predicted that 40 students would pass and they actually did. It also correctly identified 30 students who were going to fail. However, the model predicted that 20 students would pass, but they ended up failing. Additionally, it predicted that 10 students would fail, but they actually passed. a) Draw the confusion matrix based on the above information. (2) b) Calculate the accuracy of this classification model. Show your working. (1) c) Write the total number of wrong predictions made by the model. (1)"
+        "text": "Predicting exam results",
+        "passage": "A school recently tested an AI model designed to predict whether students would pass or fail their final exams. Out of 100 students, the model correctly predicted that 40 students would pass and they actually did. It also correctly identified 30 students who were going to fail. However, the model predicted that 20 students would pass, but they ended up failing. Additionally, it predicted that 10 students would fail, but they actually passed.",
+        "parts": [
+          {
+            "label": "a)",
+            "text": "Draw the confusion matrix based on the above information.",
+            "marks": 2
+          },
+          {
+            "label": "b)",
+            "text": "Calculate the accuracy of this classification model. Show your working.",
+            "marks": 1
+          },
+          {
+            "label": "c)",
+            "text": "Write the total number of wrong predictions made by the model.",
+            "marks": 1
+          }
+        ]
       },
       {
         "id": "SP26-a-14",

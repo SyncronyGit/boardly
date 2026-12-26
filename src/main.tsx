@@ -1,9 +1,11 @@
+import { Cases, MapsLink } from "./Cases";
 declare const __VERSION__: string;
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { MotionConfig } from "motion/react";
 import {
   BookOpen,
+  BookText,
   Bookmark,
   ChartNoAxesColumn,
   ChevronRight,
@@ -35,6 +37,7 @@ const nav = [
   ["", "Dashboard", LayoutDashboard],
   ["subjects", "Subjects", BookOpen],
   ["practice", "Practice", Dumbbell],
+  ["cases", "Case studies", BookText],
   ["bookmarks", "Bookmarks", Bookmark],
   ["progress", "Progress", ChartNoAxesColumn],
   ["settings", "Settings", Settings],
@@ -165,7 +168,9 @@ function App() {
     }
   };
   const currentChapter = byId(
-    page === "chapter" || page === "extra" ? id : prefs.chapterId,
+    page === "chapter" || page === "extra" || page === "cases"
+      ? id
+      : prefs.chapterId,
   );
   const selection = {
     current: currentChapter,
@@ -187,6 +192,18 @@ function App() {
         </p>
       );
     switch (page) {
+      case "cases":
+        if (!id || currentChapter.id !== id || !currentChapter.caseIds.length)
+          return <Cases covered={today.covered} />;
+        return (
+          <Practice
+            key={hash}
+            {...selection}
+            start={start}
+            full
+            preset="cases"
+          />
+        );
       case "extra":
       case "chapter":
         if (currentChapter.id !== id)
@@ -476,9 +493,12 @@ function App() {
               Class 10 · CBSE
               <ChevronRight size={15} />
             </a>
-            <nav aria-label="Study">{links.slice(0, 5)}</nav>
+            <nav aria-label="Study">
+              {links.slice(0, 6)}
+              <MapsLink />
+            </nav>
             <nav aria-label="Support" className="lower">
-              {links.slice(5)}
+              {links.slice(6)}
               <small>Boardly v{__VERSION__}</small>
             </nav>
           </aside>

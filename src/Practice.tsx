@@ -12,6 +12,8 @@ import { Selectors, type Selection, type Start } from "./Chapters";
 import { questions, subtitle } from "./content";
 import { Back, Bar } from "./ui";
 import type { Attempt, Question } from "./engine";
+const questionType = (q: Question) =>
+  q.parts ? "Case-based" : q.options ? "MCQ" : "Written";
 export function Practice({
   start,
   current,
@@ -52,7 +54,9 @@ export function Practice({
   const countInSet = extra ? current.extraCount : current.regularCount;
   const challenges = extra ? current.extraChallenges : current.challenges;
   const [source, changeSource] = useState("All");
-  const [format, changeFormat] = useState("All");
+  const [format, changeFormat] = useState(
+    preset === "cases" ? "Case-based" : "All",
+  );
   const [year, setYear] = useState("All");
   const label = (q: Question) =>
     q.source.kind === "archive"
@@ -75,7 +79,7 @@ export function Practice({
   const eligible = bank
     .filter((q) => !challenge || q.challenge)
     .filter((q) => source === "All" || label(q) === source)
-    .filter((q) => format === "All" || (format === "MCQ") === !!q.options)
+    .filter((q) => format === "All" || format === questionType(q))
     .filter(
       (q) =>
         year === "All" || (!q.source.kind && String(q.source.year) === year),
@@ -111,7 +115,11 @@ export function Practice({
   return (
     <div className="stack">
       {full ? (
-        <Back />
+        preset === "cases" ? (
+          <Back path="cases" title="Case studies" />
+        ) : (
+          <Back />
+        )
       ) : (
         <Selectors
           current={current}
@@ -134,6 +142,23 @@ export function Practice({
         <h2>{current.title}</h2>
         {current.note && <p className="notice">{current.note}</p>}
         <div className="practiceSwitch">
+          {!extra && current.caseIds.length > 0 && (
+            <a
+              className={
+                "button " + (format === "Case-based" ? "gold" : "ghost")
+              }
+              href={"#/cases/" + current.id}
+              onClick={() => {
+                changeFormat("Case-based");
+                changeSource("All");
+                setYear("All");
+                level("Any");
+                harder(false);
+              }}
+            >
+              Case-based · {current.caseIds.length}
+            </a>
+          )}
           {extra ? (
             <div className="flex-1 min-w-40">
               <small>
@@ -226,7 +251,7 @@ export function Practice({
                     ...new Set(
                       bank
                         .filter((q) => source === "All" || label(q) === source)
-                        .map((q) => (q.options ? "MCQ" : "Written")),
+                        .map(questionType),
                     ),
                   ].map((x) => (
                     <option key={x}>{x}</option>

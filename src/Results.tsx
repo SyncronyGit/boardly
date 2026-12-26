@@ -1,3 +1,4 @@
+import { CaseSheet } from "./Cases";
 import { Paper, PrintedQuestion } from "./Paper";
 import { useState } from "react";
 import {
@@ -340,8 +341,17 @@ export function Results({
             </button>
           </div>
           {q.context && <blockquote>{q.context}</blockquote>}
-          <PrintedQuestion q={q} review />
-          <p className="answer">{a.answers[q.id]?.trim() || "Unanswered"}</p>
+          {q.parts ? (
+            <CaseSheet q={q} draft={a.cases?.[q.id]} />
+          ) : (
+            <>
+              {" "}
+              <PrintedQuestion q={q} review />
+              <p className="answer">
+                {a.answers[q.id]?.trim() || "Unanswered"}
+              </p>
+            </>
+          )}
 
           <Paper q={q} review />
         </article>

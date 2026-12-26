@@ -245,6 +245,37 @@
     "note": "",
     "questions": [
       {
+        "id": "SP26-m-36",
+        "source": {
+          "kind": "sample",
+          "file": "MathsStandard",
+          "page": 7,
+          "number": "36"
+        },
+        "text": "Two arithmetic progressions",
+        "passage": "In a class, the teacher asks every student to write an example of A.P. Two boys Aryan and Roshan writes the progression as −5, −2,1,4, …… and 187, 184, 181, …. respectively. Now the teacher asks his various students the following questions on progression.\n\nHelp the students to find answers for the following:",
+        "parts": [
+          {
+            "label": "i.",
+            "text": "Find the sum of the common difference of two progressions.",
+            "marks": 1
+          },
+          {
+            "label": "ii.",
+            "text": "Find the 34th term of progression written by Roshan.",
+            "marks": 1
+          },
+          {
+            "label": "iii.",
+            "text": "(A) Find the sum of first 10 terms of the progression written by Aryan.",
+            "marks": 2,
+            "alternative": "(B) Which term of the progressions will have the same value?"
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
         "id": "CB26-30-5-1-27a",
         "text": "In an A.P., 15th term exceeds the 8th term by 21. If sum of first 10 terms is 55, then form the A.P.",
         "marks": 3,
@@ -327,6 +358,37 @@
     "title": "Coordinate Geometry",
     "note": "",
     "questions": [
+      {
+        "id": "SP26-m-37",
+        "source": {
+          "kind": "sample",
+          "file": "MathsStandard",
+          "page": 7,
+          "number": "37"
+        },
+        "text": "A winter picnic",
+        "passage": "For Visually Impaired Candidates:\n\nA group of class X students goes to picnic during winter holidays. Aman, Kirti and Chahat are three friends. The position of three friends Aman, Kirti and Chahat are shown by the points P, Q and R. The co-ordinates of P (2,5), Q (4,4) and R (8,3) are given.",
+        "parts": [
+          {
+            "label": "(i)",
+            "text": "Find the distance between P and R.",
+            "marks": 1
+          },
+          {
+            "label": "(ii)",
+            "text": "Is Q the midpoint of PR? Justify by finding midpoint of PR.",
+            "marks": 1
+          },
+          {
+            "label": "(iii)",
+            "text": "(A) Find the point on x-axis which is equidistant from P and Q.",
+            "marks": 2,
+            "alternative": "(B) Let S be a point which divides the line joining PQ in ratio 2:3. Find the coordinates of S."
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB26-30-5-1-29a",
         "text": "A circle centered at (2, 1) passes through the points A(5, 6) and B(–3, K). Find the value(s) of K. Hence find length of chord AB.",

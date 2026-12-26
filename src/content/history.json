@@ -259,6 +259,38 @@
         "marks": 5,
         "challenge": true,
         "text": "‘The Treaty of Vienna was drawn up in 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars.’ Highlight the significant provisions of this treaty."
+      },
+      {
+        "id": "CB25-32-3-1-34",
+        "source": {
+          "year": 2025,
+          "paper": "32/3/1",
+          "number": "34",
+          "page": 17,
+          "file": "087_Social_Science/32-3-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
+        },
+        "text": "The Revolutionaries",
+        "passage": "During the years following 1815, the fear of repression drove many liberal-nationalists underground. Secret societies sprang up in many European states to train revolutionaries and spread their ideas. To be revolutionary at this time meant a commitment to oppose monarchical forms that had been established after the Vienna Congress, and to fight for liberty and freedom. Most of these revolutionaries also saw the creation of nation-states as a necessary part of this struggle for freedom.",
+        "parts": [
+          {
+            "label": "(34.1)",
+            "text": "Mention any one political demand of the liberals.",
+            "marks": 1
+          },
+          {
+            "label": "(34.2)",
+            "text": "Mention the main cause for the rise of secret societies in European States.",
+            "marks": 1
+          },
+          {
+            "label": "(34.3)",
+            "text": "Analyse the reasons for many liberal-nationalists going underground after 1815.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
       }
     ]
   },
@@ -267,6 +299,70 @@
     "title": "Nationalism in India",
     "note": "",
     "questions": [
+      {
+        "id": "CB26-32-4-1-8",
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "8",
+          "page": 9,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        },
+        "text": "Quit India Movement",
+        "passage": "The failure of the Cripps Mission and the effects of World War II created widespread discontentment in India. This led Gandhiji to launch a movement calling for complete withdrawal of the British from India. The Congress Working Committee, in its meeting in Wardha on 14 July 1942, passed the historic ‘Quit India’ resolution demanding the immediate transfer of power to Indians and quit India. On 8th August 1942 in Bombay, the All India Congress Committee endorsed the resolution which called for a non-violent mass struggle on the widest possible scale throughout the country. It was on this occasion that Gandhiji delivered the famous ‘Do or Die’ speech. The call for ‘Quit India’ almost brought the state machinery to a standstill in large parts of the country as people voluntarily threw themselves into the thick of the movement. People observed hartals, and demonstrations and processions were accompanied by national songs and slogans. The movement was truly a mass movement which brought into its ambit thousands of ordinary people, namely students, workers and peasants. It also saw the active participation of leaders, namely, Jayprakash Narayan, Aruna Asaf Ali and Ram Manohar Lohia and many women such as Matangini Hazra in Bengal, Kanaklata Barua in Assam and Rama Devi in Orissa. The British responded with much force, yet it took more than a year to suppress the movement.",
+        "parts": [
+          {
+            "label": "8.1",
+            "text": "How did the failure of the Cripps Mission contribute to the launch of the Quit India Movement ?",
+            "marks": 1
+          },
+          {
+            "label": "8.2",
+            "text": "Why was Gandhiji’s call for ‘the Quit India’ considered historic ?",
+            "marks": 1
+          },
+          {
+            "label": "8.3",
+            "text": "Explain the role of women in making the Quit India Movement more inclusive.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
+        "id": "CB26-32-5-1-8",
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "8",
+          "page": 9,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "text": "The sense of collective belonging",
+        "passage": "As the national movement developed, nationalist leaders became more and more aware of such icons and symbols in unifying people and inspiring in them a feeling of nationalism. Another means of creating a feeling of nationalism was through reinterpretation of history. By the end of the nineteenth century many Indians began feeling that to instill a sense of pride in the nation, Indian history had to be thought about differently. The British saw Indians as backward and primitive, incapable of governing themselves. In response, Indians began looking into the past to discover India’s great achievements. They wrote about the glorious developments in ancient times when art and architecture, science and mathematics, religion and culture, law and philosophy, crafts and trade had flourished. This glorious time, in their view, was followed by a history of decline, when India was colonised. These nationalist histories urged the readers to take pride in India’s great achievements in the past and struggle to change the miserable conditions of life under British rule.",
+        "parts": [
+          {
+            "label": "(8.1)",
+            "text": "How did icons help to unite Indians during the freedom struggle ?",
+            "marks": 1
+          },
+          {
+            "label": "(8.2)",
+            "text": "Why did nationalists feel the need to rewrite Indian history ?",
+            "marks": 1
+          },
+          {
+            "label": "(8.3)",
+            "text": "How did nationalist histories portray India’s past and present ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB25-32-2-1-25",
         "text": "Why did Mahatma Gandhi decide to withdraw the Non-Cooperation Movement ? Analyse any three reasons.",
@@ -456,6 +552,70 @@
           "schemeFile": "X_087_Social Science_MS 32-3-3 E.pdf"
         },
         "challenge": true
+      },
+      {
+        "id": "CB24-32-3-1-34",
+        "source": {
+          "year": 2024,
+          "paper": "32/3/1",
+          "number": "34",
+          "page": 25,
+          "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+          "schemeFile": "32-3-1 E (2).pdf"
+        },
+        "text": "Why Newspapers ?",
+        "passage": "‘Krishnaji Trimbuck Ranade inhabitant of Poona intends to publish a Newspaper in the Marathi Language with a view of affording useful information on every topic of local interest. It will be open for free discussion on subjects of general utility, scientific investigation and the speculations connected with the antiquities, statistics, curiosities, history and geography of the country and of the Deccan especially... the patronage and support of all interested in the diffusion of knowledge and welfare of the people is earnestly solicited.’\n\nBombay Telegraph and Courier, 6 January, 1849\n\n‘The task of the native newspapers and political associations is identical to the role of the Opposition in the House of Commons in Parliament in England. That is of critically examining government policy to suggest improvements, by removing those parts that will not be to the benefit of the people, and also by ensuring speedy implementation.\n\nThese associations ought to carefully study the particular issues, gather diverse relevant information on the nation as well as on what are the possible and desirable improvements, and this will surely earn it considerable influence.’\n\nNative Opinion, 3 April, 1870",
+        "parts": [
+          {
+            "label": "(34.1)",
+            "text": "Analyse the primary objective proposed by Ranade for publishing Marathi Language newspaper.",
+            "marks": 1
+          },
+          {
+            "label": "(34.2)",
+            "text": "Why did the Bombay Telegraph emphasize the role of newspaper in promoting welfare of Deccan region ?",
+            "marks": 1
+          },
+          {
+            "label": "(34.3)",
+            "text": "What were the key responsibilities attributed to native newspapers ? Mention any two.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
+        "id": "CB24-32-4-1-34",
+        "source": {
+          "year": 2024,
+          "paper": "32/4/1",
+          "number": "34",
+          "page": 21,
+          "file": "SOCIAL_SCIENCE/32_4_1_Social Science.pdf",
+          "schemeFile": "32-4-1 E.pdf"
+        },
+        "text": "The Vernacular Press Act",
+        "passage": "After the Revolt of 1857, the attitude to freedom of the press changed. Enraged Englishmen demanded a clamp down on the ‘native’ press. As vernacular newspapers became assertively nationalist, the colonial government began debating measures of stringent control. In 1878, the Vernacular Press Act was passed, modelled on the Irish Press Laws. It provided the government with extensive rights to censor reports and editorials in the vernacular press. From now on the government kept regular track of the vernacular newspapers published in different provinces. When a report was judged as seditious, the newspaper was warned, and if the warning was ignored, the press was liable to be seized and the printing machinery confiscated.",
+        "parts": [
+          {
+            "label": "(34.1)",
+            "text": "On which rule was the ‘Vernacular Press Act’ based ?",
+            "marks": 1
+          },
+          {
+            "label": "(34.2)",
+            "text": "Why did the attitude of the British change towards the freedom of press after the Revolt of 1857 ? Explain.",
+            "marks": 1
+          },
+          {
+            "label": "(34.3)",
+            "text": "Explain any two impacts of passing the ‘Vernacular Press Act.’",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
       },
       {
         "id": "CB26-32-4-1-6a",

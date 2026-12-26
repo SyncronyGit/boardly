@@ -52,14 +52,17 @@ try {
     await p.getByRole("spinbutton").fill("3");
     await click("Save goal");
     await click("Quick quiz");
-    await p.getByText(/CBSE 2025 · 32\/2\/1 · Set 1 · Q26 · p. 17/).waitFor();
-    await p.getByText(/Story of Rinjha/).waitFor();
+    await p.getByText(/CBSE 2024 · 32\/4\/1 · Set 1 · Q35 · p. 21/).waitFor();
+    await p.getByText(/Conservation of Resources/).waitFor();
     await click("Bookmark");
     await click("Flag for review");
-    await p.locator("textarea").fill("Reviewing case study.");
+    await p.locator("textarea").first().fill("Reviewing case study.");
     await p.getByText(/answered · Saved/).waitFor();
     await p.reload();
-    assert.match(await p.locator("textarea").inputValue(), /case study/);
+    assert.match(
+      await p.locator("textarea").first().inputValue(),
+      /case study/,
+    );
     await click("Pause");
     await p.getByText("Save and exit", { exact: true }).click();
     await click("Resume practice");
@@ -84,7 +87,7 @@ try {
         .getByText(/CBSE marking scheme · ZIP/)
         .first()
         .getAttribute("href"),
-      /Marking-Scheme\/2025/,
+      /Marking-Scheme\/2024/,
     );
     await check(p, "pending");
     const foreign = await browser.newPage();
@@ -92,17 +95,17 @@ try {
     await foreign.getByText(/Attempt not found/).waitFor();
     await foreign.close();
     const r = await ctx.newPage();
-    await r.goto(url.replace("CB25-32-2-1-26:1.5", "CB25-32-2-1-26:9"));
+    await r.goto(url.replace("CB24-32-4-1-35:1.5", "CB24-32-4-1-35:9"));
     await r.getByText(/half-mark steps/).waitFor();
     await r.goto(url);
-    await r.getByText("1.5 / 9 · 17%").waitFor();
+    await r.getByText("1.5 / 11 · 14%").waitFor();
     await check(r, "result");
     await r.goto(url);
     await r.getByText(/already saved/).waitFor();
     await r.close();
     await p.goto(root + "#/progress");
     await p.reload();
-    await p.getByRole("heading", { name: "17%", exact: true }).waitFor();
+    await p.getByRole("heading", { name: "14%", exact: true }).waitFor();
     await check(p, "progress");
     await p.goto(root + "#/bookmarks");
     await p.getByText(/Practise saved/).waitFor();
@@ -114,8 +117,9 @@ try {
     await check(p, "custom");
 
     await p.getByRole("combobox", { name: /Mode/ }).selectOption("Exam");
+    await p.getByRole("combobox", { name: /Questions/ }).selectOption("1");
     await click("Start 1 question");
-    await p.locator("textarea").fill("Test");
+    await p.locator("textarea").first().fill("Test");
     await click("Submit");
     await click("Submit answers");
     await p.getByText("Enter marks manually").click();
@@ -276,6 +280,35 @@ try {
     await p.goto(root + "#/chapter/M14");
     await p.getByRole("link", { name: /Extra questions/ }).click();
     await p.getByText(/6 original Boardly archive exercises/).waitFor();
+    await p.goto(root + "#/cases");
+    assert.equal(
+      await p.locator('a[aria-label="Maps"]').first().getAttribute("href"),
+      "https://mapsy-maps.vercel.app/",
+    );
+    await p.locator('a[href="#/cases/S2"]').click();
+    await click("Start 1 question");
+    await p.locator(".caseOr").waitFor();
+    assert.equal(await p.locator(".casePart textarea").count(), 3);
+    await check(p, "caseStudy");
+    const answer = p.locator(".casePart textarea").last();
+    await answer.fill("First draft");
+    await p.getByRole("radio").last().check();
+    assert.equal(await answer.inputValue(), "");
+    await answer.fill("Alternate draft");
+    await p.getByText(/answered · Saved/).waitFor();
+    await p.reload();
+    assert.equal(await answer.inputValue(), "Alternate draft");
+    await p.getByRole("radio").first().check();
+    assert.equal(await answer.inputValue(), "First draft");
+    await click("Submit");
+    await click("Submit answers");
+    const casePrompt = new URL(
+      await p
+        .getByRole("link", { name: "Evaluate with ChatGPT" })
+        .getAttribute("href"),
+    ).searchParams.get("q");
+    assert.match(casePrompt, /First draft/);
+    assert.doesNotMatch(casePrompt, /Alternate draft/);
     await ctx.close();
     console.log("Passed practice, persistence, import and review at", width);
   }

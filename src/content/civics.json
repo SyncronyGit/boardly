@@ -5,6 +5,70 @@
     "note": "",
     "questions": [
       {
+        "id": "CB26-32-4-1-28",
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "28",
+          "page": 23,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        },
+        "text": "Power Sharing",
+        "passage": "Power is shared among different organs of government, such as the legislature, executive and judiciary. Let us call this horizontal distribution of power because it allows different organs of government placed at the same level to exercise different powers. Such a separation ensures that none of the organs can exercise unlimited power. Each organ checks the others. This results in a balance of power among various institutions. Last year, we studied that in a democracy, even though ministers and government officials exercise power, they are responsible to the Parliament or State Assemblies. Similarly, although judges are appointed by the executive, they can check the functioning of executive or laws made by the legislatures. This arrangement is called a system of checks and balances.",
+        "parts": [
+          {
+            "label": "28.1",
+            "text": "Explain the term ‘Balance of Power’.",
+            "marks": 1
+          },
+          {
+            "label": "28.2",
+            "text": "Why is the judiciary considered independent in a democracy ?",
+            "marks": 1
+          },
+          {
+            "label": "28.3",
+            "text": "How is power shared among different organs of government ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
+        "id": "CB26-32-5-1-28",
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "28",
+          "page": 25,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "text": "Forms of Power-sharing",
+        "passage": "The idea of power-sharing has emerged in opposition to the notions of undivided political power. For a long time, it was believed that all power of a government must reside in one person or group of persons located at one place. It was felt that if the power to decide is dispersed, it would not be possible to take quick decisions and to enforce them. But these notions have changed with the emergence of democracy. One basic principle of democracy is that people are the source of all political power. In a democracy, people rule themselves through institutions of self-government. In a good democratic government, due respect is given to diverse groups and views that exist in a society. Everyone has a voice in the shaping of public policies. Therefore, it follows that in a democracy, political power should be distributed among as many citizens as possible.",
+        "parts": [
+          {
+            "label": "(28.1)",
+            "text": "How does power sharing promote stability of political order ?",
+            "marks": 1
+          },
+          {
+            "label": "(28.2)",
+            "text": "How are pressure groups part of the power sharing mechanism ?",
+            "marks": 1
+          },
+          {
+            "label": "(28.3)",
+            "text": "How does power sharing contribute to the spirit of democracy ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
         "id": "CB25-32-2-3-27",
         "text": "Why is power sharing essential for the success of democracy ? Explain.",
         "marks": 3,
@@ -24,6 +88,38 @@
     "title": "Federalism",
     "note": "",
     "questions": [
+      {
+        "id": "CB24-32-3-1-36",
+        "source": {
+          "year": 2024,
+          "paper": "32/3/1",
+          "number": "36",
+          "page": 27,
+          "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+          "schemeFile": "32-3-1 E (2).pdf"
+        },
+        "text": "Panchayati Raj",
+        "passage": "“We need to give more power to the panchayats to realise the dream of Mahatma Gandhi and the hopes of the makers of our Constitution, Panchayati Raj establishes true democracy. It restores power to the only place where power belongs in a democracy – in the hands of the people. Giving power to Panchayats is also a way to reduce corruption and increase administrative efficiency. When people participate in the planning and implementation of developmental schemes, they would naturally exercise greater control over these schemes. This would eliminate the corrupt middlemen. Thus, Panchayati Raj will strengthen the foundations of our democracy.”",
+        "parts": [
+          {
+            "label": "(36.1)",
+            "text": "How does giving power to Panchayats relate to the vision of Mahatma Gandhi ?",
+            "marks": 1
+          },
+          {
+            "label": "(36.2)",
+            "text": "Explain the primary objective of giving power to the Panchayats.",
+            "marks": 1
+          },
+          {
+            "label": "(36.3)",
+            "text": "How does the establishment of Panchayati Raj contribute to democracy ? Explain.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB26-32-4-1-26",
         "text": "How does the Indian Constitution define the distribution of powers between the centre and the states ? Explain with examples.",

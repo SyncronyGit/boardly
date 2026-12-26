@@ -1699,3 +1699,86 @@ code {
 p.notice {
   color: var(--ink);
 }
+.caseSheet,
+.casePart,
+.casePassage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  min-width: 0;
+}
+.caseSheet {
+  font-size: 1.08rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.caseSheet p,
+.caseSheet h2,
+.caseSheet h3 {
+  margin: 0;
+  color: var(--ink);
+  white-space: pre-line;
+  line-height: 1.55;
+}
+.casePassage {
+  background: var(--soft);
+  padding: clamp(0.95rem, 3vw, 1.6rem);
+  border-radius: 1rem;
+  border-left: 5px solid var(--gold);
+}
+.casePart {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+.casePart .line strong {
+  background: var(--highlight);
+  padding: 0.18rem 0.7rem;
+  border-radius: 0.6rem;
+}
+.casePart fieldset {
+  min-width: 0;
+}
+.casePart legend {
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+.casePart .caseOption {
+  display: flex;
+  flex-direction: row;
+  gap: 0.8rem;
+  align-items: flex-start;
+  padding: 0.85rem;
+  border-radius: 0.8rem;
+  border: 1px solid var(--line);
+  white-space: pre-line;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.caseOption input[type="radio"] {
+  appearance: auto;
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--ink);
+  margin-top: 0.23rem;
+}
+.caseOption:has(:checked) {
+  border-color: var(--ink);
+  background: var(--soft);
+}
+.caseOr {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin: 0.65rem 0;
+}
+.caseOr::before,
+.caseOr::after {
+  content: "";
+  height: 1px;
+  background: var(--line);
+  flex: 1;
+}

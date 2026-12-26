@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0
+
+- Added 15 Social Science board cases and two Mathematics Standard sample cases. Reformatted six existing cases across Social Science, Science and AI.
+- Added chapter-based case practice, numbered response boxes, per-part marks, saved OR drafts and review of selected answers.
+- Linked Maps to https://mapsy-maps.vercel.app/ from Quick practice and the study menu.
+
 ## 0.5.0
 
 - Added optional extra sets for all 102 chapters and units. Regular practice keeps its existing 331 items.

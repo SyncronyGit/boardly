@@ -1,3 +1,5 @@
+import { CaseSheet } from "./Cases";
+import { caseAnswer } from "./engine";
 import { Paper, PrintedQuestion } from "./Paper";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -193,48 +195,68 @@ export function Study({
         </div>
         <Paper q={q} />
         {q.context && <blockquote>{q.context}</blockquote>}
-        <PrintedQuestion q={q} />
-        {q.options ? (
-          <div className="choices">
-            {q.options.map((o, i) => (
-              <button
-                key={o}
-                disabled={checked || expired}
-                className={
-                  checked && o === correct
-                    ? "right"
-                    : checked && o === answer
-                      ? "wrong"
-                      : ""
-                }
-                aria-pressed={answer === o}
-                onClick={() => update({ answers: { ...a.answers, [q.id]: o } })}
-              >
-                <b>{"ABCD"[i]}</b>
-                {o}
-                {answer === o && (
-                  <Check className="ml-auto shrink-0" size={18} />
-                )}
-              </button>
-            ))}
-          </div>
+        {q.parts ? (
+          <CaseSheet
+            q={q}
+            disabled={expired}
+            draft={a.cases?.[q.id]}
+            edit={(draft) =>
+              update({
+                cases: { ...a.cases, [q.id]: draft },
+                answers: { ...a.answers, [q.id]: caseAnswer(q, draft) },
+              })
+            }
+          />
         ) : (
-          <div>
-            <textarea
-              aria-labelledby="question"
-              disabled={expired}
-              ref={field}
-              rows={6}
-              placeholder="Write your answer here…"
-              value={answer}
-              onChange={(e) =>
-                update({ answers: { ...a.answers, [q.id]: e.target.value } })
-              }
-            />
-            <small>
-              {answer.trim() ? answer.trim().split(/\s+/).length : 0} words
-            </small>
-          </div>
+          <>
+            <PrintedQuestion q={q} />
+            {q.options ? (
+              <div className="choices">
+                {q.options.map((o, i) => (
+                  <button
+                    key={o}
+                    disabled={checked || expired}
+                    className={
+                      checked && o === correct
+                        ? "right"
+                        : checked && o === answer
+                          ? "wrong"
+                          : ""
+                    }
+                    aria-pressed={answer === o}
+                    onClick={() =>
+                      update({ answers: { ...a.answers, [q.id]: o } })
+                    }
+                  >
+                    <b>{"ABCD"[i]}</b>
+                    {o}
+                    {answer === o && (
+                      <Check className="ml-auto shrink-0" size={18} />
+                    )}
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div>
+                <textarea
+                  aria-labelledby="question"
+                  disabled={expired}
+                  ref={field}
+                  rows={6}
+                  placeholder="Write your answer here…"
+                  value={answer}
+                  onChange={(e) =>
+                    update({
+                      answers: { ...a.answers, [q.id]: e.target.value },
+                    })
+                  }
+                />
+                <small>
+                  {answer.trim() ? answer.trim().split(/\s+/).length : 0} words
+                </small>
+              </div>
+            )}
+          </>
         )}
         {checked && (
           <div className="feedback" role="status">

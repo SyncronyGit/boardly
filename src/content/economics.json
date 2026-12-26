@@ -284,6 +284,38 @@
         "text": "Privatisation can have both positive and negative effects on the economy. Support the statement with argument."
       },
       {
+        "id": "CB25-32-3-1-36",
+        "source": {
+          "year": 2025,
+          "paper": "32/3/1",
+          "number": "36",
+          "page": 19,
+          "file": "087_Social_Science/32-3-1_Social Science.pdf",
+          "schemeFile": "X_087_Social Science_MS 32-3-1 E.pdf"
+        },
+        "text": "Organised Sector",
+        "passage": "Kanta works in the organised sector. Organised sector covers those enterprises or places of work where the terms of employment are regular and therefore, people have assured work. They are registered by the government and have to follow its rules and regulations which are given in various laws such as the Factories Act, Minimum Wages Act, Payment of Gratuity Act, Shops and Establishments Act, etc. It is called Organised Sector because it has some formal processes and procedures. Some of these people may not be employed by anyone but may work on their own, but they too have to register themselves with the government and follow the rules and regulations.",
+        "parts": [
+          {
+            "label": "(36.1)",
+            "text": "Mention any one feature of the working conditions of organised sector.",
+            "marks": 1
+          },
+          {
+            "label": "(36.2)",
+            "text": "Explain any one benefit provided by the employers to the organised sector employees.",
+            "marks": 1
+          },
+          {
+            "label": "(36.3)",
+            "text": "Why is it necessary for all self-employed people to register with the government ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
         "id": "CB25-32-2-1-29",
         "text": "Analyse the problem of underemployment in agriculture sector in India.",
         "marks": 3,
@@ -380,6 +412,38 @@
     "title": "Money and Credit",
     "note": "",
     "questions": [
+      {
+        "id": "CB24-32-5-1-36",
+        "source": {
+          "year": 2024,
+          "paper": "32/5/1",
+          "number": "36",
+          "page": 23,
+          "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+          "schemeFile": "32-5-1 E.pdf"
+        },
+        "text": "Loans from Cooperatives",
+        "passage": "Besides banks, the other major source of cheap credit in rural areas are the cooperative societies (or cooperatives). Members of a cooperative pool their resources for cooperation in certain areas. There are several types of cooperatives possible such as farmers cooperatives, weavers cooperatives, industrial workers cooperatives, etc. Krishak Cooperative functions in a village not very far away from Sonpur. It has 2300 farmers as members. It accepts deposits from its members. With these deposits as collateral, the Cooperative has obtained a large loan from the bank. These funds are used to provide loans to members. Once these loans are repaid, another round of lending can take place.\n\nKrishak Cooperative provides loans for the purchase of agricultural implements, loans for cultivation and agricultural trade, fishery loans, loans for construction of houses and for a variety of other expenses.",
+        "parts": [
+          {
+            "label": "(36.1)",
+            "text": "How do ‘Krishak Cooperatives’ secure funds for providing loans to their members ?",
+            "marks": 1
+          },
+          {
+            "label": "(36.2)",
+            "text": "What are the different types of loans that ‘Krishak Cooperatives’ offer to their members ?",
+            "marks": 1
+          },
+          {
+            "label": "(36.3)",
+            "text": "Why are such cooperatives desirable in the rural areas ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB26-32-4-2-36",
         "text": "Why is credit important for economic development ? Explain.",

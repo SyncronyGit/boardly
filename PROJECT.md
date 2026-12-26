@@ -1,6 +1,6 @@
 # Class 10 CBSE study platform
 
-## Phase 5 · v0.5.0
+## Phase 6 · v0.6.0
 
 SyncronyGit/boardly is confirmed. The initial commit db00356 contains the README, Node ignore rules and Syncrony's MIT licence. Preserve all three. Mapsy remains separate. Impeccable 4.13.20 is installed locally for Codex. The selected brand is Boardly, Direction C (Rally). The default chapter is Resources and Development. The owner chose chapter-only practice for every subject. The student prefers autonomous implementation followed by review.
 
@@ -10,7 +10,9 @@ React, TypeScript, Vite and Tailwind serve a static app at https://syncronygit.g
 
 The current hierarchy is subject → book or section → chapter → questions. Preserve this structure for quizzes, retries, saved work and analytics. Group each prescribed workbook or AI unit as one chapter-sized set. Store a single selected chapter ID in preferences. Multi-part chapters stay together. Separate books may share a lesson title, so use stable IDs for grouping.
 
-Keep the board exam filter strictly limited to authentic papers. The owner also requested clearly labelled sample papers, question banks and a small number of difficult originals, including MCQs. Extra questions are opt-in. Keep the regular pool separate from the archive and older exam papers. The per-book JSON in src/content stores exact question text, paper references, matching scheme filenames and optional challenge selections. scripts/catalog.mjs validates metadata, writes a manifest of active chapters and appends optional questions from src/content/extras with the extra flag. An empty list cannot create a practice attempt. src/store.ts excludes legacy snapshots from practice, marks imports and statistics. Preserve the local archive for export.
+Keep the board exam filter strictly limited to authentic papers. The owner also requested clearly labelled sample papers, question banks and a small number of difficult originals, including MCQs. Extra questions are opt-in. Keep the regular pool separate from the archive and optional earlier papers. The per-book JSON in src/content stores exact question text, paper references, matching scheme filenames and optional challenge selections. scripts/catalog.mjs validates metadata, writes a manifest of active chapters and appends optional questions from src/content/extras with the extra flag. An empty list cannot create a practice attempt. src/store.ts excludes legacy snapshots from practice, marks imports and statistics. Preserve the local archive for export.
+
+The case directory uses catalog caseIds to show chapter progress. Each question has one passage, ordered parts and optional alternatives. Part marks must add up to the total. Attempts store both drafts locally. Only the selected response for each part enters the combined answer. Science and maths cases can include an internal choice. M7 uses the official text-only version for visually impaired candidates.
 
 ### Test record and open limitations
 
@@ -43,6 +45,7 @@ A student should be able to finish a written question, see why they lost a mark,
 - **0.3.0** replaces all earlier practice with a selection from actual 2025 and 2026 CBSE papers. Challenge sets are editorial selections. See README for counts and conventions.
 - **0.4.0** adds 91 items, chapter filters for source and format, and scoring for 20 MCQs.
 - **0.5.0** offers extra sets across 102 chapters and units, including 1,000 Social Science items overall. Archived Boardly originals are labelled and have fresh IDs. Extras count towards overall progress.
+- **0.6.0** adds 17 CBSE cases, structures six existing questions and links to Mapsy from the dashboard and menu. The library now has 1,682 items.
 - **Next** expand official coverage for the 17 chapters and units with only archive exercises where assessment scope allows.
 - **Later** consider full mock papers, optional sync and Mapsy integration after approval. Reserve 1.0.0 for a stable release.
 

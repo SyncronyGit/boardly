@@ -1,3 +1,4 @@
+import { MapsLink } from "./Cases";
 import { useState } from "react";
 import {
   ArrowRight,
@@ -264,6 +265,13 @@ export function Dashboard({
           <Goal stats={stats} goal={goal} setGoal={setGoal} />
           <section className="panel quick">
             <h2>Quick practice</h2>
+            <a href="#/cases">
+              <span>
+                <BookOpen size={19} />
+              </span>
+              Case studies <ChevronRight />
+            </a>
+            <MapsLink />
             <a href={"#/extra/" + current.id}>
               <span>
                 <Layers size={19} />

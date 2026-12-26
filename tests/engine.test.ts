@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {
   newAttempt,
+  caseAnswer,
   submit,
   tally,
   promptFor,
@@ -171,11 +172,11 @@ test("every chapter offers separate extras while regular counts stay intact", as
   assert.equal(chapters.length, 102);
   assert.equal(
     chapters.reduce((n, c) => n + c.regularCount, 0),
-    331,
+    348,
   );
   const sst = chapters.filter((c) => c.subject === "Social Science");
   assert.equal(sst.length, 22);
-  assert.equal(sst.flatMap((c) => c.ids).length, 1000);
+  assert.equal(sst.flatMap((c) => c.ids).length, 1015);
   for (const chapter of chapters) {
     const bank = await questions(chapter);
     assert(chapter.extraCount > 0);
@@ -190,5 +191,39 @@ test("every chapter offers separate extras while regular counts stay intact", as
               (!q.source.kind && [2023, 2024].includes(q.source.year))),
         ),
     );
+  }
+});
+
+test("cases stay in their chapters and send only the selected answers", async () => {
+  const cases = chapters.filter((c) => c.caseIds.length);
+  assert.equal(cases.length, 16);
+  assert.equal(cases.flatMap((c) => c.caseIds).length, 23);
+  for (const c of cases) {
+    const list = (await questions(c)).filter((q) => q.parts);
+    assert.deepEqual(
+      list.map((q) => q.id),
+      c.caseIds,
+    );
+    for (const q of list) {
+      assert(q.parts);
+      assert.equal(caseAnswer(q, {}), "");
+      assert.equal(
+        q.parts.reduce((sum, p) => sum + p.marks, 0),
+        q.marks,
+      );
+      for (const { label, alternative } of q.parts) {
+        if (!alternative) continue;
+        const part = { first: "red", second: "blue", useAlt: true };
+        assert.equal(
+          caseAnswer(q, { [label]: part }),
+          label + " (second option) blue",
+        );
+        part.useAlt = false;
+        assert.equal(
+          caseAnswer(q, { [label]: part }),
+          label + " (first option) red",
+        );
+      }
+    }
   }
 });

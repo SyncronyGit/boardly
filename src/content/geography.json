@@ -5,8 +5,72 @@
     "note": "",
     "questions": [
       {
+        "id": "CB24-32-4-1-35",
+        "source": {
+          "year": 2024,
+          "paper": "32/4/1",
+          "number": "35",
+          "page": 21,
+          "file": "SOCIAL_SCIENCE/32_4_1_Social Science.pdf",
+          "schemeFile": "32-4-1 E.pdf"
+        },
+        "text": "Conservation of Resources",
+        "passage": "Resources are vital for any developmental activity. But irrational consumption and over-utilisation of resources may lead to socio-economic and environmental problems. To overcome these problems, resource conservation at various levels is important. This had been the main concern of the leaders and thinkers in the past. For example, Gandhiji was very apt in voicing his concern about resource conservation in these words: ‘‘There is enough for everybody’s need and not for any body’s greed.’’ He placed the greedy and selfish individuals and exploitative nature of modern technology as the root cause for resource depletion at the global level. He was against mass production and wanted to replace it with the production by the masses.",
+        "parts": [
+          {
+            "label": "(35.1)",
+            "text": "Define the term ‘Resource Planning’.",
+            "marks": 1
+          },
+          {
+            "label": "(35.2)",
+            "text": "Explain the need for conservation of resources.",
+            "marks": 1
+          },
+          {
+            "label": "(35.3)",
+            "text": "Why did Gandhiji say – ‘‘There is enough for everybody’s need and not for any body’s greed ?’’ Analyse any two reasons.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
+        "id": "CB24-32-5-1-35",
+        "source": {
+          "year": 2024,
+          "paper": "32/5/1",
+          "number": "35",
+          "page": 21,
+          "file": "SOCIAL_SCIENCE/32_5_1_Social Science.pdf",
+          "schemeFile": "32-5-1 E.pdf"
+        },
+        "text": "Conservation of Resources",
+        "passage": "At the international level, the Club of Rome advocated resource conservation for the first time in a more systematic way in 1968. Subsequently, in 1974, Gandhian philosophy was once again presented by Schumacher in his book Small is Beautiful. The seminal contribution with respect to resource conservation at the global level was made by the Brundtland Commission Report, 1987. This report introduced the concept of ‘Sustainable Development’ and advocated it as a means for resource conservation, which was subsequently published in a book entitled Our Common Future. Another significant contribution was made at the Earth Summit at Rio de Janeiro, Brazil in 1992.",
+        "parts": [
+          {
+            "label": "(35.1)",
+            "text": "Explain the meaning of sustainable development.",
+            "marks": 1
+          },
+          {
+            "label": "(35.2)",
+            "text": "In which international conference was ‘Agenda-21’ accepted ?",
+            "marks": 1
+          },
+          {
+            "label": "(35.3)",
+            "text": "Explain any two outcomes of the Summit.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
         "id": "CB25-32-2-1-26",
-        "text": "Read the story of Rinjha and answer the question that follows :\nStory of Rinjha\nRinjha lived with her family in a small village at the outskirts of Diphu in Assam. She enjoys watching her family members clearing, slashing and burning a patch of land for cultivation. She often helps them in irrigating the fields with water running through a bamboo canal from the nearby spring. She loves the surroundings and wants to stay here as long as she can, but this little girl has no idea about the declining fertility of the soil and her family’s search for a fresh patch of land in the next season.\nSuggest any three measures to Rinjha so that the fertility of the soil of her fields remains intact for a long time.",
+        "text": "Story of Rinjha",
         "marks": 3,
         "source": {
           "year": 2025,
@@ -16,7 +80,15 @@
           "file": "087_Social_Science/32-2-1_Social Science.pdf",
           "schemeFile": "X_087_Social Science_MS 32-2-1 E.pdf"
         },
-        "challenge": true
+        "challenge": true,
+        "passage": "Rinjha lived with her family in a small village at the outskirts of Diphu in Assam. She enjoys watching her family members clearing, slashing and burning a patch of land for cultivation. She often helps them in irrigating the fields with water running through a bamboo canal from the nearby spring. She loves the surroundings and wants to stay here as long as she can, but this little girl has no idea about the declining fertility of the soil and her family’s search for a fresh patch of land in the next season.",
+        "parts": [
+          {
+            "label": "26",
+            "text": "Suggest any three measures to Rinjha so that the fertility of the soil of her fields remains intact for a long time.",
+            "marks": 3
+          }
+        ]
       },
       {
         "id": "CB26-32-2-1-15",
@@ -64,6 +136,38 @@
     "title": "Forest and Wildlife Resources",
     "note": "",
     "questions": [
+      {
+        "id": "CB24-32-3-1-35",
+        "source": {
+          "year": 2024,
+          "paper": "32/3/1",
+          "number": "35",
+          "page": 27,
+          "file": "SOCIAL_SCIENCE/32_3_1_Social Science.pdf",
+          "schemeFile": "32-3-1 E (2).pdf"
+        },
+        "text": "Sacred Groves – A wealth of diverse and rare species",
+        "passage": "Nature worship is an age old tribal belief based on the premise that all creations of nature have to be protected. Such beliefs have preserved several virgin forests in pristine form called Sacred Groves (the forests of God and Goddesses). These patches of forest or parts of large forests have been left untouched by the local people and any interference with them is banned.\n\nCertain societies revere a particular tree which they have preserved from time immemorial. The Mundas and the Santhal of Chota Nagpur region worship mahua (Bassia latifolia) and kadamba (Anthocaphalus cadamba) trees, and the tribals of Odisha and Bihar worship the tamarind (Tamarindus indica) and mango (mangifera indica) trees during weddings. To many of us, peepal and banyan trees are considered sacred.\n\nIndian society comprises several cultures, each with its own set of traditional methods of conserving nature and its creations. Sacred qualities are often ascribed to springs, mountain peaks, plants and animals which are closely protected. You will find troops of macaques and langurs around many temples. They are fed daily and treated as a part of temple devotees. In and around Bishnoi villages in Rajasthan, herds of blackbuck, (chinkara), nilgai and peacocks can be seen as an integral part of the community and nobody harms them.",
+        "parts": [
+          {
+            "label": "(35.1)",
+            "text": "How does sacred groves relate to the belief in nature worship ?",
+            "marks": 1
+          },
+          {
+            "label": "(35.2)",
+            "text": "How do communities incorporate trees into their cultural practices ? Explain with example.",
+            "marks": 1
+          },
+          {
+            "label": "(35.3)",
+            "text": "Explain the cultural values that contribute to the coexistence of nature.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB26-32-2-1-14a",
         "text": "Describe the role of communities in the conservation of forests in India.",
@@ -149,6 +253,70 @@
     "title": "Water Resources",
     "note": "",
     "questions": [
+      {
+        "id": "CB26-32-4-1-18",
+        "source": {
+          "year": 2026,
+          "paper": "32/4/1",
+          "number": "18",
+          "page": 17,
+          "file": "Social_Science/1165-1_32-4-1_Social Sc..pdf",
+          "schemeFile": "087_32_4_1_E.pdf"
+        },
+        "text": "Sardar Sarovar Project",
+        "passage": "Sardar Sarovar Dam has been built over the Narmada river in Gujarat. This is one of the largest water resources projects of India covering four states – Maharashtra, Madhya Pradesh, Gujarat and Rajasthan. The Sardar Sarovar Project would meet the requirement of water in drought prone and desert areas. Sardar Sarovar Project will provide irrigation facilities to 18.45 lakh hectare of land, covering 3112 villages in 15 districts of Gujarat. It will also irrigate 2,46,000 hectare of land in the strategic desert districts of Barmer and Jalore in Rajasthan and 37,500 hectare in the tribal hilly tract of Maharashtra through lift. About 75% of the command area in Gujarat is drought prone while entire command in Rajasthan is drought prone. Assured water supply will soon make this area drought proof.",
+        "parts": [
+          {
+            "label": "18.1",
+            "text": "Why is Sardar Sarovar Project considered important for Gujarat ?",
+            "marks": 1
+          },
+          {
+            "label": "18.2",
+            "text": "Why is Sardar Sarovar Project designed to cover four states ?",
+            "marks": 1
+          },
+          {
+            "label": "18.3",
+            "text": "In what ways does this project promote sustainability ?",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
+      {
+        "id": "CB26-32-5-1-18",
+        "source": {
+          "year": 2026,
+          "paper": "32/5/1",
+          "number": "18",
+          "page": 17,
+          "file": "Social_Science/1183-1_32-5-1_Social Sc..pdf",
+          "schemeFile": "32-5-1-E.pdf"
+        },
+        "text": "Pradhan Mantri Krishi Sinchayee Yojana",
+        "passage": "Floods have not only devastated life and property but also caused extensive soil erosion. Sedimentation also meant that the flood plains were deprived of silt, a natural fertilizer, further adding on to the problem of land degradation. It was also observed that the multipurpose projects induced earthquakes, caused water-borne diseases and pests and pollution resulting from excessive use of water.\n\nIrrigation has also changed the cropping pattern of many regions with farmers shifting to water intensive and commercial crops. This has great ecological consequences like salinisation of the soil.\n\nPradhan Mantri Krishi Sinchayee Yojana has been started which ensures access to some means to protective irrigation for all agricultural farms in the country, thus bringing much desired rural prosperity. Some of the broad objectives of this programme are to enhance the physical access of water on the farm and expand cultivable area under assured irrigation (har khet ko pani), improve on farm water, use efficiency to reduce wastage and increase availability both in duration and extent, irrigation and other water saving technologies (per drop more crop) and introduce sustainable water conservation practices, etc.",
+        "parts": [
+          {
+            "label": "(18.1)",
+            "text": "Explain the role of floods in land degradation.",
+            "marks": 1
+          },
+          {
+            "label": "(18.2)",
+            "text": "How has irrigation changed cropping pattern ?",
+            "marks": 1
+          },
+          {
+            "label": "(18.3)",
+            "text": "Explain any two objectives of the ‘Pradhan Mantri Krishi Sinchayee Yojana’.",
+            "marks": 2
+          }
+        ],
+        "challenge": true,
+        "marks": 4
+      },
       {
         "id": "CB25-32-3-1-26",
         "text": "How have industrialisation and urbanisation impacted water supply ? Explain.",

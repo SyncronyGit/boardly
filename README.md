@@ -1,19 +1,21 @@
 # Boardly
 
-[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.5.0
+[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.6.0
 
 Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select **Board exams** under Source for past papers only, or choose from the other sources available in your chapter. Choose **MCQ** under Question type for automatically scored questions.
+
+Open [Case studies](https://syncronygit.github.io/boardly/#/cases) to practise 23 cases across 16 chapters. Each passage stays with its numbered parts and mark values. For an OR choice, both drafts are saved locally and only the selected answer goes into the grading prompt. A case counts once. The dashboard and study menu also link to [Maps](https://mapsy-maps.vercel.app/).
 
 ## Question library
 
 | Subject | Chapters and units | Regular | Optional extras | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Social Science | 22 | 146 | 854 | 1,000 |
-| Mathematics Standard | 14 | 36 | 84 | 120 |
+| Social Science | 22 | 161 | 854 | 1,015 |
+| Mathematics Standard | 14 | 38 | 84 | 122 |
 | Science | 14 | 38 | 84 | 122 |
 | English Language and Literature | 40 | 87 | 240 | 327 |
 | Artificial Intelligence (417) | 12 | 24 | 72 | 96 |
-| **Total** | **102** | **331** | **1,334** | **1,665** |
+| **Total** | **102** | **348** | **1,334** | **1,682** |
 
 Choose **Extra questions** in a chapter or on the dashboard. Extra sets default to five questions, prioritising unanswered items. Regular practice and quick quizzes keep their existing question pool. Seventeen chapters and units have only extra practice. Chapter bars show regular coverage where available, and the extras screen shows extra coverage. Overall totals include both.
 
@@ -21,8 +23,8 @@ Social Science extras include 245 questions from 2023 and 2024 CBSE board papers
 
 ### Regular sources
 
-- 240 questions from 35 [CBSE board papers](https://www.cbse.gov.in/cbsenew/question-paper.html) with [marking schemes](https://www.cbse.gov.in/cbsenew/marking-scheme.html).
-- 70 questions from the official 2025–26 [Class X sample papers](https://cbseacademic.nic.in/SQP_CLASSX_2025-26.html) and [AI sample paper](https://cbseacademic.nic.in/skill-education-sqp.html). Each has a link to the corresponding marking scheme.
+- 255 questions from 38 [CBSE board papers](https://www.cbse.gov.in/cbsenew/question-paper.html) with [marking schemes](https://www.cbse.gov.in/cbsenew/marking-scheme.html).
+- 72 questions from the official 2025–26 [Class X sample papers](https://cbseacademic.nic.in/SQP_CLASSX_2025-26.html) and [AI sample paper](https://cbseacademic.nic.in/skill-education-sqp.html). Each has a link to the corresponding marking scheme.
 - 11 extended responses from the [Class X English question bank](https://cbseacademic.nic.in/qbclass10.html). Boardly assigns six practice marks each.
 - 10 Boardly originals with worked solutions, including six MCQs and four five-mark problems.
 
