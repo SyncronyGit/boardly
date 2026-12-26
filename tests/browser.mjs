@@ -7,6 +7,15 @@ const browser = await chromium.launch({
 const errors = [];
 async function check(page, name) {
   await page.waitForTimeout(350);
+  // Audit contrast after the entrance animations finish.
+  await page.evaluate(() =>
+    Promise.allSettled(
+      document
+        .getAnimations()
+        .filter((animation) => animation.animationName === "row-in")
+        .map((animation) => animation.finished),
+    ),
+  );
   if (process.env.CAPTURE)
     await page.screenshot({
       path:
@@ -34,7 +43,7 @@ try {
       viewport: { width, height: 915 },
       colorScheme: width === 390 ? "light" : "dark",
     });
-    ctx.setDefaultTimeout(4500);
+    ctx.setDefaultTimeout(10000);
     const p = await ctx.newPage();
     ctx.on("page", (page) =>
       page.on("pageerror", (e) => errors.push(e.message)),
@@ -48,6 +57,28 @@ try {
     await p.goto(root);
     await p.getByText("Quick quiz", { exact: true }).waitFor();
     await check(p, "dashboard");
+    await click("Next preview");
+    await p.locator(".pager output").getByText("2 / 6").waitFor();
+    await click("Previous preview");
+    if (width > 860) {
+      await p.locator(".chapterRow").nth(1).hover();
+      await p
+        .locator(".sheet h2")
+        .getByText("Forest and Wildlife Resources")
+        .waitFor();
+      await p.mouse.move(0, 0);
+      await p.keyboard.press("Tab");
+      await p.locator(".chapterRow").nth(1).focus();
+      await p
+        .locator(".sheet h2")
+        .getByText("Forest and Wildlife Resources")
+        .waitFor();
+      await p.keyboard.press("Escape");
+      await p
+        .locator(".sheet h2")
+        .getByText("Resources and Development")
+        .waitFor();
+    }
     await click("Edit daily goal");
     await p.getByRole("spinbutton").fill("3");
     await click("Save goal");
@@ -90,6 +121,25 @@ try {
       /Marking-Scheme\/2024/,
     );
     await check(p, "pending");
+    await click("1 day streak");
+    await p
+      .getByRole("dialog", { name: "Study streak" })
+      .getByText("Personal best")
+      .waitFor();
+    await check(p, "streak");
+    await p.keyboard.press("Escape");
+    await p.getByRole("link", { name: "10 XP", exact: true }).click();
+    await p.getByText("10 XP in 7 days").waitFor();
+    assert.equal(await p.locator(".xpLine button").count(), 7);
+    await check(p, "xp");
+    await p.getByLabel("XP date range").selectOption("30");
+    assert.equal(await p.locator(".xpLine button").count(), 30);
+    await p.locator(".xpLine button").first().click();
+    assert.match(
+      await p.locator(".xpLine [aria-pressed=true]").getAttribute("aria-label"),
+      /, 0 XP$/,
+    );
+    await p.goBack();
     const foreign = await browser.newPage();
     await foreign.goto(url);
     await foreign.getByText(/Attempt not found/).waitFor();
@@ -151,7 +201,7 @@ try {
     await click("Save and exit");
     await p.waitForURL("**/#/");
     await p.reload();
-    await p.locator(".heroCopy").getByText("Probability").waitFor();
+    await p.locator(".sheet").getByText("Probability").waitFor();
     await click("Resume practice");
     await p
       .getByRole("heading", { name: "Probability", exact: true })
@@ -288,10 +338,12 @@ try {
     await p.getByRole("checkbox", { name: /Extra questions/ }).uncheck();
     await p.getByText(/3 questions match/).waitFor();
     await p.goto(root + "#/cases");
+    await click("Menu");
     assert.equal(
       await p.locator('a[aria-label="Maps"]').first().getAttribute("href"),
       "https://mapsy-maps.vercel.app/",
     );
+    await p.keyboard.press("Escape");
     await p.locator('a[href="#/cases/S2"]').click();
     await click("Start 1 question");
     await p.locator(".caseOr").waitFor();

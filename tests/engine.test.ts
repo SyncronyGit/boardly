@@ -1,3 +1,4 @@
+import { date, details } from "../src/stats.ts";
 import test from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -235,4 +236,16 @@ test("extras alternate with regular questions without losing the longer tail", (
     ["a", "ax", "b", "c"],
   );
   assert.deepEqual(interleaveExtras(extras), extras);
+});
+
+test("only the first submission earns XP, repeats keep streaks alive", () => {
+  const on = (offset: number) => ({ ...a, submitted: date(offset).getTime() });
+  const s = details([on(-1), draft, on(-5), on(-4), on(-6)]);
+  assert.equal(s.xp, 30);
+  assert.deepEqual([...s.xpByDay], [[date(-6).toDateString(), 30]]);
+  assert.equal(s.streak, 1);
+  assert.equal(s.longest, 3);
+  assert.equal(details([on(-1), on(0)]).streak, 2);
+  assert.equal(details([on(-2)]).streak, 0);
+  assert.equal(details([draft]).xp, 0);
 });

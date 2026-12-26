@@ -3,6 +3,9 @@ import { Paper, PrintedQuestion } from "./Paper";
 import { useState } from "react";
 import {
   ArrowRight,
+  CircleCheck,
+  CircleX,
+  Info,
   Bookmark,
   Copy,
   Download,
@@ -154,7 +157,7 @@ function Batch({
       <div className="flex gap-2 flex-wrap">
         {url.length <= 5200 ? (
           <a
-            className="button gold"
+            className="button primary"
             href={url}
             target="_blank"
             rel="noreferrer"
@@ -320,7 +323,16 @@ export function Results({
             <small className="mr-auto">
               Q{i + 1} · {q.id}
             </small>{" "}
-            <strong>
+            <strong className="line">
+              {!a.scores[q.id] ? (
+                <Info size={18} aria-label="Pending" />
+              ) : a.scores[q.id].value === q.marks ? (
+                <CircleCheck size={18} aria-label="Full marks" />
+              ) : a.scores[q.id].value === 0 ? (
+                <CircleX size={18} aria-label="No marks" />
+              ) : (
+                <Info size={18} aria-label="Partial marks" />
+              )}
               {a.scores[q.id]
                 ? (a.scores[q.id].via === "Local"
                     ? "Automatic"

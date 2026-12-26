@@ -2,37 +2,53 @@ import { Cases, MapsLink } from "./Cases";
 declare const __VERSION__: string;
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { MotionConfig } from "motion/react";
+import { motion, MotionConfig } from "motion/react";
 import {
   BookOpen,
   BookText,
   Bookmark,
   ChartNoAxesColumn,
-  ChevronRight,
   CircleHelp,
   Flame,
-  GraduationCap,
+  Globe2,
+  Calculator,
+  FlaskConical,
+  Cpu,
   LayoutDashboard,
   Menu,
   Moon,
   Settings,
   Sun,
   Zap,
-  X,
   Dumbbell,
 } from "lucide-react";
 import { Dashboard } from "./Dashboard";
 import { Bookmarks, Subjects, type Start } from "./Chapters";
 import { Practice } from "./Practice";
-import { byId, curriculum, papers, type Chapter } from "./content";
+import {
+  chapters,
+  subjects,
+  byId,
+  curriculum,
+  papers,
+  type Chapter,
+} from "./content";
 import { Study } from "./Study";
 import { Results, ImportCode } from "./Results";
+import { Streak, XP } from "./Activity";
 import { Progress } from "./Progress";
 import { newAttempt, type Attempt } from "./engine";
 import { details } from "./stats";
 import { all, clearData, save, receive } from "./store";
-import { asset, go, toggle, Modal, Back } from "./ui";
+import { go, toggle, Modal, Back } from "./ui";
 import "./style.css";
+const subjectIcons: Record<string, typeof BookOpen> = {
+  "Social Science": Globe2,
+  Science: FlaskConical,
+  Mathematics: Calculator,
+  English: BookOpen,
+  "AI (417)": Cpu,
+};
 const nav = [
   ["", "Dashboard", LayoutDashboard],
   ["subjects", "Subjects", BookOpen],
@@ -69,6 +85,7 @@ function App() {
   const [system, dark] = useState(media.matches);
   const night = prefs.theme === "Dark" || (prefs.theme === "System" && system);
   const [attempts, load] = useState<Attempt[]>();
+  const [showStreak, setShowStreak] = useState(false);
   const [menu, open] = useState(false);
   const [confirm, reset] = useState(false);
   const [failure, fail] = useState("");
@@ -82,6 +99,7 @@ function App() {
     nav.find(([p]) => page === p)?.[1] ||
     (
       {
+        xp: "XP statistics",
         extra: "Chapter",
         chapter: "Chapter",
         results: "Results",
@@ -103,6 +121,9 @@ function App() {
     update({ saved: toggle(prefs.saved, key) });
   }
   useEffect(() => {
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", night ? "#151515" : "#ffffff");
     document.documentElement.dataset.size = String(prefs.font);
     document.documentElement.dataset.theme = night ? "dark" : "light";
     document.documentElement.style.fontSize = prefs.font + "px";
@@ -111,6 +132,7 @@ function App() {
   useEffect(() => {
     function change() {
       route(location.hash);
+      setShowStreak(false);
       open(false);
     }
     function updateMedia() {
@@ -123,15 +145,10 @@ function App() {
       );
     }
     window.addEventListener("hashchange", change);
-    function wide() {
-      if (innerWidth > 1060) open(false);
-    }
-    window.addEventListener("resize", wide);
     window.addEventListener("focus", sync);
     media.addEventListener("change", updateMedia);
     sync();
     return () => {
-      window.removeEventListener("resize", wide);
       window.removeEventListener("hashchange", change);
       window.removeEventListener("focus", sync);
       media.removeEventListener("change", updateMedia);
@@ -233,6 +250,8 @@ function App() {
         return <Practice key={hash} {...selection} start={start} preset={id} />;
       case "bookmarks":
         return <Bookmarks {...common} start={start} />;
+      case "xp":
+        return <XP stats={today} />;
       case "progress":
         return <Progress attempts={attempts} refresh={refresh} start={start} />;
       case "study":
@@ -254,17 +273,21 @@ function App() {
           <div className="panel pad stack">
             <h2>Study preferences</h2>
             <div className="formgrid">
-              <label>
-                Theme
-                <select
-                  value={prefs.theme}
-                  onChange={(e) => update({ theme: e.target.value })}
-                >
-                  {["System", "Light", "Dark"].map((x) => (
-                    <option key={x}>{x}</option>
+              <fieldset className="wide">
+                <legend>Theme</legend>
+                <div className="segments">
+                  {["System", "Light", "Dark"].map((theme) => (
+                    <button
+                      type="button"
+                      key={theme}
+                      aria-pressed={prefs.theme === theme}
+                      onClick={() => update({ theme })}
+                    >
+                      {theme}
+                    </button>
                   ))}
-                </select>
-              </label>
+                </div>
+              </fieldset>
               <label>
                 Text size
                 <select
@@ -457,96 +480,105 @@ function App() {
         screen()
       ) : (
         <>
-          {menu && (
-            <button
-              className="scrim"
-              autoFocus
-              onKeyDown={(e) => {
-                if (e.key === "Escape") open(false);
-              }}
-              aria-label="Close navigation"
-              onClick={() => open(false)}
-            />
-          )}
-          <aside
-            aria-label="Boardly menu"
-            className={"sidebar " + (menu ? "open" : "")}
-            onKeyDown={(e) => {
-              if (e.key === "Escape") open(false);
-            }}
-          >
-            <a className="brand" href="#/" onClick={() => open(false)}>
-              <img src={asset("book.svg")} alt="" />
+          <header>
+            <a className="brand" href="#/">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M1 4Q8 3 15 7V29Q8 25 1 26ZM31 4Q24 3 17 7V29Q24 25 31 26Z"
+                />
+              </svg>
               Boardly
             </a>
-            <a
-              href="#/subjects"
-              className="classLink"
-              onClick={() => open(false)}
-            >
-              <GraduationCap size={21} />
-              Class 10 · CBSE
-              <ChevronRight size={15} />
-            </a>
-            <nav aria-label="Study">
-              {links.slice(0, 6)}
-              <MapsLink />
+            <nav className="subjects" aria-label="Subjects">
+              {subjects.map((subject) => {
+                const active = currentChapter.subject === subject;
+                const Icon = subjectIcons[subject] ?? BookOpen;
+                return (
+                  <a
+                    href="#/"
+                    key={subject}
+                    aria-current={active ? "true" : undefined}
+                    onClick={() => {
+                      if (!active)
+                        selection.choose(
+                          chapters.find((c) => c.subject === subject)!,
+                        );
+                      else if (page) selection.choose(currentChapter);
+                    }}
+                  >
+                    <Icon size={18} />
+                    {subject === "Mathematics"
+                      ? "Maths"
+                      : subject === "AI (417)"
+                        ? "AI"
+                        : subject}
+                    {active && (
+                      <motion.span
+                        className="underlineTab"
+                        layoutId="subject"
+                        transition={{
+                          duration: 0.29,
+                          ease: [0.22, 0.8, 0.25, 1],
+                        }}
+                      />
+                    )}
+                  </a>
+                );
+              })}
             </nav>
-            <nav aria-label="Support" className="lower">
-              {links.slice(6)}
-              <small>Boardly v{__VERSION__}</small>
-            </nav>
-          </aside>
-          <main inert={menu}>
-            <div className="content">
-              <header>
-                <button
-                  className="mobile icon"
-                  aria-label="Menu"
-                  onClick={() => open(!menu)}
-                >
-                  {menu ? <X /> : <Menu />}
-                </button>
-                <h1>{title}</h1>
-                <a
-                  href="#/progress"
-                  className="metric"
-                  aria-label={today.streak + " day streak"}
-                >
-                  <Flame
-                    size={25}
-                    fill="#ff8640"
-                    stroke="#e95821"
-                    strokeWidth={1.8}
-                  />
-                  {today.streak} <span>day streak</span>
-                </a>
-                <a className="metric" href="#/progress">
-                  <Zap
-                    size={24}
-                    fill="#ffd039"
-                    stroke="#eda20e"
-                    strokeWidth={1.8}
-                  />
-                  {today.xp} XP
-                </a>
-                <button
-                  className="icon theme"
-                  aria-label={night ? "Light mode" : "Dark mode"}
-                  onClick={() => update({ theme: night ? "Light" : "Dark" })}
-                >
-                  {night ? <Sun size={21} /> : <Moon size={21} />}
-                </button>
-                <a
-                  href="#/settings"
-                  className="avatar"
-                  aria-label="Preferences"
-                >
-                  <img src={asset("tiger.svg")} alt="" />
-                </a>
-              </header>
-              {screen()}
+            <div className="tools">
+              <button
+                className="metric streak"
+                aria-haspopup="dialog"
+                onClick={() => setShowStreak(true)}
+                aria-label={today.streak + " day streak"}
+              >
+                <Flame size={17} />
+                {today.streak}
+              </button>
+              <a className="metric" href="#/xp">
+                <Zap size={16} />
+                {today.xp} XP
+              </a>
+              <button
+                className="icon theme"
+                aria-label={night ? "Light mode" : "Dark mode"}
+                onClick={() => update({ theme: night ? "Light" : "Dark" })}
+              >
+                {night ? <Sun /> : <Moon />}
+              </button>
+              <a className="icon" href="#/settings" aria-label="Preferences">
+                <Settings />
+              </a>
+              <button
+                className="icon"
+                aria-label="Menu"
+                aria-haspopup="dialog"
+                onClick={() => open(true)}
+              >
+                <Menu />
+              </button>
             </div>
+          </header>
+          {showStreak && (
+            <Streak stats={today} close={() => setShowStreak(false)} />
+          )}
+          {menu && (
+            <Modal title="Boardly" close={() => open(false)}>
+              <nav className="rows" aria-label="Study">
+                {links}
+                <MapsLink />
+              </nav>
+              <small>Class 10 · CBSE · Boardly v{__VERSION__}</small>
+            </Modal>
+          )}
+          <main
+            key={page + "/" + id}
+            className={page ? "content" : "workspace"}
+          >
+            {page && <h1>{title}</h1>}
+            {screen()}
           </main>
         </>
       )}

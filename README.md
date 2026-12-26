@@ -65,6 +65,7 @@ The default base is /boardly/. Set VITE_BASE=/ for a root deployment. Navigation
 [books.json](src/content/books.json) maps subjects and books to JSON files in src/content. Each file holds an ordered chapter array. Optional items live in src/content/extras by book and chapter ID. Use a stable chapter ID, title, assessment note and questions. Supply a numeric unit for a workbook or AI unit to retain its published numbering. See [geography.json](src/content/geography.json) for examples.
 
 Reserve CB IDs for genuine exams. Identify other sources with source.kind set to sample, bank or original. Include the source file, page and number for published items, or a worked solution for originals. MCQs require four options and a zero-based correct index. For board items, use the following process. Check the printed page, including symbols, diagrams, subparts, choices and marks. Copy the wording and preserve original numbers. Use the stable ID pattern in the existing JSON and provide source.year, paper, number, page, file and schemeFile. Match both archive members on CBSE’s website. Register any new year and subject links in src/content/index.ts and update the catalogue checks. Set challenge to true only after reviewing the reasoning required. Keep empty chapters in the subject file. Restart the dev server after edits.
+and yes, this is vibecoded with gpt, sorry.
 
 Keep official papers and textbooks outside the repository. See [PROJECT.md](PROJECT.md) for decisions and [CHANGELOG.md](CHANGELOG.md) for release notes.
 

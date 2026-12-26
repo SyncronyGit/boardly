@@ -1,6 +1,51 @@
 import { useEffect, useState } from "react";
 import {
   BookOpen,
+  ChevronDown,
+  Layers,
+  Trees,
+  Waves,
+  Wheat,
+  Mountain,
+  Factory,
+  Bridge,
+  Flag,
+  Landmark,
+  Globe2,
+  Newspaper,
+  Scale,
+  Users,
+  Vote,
+  Banknote,
+  ChartColumn,
+  Triangle,
+  Circle,
+  Dice5,
+  Sigma,
+  FlaskConical,
+  Atom,
+  Leaf,
+  Cpu,
+  NotebookPen,
+  ScrollText,
+  BookText,
+  Calculator,
+  Magnet,
+  Eye,
+  Zap,
+  Pyramid,
+  Radical,
+  Percent,
+  Dna,
+  TestTube,
+  ListOrdered,
+  Axis3D,
+  Shapes,
+  Sun,
+  Coins,
+  Handshake,
+  ShoppingBag,
+  Earth,
   ChevronRight,
   Search,
   X,
@@ -99,19 +144,117 @@ export function Selectors({
     </div>
   );
 }
+const chapterIcons: Record<string, typeof BookOpen> = {
+  G1: Layers,
+  G2: Trees,
+  G3: Waves,
+  G4: Wheat,
+  G5: Mountain,
+  G6: Factory,
+  G7: Bridge,
+  H1: Flag,
+  H2: Landmark,
+  H3: Globe2,
+  H4: Factory,
+  H5: Newspaper,
+  C1: Handshake,
+  C2: Landmark,
+  C3: Users,
+  C4: Vote,
+  C5: Scale,
+  E1: ChartColumn,
+  E2: Factory,
+  E3: Banknote,
+  E4: Earth,
+  E5: ShoppingBag,
+  M1: Calculator,
+  M2: Sigma,
+  M3: Axis3D,
+  M4: Radical,
+  M5: ListOrdered,
+  M6: Triangle,
+  M7: Axis3D,
+  M8: Triangle,
+  M9: Shapes,
+  M10: Circle,
+  M11: Percent,
+  M12: Pyramid,
+  M13: ChartColumn,
+  M14: Dice5,
+  S1: FlaskConical,
+  S2: TestTube,
+  S3: Coins,
+  S4: Atom,
+  S5: Leaf,
+  S6: Zap,
+  S7: Trees,
+  S8: Dna,
+  S9: Sun,
+  S10: Eye,
+  S11: Zap,
+  S12: Magnet,
+  S13: Earth,
+  S14: Atom,
+  F: BookOpen,
+  V: ScrollText,
+  B: BookText,
+  W: NotebookPen,
+  L: NotebookPen,
+  U: Users,
+  A: Cpu,
+};
 export function ChapterList({
   current,
   choose,
   browse = choose,
+  preview,
   covered,
-}: Selection & { browse?: Selection["choose"]; covered: Set<string> }) {
+}: Selection & {
+  preview?: (c?: Chapter) => void;
+  browse?: Selection["choose"];
+  covered: Set<string>;
+}) {
   const [query, search] = useState<string | null>(null);
   const active = !!query?.trim();
   const list = active ? findChapters(query!) : group(current);
   return (
     <section className="catalog">
       <div className="line chapterHead">
-        <h2>Practice by chapter</h2>
+        {preview ? (
+          <div className="libraryTitle">
+            <h1 aria-label="Practice by chapter">
+              {current.book}
+              {books(current.subject).length > 1 && (
+                <>
+                  <ChevronDown size={22} />
+                  <select
+                    aria-label="Book"
+                    value={current.book}
+                    onChange={(e) =>
+                      choose(
+                        chapters.find(
+                          (c) =>
+                            c.subject === current.subject &&
+                            c.book === e.target.value,
+                        )!,
+                      )
+                    }
+                  >
+                    {books(current.subject).map((b) => (
+                      <option key={b}>{b}</option>
+                    ))}
+                  </select>
+                </>
+              )}
+            </h1>
+            <p className="subtitle">
+              CBSE Class 10 ·{" "}
+              {group(current).reduce((n, c) => n + c.ids.length, 0)} questions
+            </p>
+          </div>
+        ) : (
+          <h2>Practice by chapter</h2>
+        )}
         <button
           className="icon"
           aria-label={query === null ? "Search all chapters" : "Close search"}
@@ -134,7 +277,7 @@ export function ChapterList({
           }}
         />
       ) : (
-        <Selectors current={current} choose={browse} />
+        !preview && <Selectors current={current} choose={browse} />
       )}
       {active && (
         <small role="status" className="mb-3">
@@ -143,8 +286,9 @@ export function ChapterList({
             : "No matches. Try a chapter title or subject."}
         </small>
       )}
-      <div className="chapterList">
+      <div className="chapterList" key={current.book}>
         {list.map((c) => {
+          const Icon = chapterIcons[c.id] ?? chapterIcons[c.id[0]] ?? BookOpen;
           const primary = c.regularCount
             ? c.ids.slice(0, c.regularCount)
             : c.ids;
@@ -153,36 +297,62 @@ export function ChapterList({
               primary.length,
           );
           return (
-            <a
+            <div
               key={c.id}
-              href={"#/chapter/" + c.id}
-              className="chapterRow"
-              onClick={() => choose(c)}
+              className="chapterItem"
+              onPointerEnter={(e) => {
+                if (e.pointerType === "mouse") preview?.(c);
+              }}
+              onPointerLeave={() => preview?.()}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") preview?.();
+              }}
             >
-              <span className={"numberTile color" + ((c.number - 1) % 5)}>
-                {String(c.number).padStart(2, "0")}
-              </span>
-              <span className="chapterText">
-                <strong>{c.title}</strong>
-                <small>
-                  {active ? c.book + " · " : ""}
-                  {c.regularCount > 0 &&
-                    c.regularCount +
-                      " question" +
-                      (c.regularCount === 1 ? "" : "s") +
-                      " · "}
-                  {c.extraCount} extras
-                  {c.mcqs > 0 &&
-                    " · " + c.mcqs + " MCQ" + (c.mcqs === 1 ? "" : "s")}
-                </small>
-                {c.note && <small className="note">{c.note}</small>}
-              </span>
-              <span className="percent">
-                <Bar value={pct} />
-                {pct}%
-              </span>
-              <ChevronRight size={18} />
-            </a>
+              {preview && (
+                <button
+                  className="pin icon"
+                  aria-label={"Preview " + c.title}
+                  aria-pressed={c.id === current.id}
+                  onClick={() => {
+                    choose(c);
+                    preview();
+                    document
+                      .querySelector(".canvas")
+                      ?.scrollIntoView({ block: "nearest" });
+                  }}
+                >
+                  <Icon />
+                </button>
+              )}
+              <a
+                onFocus={(e) => {
+                  if (e.currentTarget.matches(":focus-visible")) preview?.(c);
+                }}
+                onBlur={() => preview?.()}
+                href={"#/chapter/" + c.id}
+                className="chapterRow"
+                onClick={() => choose(c)}
+              >
+                <span className="thumb">
+                  <Icon size={32} />
+                </span>
+                <span className="chapterText">
+                  <strong>{c.title}</strong>
+                  <small>
+                    {active ? c.book + " · " : ""}
+                    {c.regularCount > 0 &&
+                      c.regularCount +
+                        " question" +
+                        (c.regularCount === 1 ? "" : "s") +
+                        " · "}
+                    {c.extraCount} extras{pct > 0 && " · " + pct + "% done"}
+                  </small>
+                  {c.note && <small>{c.note}</small>}
+                  {pct > 0 && <Bar value={pct} />}
+                </span>
+                <ChevronRight size={16} />
+              </a>
+            </div>
           );
         })}
       </div>
@@ -313,7 +483,7 @@ export function Bookmarks({
             <small>{subtitle(c)}</small>
             <h2>{c.title}</h2>
             <button
-              className="button gold self-start"
+              className="button primary self-start"
               onClick={() => start(c.title, qs)}
             >
               Practise saved questions ({qs.length})

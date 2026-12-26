@@ -134,7 +134,7 @@ export function Practice({
           {current.caseIds.length > 0 && (
             <a
               className={
-                "button " + (format === "Case-based" ? "gold" : "ghost")
+                "button " + (format === "Case-based" ? "primary" : "ghost")
               }
               href={"#/cases/" + current.id}
               onClick={() => {
