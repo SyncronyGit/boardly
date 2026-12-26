@@ -10,7 +10,8 @@ import {
 } from "lucide-react";
 import { Selectors, type Selection, type Start } from "./Chapters";
 import { questions, subtitle } from "./content";
-import { Back, Bar } from "./ui";
+import { interleaveExtras } from "./engine";
+import { Back } from "./ui";
 import type { Attempt, Question } from "./engine";
 const questionType = (q: Question) =>
   q.parts ? "Case-based" : q.options ? "MCQ" : "Written";
@@ -20,13 +21,13 @@ export function Practice({
   choose,
   preset,
   full = false,
-  extra = false,
-  covered,
+  extra,
+  setExtra,
 }: {
   start: Start;
   preset?: string;
-  extra?: boolean;
-  covered?: Set<string>;
+  extra: boolean;
+  setExtra: (enabled: boolean) => void;
   full?: boolean;
 } & Selection) {
   const [poolData, setData] = useState<Question[]>([]);
@@ -46,13 +47,10 @@ export function Practice({
     };
   }, [current]);
   const bank = poolData.filter(
-    (q) => q.chapterId === current.id && !!q.extra === extra,
+    (q) => q.chapterId === current.id && (!q.extra || extra),
   );
-  const done = current.ids
-    .slice(current.regularCount)
-    .filter((id) => covered?.has(id)).length;
-  const countInSet = extra ? current.extraCount : current.regularCount;
-  const challenges = extra ? current.extraChallenges : current.challenges;
+  const countInSet = current.regularCount + (extra ? current.extraCount : 0);
+  const challenges = current.challenges + (extra ? current.extraChallenges : 0);
   const [source, changeSource] = useState("All");
   const [format, changeFormat] = useState(
     preset === "cases" ? "Case-based" : "All",
@@ -68,7 +66,7 @@ export function Practice({
           : q.source.kind === "original"
             ? "Boardly originals"
             : "Board exams";
-  const [count, amount] = useState(full && !extra ? "all" : "5");
+  const [count, amount] = useState(full ? "all" : "5");
   const [mode, setMode] = useState<Attempt["mode"]>("Practice");
   const [time, timer] = useState("0");
   const [marks, level] = useState(preset === "high" ? "Highest" : "Any");
@@ -95,22 +93,13 @@ export function Practice({
   const size =
     count === "all" ? pool.length : Math.min(pool.length, Number(count));
   function launch() {
-    const items = [...pool];
-    if (extra && !shuffle && covered)
-      items.sort(
-        (a, b) => Number(covered.has(a.id)) - Number(covered.has(b.id)),
-      );
+    const items = extra && !shuffle ? interleaveExtras(pool) : [...pool];
     if (shuffle)
       for (let i = items.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [items[i], items[j]] = [items[j], items[i]];
       }
-    start(
-      current.title + (extra ? " · Extras" : ""),
-      items.slice(0, size),
-      mode,
-      Number(time),
-    );
+    start(current.title, items.slice(0, size), mode, Number(time));
   }
   return (
     <div className="stack">
@@ -142,7 +131,7 @@ export function Practice({
         <h2>{current.title}</h2>
         {current.note && <p className="notice">{current.note}</p>}
         <div className="practiceSwitch">
-          {!extra && current.caseIds.length > 0 && (
+          {current.caseIds.length > 0 && (
             <a
               className={
                 "button " + (format === "Case-based" ? "gold" : "ghost")
@@ -159,24 +148,40 @@ export function Practice({
               Case-based · {current.caseIds.length}
             </a>
           )}
-          {extra ? (
-            <div className="flex-1 min-w-40">
-              <small>
-                {done} of {current.extraCount} extras answered
-              </small>
-              <Bar value={done / current.extraCount} />
-            </div>
-          ) : (
-            <a className="button ghost" href={"#/extra/" + current.id}>
-              <Layers3 /> Extra questions <span>{current.extraCount}</span>
-            </a>
-          )}
-          {extra && current.regularCount > 0 && (
-            <a className="button ghost" href={"#/chapter/" + current.id}>
-              Regular practice
-            </a>
-          )}
         </div>
+        <label className="challengeOption">
+          <input
+            type="checkbox"
+            checked={extra}
+            onChange={(e) => {
+              const enabled = e.target.checked;
+              setExtra(enabled);
+              level("Any");
+              if (!enabled) {
+                const regular = bank.filter((q) => !q.extra);
+                if (!regular.some((q) => label(q) === source))
+                  changeSource("All");
+                if (!regular.some((q) => questionType(q) === format))
+                  changeFormat("All");
+                if (
+                  !regular.some(
+                    (q) => !q.source.kind && String(q.source.year) === year,
+                  )
+                )
+                  setYear("All");
+                if (!current.challenges) harder(false);
+              }
+            }}
+          />
+          <span>
+            Extra questions · +{current.extraCount}
+            <small className="block">
+              {current.regularCount
+                ? "Mix extras into this chapter’s practice. Your filters still apply."
+                : "Only extra questions are available for this chapter."}
+            </small>
+          </span>
+        </label>
         {extra && (
           <small>
             {current.pastExtras > 0 && (
@@ -189,10 +194,7 @@ export function Practice({
           </small>
         )}
         {!countInSet ? (
-          <p>
-            This chapter currently has extra practice only. Open Extra questions
-            to begin.
-          </p>
+          <p>Check Extra questions to begin.</p>
         ) : (
           <>
             {error && (
@@ -336,7 +338,7 @@ export function Practice({
             </div>
             <p>
               {extra
-                ? "Unanswered questions come first unless you shuffle."
+                ? "Regular and extra questions alternate when both are available, unless you shuffle."
                 : mode === "Practice"
                   ? "Check MCQs as you go. Higher marks come first unless you shuffle."
                   : "Review your work after submission."}{" "}

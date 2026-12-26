@@ -267,19 +267,26 @@ try {
     await click("Start 2 questions");
     await p.getByText(/CBSE sample paper 2025/).waitFor();
     await p.goto(root + "#/chapter/H1");
-    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await p.getByRole("checkbox", { name: /Extra questions/ }).check();
+    await p.getByText(/62 questions match/).waitFor();
     await select("Source", "Board exams");
+    await select("Questions", "5");
     await click("Start 5 questions");
+    await click("Next");
     await p.getByText(/CBSE 202[34] · 32/).waitFor();
     await p.goto(root + "#/chapter/H4");
-    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await p.getByRole("checkbox", { name: /Extra questions/ }).check();
     await p.getByText(/original Boardly archive exercises/).waitFor();
     await check(p, "extras");
+    await select("Questions", "5");
     await click("Start 5 questions");
     await p.getByText("Boardly archive · Original practice").waitFor();
     await p.goto(root + "#/chapter/M14");
-    await p.getByRole("link", { name: /Extra questions/ }).click();
+    await p.getByRole("checkbox", { name: /Extra questions/ }).check();
     await p.getByText(/6 original Boardly archive exercises/).waitFor();
+    await p.getByText(/9 questions match/).waitFor();
+    await p.getByRole("checkbox", { name: /Extra questions/ }).uncheck();
+    await p.getByText(/3 questions match/).waitFor();
     await p.goto(root + "#/cases");
     assert.equal(
       await p.locator('a[aria-label="Maps"]').first().getAttribute("href"),

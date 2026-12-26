@@ -1,6 +1,6 @@
 # Boardly
 
-[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.6.0
+[Open Boardly](https://syncronygit.github.io/boardly/) · Class 10 CBSE · v0.7.0
 
 Choose a subject and book under **Practice by chapter**, search for a chapter, or resume a saved attempt. Select **Board exams** under Source for past papers only, or choose from the other sources available in your chapter. Choose **MCQ** under Question type for automatically scored questions.
 
@@ -17,7 +17,7 @@ Open [Case studies](https://syncronygit.github.io/boardly/#/cases) to practise 2
 | Artificial Intelligence (417) | 12 | 24 | 72 | 96 |
 | **Total** | **102** | **348** | **1,334** | **1,682** |
 
-Choose **Extra questions** in a chapter or on the dashboard. Extra sets default to five questions, prioritising unanswered items. Regular practice and quick quizzes keep their existing question pool. Seventeen chapters and units have only extra practice. Chapter bars show regular coverage where available, and the extras screen shows extra coverage. Overall totals include both.
+Check **Extra questions** on the dashboard or in practice to mix additional items into the same chapter quiz. The choice applies to that chapter until reload. Regular and extra questions alternate unless shuffled. Source and format filters apply to both. Seventeen chapters and units have only extras.
 
 Social Science extras include 245 questions from 2023 and 2024 CBSE board papers and 609 Boardly archive exercises. Each other chapter has six archive exercises. The archive draws on earlier Boardly originals with suggested answers. These are independent practice exercises. Select **Board exams** wherever available to exclude archive material.
 

@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import { motion } from "motion/react";
 import { questions, subtitle } from "./content";
-import { tally, type Attempt } from "./engine";
+import { interleaveExtras, tally, type Attempt } from "./engine";
 import { details, date } from "./stats";
 import { ChapterList, type Start, type Selection } from "./Chapters";
 import { asset, go, Modal } from "./ui";
@@ -143,18 +143,23 @@ function Goal({
 }
 export function Dashboard({
   attempts,
+  extra,
+  setExtra,
   start,
   goal,
   setGoal,
   current,
   choose,
 }: Selection & {
+  extra: boolean;
+  setExtra: (enabled: boolean) => void;
   attempts: Attempt[];
   start: Start;
   goal: number;
   setGoal: (n: number) => void;
 }) {
   const stats = details(attempts);
+  const total = current.regularCount + (extra ? current.extraCount : 0);
   const resume = attempts.find(
     (a) => !a.submitted && a.items[0].chapterId === current.id,
   );
@@ -162,7 +167,7 @@ export function Dashboard({
   const [loading, busy] = useState(false);
   const [error, fail] = useState(false);
   const count = current.ids
-    .slice(0, current.regularCount)
+    .slice(0, total)
     .filter((id) => stats.covered.has(id)).length;
   async function launch(short = false) {
     if (loading) return;
@@ -170,15 +175,16 @@ export function Dashboard({
       go("study/" + resume.id);
       return;
     }
-    if (!current.regularCount) {
-      go("extra/" + current.id);
+    if (!total) {
+      go("chapter/" + current.id);
       return;
     }
     busy(true);
     fail(false);
     try {
-      const all = (await questions(current)).filter((q) => !q.extra);
-      if (!short) return await start(current.title, all);
+      const all = (await questions(current)).filter((q) => !q.extra || extra);
+      if (!short)
+        return await start(current.title, extra ? interleaveExtras(all) : all);
       // Give less recently answered questions priority within this chapter.
       const lastSeen = new Map<string, number>();
       for (const a of stats.done) {
@@ -190,7 +196,7 @@ export function Dashboard({
       const order = all
         .slice()
         .sort((a, b) => (lastSeen.get(a.id) ?? 0) - (lastSeen.get(b.id) ?? 0));
-      const quiz = order.slice(0, 3);
+      const quiz = (extra ? interleaveExtras(order) : order).slice(0, 3);
       await start(current.title, quiz);
     } catch {
       fail(true);
@@ -213,14 +219,12 @@ export function Dashboard({
           </h2>
           <div className="meta">
             <BookOpen />
-            {current.regularCount
-              ? current.regularCount +
-                " question" +
-                (current.regularCount === 1 ? "" : "s")
+            {total
+              ? total + " question" + (total === 1 ? "" : "s")
               : current.extraCount + " extras"}{" "}
             <i />
             <Layers />
-            {current.regularCount
+            {total
               ? count
               : current.ids.filter((id) => stats.covered.has(id)).length}{" "}
             done
@@ -234,12 +238,10 @@ export function Dashboard({
             {loading
               ? "Loading…"
               : resume
-                ? resume.items[0].extra
-                  ? "Resume extras"
-                  : "Resume practice"
-                : current.regularCount
+                ? "Resume practice"
+                : total
                   ? "Start practice"
-                  : "Extra questions"}
+                  : "Choose practice"}
             <ArrowRight size={20} />
           </button>
         </div>
@@ -272,13 +274,15 @@ export function Dashboard({
               Case studies <ChevronRight />
             </a>
             <MapsLink />
-            <a href={"#/extra/" + current.id}>
-              <span>
-                <Layers size={19} />
-              </span>
-              Extra questions <ChevronRight />
-            </a>
-            {current.regularCount > 0 && (
+            <label className="challengeOption">
+              <input
+                type="checkbox"
+                checked={extra}
+                onChange={(e) => setExtra(e.target.checked)}
+              />
+              Extra questions · +{current.extraCount}
+            </label>
+            {total > 0 && (
               <>
                 <button disabled={loading} onClick={() => launch(true)}>
                   <span>

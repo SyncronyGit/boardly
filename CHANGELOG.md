@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- Check Extra questions to include extras in the same chapter attempt. The dashboard, quick quiz and custom practice share the selection per chapter until reload.
+
 ## 0.6.0
 
 - Added 15 Social Science board cases and two Mathematics Standard sample cases. Reformatted six existing cases across Social Science, Science and AI.

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   newAttempt,
   caseAnswer,
+  interleaveExtras,
   submit,
   tally,
   promptFor,
@@ -226,4 +227,12 @@ test("cases stay in their chapters and send only the selected answers", async ()
       }
     }
   }
+});
+test("extras alternate with regular questions without losing the longer tail", () => {
+  const extras = items.map((q) => ({ ...q, id: q.id + "x", extra: true }));
+  assert.deepEqual(
+    interleaveExtras([...items, ...extras.slice(0, 1)]).map((q) => q.id),
+    ["a", "ax", "b", "c"],
+  );
+  assert.deepEqual(interleaveExtras(extras), extras);
 });

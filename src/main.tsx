@@ -82,7 +82,7 @@ function App() {
     nav.find(([p]) => page === p)?.[1] ||
     (
       {
-        extra: "Extra questions",
+        extra: "Chapter",
         chapter: "Chapter",
         results: "Results",
         study: "Practice",
@@ -172,7 +172,11 @@ function App() {
       ? id
       : prefs.chapterId,
   );
+  const [extras, setExtras] = useState<Record<string, boolean>>({});
   const selection = {
+    extra: extras[currentChapter.id] ?? page === "extra",
+    setExtra: (enabled: boolean) =>
+      setExtras((prev) => ({ ...prev, [currentChapter.id]: enabled })),
     current: currentChapter,
     choose: (c: Chapter) => update({ chapterId: c.id }),
   };
@@ -216,16 +220,7 @@ function App() {
               </p>
             </div>
           );
-        return (
-          <Practice
-            key={hash}
-            {...selection}
-            start={start}
-            full
-            covered={today.covered}
-            extra={page === "extra"}
-          />
-        );
+        return <Practice key={hash} {...selection} start={start} full />;
       case "subjects":
         return (
           <Subjects
@@ -351,11 +346,11 @@ function App() {
           <div className="panel pad stack">
             <h2>Boardly · Class 10 CBSE</h2>
             <p>
-              Quick quiz picks up to three regular questions from one chapter.
-              Extra questions opens a separate set of past exams and earlier
-              Boardly exercises. The archive contains original practice, with
-              suggested answers. Use Practice to choose a chapter, timer, exam
-              year and marks. Resume any draft from Progress.
+              Quick quiz picks up to three questions from one chapter. Check
+              Extra questions to mix in past exams and earlier Boardly
+              exercises. The archive contains original practice, with suggested
+              answers. Use Practice to choose a chapter, timer, exam year and
+              marks. Resume any draft from Progress.
             </p>
             <h3>How do I mark written work?</h3>
             <p>

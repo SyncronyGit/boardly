@@ -248,3 +248,15 @@ export function makeCode(
     a.batches[i].map((id) => id + ":" + (values[id] ?? "")).join(",")
   );
 }
+
+// Keep short quizzes mixed even when regular questions come first in the catalog.
+export function interleaveExtras(items: Question[]) {
+  const regular = items.filter((q) => !q.extra),
+    extras = items.filter((q) => q.extra);
+  const result: Question[] = [];
+  for (let i = 0; i < Math.max(regular.length, extras.length); i++) {
+    if (regular[i]) result.push(regular[i]);
+    if (extras[i]) result.push(extras[i]);
+  }
+  return result;
+}
