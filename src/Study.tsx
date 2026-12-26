@@ -170,7 +170,7 @@ export function Study({
         </small>
       </div>
       {error && <p role="alert">{error}</p>}
-      <article className="panel pad stack">
+      <article key={q.id} className="panel pad stack">
         <div className="line">
           <span className="flex-1">
             {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}

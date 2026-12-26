@@ -7,7 +7,7 @@ const browser = await chromium.launch({
 const errors = [];
 async function check(page, name) {
   await page.waitForTimeout(350);
-  // The last chapter enters after a 280 ms stagger. Audit its final contrast.
+  // Audit contrast after the entrance animations finish.
   await page.evaluate(() =>
     Promise.allSettled(
       document
@@ -121,6 +121,25 @@ try {
       /Marking-Scheme\/2024/,
     );
     await check(p, "pending");
+    await click("1 day streak");
+    await p
+      .getByRole("dialog", { name: "Study streak" })
+      .getByText("Personal best")
+      .waitFor();
+    await check(p, "streak");
+    await p.keyboard.press("Escape");
+    await p.getByRole("link", { name: "10 XP", exact: true }).click();
+    await p.getByText("10 XP in 7 days").waitFor();
+    assert.equal(await p.locator(".xpLine button").count(), 7);
+    await check(p, "xp");
+    await p.getByLabel("XP date range").selectOption("30");
+    assert.equal(await p.locator(".xpLine button").count(), 30);
+    await p.locator(".xpLine button").first().click();
+    assert.match(
+      await p.locator(".xpLine [aria-pressed=true]").getAttribute("aria-label"),
+      /, 0 XP$/,
+    );
+    await p.goBack();
     const foreign = await browser.newPage();
     await foreign.goto(url);
     await foreign.getByText(/Attempt not found/).waitFor();

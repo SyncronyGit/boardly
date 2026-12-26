@@ -35,6 +35,7 @@ import {
 } from "./content";
 import { Study } from "./Study";
 import { Results, ImportCode } from "./Results";
+import { Streak, XP } from "./Activity";
 import { Progress } from "./Progress";
 import { newAttempt, type Attempt } from "./engine";
 import { details } from "./stats";
@@ -84,6 +85,7 @@ function App() {
   const [system, dark] = useState(media.matches);
   const night = prefs.theme === "Dark" || (prefs.theme === "System" && system);
   const [attempts, load] = useState<Attempt[]>();
+  const [showStreak, setShowStreak] = useState(false);
   const [menu, open] = useState(false);
   const [confirm, reset] = useState(false);
   const [failure, fail] = useState("");
@@ -97,6 +99,7 @@ function App() {
     nav.find(([p]) => page === p)?.[1] ||
     (
       {
+        xp: "XP statistics",
         extra: "Extra questions",
         chapter: "Chapter",
         results: "Results",
@@ -129,6 +132,7 @@ function App() {
   useEffect(() => {
     function change() {
       route(location.hash);
+      setShowStreak(false);
       open(false);
     }
     function updateMedia() {
@@ -251,6 +255,8 @@ function App() {
         return <Practice key={hash} {...selection} start={start} preset={id} />;
       case "bookmarks":
         return <Bookmarks {...common} start={start} />;
+      case "xp":
+        return <XP stats={today} />;
       case "progress":
         return <Progress attempts={attempts} refresh={refresh} start={start} />;
       case "study":
@@ -527,15 +533,16 @@ function App() {
               })}
             </nav>
             <div className="tools">
-              <a
+              <button
                 className="metric streak"
-                href="#/progress"
+                aria-haspopup="dialog"
+                onClick={() => setShowStreak(true)}
                 aria-label={today.streak + " day streak"}
               >
                 <Flame size={17} />
                 {today.streak}
-              </a>
-              <a className="metric" href="#/progress">
+              </button>
+              <a className="metric" href="#/xp">
                 <Zap size={16} />
                 {today.xp} XP
               </a>
@@ -559,6 +566,9 @@ function App() {
               </button>
             </div>
           </header>
+          {showStreak && (
+            <Streak stats={today} close={() => setShowStreak(false)} />
+          )}
           {menu && (
             <Modal title="Boardly" close={() => open(false)}>
               <nav className="rows" aria-label="Study">
@@ -568,7 +578,10 @@ function App() {
               <small>Class 10 · CBSE · Boardly v{__VERSION__}</small>
             </Modal>
           )}
-          <main className={page ? "content" : "workspace"}>
+          <main
+            key={page + "/" + id}
+            className={page ? "content" : "workspace"}
+          >
             {page && <h1>{title}</h1>}
             {screen()}
           </main>
