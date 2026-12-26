@@ -159,6 +159,9 @@ try {
     await openTab(guide.getByRole("link", { name: "Open ChatGPT" }));
     assert.deepEqual(opened, [link]);
     await p.reload();
+    await click("How evaluation works");
+    await guide.getByText(/B1 code/).waitFor();
+    await click("Got it");
     await openTab(evaluate);
     assert.deepEqual(opened, [link, link]);
     assert.equal(await guide.count(), 0);
@@ -191,6 +194,8 @@ try {
     await r.goto(url);
     await r.getByText("1.5 / 11 · 14%").waitFor();
     await check(r, "result");
+    await r.getByRole("button", { name: "How evaluation works" }).click();
+    await r.getByRole("button", { name: "Got it" }).click();
     await r.goto(url);
     await r.getByText(/already saved/).waitFor();
     await r.close();

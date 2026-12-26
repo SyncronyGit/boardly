@@ -1,8 +1,8 @@
 import { Cases, MapsLink } from "./Cases";
 declare const __VERSION__: string;
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
-import { motion, MotionConfig } from "motion/react";
+
 import {
   BookOpen,
   BookText,
@@ -193,6 +193,21 @@ function App() {
       ? id
       : prefs.chapterId,
   );
+  const tabs = useRef<HTMLElement>(null);
+  useLayoutEffect(() => {
+    const nav = tabs.current;
+    const active = nav?.querySelector<HTMLElement>("[aria-current]");
+    if (!nav || !active) return;
+    const align = () => {
+      nav.style.setProperty("--tab-left", active.offsetLeft + "px");
+      nav.style.setProperty("--tab-width", active.offsetWidth + "px");
+    };
+    align();
+    const observer = new ResizeObserver(align);
+    for (const el of nav.querySelectorAll("a")) observer.observe(el);
+    observer.observe(nav);
+    return () => observer.disconnect();
+  }, [currentChapter.subject, isStudy]);
   const casePractice =
     page === "cases" &&
     currentChapter.id === id &&
@@ -489,7 +504,7 @@ function App() {
     </a>
   ));
   return (
-    <MotionConfig reducedMotion={prefs.reduce ? "always" : "user"}>
+    <>
       {failure && <div role="alert">{failure}</div>}
       {isStudy ? (
         screen()
@@ -505,7 +520,7 @@ function App() {
               </svg>
               Boardly
             </a>
-            <nav className="subjects" aria-label="Subjects">
+            <nav ref={tabs} className="subjects" aria-label="Subjects">
               {subjects.map((subject) => {
                 const active = currentChapter.subject === subject;
                 const Icon = subjectIcons[subject] ?? BookOpen;
@@ -528,19 +543,10 @@ function App() {
                       : subject === "AI (417)"
                         ? "AI"
                         : subject}
-                    {active && (
-                      <motion.span
-                        className="underlineTab"
-                        layoutId="subject"
-                        transition={{
-                          duration: 0.29,
-                          ease: [0.22, 0.8, 0.25, 1],
-                        }}
-                      />
-                    )}
                   </a>
                 );
               })}
+              <span className="underlineTab" aria-hidden />
             </nav>
             <div className="tools">
               <button
@@ -606,7 +612,7 @@ function App() {
           </main>
         </>
       )}
-    </MotionConfig>
+    </>
   );
 }
 function decodeURIPath(hash: string) {

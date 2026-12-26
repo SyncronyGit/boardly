@@ -4,6 +4,7 @@ import { useState } from "react";
 import {
   ArrowRight,
   CircleCheck,
+  CircleHelp,
   CircleX,
   Info,
   Bookmark,
@@ -127,28 +128,28 @@ function EvaluationGuide({
   close,
   onContinue,
 }: {
-  prompt: string;
+  prompt?: string;
   close: () => void;
   onContinue: () => void;
 }) {
-  const url = evaluationLink(prompt);
+  const url = prompt ? evaluationLink(prompt) : undefined;
   return (
     <Modal title="How evaluation works" close={close}>
       <div className="stack guide">
         <ol>
           <li>
             <strong>
-              {url
+              {url !== null
                 ? "Check what you’re sharing"
                 : "Copy or download the prompt"}
             </strong>
             <p>
-              {url
+              {url !== null
                 ? "Check your questions and answers for personal details. Opening ChatGPT shares the prompt in a new tab."
                 : "This prompt is too long for a link. Check it for personal details, then paste it or attach the file in ChatGPT."}
             </p>
-            <PromptPreview prompt={prompt} />
-            {!url && (
+            {prompt && <PromptPreview prompt={prompt} />}
+            {prompt && !url && (
               <div className="flex flex-wrap gap-2 mt-3">
                 <CopyText text={prompt} label="Copy prompt" />
                 <PromptFile prompt={prompt} />
@@ -158,7 +159,7 @@ function EvaluationGuide({
           <li>
             <strong>Send the prompt in ChatGPT</strong>
             <p>
-              {url &&
+              {url !== null &&
                 "If the prompt is missing or cut off, copy it from Boardly. "}
               Read the feedback and check the estimated marks.
             </p>
@@ -171,18 +172,24 @@ function EvaluationGuide({
             </p>
           </li>
         </ol>
-        <a
-          className="button primary"
-          href={url ?? "https://chatgpt.com/"}
-          target="_blank"
-          rel="noreferrer"
-          onClick={() => {
-            onContinue();
-            close();
-          }}
-        >
-          Open ChatGPT <ExternalLink />
-        </a>
+        {prompt ? (
+          <a
+            className="button primary"
+            href={url ?? "https://chatgpt.com/"}
+            target="_blank"
+            rel="noreferrer"
+            onClick={() => {
+              onContinue();
+              close();
+            }}
+          >
+            Open ChatGPT <ExternalLink />
+          </a>
+        ) : (
+          <button className="button primary" onClick={close}>
+            Got it
+          </button>
+        )}
       </div>
     </Modal>
   );
@@ -321,7 +328,18 @@ export function Results({
   mark: (id: string) => void;
   saved: string[];
 }) {
-  const [guide, showGuide] = useState<string>();
+  const [guide, showGuide] = useState<string | null>();
+  const help = (
+    <button
+      className="icon"
+      aria-label="How evaluation works"
+      title="How evaluation works"
+      aria-haspopup="dialog"
+      onClick={() => showGuide(null)}
+    >
+      <CircleHelp />
+    </button>
+  );
   const { total, earned, pending, percent } = tally(a);
   const missed = a.items.filter((q) => a.scores[q.id]?.value < q.marks);
   return (
@@ -388,7 +406,10 @@ export function Results({
       )}
       {!!pending && (
         <section className="panel evaluation">
-          <h2>Written evaluation</h2>
+          <div className="flex items-center gap-2">
+            <h2>Written evaluation</h2>
+            {help}
+          </div>
           <p>
             ChatGPT estimates marks from your questions and answers. The prompt
             includes sources, an attempt ID and a return link. Check for
@@ -411,16 +432,19 @@ export function Results({
             Open the return link in this browser or paste the B1 code. AI and
             manual marks are unverified and can only be saved once per batch.
           </small>
-          {guide && (
-            <EvaluationGuide
-              prompt={guide}
-              close={() => showGuide(undefined)}
-              onContinue={onContinue}
-            />
-          )}
         </section>
       )}
-      <h2>Answer review</h2>
+      <div className="flex items-center gap-2">
+        <h2>Answer review</h2>
+        {!pending && help}
+      </div>
+      {guide !== undefined && (
+        <EvaluationGuide
+          prompt={guide ?? undefined}
+          close={() => showGuide(undefined)}
+          onContinue={onContinue}
+        />
+      )}
       {a.items.map((q, i) => (
         <article className="panel pad review" key={q.id}>
           <div className="line">

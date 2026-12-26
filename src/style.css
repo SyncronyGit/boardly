@@ -255,6 +255,7 @@ header {
   height: 30px;
 }
 .subjects {
+  position: relative;
   display: flex;
   align-self: stretch;
   gap: 22px;
@@ -278,7 +279,13 @@ header {
 }
 .underlineTab {
   position: absolute;
-  inset: auto 0 0;
+  left: 0;
+  bottom: 0;
+  width: var(--tab-width);
+  transform: translateX(var(--tab-left));
+  transition:
+    transform 290ms var(--ease),
+    width 290ms var(--ease);
   height: 2px;
   background: currentColor;
 }
