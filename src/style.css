@@ -1203,24 +1203,57 @@ textarea {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  :root:not(.reduce) .chapterItem {
-    animation: row-in 380ms ease-out 280ms backwards;
-  }
-  :root:not(.reduce) .chapterItem:nth-child(1) {
-    animation-delay: 0ms;
-  }
-  :root:not(.reduce) .chapterItem:nth-child(2) {
-    animation-delay: 70ms;
-  }
-  :root:not(.reduce) .chapterItem:nth-child(3) {
-    animation-delay: 140ms;
-  }
-  :root:not(.reduce) .chapterItem:nth-child(4) {
-    animation-delay: 210ms;
-  }
-  .chapterItem:focus-within {
-    opacity: 1 !important;
-    translate: none !important;
+  /* Keep long lists responsive by capping the stagger after ten rows. */
+  :root:not(.reduce)
+    :is(
+      .chapterItem,
+      .rows > *,
+      .choices > *,
+      .casePart,
+      .challengeOption,
+      .content > .stack > :not(dialog, .rows, .directory section, .catalog),
+      .formgrid > *,
+      .selectors > label,
+      .quick > :is(button, a),
+      .study > article > :not(dialog),
+      .library > aside > *,
+      .launch,
+      .sheet,
+      dialog > .stack > *,
+      .xpPlot
+    ) {
+    animation: row-in 235ms ease-out 315ms backwards;
+    &:nth-child(1) {
+      animation-delay: 0ms;
+    }
+    &:nth-child(2) {
+      animation-delay: 35ms;
+    }
+    &:nth-child(3) {
+      animation-delay: 70ms;
+    }
+    &:nth-child(4) {
+      animation-delay: 105ms;
+    }
+    &:nth-child(5) {
+      animation-delay: 140ms;
+    }
+    &:nth-child(6) {
+      animation-delay: 175ms;
+    }
+    &:nth-child(7) {
+      animation-delay: 210ms;
+    }
+    &:nth-child(8) {
+      animation-delay: 245ms;
+    }
+    &:nth-child(9) {
+      animation-delay: 280ms;
+    }
+    &:focus-within {
+      opacity: 1 !important;
+      translate: none !important;
+    }
   }
 }
 @keyframes row-in {
@@ -1480,9 +1513,7 @@ textarea {
   :root {
     --inset: 14px;
   }
-  .streak {
-    display: none;
-  }
+
   .subjects a {
     font-size: 0.75rem;
   }
@@ -1500,14 +1531,21 @@ textarea {
   }
 }
 
-@media (max-width: 390px) {
-  :root[data-size="20"] .streak {
-    display: none;
+@media (max-width: 365px) {
+  header .brand {
+    font-size: 0;
+    gap: 0;
   }
 }
-@media (max-width: 360px) {
-  :root[data-size="20"] .metric {
-    display: none;
+@media (max-width: 410px) {
+  .tools .metric {
+    font-size: 14px;
+    gap: 3px;
+  }
+
+  :root[data-size="20"] .brand {
+    font-size: 0;
+    gap: 0;
   }
 }
 @media (max-width: 860px) {
@@ -1521,4 +1559,74 @@ textarea {
     overflow: visible;
     min-height: 0;
   }
+}
+.xpPlot {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: 1fr 1fr auto;
+  column-gap: 12px;
+  margin-top: 12px;
+}
+.xpPlot > small {
+  text-align: right;
+  translate: 0 -50%;
+  align-self: start;
+}
+.xpPlot > small + small {
+  align-self: end;
+  translate: 0 50%;
+}
+.xpPlot > .line {
+  grid-column: 2;
+  margin-top: 16px;
+}
+.xpLine {
+  grid-area: 1/2/3/3;
+  height: 180px;
+  display: flex;
+  position: relative;
+  border-block: 1px solid var(--edge);
+  background: linear-gradient(var(--rule), var(--rule)) center/100% 1px
+    no-repeat;
+}
+.xpLine svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.xpLine button {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.xpLine i {
+  position: absolute;
+  left: 50%;
+  translate: -50% -50%;
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.xpLine button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+}
+.xpLine button[aria-pressed="true"] i {
+  width: 12px;
+  height: 12px;
+  background: var(--ink);
+  box-shadow: 0 0 0 3px var(--paper);
+  z-index: 1;
+}
+.xpLine:has(button:nth-child(30)) button[aria-pressed="false"] i {
+  width: 4px;
+  height: 4px;
+}
+.xpRange {
+  width: auto;
+  margin: 0;
 }
