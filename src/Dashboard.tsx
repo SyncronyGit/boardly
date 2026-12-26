@@ -1,4 +1,5 @@
 import { MapsLink } from "./Cases";
+import { PrintedQuestion } from "./Paper";
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
@@ -7,14 +8,13 @@ import {
   ClipboardCheck,
   ChevronLeft,
   ChevronDown,
-  FileText,
-  Layers,
+  Maximize2,
   PenLine,
   Pencil,
   Shuffle,
   Zap,
+  Check,
 } from "lucide-react";
-import { motion } from "motion/react";
 import {
   chapters,
   subjects,
@@ -57,7 +57,7 @@ function Goal({
         </button>
       </div>
       <div className="goalmain">
-        <div className="goalRing">
+        <div className="goalRing" aria-hidden>
           <svg viewBox="0 0 90 90">
             <circle
               cx="45"
@@ -67,7 +67,7 @@ function Goal({
               stroke="var(--track)"
               strokeWidth="6"
             />
-            <motion.circle
+            <circle
               cx="45"
               cy="45"
               r="38"
@@ -76,8 +76,7 @@ function Goal({
               strokeWidth="6"
               pathLength="1"
               strokeDasharray="1"
-              initial={{ strokeDashoffset: 1 }}
-              animate={{ strokeDashoffset: 1 - pct }}
+              strokeDashoffset={1 - pct}
               strokeLinecap={pct ? "round" : "butt"}
               transform="rotate(-90 45 45)"
             />
@@ -109,9 +108,12 @@ function Goal({
               title={dt.toLocaleDateString() + ", " + count + " answered"}
               className={i === offset ? "today" : ""}
             >
-              {d}
-              <i className={count ? "active" : ""}>
-                {count ? "✓" : dt.getDate()}
+              <span className="sr-only">
+                {dt.toLocaleDateString()}, {count} answered
+              </span>
+              <span aria-hidden>{d}</span>
+              <i aria-hidden className={count ? "active" : ""}>
+                {count ? <Check size={16} /> : dt.getDate()}
               </i>
             </span>
           );
@@ -150,39 +152,75 @@ function Goal({
     </section>
   );
 }
-function Preview({ chapter }: { chapter: Chapter }) {
+function Sample({ q }: { q: Question }) {
+  return (
+    <>
+      <div className="line sampleMeta">
+        <strong>
+          {q.extra && "Extra · "}
+          {q.parts
+            ? "Case study"
+            : q.options
+              ? "Multiple choice"
+              : "Written answer"}
+        </strong>
+        <small>
+          {q.marks} {q.marks === 1 ? "mark" : "marks"}
+        </small>
+      </div>
+      {q.context && <p className="context">{q.context}</p>}
+      <PrintedQuestion q={q} review />
+      {q.figure && <img src={asset(q.figure)} alt="Question diagram" />}
+      {q.passage && <p>{q.passage}</p>}
+      {q.parts?.map((part) => (
+        <p key={part.label}>
+          <strong>{part.label}</strong> {part.text}
+          {part.alternative && " OR " + part.alternative}
+        </p>
+      ))}
+      {q.options?.map((o, i) => (
+        <p key={i}>
+          <strong>{"ABCD"[i]}.</strong> {o}
+        </p>
+      ))}
+    </>
+  );
+}
+
+function QuestionSheet({
+  chapter,
+  index,
+}: {
+  chapter: Chapter;
+  index: number;
+}) {
   const [items, setItems] = useState<Question[]>([]);
-  const [index, setIndex] = useState(0);
   const [failed, fail] = useState(false);
+  const [expanded, expand] = useState(false);
   useEffect(() => {
     let live = true;
-    const timer = setTimeout(() => {
-      questions(chapter)
-        .then((list) => {
-          if (live)
-            setItems(
-              list.filter((q) => (chapter.regularCount ? !q.extra : q.extra)),
-            );
-        })
-        .catch(() => {
-          if (live) fail(true);
-        });
-    }, 80);
+    questions(chapter)
+      .then((list) => {
+        if (live)
+          setItems(
+            list.filter((q) => (chapter.regularCount ? !q.extra : q.extra)),
+          );
+      })
+      .catch(() => {
+        if (live) fail(true);
+      });
     return () => {
       live = false;
-      clearTimeout(timer);
     };
   }, [chapter]);
   const q = items[index];
+  const source = q && citation(q);
   return (
-    <>
-      <article className="sheet" key={index}>
-        <div className="line">
-          <small>{subtitle(chapter)}</small>
-          <FileText size={18} />
-        </div>
-        <h2>{chapter.title}</h2>
-        {q ? (
+    <article className="sheet">
+      <small>{subtitle(chapter)}</small>
+      <h2>{chapter.title}</h2>
+      {q ? (
+        <>
           <div
             className="sample"
             key={q.id}
@@ -190,64 +228,42 @@ function Preview({ chapter }: { chapter: Chapter }) {
             role="region"
             aria-label="Question preview"
           >
-            <div className="line">
-              <strong>
-                {q.parts
-                  ? "Case study"
-                  : q.options
-                    ? "Multiple choice"
-                    : "Written answer"}
-              </strong>
-              <small>
-                {q.marks} {q.marks === 1 ? "mark" : "marks"}
-              </small>
-            </div>
-            <h3>{q.text}</h3>
-            {q.figure && <img src={asset(q.figure)} alt="Question diagram" />}
-            {q.passage && <p>{q.passage}</p>}
-            {q.parts?.map((part) => (
-              <p key={part.label}>
-                <strong>{part.label}</strong> {part.text}
-                {part.alternative && " OR " + part.alternative}
-              </p>
-            ))}
-            {q.options?.map((o, i) => (
-              <p key={i}>
-                <strong>{"ABCD"[i]}.</strong> {o}
-              </p>
-            ))}
+            <Sample q={q} />
           </div>
-        ) : (
-          <p role="status">
-            {failed
-              ? "Preview unavailable. Check your connection."
-              : "Loading preview…"}
-          </p>
-        )}
-        {q && <small className="source">{citation(q)}</small>}
-      </article>
-      <div className="pager">
-        <button
-          className="icon"
-          aria-label="Previous preview"
-          disabled={!index}
-          onClick={() => setIndex(index - 1)}
-        >
-          <ChevronLeft />
-        </button>
-        <output>
-          {items.length ? index + 1 : 0} / {items.length}
-        </output>
-        <button
-          className="icon"
-          aria-label="Next preview"
-          disabled={index + 1 >= items.length}
-          onClick={() => setIndex(index + 1)}
-        >
-          <ChevronRight />
-        </button>
-      </div>
-    </>
+          <div className="line source">
+            <small title={source}>
+              <span className="fullCitation">{source}</span>
+              <span className="shortCitation">
+                {q.source.kind
+                  ? source.split(" · ")[0]
+                  : "CBSE " + q.source.year + " · Q" + q.source.number}
+              </span>
+            </small>
+            <button
+              className="expand"
+              aria-haspopup="dialog"
+              onClick={() => expand(true)}
+            >
+              <Maximize2 size={16} /> Full question
+            </button>
+          </div>
+          {expanded && (
+            <Modal title={chapter.title} close={() => expand(false)}>
+              <div className="sample">
+                <Sample q={q} />
+              </div>
+              <small className="source">{source}</small>
+            </Modal>
+          )}
+        </>
+      ) : (
+        <p role="status">
+          {failed
+            ? "Preview unavailable. Check your connection."
+            : "Loading preview…"}
+        </p>
+      )}
+    </article>
   );
 }
 
@@ -278,6 +294,12 @@ export function Dashboard({
   const [error, fail] = useState(false);
   const [preview, show] = useState<Chapter>();
   const visible = preview ?? current;
+  const [pages, setPages] = useState<Record<string, number>>({});
+  const index = pages[visible.id] ?? 0;
+  const count = visible.regularCount || visible.extraCount;
+  function turn(page: number) {
+    setPages({ ...pages, [visible.id]: page });
+  }
   async function launch(short = false) {
     if (loading) return;
     if (!short && resume) {
@@ -316,48 +338,86 @@ export function Dashboard({
   return (
     <>
       <section className="canvas" aria-label="Chapter preview">
-        <div className="caption">
-          <BookOpen size={18} />
-          {current.subject}
-          <ChevronDown size={16} />
-          <select
-            aria-label="Subject"
-            value={current.subject}
-            onChange={(e) =>
-              choose(chapters.find((c) => c.subject === e.target.value)!)
-            }
-          >
-            {subjects.map((s) => (
-              <option key={s}>{s}</option>
-            ))}
-          </select>
+        <div className="previewTools line">
+          <div className="caption">
+            <BookOpen size={18} />
+            {current.subject}
+            <ChevronDown size={16} />
+            <select
+              aria-label="Subject"
+              value={current.subject}
+              onChange={(e) =>
+                choose(chapters.find((c) => c.subject === e.target.value)!)
+              }
+            >
+              {subjects.map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          </div>
+          <div className="pager">
+            <button
+              className="icon"
+              aria-label="Previous preview"
+              disabled={!index}
+              onClick={() => turn(index - 1)}
+            >
+              <ChevronLeft />
+            </button>
+            <output aria-label="Preview number">
+              {index + 1} / {count}
+            </output>
+            <button
+              className="icon"
+              aria-label="Next preview"
+              disabled={index + 1 >= count}
+              onClick={() => turn(index + 1)}
+            >
+              <ChevronRight />
+            </button>
+          </div>
         </div>
-        <Preview chapter={visible} key={visible.id} />
+        <QuestionSheet key={visible.id} chapter={visible} index={index} />
       </section>
       <div className="library">
-        <ChapterList
-          key={current.subject}
-          current={current}
-          choose={choose}
-          covered={stats.covered}
-          preview={show}
-        />
-        <div className="launch">
-          <button
-            disabled={loading}
-            className="button primary"
-            onClick={() => launch()}
-          >
-            {loading
-              ? "Loading…"
-              : resume
-                ? "Resume practice"
-                : total
-                  ? "Start practice"
-                  : "Choose practice"}
-            <ArrowRight size={20} />
-          </button>
-          <small>{current.title}</small>
+        <div className="chapterPicker">
+          <ChapterList
+            key={current.subject}
+            current={current}
+            choose={choose}
+            covered={stats.covered}
+            preview={show}
+          />
+          <div className="launch">
+            <div id="selectedChapter">
+              <strong title={current.title}>{current.title}</strong>
+              <small>
+                {resume
+                  ? "Question " +
+                    (resume.index + 1) +
+                    " of " +
+                    resume.items.length
+                  : total
+                    ? total + (total === 1 ? " question" : " questions")
+                    : "Extras only"}
+              </small>
+            </div>
+            <button
+              disabled={loading}
+              className="button primary"
+              aria-describedby="selectedChapter"
+              onClick={() => launch()}
+            >
+              {loading
+                ? "Loading…"
+                : resume
+                  ? "Resume practice"
+                  : total
+                    ? "Start practice"
+                    : "Choose practice"}
+              <ArrowRight size={20} />
+            </button>
+          </div>
         </div>
         {error && (
           <p role="alert">
@@ -387,7 +447,10 @@ export function Dashboard({
                 checked={extra}
                 onChange={(e) => setExtra(e.target.checked)}
               />
-              Extra questions · +{current.extraCount}
+              <span>
+                Extra questions · +{current.extraCount}
+                <small className="block">{current.title}</small>
+              </span>
             </label>
             {total > 0 && (
               <>

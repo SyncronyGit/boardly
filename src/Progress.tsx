@@ -63,7 +63,7 @@ export function Progress({
               <p className="line" key={x.c.id}>
                 <span>
                   {x.c.title}
-                  <small>{x.c.book}</small>
+                  <small className="block">{x.c.book}</small>
                 </span>
                 <strong>{x.pct + "%"}</strong>
               </p>
@@ -77,7 +77,9 @@ export function Progress({
               location.hash = "/chapter/" + weak.c.id;
             }}
           >
-            Review {weak.c.title} · {weak.pct}% <ChevronRight />
+            <span>Review {weak.c.title}</span>
+            <strong className="ml-auto">{weak.pct}%</strong>
+            <ChevronRight size={18} />
           </button>
         )}
       </section>
@@ -95,8 +97,8 @@ export function Progress({
                 href={"#/" + (a.submitted ? "results" : "study") + "/" + a.id}
                 key={a.id}
               >
-                <div>
-                  {a.items[0].chapter}
+                <div className="chapterText">
+                  <strong>{a.items[0].chapter}</strong>
                   <small>
                     {a.items[0].book} ·{" "}
                     {new Date(a.submitted || a.created).toLocaleString()} ·{" "}

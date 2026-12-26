@@ -66,6 +66,7 @@ const defaults = {
   theme: "System",
   font: 16,
   reduce: false,
+  evaluationIntroSeen: false,
 };
 function read() {
   try {
@@ -100,13 +101,16 @@ function App() {
     (
       {
         xp: "XP statistics",
-        extra: "Chapter",
-        chapter: "Chapter",
+        extra: "Practice",
+        chapter: "Practice",
         results: "Results",
         study: "Practice",
       } as Record<string, string>
     )[page] ||
     "Dashboard";
+  const dashboardBack =
+    ["chapter", "extra", "xp"].includes(page) ||
+    (["study", "results"].includes(page) && !!current?.submitted);
   const refresh = async () => load(await all());
   function update(p: Partial<typeof prefs>) {
     const next = { ...prefs, ...p };
@@ -189,6 +193,10 @@ function App() {
       ? id
       : prefs.chapterId,
   );
+  const casePractice =
+    page === "cases" &&
+    currentChapter.id === id &&
+    currentChapter.caseIds.length > 0;
   const [extras, setExtras] = useState<Record<string, boolean>>({});
   const selection = {
     extra: extras[currentChapter.id] ?? page === "extra",
@@ -214,8 +222,7 @@ function App() {
       );
     switch (page) {
       case "cases":
-        if (!id || currentChapter.id !== id || !currentChapter.caseIds.length)
-          return <Cases covered={today.covered} />;
+        if (!casePractice) return <Cases covered={today.covered} />;
         return (
           <Practice
             key={hash}
@@ -230,7 +237,6 @@ function App() {
         if (currentChapter.id !== id)
           return (
             <div className="stack">
-              <Back />
               <p role="alert">
                 This chapter is unavailable. Choose another chapter from the
                 dashboard.
@@ -257,7 +263,16 @@ function App() {
       case "study":
       case "results":
         if (current?.submitted)
-          return <Results key={id} a={current} start={start} {...common} />;
+          return (
+            <Results
+              key={id}
+              a={current}
+              start={start}
+              evaluationIntroSeen={prefs.evaluationIntroSeen}
+              onContinue={() => update({ evaluationIntroSeen: true })}
+              {...common}
+            />
+          );
         if (current) return <Study key={id} attempt={current} {...common} />;
         return (
           <div className="panel pad stack">
@@ -299,13 +314,13 @@ function App() {
                   <option value="20">Extra large</option>
                 </select>
               </label>
-              <label>
-                Reduce motion
+              <label className="checkLine">
                 <input
                   type="checkbox"
                   checked={prefs.reduce}
                   onChange={(e) => update({ reduce: e.target.checked })}
                 />
+                Reduce motion
               </label>
             </div>
             <h2>Local data</h2>
@@ -577,7 +592,16 @@ function App() {
             key={page + "/" + id}
             className={page ? "content" : "workspace"}
           >
-            {page && <h1>{title}</h1>}
+            {page && (
+              <div className="line pageTitle">
+                <h1>{casePractice ? "Practice" : title}</h1>
+                {casePractice ? (
+                  <Back path="cases" title="Case studies" />
+                ) : (
+                  dashboardBack && <Back />
+                )}
+              </div>
+            )}
             {screen()}
           </main>
         </>

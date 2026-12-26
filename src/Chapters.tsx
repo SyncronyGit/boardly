@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   BookOpen,
   ChevronDown,
@@ -215,6 +215,18 @@ export function ChapterList({
   covered: Set<string>;
 }) {
   const [query, search] = useState<string | null>(null);
+  const searchButton = useRef<HTMLButtonElement>(null);
+  const hoverTimer = useRef<number>(undefined);
+  function clearPreview() {
+    clearTimeout(hoverTimer.current);
+    preview?.();
+  }
+  useEffect(() => {
+    return () => {
+      clearTimeout(hoverTimer.current);
+      preview?.();
+    };
+  }, [preview, current.book, query]);
   const active = !!query?.trim();
   const list = active ? findChapters(query!) : group(current);
   return (
@@ -249,7 +261,8 @@ export function ChapterList({
             </h1>
             <p className="subtitle">
               CBSE Class 10 ·{" "}
-              {group(current).reduce((n, c) => n + c.ids.length, 0)} questions
+              {group(current).reduce((n, c) => n + c.ids.length, 0)} total
+              questions
             </p>
           </div>
         ) : (
@@ -257,6 +270,8 @@ export function ChapterList({
         )}
         <button
           className="icon"
+          ref={searchButton}
+          aria-expanded={query !== null}
           aria-label={query === null ? "Search all chapters" : "Close search"}
           onClick={() => search(query === null ? "" : null)}
         >
@@ -273,14 +288,17 @@ export function ChapterList({
           value={query}
           onChange={(e) => search(e.target.value)}
           onKeyDown={(e) => {
-            if (e.key === "Escape") search(null);
+            if (e.key === "Escape") {
+              search(null);
+              searchButton.current?.focus();
+            }
           }}
         />
       ) : (
         !preview && <Selectors current={current} choose={browse} />
       )}
       {active && (
-        <small role="status" className="mb-3">
+        <small role="status" className="block">
           {list.length
             ? list.length + " matching chapter" + (list.length === 1 ? "" : "s")
             : "No matches. Try a chapter title or subject."}
@@ -301,21 +319,23 @@ export function ChapterList({
               key={c.id}
               className="chapterItem"
               onPointerEnter={(e) => {
-                if (e.pointerType === "mouse") preview?.(c);
+                if (preview && e.pointerType === "mouse")
+                  hoverTimer.current = window.setTimeout(() => preview(c), 100);
               }}
-              onPointerLeave={() => preview?.()}
+              onPointerLeave={clearPreview}
               onKeyDown={(e) => {
-                if (e.key === "Escape") preview?.();
+                if (e.key === "Escape") clearPreview();
               }}
             >
               {preview && (
                 <button
                   className="pin icon"
                   aria-label={"Preview " + c.title}
+                  title={"Select " + c.title + " for practice"}
                   aria-pressed={c.id === current.id}
                   onClick={() => {
                     choose(c);
-                    preview();
+                    clearPreview();
                     document
                       .querySelector(".canvas")
                       ?.scrollIntoView({ block: "nearest" });
@@ -333,9 +353,11 @@ export function ChapterList({
                 className="chapterRow"
                 onClick={() => choose(c)}
               >
-                <span className="thumb">
-                  <Icon size={32} />
-                </span>
+                {!preview && (
+                  <span className="thumb">
+                    <Icon size={26} />
+                  </span>
+                )}
                 <span className="chapterText">
                   <strong>{c.title}</strong>
                   <small>

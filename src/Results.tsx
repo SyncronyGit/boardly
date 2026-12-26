@@ -12,9 +12,8 @@ import {
   ExternalLink,
   RotateCcw,
 } from "lucide-react";
-import { motion } from "motion/react";
 import {
-  chatLink,
+  evaluationLink,
   makeCode,
   parseCode,
   promptFor,
@@ -23,7 +22,7 @@ import {
 } from "./engine";
 import { receive } from "./store";
 import { duration } from "./stats";
-import { Back, Bar, go } from "./ui";
+import { Bar, go, Modal } from "./ui";
 import type { Start } from "./Chapters";
 
 function PromptFile({ prompt }: { prompt: string }) {
@@ -81,40 +80,128 @@ export function ImportCode({
     }
   }
   return (
-    <div className="stack">
+    <form
+      className="stack"
+      onSubmit={(e) => {
+        e.preventDefault();
+        void load();
+      }}
+    >
       <label>
         Result code or return link
         <input
           value={input}
-          onChange={(e) => set(e.target.value)}
-          placeholder="Paste the B1 code here"
+          onChange={(e) => {
+            set(e.target.value);
+            fail("");
+          }}
+          placeholder="Paste a B1 code or link"
         />
       </label>
       {error && <p role="alert">{error}</p>}
-      <button
-        disabled={!input.trim()}
-        className="button primary self-start"
-        onClick={load}
-      >
+      <button disabled={!input.trim()} className="button primary self-start">
         Import marks
       </button>
-    </div>
+    </form>
   );
 }
+
+function PromptPreview({ prompt }: { prompt: string }) {
+  return (
+    <details>
+      <summary>Preview evaluation prompt</summary>
+      <small>Official marking schemes and diagrams aren’t included.</small>
+      <textarea
+        aria-label="Prompt"
+        readOnly
+        rows={7}
+        value={prompt}
+        onFocus={(e) => e.currentTarget.select()}
+      />
+    </details>
+  );
+}
+
+function EvaluationGuide({
+  prompt,
+  close,
+  onContinue,
+}: {
+  prompt: string;
+  close: () => void;
+  onContinue: () => void;
+}) {
+  const url = evaluationLink(prompt);
+  return (
+    <Modal title="How evaluation works" close={close}>
+      <div className="stack guide">
+        <ol>
+          <li>
+            <strong>
+              {url
+                ? "Check what you’re sharing"
+                : "Copy or download the prompt"}
+            </strong>
+            <p>
+              {url
+                ? "Check your questions and answers for personal details. Opening ChatGPT shares the prompt in a new tab."
+                : "This prompt is too long for a link. Check it for personal details, then paste it or attach the file in ChatGPT."}
+            </p>
+            <PromptPreview prompt={prompt} />
+            {!url && (
+              <div className="flex flex-wrap gap-2 mt-3">
+                <CopyText text={prompt} label="Copy prompt" />
+                <PromptFile prompt={prompt} />
+              </div>
+            )}
+          </li>
+          <li>
+            <strong>Send the prompt in ChatGPT</strong>
+            <p>
+              {url &&
+                "If the prompt is missing or cut off, copy it from Boardly. "}
+              Read the feedback and check the estimated marks.
+            </p>
+          </li>
+          <li>
+            <strong>Save your marks in Boardly</strong>
+            <p>
+              Use the return link in this browser or paste the B1 code here.
+              Only marks come back. Feedback stays in ChatGPT.
+            </p>
+          </li>
+        </ol>
+        <a
+          className="button primary"
+          href={url ?? "https://chatgpt.com/"}
+          target="_blank"
+          rel="noreferrer"
+          onClick={() => {
+            onContinue();
+            close();
+          }}
+        >
+          Open ChatGPT <ExternalLink />
+        </a>
+      </div>
+    </Modal>
+  );
+}
+
 function Batch({
   a,
   i,
   refresh,
+  showGuide,
 }: {
   a: Attempt;
   i: number;
+  showGuide?: (prompt: string) => void;
   refresh: () => Promise<void>;
 }) {
   const [values, set] = useState<Record<string, string>>({});
   const [error, fail] = useState("");
   const ids = a.batches[i];
-  const p = promptFor(a, i, location.href);
-  const url = chatLink(p);
   async function apply() {
     try {
       await receive(makeCode(a, i, values), true);
@@ -139,48 +226,43 @@ function Batch({
       </details>
     );
   }
+  const prompt = promptFor(a, i, location.href);
+  const url = evaluationLink(prompt);
   return (
-    <div className="stack batch">
-      <h3>
-        Batch {i + 1} of {a.batches.length} · {ids.join(", ")}
-      </h3>
-      <details>
-        <summary>Preview evaluation prompt</summary>
-        <textarea
-          aria-label="Prompt"
-          readOnly
-          rows={7}
-          value={p}
-          onFocus={(e) => e.currentTarget.select()}
-        />
-      </details>
-      <div className="flex gap-2 flex-wrap">
-        {url.length <= 5200 ? (
-          <a
-            className="button primary"
-            href={url}
-            target="_blank"
-            rel="noreferrer"
-          >
-            Evaluate with ChatGPT <ExternalLink />
-          </a>
-        ) : (
-          <p>
-            This prompt is long. Copy it or download it, then paste or attach it
-            in{" "}
-            <a
-              className="textLink"
-              href="https://chatgpt.com/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              ChatGPT
-            </a>
-            .
-          </p>
-        )}
-        <CopyText label="Copy prompt" text={p} />
-        <PromptFile prompt={p} />
+    <div className="batch">
+      {a.batches.length > 1 && (
+        <h3>
+          Batch {i + 1} of {a.batches.length} ·{" "}
+          {ids
+            .map((id) => "Q" + (a.items.findIndex((q) => q.id === id) + 1))
+            .join(", ")}
+        </h3>
+      )}
+      <PromptPreview prompt={prompt} />
+      {!url && (
+        <p>
+          This prompt is too long for a link. Copy it or download it first, then
+          paste it or attach the file in ChatGPT.
+        </p>
+      )}
+      <div className="evaluationActions">
+        <a
+          className="button primary"
+          href={url ?? "https://chatgpt.com/"}
+          target="_blank"
+          rel="noreferrer"
+          aria-haspopup={showGuide ? "dialog" : undefined}
+          onClick={(e) => {
+            if (showGuide) {
+              e.preventDefault();
+              showGuide(prompt);
+            }
+          }}
+        >
+          {url ? "Evaluate with ChatGPT" : "Open ChatGPT"} <ExternalLink />
+        </a>
+        <CopyText label="Copy prompt" text={prompt} />
+        <PromptFile prompt={prompt} />
       </div>
       <details>
         <summary>Enter marks manually</summary>
@@ -194,20 +276,25 @@ function Batch({
           {ids.map((id) => {
             const q = a.items.find((t) => t.id === id)!;
             return (
-              <label key={id}>
-                {id} · {q.text}
+              <div key={id} className="manualMark">
+                <strong>{q.text}</strong>
                 <Paper q={q} review />
-                <small>Out of {q.marks} · half marks allowed</small>
-                <input
-                  value={values[id] ?? ""}
-                  onChange={(e) => set({ ...values, [id]: e.target.value })}
-                  type="number"
-                  step=".5"
-                  required
-                  min="0"
-                  max={q.marks}
-                />
-              </label>
+                <label>
+                  Marks for Q{a.items.indexOf(q) + 1}
+                  <small className="block">
+                    Out of {q.marks} · half marks allowed
+                  </small>
+                  <input
+                    value={values[id] ?? ""}
+                    onChange={(e) => set({ ...values, [id]: e.target.value })}
+                    type="number"
+                    step=".5"
+                    required
+                    min="0"
+                    max={q.marks}
+                  />
+                </label>
+              </div>
             );
           })}
           {error && <p role="alert">{error}</p>}
@@ -223,46 +310,64 @@ export function Results({
   start,
   mark,
   saved,
+  evaluationIntroSeen,
+  onContinue,
 }: {
   a: Attempt;
+  evaluationIntroSeen: boolean;
+  onContinue: () => void;
   refresh: () => Promise<void>;
   start: Start;
   mark: (id: string) => void;
   saved: string[];
 }) {
+  const [guide, showGuide] = useState<string>();
   const { total, earned, pending, percent } = tally(a);
   const missed = a.items.filter((q) => a.scores[q.id]?.value < q.marks);
   return (
     <div className="stack">
-      <Back />
-      <div className="panel pad stack resultHead">
-        <small>{a.items[0].book} · Chapter practice</small>
-        <h2>{a.items[0].chapter}</h2>
-        <motion.div
-          className="score"
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-        >
-          {pending
-            ? earned + (earned === 1 ? " mark" : " marks") + " so far"
-            : earned + " / " + total + " · " + percent + "%"}
-        </motion.div>
-        <Bar value={percent} />
-        <p>
-          {duration(a.elapsed)} · {a.items.length} question
-          {a.items.length !== 1 ? "s" : ""} ·{" "}
-          {pending
-            ? pending + " awaiting marks"
-            : a.items.length - missed.length + " fully correct"}
-        </p>
-        <div className="flex flex-wrap gap-3">
-          {!pending && missed.length > 0 && (
-            <button
-              className="button primary"
-              onClick={() => start("Retry mistakes", missed)}
-            >
-              <RotateCcw /> Retry missed questions
-            </button>
+      <div className="panel stack resultHead">
+        <div className="chapterSummary">
+          <h2>{a.items[0].chapter}</h2>
+          <small>
+            {a.items[0].book} · {duration(a.elapsed)} · {a.items.length}{" "}
+            question{a.items.length !== 1 ? "s" : ""}
+          </small>
+        </div>
+        {!pending && (
+          <>
+            <div className="score">
+              {earned}
+              <span>
+                {" "}
+                / {total} · {percent}%
+              </span>
+            </div>
+            <Bar value={percent} />
+            <p>{a.items.length - missed.length} fully correct</p>
+          </>
+        )}
+        <div className="line flex-wrap resultActions">
+          {pending ? (
+            <div>
+              <strong>
+                {pending} {pending === 1 ? "answer" : "answers"} awaiting marks
+              </strong>
+              {pending < a.items.length && (
+                <small className="block">
+                  {earned} {earned === 1 ? "mark" : "marks"} so far
+                </small>
+              )}
+            </div>
+          ) : (
+            missed.length > 0 && (
+              <button
+                className="button primary"
+                onClick={() => start("Retry mistakes", missed)}
+              >
+                <RotateCcw /> Retry missed questions
+              </button>
+            )
           )}
           <button
             className="button ghost"
@@ -275,45 +380,44 @@ export function Results({
       {!!a.batches.length && !pending && (
         <details className="panel savedCodes">
           <summary>Written marks saved · Unverified practice</summary>
-          <p>
-            Detailed AI feedback stays in ChatGPT. Only scores are stored here.
-          </p>
+          <p>These are practice scores. Any AI feedback stays in ChatGPT.</p>
           {a.batches.map((_, i) => (
             <Batch key={i} a={a} i={i} refresh={refresh} />
           ))}
         </details>
       )}
       {!!pending && (
-        <section className="panel pad stack">
+        <section className="panel evaluation">
           <h2>Written evaluation</h2>
-          {!!pending && (
-            <>
-              <p>
-                AI marks are estimates. The official marking scheme and figures
-                stay out of the prompt. ChatGPT receives your answers,
-                questions, source details, attempt ID and return link. Remove
-                personal details before sharing. Prompts may appear in browser
-                history.
-              </p>
-              <p>
-                Press Send if needed, then open the return link in this browser.
-                Only marks return. If the prompt is cut off, copy it manually.
-              </p>
-            </>
-          )}
+          <p>
+            ChatGPT estimates marks from your questions and answers. The prompt
+            includes sources, an attempt ID and a return link. Check for
+            personal details first. The prompt may appear in browser history.
+          </p>
           {a.batches.map((_, i) => (
-            <Batch key={i} a={a} i={i} refresh={refresh} />
+            <Batch
+              key={i}
+              a={a}
+              i={i}
+              refresh={refresh}
+              showGuide={evaluationIntroSeen ? undefined : showGuide}
+            />
           ))}
-          {!!pending && (
-            <details>
-              <summary>Paste a result code</summary>
-              <ImportCode id={a.id} refresh={refresh} />
-            </details>
-          )}
+          <details>
+            <summary>Paste a result code</summary>
+            <ImportCode id={a.id} refresh={refresh} />
+          </details>
           <small>
-            AI-assisted and manual marks are unverified practice scores. Each
-            batch can be saved once.
+            Open the return link in this browser or paste the B1 code. AI and
+            manual marks are unverified and can only be saved once per batch.
           </small>
+          {guide && (
+            <EvaluationGuide
+              prompt={guide}
+              close={() => showGuide(undefined)}
+              onContinue={onContinue}
+            />
+          )}
         </section>
       )}
       <h2>Answer review</h2>
@@ -341,7 +445,7 @@ export function Results({
                   a.scores[q.id].value +
                   " / " +
                   q.marks
-                : "" + q.marks + " marks"}
+                : "Pending · " + q.marks + (q.marks === 1 ? " mark" : " marks")}
             </strong>
             <button
               className="icon"
@@ -357,7 +461,6 @@ export function Results({
             <CaseSheet q={q} draft={a.cases?.[q.id]} />
           ) : (
             <>
-              {" "}
               <PrintedQuestion q={q} review />
               <p className="answer">
                 {a.answers[q.id]?.trim() || "Unanswered"}
@@ -368,9 +471,6 @@ export function Results({
           <Paper q={q} review />
         </article>
       ))}
-      <small>
-        Chapter practice · {a.items[0].book} · {a.items[0].chapter}
-      </small>
     </div>
   );
 }

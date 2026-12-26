@@ -37,7 +37,7 @@ export function Cases({ covered }: { covered: Set<string> }) {
                     <span className="flex-1">
                       <small className="block">{subtitle(c)}</small>
                       <strong>{c.title}</strong>
-                      <Bar value={done / c.caseIds.length} />
+                      <Bar value={(100 * done) / c.caseIds.length} />
                     </span>
                     <small>
                       {done} / {c.caseIds.length} done
@@ -115,14 +115,16 @@ export function CaseSheet({
               <p>{text}</p>
             )}
             {edit ? (
-              <textarea
-                aria-label={"Answer " + label}
-                placeholder={"Answer " + label + "…"}
-                rows={marks + 2}
-                value={part[key]}
-                disabled={disabled}
-                onChange={(e) => change({ [key]: e.target.value })}
-              />
+              <label className="answerField">
+                Your answer
+                <textarea
+                  aria-label={"Your answer " + label}
+                  rows={marks + 2}
+                  value={part[key]}
+                  disabled={disabled}
+                  onChange={(e) => change({ [key]: e.target.value })}
+                />
+              </label>
             ) : (
               <p className="answer">{part[key].trim() || "Unanswered"}</p>
             )}
