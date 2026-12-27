@@ -44,7 +44,7 @@ AI scoring is an estimate. The prompt omits the marking scheme and diagrams. Aft
 
 The first time you choose **Evaluate with ChatGPT**, Boardly explains what is shared and how to save marks. Choose **Open ChatGPT** to continue. Boardly remembers this choice in this browser. Closing the guide keeps it available for next time.
 
-Read the feedback in ChatGPT. Open its return link in the same browser profile on the same device, or paste the B1 code in Progress. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
+Boardly asks ChatGPT to give the B1 code first, include a return link and offer to explain the marks. Paste each code into its matching batch on the results page or use Progress. You can also open the return link in the same browser profile on the same device. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
 
 No account is needed for Boardly. Browser storage is local to this origin. Clearing it removes your history. Settings exports a private JSON record for reading. The prototype does not restore backups. No analytics or paid services are configured.
 

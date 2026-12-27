@@ -140,7 +140,7 @@ try {
     const evaluate = p.getByRole("link", { name: "Evaluate with ChatGPT" });
     const guide = p.getByRole("dialog", { name: "How evaluation works" });
     await evaluate.click();
-    await guide.getByText(/B1 code/).waitFor();
+    await guide.getByText(/paste the B1 code here/).waitFor();
     await check(p, "evaluationGuide");
     assert.equal(opened.length, 0);
     await p.keyboard.press("Escape");
@@ -440,6 +440,43 @@ try {
       "100%",
     );
     await ctx.close();
+
+    const multi = await browser.newPage({ viewport: { width, height: 915 } });
+    multi.setDefaultTimeout(8000);
+    await multi.goto(root);
+    const press = (name) =>
+      multi.getByRole("button", { name, exact: true }).click();
+    await press("Quick quiz");
+    await multi.locator("textarea").first().fill("Long answer ".repeat(500));
+    await press("Next");
+    await multi.locator("textarea").first().fill("Second answer");
+    await press("Next");
+    await press("Submit");
+    await press("Submit answers");
+    await multi.getByText("Paste B1 code for batch 1").click();
+    await multi.getByText("Paste B1 code for batch 2").click();
+    const batches = multi.locator(".batch");
+    const codes = (
+      await batches
+        .locator("textarea")
+        .evaluateAll((nodes) => nodes.map((node) => node.value))
+    ).map((prompt) => prompt.match(/^B1\..+$/m)[0].replaceAll("SCORE", "1"));
+    const first = batches.first();
+    const second = batches.last();
+    await first.getByRole("textbox").fill(codes[1]);
+    await first.getByText("Import marks").click();
+    assert.match(
+      await first.getByRole("alert").innerText(),
+      /This code is for batch 2/,
+    );
+    await first.getByRole("textbox").fill(codes[0]);
+    await second.getByRole("textbox").fill(codes[1]);
+    await second.getByText("Import marks").click();
+    await multi.getByText(/Batch 2 · AI-assisted · Saved/).waitFor();
+    assert.equal(await first.getByRole("textbox").inputValue(), codes[0]);
+    await first.getByText("Import marks").click();
+    await multi.getByText(/Written marks saved/).waitFor();
+    await multi.close();
     console.log("Passed practice, persistence, import and review at", width);
   }
   assert.deepEqual(errors, []);

@@ -38,6 +38,12 @@ const draft = newAttempt("Test", items);
 draft.answers = { a: "B", b: "Rocks & rivers", c: "Test #2" };
 const a = submit(draft, base);
 const code = makeCode(a, 0, { b: "1.5", c: "3" });
+test("evaluation puts the B1 code first and defers feedback", () => {
+  const prompt = promptFor(a, 0, base);
+  assert.match(prompt, /B1 code on the first line as plain text/);
+  assert.match(prompt, /Would you like the reasoning behind these marks\?/);
+  assert.match(prompt, /Only if the student asks, explain/);
+});
 test("round trip keeps IDs, subpath, partial credit and objective score", () => {
   for (const root of [
     base,

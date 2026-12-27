@@ -59,17 +59,24 @@ function CopyText({ text, label }: { text: string; label: string }) {
 }
 export function ImportCode({
   id,
+  batchIndex,
   refresh,
 }: {
   id?: string;
+  batchIndex?: number;
   refresh: () => Promise<void>;
 }) {
   const [input, set] = useState("");
   const [error, fail] = useState("");
   async function load() {
     try {
-      if (id && parseCode(input).id !== id)
+      const parsed = parseCode(input);
+      if (id && parsed.id !== id)
         throw Error("The code belongs to a different attempt.");
+      if (batchIndex !== undefined && parsed.index !== batchIndex)
+        throw Error(
+          `This code is for batch ${parsed.index + 1}. Paste the code for batch ${batchIndex + 1} here.`,
+        );
       const saved = await receive(input);
       await refresh();
       go("results/" + saved.id);
@@ -89,6 +96,7 @@ export function ImportCode({
     >
       <label>
         Result code or return link
+        {batchIndex !== undefined && ` for batch ${batchIndex + 1}`}
         <input
           value={input}
           onChange={(e) => {
@@ -265,6 +273,14 @@ function Batch({
         <PromptFile prompt={prompt} />
       </div>
       <details>
+        <summary>
+          {a.batches.length > 1
+            ? `Paste B1 code for batch ${i + 1}`
+            : "Paste a result code"}
+        </summary>
+        <ImportCode id={a.id} batchIndex={i} refresh={refresh} />
+      </details>
+      <details>
         <summary>Enter marks manually</summary>
         <form
           className="stack"
@@ -403,10 +419,6 @@ export function Results({
               showGuide={evaluationIntroSeen ? undefined : showGuide}
             />
           ))}
-          <details>
-            <summary>Paste a result code</summary>
-            <ImportCode id={a.id} refresh={refresh} />
-          </details>
           <small>
             Open the return link in this browser or paste the B1 code. AI and
             manual marks are unverified and can only be saved once per batch.
