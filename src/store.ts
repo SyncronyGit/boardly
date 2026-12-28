@@ -11,6 +11,7 @@ const db = openDB<BoardDB>("boardly-0", 1, {
 });
 const boardIds = new Set(chapters.flatMap((c) => c.ids));
 function active(a: Attempt) {
+  if (a.activity === "mock") return true;
   return (
     a.items.length > 0 && a.items.every((q) => q.source && boardIds.has(q.id))
   );
@@ -43,4 +44,37 @@ export async function receive(code: string, manual = false) {
 }
 export async function clearData() {
   await (await db).clear("attempts");
+}
+
+// Add only missing IDs, including archived attempts. Never replace a live draft.
+export async function restore(attempts: Attempt[], prefs: string) {
+  const key = "boardly-prefs";
+  const old = localStorage.getItem(key);
+  const tx = (await db).transaction("attempts", "readwrite");
+  let count = 0,
+    changed = false;
+  try {
+    const keys = new Set(await tx.store.getAllKeys());
+    for (const a of attempts) {
+      if (keys.has(a.id)) continue;
+      await tx.store.add(a);
+      count++;
+    }
+    localStorage.setItem(key, prefs);
+    changed = true;
+    await tx.done;
+    return count;
+  } catch (error) {
+    try {
+      tx.abort();
+    } catch {
+      /* A failed request already aborted the transaction. */
+    }
+    await tx.done.catch(() => {});
+    if (changed) {
+      if (old === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, old);
+    }
+    throw error;
+  }
 }

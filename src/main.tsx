@@ -1,3 +1,6 @@
+import { Restore } from "./Restore";
+import { defaults } from "./backup";
+import { Revision, revisionTitle } from "./Revision";
 import { Cases, MapsLink } from "./Cases";
 declare const __VERSION__: string;
 import { useEffect, useState } from "react";
@@ -21,6 +24,7 @@ import {
   Sun,
   Zap,
   Dumbbell,
+  NotebookPen,
 } from "lucide-react";
 import { Dashboard } from "./Dashboard";
 import { Bookmarks, Subjects, type Start } from "./Chapters";
@@ -53,21 +57,13 @@ const nav = [
   ["", "Dashboard", LayoutDashboard],
   ["subjects", "Subjects", BookOpen],
   ["practice", "Practice", Dumbbell],
+  ["revision", "Revision", NotebookPen],
   ["cases", "Case studies", BookText],
   ["bookmarks", "Bookmarks", Bookmark],
   ["progress", "Progress", ChartNoAxesColumn],
   ["settings", "Settings", Settings],
   ["help", "Help & info", CircleHelp],
 ] as const;
-const defaults = {
-  goal: 10,
-  chapterId: "G1",
-  saved: [] as string[],
-  theme: "System",
-  font: 16,
-  reduce: false,
-  evaluationIntroSeen: false,
-};
 function read() {
   try {
     return {
@@ -97,6 +93,7 @@ function App() {
   const current = attempts?.find((a) => a.id === id);
   const isStudy = page === "study" && current && !current.submitted;
   const title =
+    (page === "revision" && revisionTitle(id)) ||
     nav.find(([p]) => page === p)?.[1] ||
     (
       {
@@ -109,7 +106,7 @@ function App() {
     )[page] ||
     "Dashboard";
   const dashboardBack =
-    ["chapter", "extra", "xp"].includes(page) ||
+    ["chapter", "extra", "xp", "revision"].includes(page) ||
     (["study", "results"].includes(page) && !!current?.submitted);
   const refresh = async () => load(await all());
   function update(p: Partial<typeof prefs>) {
@@ -173,12 +170,12 @@ function App() {
         .finally(() => wait(false));
     }
   }, [hash]);
-  const start: Start = async (name, items, mode, minutes) => {
+  const start: Start = async (name, items, mode, minutes, activity) => {
     if (starting) return;
     lock(true);
     try {
-      const a = newAttempt(name, items, mode, minutes);
-      update({ chapterId: items[0].chapterId });
+      const a = newAttempt(name, items, mode, minutes, activity);
+      if (!activity) update({ chapterId: items[0].chapterId });
       await save(a);
       await refresh();
       go("study/" + a.id);
@@ -221,6 +218,22 @@ function App() {
         </p>
       );
     switch (page) {
+      case "revision":
+        return (
+          <Revision
+            page={id}
+            attempts={attempts}
+            start={start}
+            subject={currentChapter.subject}
+            notes={prefs.notes}
+            saveNote={(key, value) => {
+              const notes = { ...prefs.notes };
+              if (value) notes[key] = value;
+              else delete notes[key];
+              update({ notes });
+            }}
+          />
+        );
       case "cases":
         if (!casePractice) return <Cases covered={today.covered} />;
         return (
@@ -325,10 +338,10 @@ function App() {
             </div>
             <h2>Local data</h2>
             <p>
-              Drafts, marks and bookmarks live in this browser. Clearing site
-              data removes them. Only active questions count toward progress.
-              Your download includes written answers and archived attempts from
-              earlier versions. Keep it private.
+              Drafts, marks, notes and bookmarks live in this browser. Clearing
+              site data removes them. Only active questions count toward
+              progress. Your download includes written answers and archived
+              attempts from earlier versions. Keep it private.
             </p>
             <div className="flex gap-3 flex-wrap">
               <button
@@ -339,7 +352,13 @@ function App() {
                     link.download = "boardly-progress.json";
                     link.href = URL.createObjectURL(
                       new Blob(
-                        [JSON.stringify({ attempts: await all(true), prefs })],
+                        [
+                          JSON.stringify({
+                            version: 1,
+                            attempts: await all(true),
+                            prefs,
+                          }),
+                        ],
                         { type: "application/json" },
                       ),
                     );
@@ -352,6 +371,7 @@ function App() {
               >
                 Export progress
               </button>
+              <Restore read={read} set={set} refresh={refresh} />
               <button className="button ghost" onClick={() => reset(true)}>
                 Clear local data
               </button>
@@ -359,7 +379,7 @@ function App() {
             {confirm && (
               <Modal title="Clear all Boardly data?" close={() => reset(false)}>
                 <p>
-                  All attempts, scores, bookmarks and preferences in this
+                  All attempts, scores, notes, bookmarks and preferences in this
                   browser will be permanently deleted.
                 </p>
                 <button
@@ -595,7 +615,9 @@ function App() {
             {page && (
               <div className="line pageTitle">
                 <h1>{casePractice ? "Practice" : title}</h1>
-                {casePractice ? (
+                {page === "revision" && id ? (
+                  <Back path="revision" title="Revision" />
+                ) : casePractice ? (
                   <Back path="cases" title="Case studies" />
                 ) : (
                   dashboardBack && <Back />

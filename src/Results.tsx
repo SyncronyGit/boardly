@@ -337,6 +337,7 @@ export function Results({
   mark: (id: string) => void;
   saved: string[];
 }) {
+  const mock = a.activity === "mock";
   const [guide, showGuide] = useState<string>();
   const { total, earned, pending, percent } = tally(a);
   const missed = a.items.filter((q) => a.scores[q.id]?.value < q.marks);
@@ -344,10 +345,11 @@ export function Results({
     <div className="stack">
       <div className="panel stack resultHead">
         <div className="chapterSummary">
-          <h2>{a.items[0].chapter}</h2>
+          <h2>{a.activity ? a.name : a.items[0].chapter}</h2>
           <small>
-            {a.items[0].book} · {duration(a.elapsed)} · {a.items.length}{" "}
-            question{a.items.length !== 1 ? "s" : ""}
+            {a.activity ? a.mode : a.items[0].book} · {duration(a.elapsed)} ·{" "}
+            {a.items.length} {mock ? "response" : "question"}
+            {a.items.length !== 1 ? "s" : ""}
           </small>
         </div>
         {!pending && (
@@ -376,10 +378,19 @@ export function Results({
               )}
             </div>
           ) : (
+            !mock &&
             missed.length > 0 && (
               <button
                 className="button primary"
-                onClick={() => start("Retry mistakes", missed)}
+                onClick={() =>
+                  start(
+                    "Retry mistakes",
+                    missed,
+                    "Practice",
+                    0,
+                    a.activity ? "revision" : undefined,
+                  )
+                }
               >
                 <RotateCcw /> Retry missed questions
               </button>
@@ -387,13 +398,33 @@ export function Results({
           )}
           <button
             className="button ghost"
-            onClick={() => start(a.name, a.items, a.mode, a.limit / 60)}
+            onClick={() =>
+              start(
+                a.activity === "daily" ? "Daily quiz retry" : a.name,
+                a.items,
+                a.mode,
+                a.limit / 60,
+                a.activity === "daily" ? "revision" : a.activity,
+              )
+            }
           >
             Retry set <ArrowRight />
           </button>
         </div>
       </div>
-      {!!a.batches.length && !pending && (
+      {mock && (
+        <p>
+          Compare your work with the CBSE marking scheme below. Save each mark
+          once, using half marks if needed. Manual scores are unverified and
+          separate from chapter progress.
+        </p>
+      )}
+      {!mock && !!missed.length && (
+        <a className="textLink self-start" href="#/revision/notebook">
+          Open mistake notebook
+        </a>
+      )}
+      {!mock && !!a.batches.length && !pending && (
         <details className="panel savedCodes">
           <summary>Written marks saved · Unverified practice</summary>
           <p>These are practice scores. Any AI feedback stays in ChatGPT.</p>
@@ -402,7 +433,7 @@ export function Results({
           ))}
         </details>
       )}
-      {!!pending && (
+      {!mock && !!pending && (
         <section className="panel evaluation">
           <h2>Written evaluation</h2>
           <p>
@@ -437,7 +468,14 @@ export function Results({
         <article className="panel pad review" key={q.id}>
           <div className="line">
             <small className="mr-auto">
-              Q{i + 1} · {q.id}
+              {mock ? (
+                q.book
+              ) : (
+                <>
+                  {a.activity && <span className="block">{q.chapter}</span>}Q
+                  {i + 1} · {q.id}
+                </>
+              )}
             </small>{" "}
             <strong className="line">
               {!a.scores[q.id] ? (
@@ -459,14 +497,16 @@ export function Results({
                   q.marks
                 : "Pending · " + q.marks + (q.marks === 1 ? " mark" : " marks")}
             </strong>
-            <button
-              className="icon"
-              aria-label="Bookmark"
-              aria-pressed={saved.includes(q.id)}
-              onClick={() => mark(q.id)}
-            >
-              <Bookmark size={20} />
-            </button>
+            {!mock && (
+              <button
+                className="icon"
+                aria-label="Bookmark"
+                aria-pressed={saved.includes(q.id)}
+                onClick={() => mark(q.id)}
+              >
+                <Bookmark size={20} />
+              </button>
+            )}
           </div>
           {q.context && <blockquote>{q.context}</blockquote>}
           {q.parts ? (
@@ -481,8 +521,54 @@ export function Results({
           )}
 
           <Paper q={q} review />
+          {mock && !a.scores[q.id] && (
+            <MockMark a={a} index={i} refresh={refresh} />
+          )}
         </article>
       ))}
     </div>
+  );
+}
+
+function MockMark({
+  a,
+  index,
+  refresh,
+}: {
+  a: Attempt;
+  index: number;
+  refresh: () => Promise<void>;
+}) {
+  const q = a.items[index];
+  const [error, fail] = useState("");
+  return (
+    <form
+      className="line flex-wrap"
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const value = String(new FormData(e.currentTarget).get("marks"));
+        try {
+          const batch = a.batches.findIndex((ids) => ids[0] === q.id);
+          await receive(makeCode(a, batch, { [q.id]: value }), true);
+          await refresh();
+        } catch (err) {
+          fail((err as Error).message);
+        }
+      }}
+    >
+      <label>
+        Marks out of {q.marks}
+        <input
+          type="number"
+          name="marks"
+          required
+          min={0}
+          max={q.marks}
+          step={0.5}
+        />
+      </label>
+      <button className="button ghost self-end">Save mark</button>
+      {error && <p role="alert">{error}</p>}
+    </form>
   );
 }

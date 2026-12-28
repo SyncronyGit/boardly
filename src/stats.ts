@@ -21,6 +21,7 @@ export function details(attempts: Attempt[]) {
   // Credit each question on its earliest submission, regardless of storage order.
   for (const a of [...done].sort((a, b) => a.submitted! - b.submitted!)) {
     const key = day(a.submitted!);
+    if (a.activity === "mock") continue;
     for (const q of a.items) {
       if (answered(a, q)) {
         if (!covered.has(q.id)) {
