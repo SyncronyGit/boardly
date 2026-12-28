@@ -32,7 +32,18 @@ export function Study({
   mark: (id: string) => void;
   refresh: () => Promise<void>;
 }) {
-  const [a, set] = useState(attempt);
+  const mock = attempt.activity === "mock";
+  const elapsedTime = () =>
+    Math.min(
+      attempt.limit,
+      Math.max(
+        attempt.elapsed,
+        Math.floor((Date.now() - attempt.created) / 1000),
+      ),
+    );
+  const [a, set] = useState(() =>
+    mock ? { ...attempt, elapsed: elapsedTime() } : attempt,
+  );
   const [pause, paused] = useState(false);
   const [confirm, ask] = useState(false);
   const [full, fullscreen] = useState(false);
@@ -40,6 +51,7 @@ export function Study({
   const [error, fail] = useState("");
   const latest = useRef(a);
   const busy = useRef(false);
+  const saveSequence = useRef(0);
   const field = useRef<HTMLTextAreaElement>(null);
   const q = a.items[a.index];
   const count = a.items.filter((t) => answered(a, t)).length;
@@ -52,21 +64,31 @@ export function Study({
   const expired = !!a.limit && a.elapsed >= a.limit;
   function update(patch: Partial<Attempt>) {
     if (busy.current) return;
+    if (mock && elapsedTime() >= attempt.limit)
+      patch = { elapsed: attempt.limit };
     const next = { ...latest.current, ...patch };
     set(next);
     latest.current = next;
+    if (mock && patch.elapsed !== undefined) return; // The deadline survives reloads via created.
+    const sequence = ++saveSequence.current;
     report("Saving…");
     save(next)
       .then(() => {
-        if (latest.current === next) report("Saved");
+        if (saveSequence.current === sequence) report("Saved");
       })
-      .catch(() => report("Save failed. Keep this tab open."));
+      .catch(() => {
+        if (saveSequence.current === sequence)
+          report("Save failed. Keep this tab open.");
+      });
   }
   async function finish() {
     if (busy.current) return;
     busy.current = true;
     try {
-      const result = submit(latest.current, location.href);
+      const result = submit(
+        mock ? { ...latest.current, elapsed: elapsedTime() } : latest.current,
+        location.href,
+      );
       await save(result);
       if (document.fullscreenElement)
         await document.exitFullscreen().catch(() => {});
@@ -90,7 +112,9 @@ export function Study({
     const initial = latest.current.elapsed,
       start = Date.now();
     const interval = setInterval(() => {
-      const elapsed = initial + Math.floor((Date.now() - start) / 1000);
+      const elapsed = mock
+        ? elapsedTime()
+        : initial + Math.floor((Date.now() - start) / 1000);
       if (elapsed !== latest.current.elapsed)
         update({ elapsed: a.limit ? Math.min(a.limit, elapsed) : elapsed });
     }, 500);
@@ -135,18 +159,22 @@ export function Study({
         <button className="icon" aria-label="Save and exit" onClick={leave}>
           <X />
         </button>
-        <h1 className="studytitle">{a.items[0].chapter}</h1>
+        <h1 className="studytitle">
+          {a.activity ? a.name : a.items[0].chapter}
+        </h1>
         <span className="clock">
           <Clock size={18} />
           {duration(a.limit ? a.limit - a.elapsed : a.elapsed)}
         </span>
-        <button
-          className="icon"
-          onClick={() => paused(true)}
-          aria-label="Pause"
-        >
-          <Pause size={20} />
-        </button>
+        {!mock && (
+          <button
+            className="icon"
+            onClick={() => paused(true)}
+            aria-label="Pause"
+          >
+            <Pause size={20} />
+          </button>
+        )}
         {document.fullscreenEnabled && (
           <button
             className="icon"
@@ -165,7 +193,7 @@ export function Study({
       <Bar value={(count / a.items.length) * 100} />
       <div className="line flex-wrap">
         <strong>
-          Question {a.index + 1} of {a.items.length}
+          {mock ? "Response" : "Question"} {a.index + 1} of {a.items.length}
         </strong>
         <small>
           {a.mode} · {count} answered · {status}
@@ -176,6 +204,11 @@ export function Study({
         <div className="questionMeta">
           <div className="line">
             <span className="flex-1">
+              {a.activity && !mock && (
+                <small className="block">
+                  {q.subject} · {q.chapter}
+                </small>
+              )}
               {q.book} · {q.marks} mark{q.marks !== 1 ? "s" : ""}
               {q.challenge && q.source.kind !== "original" && (
                 <small className="block">Boardly challenge</small>
@@ -189,14 +222,16 @@ export function Study({
             >
               <Flag size={20} />
             </button>
-            <button
-              aria-label="Bookmark"
-              aria-pressed={saved.includes(q.id)}
-              className="icon"
-              onClick={() => mark(q.id)}
-            >
-              <Bookmark size={20} />
-            </button>
+            {!mock && (
+              <button
+                aria-label="Bookmark"
+                aria-pressed={saved.includes(q.id)}
+                className="icon"
+                onClick={() => mark(q.id)}
+              >
+                <Bookmark size={20} />
+              </button>
+            )}
           </div>
           <Paper q={q} />
         </div>
@@ -216,6 +251,12 @@ export function Study({
         ) : (
           <>
             <PrintedQuestion q={q} />
+            {mock && (
+              <p>
+                Use the linked paper above. Label each part and any option you
+                chose. For work on paper, type “On paper”.
+              </p>
+            )}
             {q.options ? (
               <div className="choices">
                 {q.options.map((o, i) => (
@@ -332,7 +373,7 @@ export function Study({
       <div className="line">
         <small className="shortcuts">Alt + ← / → to navigate</small>
         <button className="textLink" onClick={() => ask(true)}>
-          Finish practice
+          {mock ? "Finish exam" : "Finish practice"}
         </button>
       </div>
       {pause && !expired && (

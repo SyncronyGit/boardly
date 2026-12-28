@@ -73,6 +73,7 @@ export type Attempt = {
   name: string;
   items: Question[];
   mode: "Practice" | "Exam";
+  activity?: "daily" | "revision" | "mock";
   answers: Record<string, string>;
   cases?: Record<string, CaseDraft>;
   flags: string[];
@@ -90,12 +91,17 @@ export function newAttempt(
   items: Question[],
   mode: Attempt["mode"] = "Practice",
   minutes = 0,
+  activity?: Attempt["activity"],
 ): Attempt {
-  if (!items.length || items.some((q) => q.chapterId !== items[0].chapterId))
+  if (
+    !items.length ||
+    (!activity && items.some((q) => q.chapterId !== items[0].chapterId))
+  )
     throw Error("Select one chapter per attempt.");
   return {
     id: crypto.randomUUID(),
     name,
+    ...(activity && { activity }),
     items,
     mode,
     answers: {},
@@ -127,7 +133,7 @@ export function submit(a: Attempt, base: string) {
       };
     } else {
       const prev = result.batches.at(-1);
-      if (prev && prev.length < 3) {
+      if (a.activity !== "mock" && prev && prev.length < 3) {
         prev.push(q.id);
         if (evaluationLink(promptFor(result, result.batches.length - 1, base)))
           continue;
@@ -161,6 +167,11 @@ export function promptFor(a: Attempt, i: number, base: string) {
     const q = a.items.find((q) => q.id === id)!;
     return {
       id,
+      ...(a.activity && {
+        subject: q.subject,
+        book: q.book,
+        chapter: q.chapter,
+      }),
       question: q.text,
       passage: q.passage,
       parts: q.parts,
@@ -182,7 +193,9 @@ export function promptFor(a: Attempt, i: number, base: string) {
   url.search = "";
   url.hash = "/results?code=" + code;
   return [
-    `Act as a fair CBSE Class 10 ${a.items[0].subject} examiner. Book or section: ${a.items[0].book}. Chapter: ${a.items[0].chapter}. Attempt ` +
+    (a.activity
+      ? "Act as a fair CBSE Class 10 examiner. Use each question’s subject and chapter. Attempt "
+      : `Act as a fair CBSE Class 10 ${a.items[0].subject} examiner. Book or section: ${a.items[0].book}. Chapter: ${a.items[0].chapter}. Attempt `) +
       a.id +
       ", batch " +
       (i + 1) +
@@ -214,6 +227,8 @@ export function importMarks(
   via: "Manual" | "AI-assisted" = "AI-assisted",
 ) {
   const { id, index, pairs } = parseCode(code);
+  if (a.activity === "mock" && via !== "Manual")
+    throw Error("Use the marking scheme to mark mock exams.");
   const batch = a.batches[index];
   if (!a.submitted || id !== a.id || !batch || batch.length !== pairs.length)
     throw Error("The attempt or number of questions does not match.");

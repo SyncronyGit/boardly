@@ -17,14 +17,14 @@ export function Progress({
   const s = details(attempts);
   const scores = new Map<string, { earned: number; maximum: number }>();
   for (const a of s.done) {
-    if (tally(a).pending) continue;
-    const id = a.items[0].chapterId;
-    const marks = scores.get(id) ?? { earned: 0, maximum: 0 };
+    if (a.activity === "mock" || tally(a).pending) continue;
     for (const q of a.items) {
+      const id = q.chapterId;
+      const marks = scores.get(id) ?? { earned: 0, maximum: 0 };
       marks.earned += a.scores[q.id].value;
       marks.maximum += q.marks;
+      scores.set(id, marks);
     }
-    scores.set(id, marks);
   }
   const data = chapters.flatMap((c) => {
     const marks = scores.get(c.id);
@@ -54,8 +54,11 @@ export function Progress({
         <small>
           Totals include optional extras. Each new question answered earns 10 XP
           once. Every 100 XP adds a level. Score includes fully marked sets,
-          including unverified marks.
+          including unverified marks. Mock exams appear only in history.
         </small>
+        <a className="textLink self-start" href="#/revision/heatmap">
+          Chapter heatmap
+        </a>
         {data.length > 0 && (
           <details>
             <summary>Marks by chapter</summary>
@@ -98,9 +101,9 @@ export function Progress({
                 key={a.id}
               >
                 <div className="chapterText">
-                  <strong>{a.items[0].chapter}</strong>
+                  <strong>{a.activity ? a.name : a.items[0].chapter}</strong>
                   <small>
-                    {a.items[0].book} ·{" "}
+                    {a.activity ? a.mode : a.items[0].book} ·{" "}
                     {new Date(a.submitted || a.created).toLocaleString()} ·{" "}
                     {duration(a.elapsed)}
                   </small>

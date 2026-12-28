@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Maximize2,
   PenLine,
+  NotebookPen,
   Pencil,
   Shuffle,
   Zap,
@@ -287,7 +288,7 @@ export function Dashboard({
   const stats = details(attempts);
   const total = current.regularCount + (extra ? current.extraCount : 0);
   const resume = attempts.find(
-    (a) => !a.submitted && a.items[0].chapterId === current.id,
+    (a) => !a.activity && !a.submitted && a.items[0].chapterId === current.id,
   );
   const pending = stats.done.find((a) => tally(a).pending);
   const [loading, busy] = useState(false);
@@ -319,9 +320,13 @@ export function Dashboard({
       // Give less recently answered questions priority within this chapter.
       const lastSeen = new Map<string, number>();
       for (const a of stats.done) {
-        if (a.items[0].chapterId !== current.id) continue;
+        if (a.activity === "mock") continue;
         for (const q of a.items)
-          if (a.answers[q.id]?.trim() && !lastSeen.has(q.id))
+          if (
+            q.chapterId === current.id &&
+            a.answers[q.id]?.trim() &&
+            !lastSeen.has(q.id)
+          )
             lastSeen.set(q.id, a.submitted!);
       }
       const order = all
@@ -426,7 +431,8 @@ export function Dashboard({
         )}
         {pending && (
           <a href={"#/results/" + pending.id} className="notice">
-            <ClipboardCheck /> Finish marking · {pending.items[0].chapter}
+            <ClipboardCheck /> Finish marking ·{" "}
+            {pending.activity ? pending.name : pending.items[0].chapter}
             <ChevronRight className="ml-auto" />
           </a>
         )}
@@ -434,6 +440,12 @@ export function Dashboard({
           <Goal stats={stats} goal={goal} setGoal={setGoal} />
           <section className="panel quick">
             <h2>Quick practice</h2>
+            <a href="#/revision">
+              <span>
+                <NotebookPen size={19} />
+              </span>
+              Revision <ChevronRight />
+            </a>
             <a href="#/cases">
               <span>
                 <BookOpen size={19} />

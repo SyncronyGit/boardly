@@ -38,6 +38,17 @@ A separately offered alternative or literature subquestion counts as one item. S
 - Submitted answers count towards the daily goal. Only the first answer to a distinct question earns XP. Scores do not grant rewards.
 - Review the answer or linked marking scheme where available and retry missed questions or the whole set. Earlier saved attempts stay archived. Selected archived questions have fresh IDs for new attempts. Settings exports the saved archive along with current progress.
 
+## Revision
+
+Open **Revision** from Quick practice or the study menu.
+
+- **Daily quiz** starts with one question per subject. Later sets mix due reviews, weaker chapters and past successes. Reopen the same set throughout the local day.
+- **Smart revision** schedules missed and partial answers for the next day. Full scores move reviews forward by 3, 7 and 14 days. A fourth consecutive full score clears the question. Pending retries wait for marking.
+- **Mistake notebook** keeps the most recent missed answer, including corrected questions. Search by chapter, question or personal note. Review explanations or use the linked marking scheme where available.
+- **Chapter heatmap** uses the latest marked response per question, including unverified scores. Switch to the chapter list for exact marks. Progress still reports historical scores across fully marked sets.
+- **Mock board exams** pair five complete CBSE 2025–26 sample papers with timed answer sheets. Use the linked PDF for questions and internal choices. The clock continues across exits and reloads. Use the official scheme to enter marks manually after submission. Mock scores appear in history and stay separate from chapter progress, goals and XP.
+- **Formula sheets** support chapter and keyword search in Mathematics and Science.
+
 ## Written answers
 
 AI scoring is an estimate. The prompt omits the marking scheme and diagrams. After submission, preview each batch and choose **Evaluate with ChatGPT** or enter marks locally. The outgoing URL may be stored in browser history. Remove personal details from your answers. ChatGPT may require sign-in, limit usage or ignore the URL prompt. If needed, copy the prompt or download it and send it yourself.
@@ -46,7 +57,7 @@ The first time you choose **Evaluate with ChatGPT**, Boardly explains what is sh
 
 Boardly asks ChatGPT to give the B1 code first, include a return link and offer to explain the marks. Paste each code into its matching batch on the results page or use Progress. You can also open the return link in the same browser profile on the same device. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
 
-No account is needed for Boardly. Browser storage is local to this origin. Clearing it removes your history. Settings exports a private JSON record for reading. The prototype does not restore backups. No analytics or paid services are configured.
+No account is needed for Boardly. Browser storage is local to this origin. Clearing it removes your history. Use **Settings → Export progress** to save a private JSON backup. **Restore progress** previews the file before merging missing attempts, bookmarks and notes. Existing records and preferences take priority. Archived attempts stay in the export. Keep backups private because they include answers and personal notes. No analytics or paid services are configured.
 
 ## Development
 
@@ -60,7 +71,7 @@ npm run build
 npm run preview
 ```
 
-The default base is /boardly/. Set VITE_BASE=/ for a root deployment. Navigation uses URL fragments. With the dev server running, run npm run test:browser with CHROME set to your Chromium executable. BOARDLY_URL overrides the base URL for testing. AUDIT=1 adds axe checks. Tests use synthetic answers and simulated returns without submitting anything to ChatGPT.
+The default base is /boardly/. Set VITE_BASE=/ for a root deployment. Navigation uses URL fragments. With the dev server running, run npm run test:browser with CHROME set to your Chromium executable. BOARDLY_URL overrides the base URL for testing. Run `node tests/revision-browser.mjs` for the revision and restore flows. AUDIT=1 adds axe checks. Tests use synthetic answers and simulated returns without submitting anything to ChatGPT.
 
 ## Adding questions
 

@@ -1988,3 +1988,97 @@ textarea {
   width: auto;
   margin: 0;
 }
+
+.revisionLinks {
+  border-top: 1px solid var(--line);
+  margin-top: 8px;
+}
+.sheetList > details + details {
+  border-top: 1px solid var(--line);
+}
+.sheetList summary {
+  padding: 16px 0;
+}
+.sheetList summary:hover {
+  color: var(--muted);
+}
+.noteBody {
+  padding-bottom: 24px;
+}
+.formulaRow {
+  margin: 0 0 16px;
+}
+.formulaRow strong {
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+  white-space: pre-wrap;
+}
+.formulaRow p {
+  margin-top: 4px;
+  font-size: 0.9375rem;
+}
+.heatKey,
+.heatKey span {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  font-size: 0.8125rem;
+}
+.heatKey span {
+  gap: 6px;
+}
+.heatKey i {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+}
+.rows .heatCell {
+  width: 4rem;
+  flex: none;
+  padding: 10px 0;
+  text-align: center;
+  border-radius: var(--radius);
+}
+:where(.heatKey i, .heatCell) {
+  background: var(--ink);
+  color: var(--paper);
+}
+:is(.heatCell, .heatKey i)[data-level="0"] {
+  background: var(--paper);
+  color: var(--muted);
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:is(.heatCell, .heatKey i)[data-level="1"] {
+  background: var(--rule);
+  color: var(--ink);
+}
+:is(.heatCell, .heatKey i)[data-level="2"] {
+  background: var(--muted);
+  color: var(--paper);
+}
+.heatGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.5rem), 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.heatGrid a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 0.875rem;
+  font-weight: 530;
+  line-height: 1.3;
+  padding: 12px;
+  border-radius: var(--radius);
+  font-variant-numeric: tabular-nums;
+}
+.heatGrid a:hover span {
+  text-decoration: underline;
+}
+.heatGrid [data-level="0"] strong {
+  font-weight: 420;
+  font-size: 0.8125rem;
+}

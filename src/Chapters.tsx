@@ -72,6 +72,7 @@ export type Start = (
   items: Question[],
   mode?: Attempt["mode"],
   minutes?: number,
+  activity?: Attempt["activity"],
 ) => void;
 export type Selection = { current: Chapter; choose: (c: Chapter) => void };
 export function Selectors({
