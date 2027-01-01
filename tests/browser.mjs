@@ -513,7 +513,10 @@ try {
       /This code is for batch 2/,
     );
     await first.getByRole("textbox").fill(codes[0]);
-    await second.getByRole("textbox").fill(codes[1]);
+    await second.getByRole("textbox").fill(codes[1].replace(".2.", ".1."));
+    await second.getByText("Import marks").click();
+    await second.getByText("Use batch 2 code for review").click();
+    assert.equal(await second.getByRole("textbox").inputValue(), codes[1]);
     await second.getByText("Import marks").click();
     await multi.getByText(/Batch 2 · AI-assisted · Saved/).waitFor();
     assert.equal(await first.getByRole("textbox").inputValue(), codes[0]);

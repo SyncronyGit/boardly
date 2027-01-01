@@ -313,3 +313,22 @@ test("B1 imports tolerate ChatGPT formatting, matching full replies and explicit
   ])
     assert.throws(() => importMarks(a, bad));
 });
+
+test("a wrong batch number suggests only the exact ordered question match and never saves it", () => {
+  const split = submit(
+    { ...draft, photos: { b: [new Blob()], c: [new Blob()] } },
+    base,
+  );
+  const correct = makeCode(split, 1, { c: "3" });
+  const wrong = correct.replace(".2.c:", ".1.c:");
+  assert.throws(
+    () => importMarks(split, wrong),
+    (e: any) => e.suggestion === correct && e.target === 1,
+  );
+  assert.throws(
+    () => importMarks(split, wrong.replace("c:", "other:")),
+    (e: any) => !e.suggestion && e.message.includes("expects b"),
+  );
+  assert.equal(tally(split).pending, 2);
+  assert.equal(importMarks(split, correct).scores.c.value, 3);
+});
