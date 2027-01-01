@@ -113,7 +113,7 @@ try {
     await p.getByRole("button", { name: "Copy correction request" }).waitFor();
     await box.fill(
       "**" +
-        code +
+        code.toLowerCase() +
         "**\n[Return to website with results](" +
         results.split("#")[0] +
         "#/results?code=" +
