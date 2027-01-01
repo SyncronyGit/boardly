@@ -118,7 +118,10 @@ import {
 } from "../src/content/index.ts";
 test("each source type supports review and grading", async () => {
   assert.equal(subjects.length, 5);
-  assert.equal(new Set(chapters.flatMap((c) => c.ids)).size, total);
+  assert.equal(
+    new Set(chapters.flatMap((c) => c.ids.map((id) => id.toLowerCase()))).size,
+    total,
+  );
   assert(findChapters("maths probability").length === 1);
   assert(findChapters("AI project cycle").length === 1);
   for (const c of chapters) {
@@ -169,11 +172,20 @@ test("each source type supports review and grading", async () => {
       const prompt = promptFor(a, i, base);
       assert.match(prompt, /official marking scheme is not included/);
       for (const id of ids) assert(prompt.includes(id));
-      a = importMarks(
+      const result = makeCode(
         a,
-        makeCode(a, i, Object.fromEntries(ids.map((id) => [id, "1"]))),
-        "Manual",
+        i,
+        Object.fromEntries(ids.map((id) => [id, "1"])),
       );
+      const reply =
+        result.toLowerCase() +
+        "\n" +
+        base +
+        "#/RESULTS?CODE=" +
+        result.toUpperCase();
+      const imported = importMarks(a, reply);
+      for (const id of ids) assert.equal(imported.scores[id].value, 1);
+      a = importMarks(a, result, "Manual");
     }
     assert.equal(tally(a).pending, 0);
   }

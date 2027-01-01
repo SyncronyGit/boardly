@@ -266,7 +266,7 @@ export function promptFor(
 // A copied ChatGPT reply can contain the same result twice (text and link).
 // Never pick a winner when they disagree. Check the saved batch separately.
 export function parseCode(input: string) {
-  const codes = new Set<string>();
+  const codes = new Map<string, string>();
   const invalid = "Invalid code. Copy the entire B1 line or return link.";
   for (const raw of input.split(/\r?\n/)) {
     let line = raw.replace(/[\u200b\u200e\u200f\ufeff]/g, "").trim();
@@ -277,9 +277,11 @@ export function parseCode(input: string) {
       .trim();
     const link = line.match(/^\[[^\]]*\]\(([^()]+)\)$/);
     if (link) line = link[1];
-    if (line.includes("#/results?")) {
-      const [base, query, ...extra] = line.split("#/results?");
-      const params = new URLSearchParams(query);
+    if (/#\/results\?/i.test(line)) {
+      const [base, query, ...extra] = line.split(/#\/results\?/i);
+      const params = new URLSearchParams();
+      for (const [key, value] of new URLSearchParams(query))
+        params.append(key.toLowerCase(), value);
       if (
         extra.length ||
         (base && !/^https?:\/\/\S+$/i.test(base)) ||
@@ -298,13 +300,13 @@ export function parseCode(input: string) {
       .replace(/[\u2010-\u2014\u2212]/g, "-")
       .replace(/\s*([.:,\/])\s*/g, "$1")
       .replace(/\.$/, "");
-    codes.add(code);
+    codes.set(code.toLowerCase(), code);
   }
   if (codes.size > 1)
     throw Error(
       "The results disagree. Check the marks and paste just one B1 line.",
     );
-  const [code] = codes;
+  const [code] = codes.values();
   const match =
     /^B1\.([a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12})\.([1-9]\d{0,3})\.([A-Za-z0-9:,./-]+)$/i.exec(
       code ?? "",
@@ -345,7 +347,9 @@ export class BatchMismatch extends Error {
 export function checkBatch(a: Attempt, index: number, pairs: string[]) {
   const matches = (ids: string[]) =>
     ids.length === pairs.length &&
-    ids.every((id, i) => pairs[i].split(":")[0] === id);
+    ids.every(
+      (id, i) => pairs[i].split(":")[0].toLowerCase() === id.toLowerCase(),
+    );
   if (a.batches[index] && matches(a.batches[index])) return;
   const targets = a.batches.flatMap((ids, i) => (matches(ids) ? [i] : []));
   throw new BatchMismatch(
@@ -368,9 +372,9 @@ export function importMarks(
   checkBatch(a, index, pairs);
   const scores = { ...a.scores };
   batch.forEach((qid, j) => {
-    const [key, mark, ...extra] = pairs[j].split(":");
+    const [, mark, ...extra] = pairs[j].split(":");
     const q = a.items.find((q) => q.id === qid);
-    if (extra.length || key !== qid || !q || q.options)
+    if (extra.length || !q || q.options)
       throw Error("Question IDs or order do not match.");
     if (scores[qid]) throw Error("These marks were already saved.");
     const [score, maximum, ...rest] = (mark ?? "").split("/");

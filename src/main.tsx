@@ -79,7 +79,8 @@ function read() {
 const media = matchMedia("(prefers-color-scheme: dark)");
 function App() {
   const [hash, route] = useState(location.hash);
-  const [page = "", id] = decodeURIPath(hash.split("?")[0]).split("/");
+  const [routeName = "", id] = decodeURIPath(hash.split("?")[0]).split("/");
+  const page = routeName.toLowerCase() === "results" ? "results" : routeName;
   const [prefs, set] = useState(read);
   const [system, dark] = useState(media.matches);
   const night = prefs.theme === "Dark" || (prefs.theme === "System" && system);
