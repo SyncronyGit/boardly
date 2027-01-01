@@ -1,0 +1,986 @@
+[
+  {
+    "text": "The HCF of 960 and 432 is :",
+    "options": [
+      "48",
+      "54",
+      "72",
+      "36"
+    ],
+    "correct": 0,
+    "explanation": "(a) 48. The common prime powers in 960 = 2⁶ × 3 × 5 and 432 = 2⁴ × 3³ give 2⁴ × 3 = 48.",
+    "source": "2026, Paper 30/1/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "The natural number 2 is :",
+    "options": [
+      "a prime number",
+      "a composite number",
+      "prime as well as composite",
+      "neither prime nor composite"
+    ],
+    "correct": 0,
+    "explanation": "(a) a prime number. Its only positive factors are 1 and 2.",
+    "source": "2026, Paper 30/1/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "For any natural number n, 6ⁿ ends with the digit :",
+    "options": [
+      "0",
+      "6",
+      "3",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "(b) 6. Multiplying a number ending in 6 by 6 gives a product ending in 6.",
+    "source": "2026, Paper 30/1/1, Q. 3, 1 mark"
+  },
+  {
+    "text": "The LCM of 960 and 240 is :",
+    "options": [
+      "960",
+      "240",
+      "60",
+      "15"
+    ],
+    "correct": 0,
+    "explanation": "(A) 960. Since 960 = 4 × 240, the larger number is already a multiple of the smaller.",
+    "source": "2026, Paper 30/2/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "The natural number 1 is :",
+    "options": [
+      "a prime number.",
+      "a composite number.",
+      "prime as well as composite.",
+      "neither prime nor composite."
+    ],
+    "correct": 3,
+    "explanation": "(D) neither prime nor composite. The number 1 has exactly one positive factor.",
+    "source": "2026, Paper 30/2/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "For any natural number n, 5ⁿ ends with the digit :",
+    "options": [
+      "0",
+      "5",
+      "3",
+      "2"
+    ],
+    "correct": 1,
+    "explanation": "(B) 5. Multiplication by 5 preserves the final digit 5 because 5 × 5 = 25.",
+    "source": "2026, Paper 30/2/1, Q. 3, 1 mark"
+  },
+  {
+    "text": "There are two sections A and B of Grade X. There are 28 students in Section A and 30 students in Section B. What is the minimum number of books you will acquire for the class library so that they can be distributed equally among students of Section A or Section B ?",
+    "options": [
+      "144",
+      "2",
+      "420",
+      "272"
+    ],
+    "correct": 2,
+    "explanation": "(C) 420 books. LCM(28, 30) = 2² × 3 × 5 × 7 = 420, giving 15 or 14 books per student.",
+    "source": "2026, Paper 30/2/2, Q. 2, 1 mark"
+  },
+  {
+    "text": "(3 × 11 × 13 + 3) is :",
+    "options": [
+      "a prime number",
+      "divisible by 13",
+      "a composite number",
+      "an odd number"
+    ],
+    "correct": 2,
+    "explanation": "(C) a composite number. 3 × 11 × 13 + 3 = 3(143 + 1) = 3 × 144 = 432.",
+    "source": "2026, Paper 30/3/1, Q. 4, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : (√3 + √5) is an irrational number. Reason (R) : Sum of the any two irrational numbers is always irrational.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 2,
+    "explanation": "(C) A is true and R is false. (√3 + √5)² = 8 + 2√15 is irrational, but √2 + (−√2) = 0.",
+    "source": "2026, Paper 30/4/1, Q. 20, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : H.C.F. (36 m², 18 m) = 18 m, where m is a prime number. Reason (R) : H.C.F. of two numbers is always less than or equal to the smaller number.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 1,
+    "explanation": "(B) Both are true. The bound alone cannot establish equality. Here 36m² = (18m)(2m).",
+    "source": "2026, Paper 30/5/1, Q. 20, 1 mark"
+  },
+  {
+    "text": "If HCF(98, 28) = m and LCM(98, 28) = n, then the value of n − 7m is :",
+    "options": [
+      "0",
+      "28",
+      "98",
+      "198"
+    ],
+    "correct": 2,
+    "explanation": "(C) 98. The HCF is 14 and the LCM is 196, so n − 7m = 196 − 7 × 14 = 98.",
+    "source": "2025, Paper 30/1/1, Q. 6, 1 mark"
+  },
+  {
+    "text": "If (−1)ⁿ + (−1)⁸ = 0, then n is :",
+    "options": [
+      "any positive integer",
+      "any negative integer",
+      "any odd number",
+      "any even number"
+    ],
+    "correct": 2,
+    "explanation": "(C) any odd number. Since (−1)⁸ = 1, we need (−1)ⁿ = −1, which holds for odd integers.",
+    "source": "2025, Paper 30/1/1, Q. 9, 1 mark"
+  },
+  {
+    "text": "Which of the following is a rational number between √3 and √5 ?",
+    "options": [
+      "1·4142387954012 ....",
+      "2·326",
+      "π",
+      "1·857142"
+    ],
+    "correct": 3,
+    "explanation": "(D) 1.857142. The decimal terminates and lies between √3 ≈ 1.732 and √5 ≈ 2.236.",
+    "source": "2025, Paper 30/1/1, Q. 14, 1 mark"
+  },
+  {
+    "text": "The greatest number which divides 70 and 125, leaving remainders 5 and 8 respectively, is :",
+    "options": [
+      "13",
+      "65",
+      "875",
+      "1750"
+    ],
+    "correct": 0,
+    "explanation": "(A) 13. HCF(70 − 5, 125 − 8) = HCF(65, 117) = 13, greater than both remainders.",
+    "source": "2025, Paper 30/1/2, Q. 14, 1 mark"
+  },
+  {
+    "text": "The least number which is a perfect square and is divisible by each of 16, 20 and 50, is :",
+    "options": [
+      "1200",
+      "100",
+      "3600",
+      "2400"
+    ],
+    "correct": -1,
+    "explanation": "No correct option. LCM(16, 20, 50) = 2⁴ × 5² = 400 = 20², already a perfect square.\nSource note. 400 is absent. Although 3600 is a qualifying square, it is larger than 400.",
+    "source": "2025, Paper 30/2/1, Q. 4, 1 mark"
+  },
+  {
+    "text": "The sum of the exponents of prime factors in the prime factorisation of 4004 is :",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct": 0,
+    "explanation": "(A) 5. Since 4004 = 2² × 7 × 11 × 13, the sum of the exponents is 2 + 1 + 1 + 1 = 5.",
+    "source": "2025, Paper 30/2/1, Q. 10, 1 mark"
+  },
+  {
+    "text": "The HCF of 40, 110 and 360 is :",
+    "options": [
+      "40",
+      "110",
+      "360",
+      "10"
+    ],
+    "correct": 3,
+    "explanation": "(D) 10. HCF(40, 110) = 10 and 10 divides 360.",
+    "source": "2025, Paper 30/2/1, Q. 18, 1 mark"
+  },
+  {
+    "text": "If 1080 = 2ᵖ × 3^q × 5, then (p − q) is equal to :",
+    "options": [
+      "6",
+      "−1",
+      "1",
+      "0"
+    ],
+    "correct": 3,
+    "explanation": "(D) 0. Since 1080 = 2³ × 3³ × 5, p − q = 3 − 3 = 0.",
+    "source": "2025, Paper 30/2/2, Q. 12, 1 mark"
+  },
+  {
+    "text": "If aᵇ = 32, where ‘a’ and ‘b’ are positive integers, then the value of bᵃᵇ is :",
+    "options": [
+      "72",
+      "5¹⁰",
+      "2¹⁰",
+      "5¹²"
+    ],
+    "correct": -1,
+    "explanation": "No unique value. With a = 2 and b = 5, bᵃᵇ = 5¹⁰, giving (B).\nSource note. The allowed pair a = 32, b = 1 also gives aᵇ = 32, but then bᵃᵇ = 1³² = 1.",
+    "source": "2025, Paper 30/2/3, Q. 4, 1 mark"
+  },
+  {
+    "text": "If x is the LCM of 4, 6, 8 and y is the LCM of 3, 5, 7 and p is the LCM of x and y, then which of the following is true ?",
+    "options": [
+      "p = 35x",
+      "p = 4y",
+      "p = 8x",
+      "p = 16y"
+    ],
+    "correct": 0,
+    "explanation": "(A) p = 35x. Here x = 24, y = 105 and p = LCM(24, 105) = 840 = 35 × 24.",
+    "source": "2025, Paper 30/3/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "If x = ab³ and y = a³b, where a and b are prime numbers, then [HCF (x, y) − LCM (x, y)] is equal to :",
+    "options": [
+      "1 − a³b³",
+      "ab (1 − ab)",
+      "ab − a⁴b⁴",
+      "ab (1 − ab) (1 + ab)"
+    ],
+    "correct": 3,
+    "explanation": "(d) for distinct primes. HCF − LCM = ab − a³b³ = ab(1 − ab)(1 + ab).\nSource note. If a = b, then x = y and the difference is 0. The question needs distinct primes.",
+    "source": "2025, Paper 30/4/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "(1 + √3)² − (1 − √3)² is :",
+    "options": [
+      "a positive rational number.",
+      "a negative integer.",
+      "a positive irrational number.",
+      "a negative irrational number."
+    ],
+    "correct": 2,
+    "explanation": "(c) a positive irrational number. The difference of squares is (2√3)(2) = 4√3.",
+    "source": "2025, Paper 30/4/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : 4ⁿ ends with digit 0 for some natural number n. Reason (R) : For a number ‘x’ having 2 and 5 as its prime factors, xⁿ always ends with digit 0 for every natural number n.",
+    "options": [
+      "Both, Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+      "Both, Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true but Reason (R) is false.",
+      "Assertion (A) is false but Reason (R) is true."
+    ],
+    "correct": 3,
+    "explanation": "(d) A is false and R is true. 4ⁿ lacks the factor 5, whereas 2 and 5 together give a factor 10.",
+    "source": "2025, Paper 30/4/1, Q. 19, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : Unit digit of 3ⁿ cannot be an even number for any natural number n. Reason (R) : 2 is not a prime factor of 3ⁿ for any natural number n.",
+    "options": [
+      "Both, Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+      "Both, Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true but Reason (R) is false.",
+      "Assertion (A) is false but Reason (R) is true."
+    ],
+    "correct": 0,
+    "explanation": "(a) Both are true and R explains A. Without a factor 2, 3ⁿ is odd and has an odd units digit.",
+    "source": "2025, Paper 30/4/3, Q. 20, 1 mark"
+  },
+  {
+    "text": "(√3 + 2)² + (√3 − 2)² is a/an",
+    "options": [
+      "positive rational number",
+      "negative rational number",
+      "positive irrational number",
+      "negative irrational number"
+    ],
+    "correct": 0,
+    "explanation": "(A) positive rational number. The opposite middle terms cancel, leaving 2(3 + 4) = 14.",
+    "source": "2025, Paper 30/5/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "Let x = a² b³ cⁿ and y = a³ bᵐ c², where a, b, c are prime numbers. If LCM of x and y is a³ b⁴ c³, then the value of m + n is",
+    "options": [
+      "10",
+      "7",
+      "6",
+      "5"
+    ],
+    "correct": 1,
+    "explanation": "(B) 7 for distinct primes. Comparing the highest powers gives m = 4 and n = 3, so m + n = 7.\nSource note. The answer assumes different letters denote distinct primes. If the last two primes coincide, their exponents combine and the printed LCM need not determine m and n.",
+    "source": "2025, Paper 30/5/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "For any prime number p, if p divides a², where a is any real number then p also divides",
+    "options": [
+      "a",
+      "a^(1/2)",
+      "a^(3/2)",
+      "a^(1/8)"
+    ],
+    "correct": -1,
+    "explanation": "For integer a, the answer is (A) a. A prime dividing an integer square divides its base.\nSource note. The stated real-number domain is too broad. For p = 2 and a = √2, a² = 2 but a is not an integer multiple of 2.",
+    "source": "2025, Paper 30/5/1, Q. 3, 1 mark"
+  },
+  {
+    "text": "Let a = p² q³ rⁿ and b = p³ qᵐ r², where p, q, r are prime numbers. If LCM of a and b is p³ q⁴ r³, then the value of 3n − 2m is",
+    "options": [
+      "−1",
+      "1",
+      "3",
+      "−3"
+    ],
+    "correct": 1,
+    "explanation": "(B) 1 for distinct primes. The LCM gives n = 3 and m = 4, so 3n − 2m = 9 − 8 = 1.\nSource note. The answer assumes different letters denote distinct primes. If the last two primes coincide, their exponents combine and the printed LCM need not determine m and n.",
+    "source": "2025, Paper 30/5/2, Q. 4, 1 mark"
+  },
+  {
+    "text": "Let p = x² y³ zⁿ and q = x³ yᵐ z², where x, y, z are prime numbers. If LCM (p, q) = x³ y⁴ z³, then the value of (2m + 3n) is",
+    "options": [
+      "18",
+      "17",
+      "15",
+      "14"
+    ],
+    "correct": 1,
+    "explanation": "(B) 17 for distinct primes. The LCM gives m = 4 and n = 3, so 2m + 3n = 8 + 9 = 17.\nSource note. The answer assumes different letters denote distinct primes. If the last two primes coincide, their exponents combine and the printed LCM need not determine m and n.",
+    "source": "2025, Paper 30/5/3, Q. 11, 1 mark"
+  },
+  {
+    "text": "√0.4 is a/an",
+    "options": [
+      "natural number",
+      "integer",
+      "rational number",
+      "irrational number"
+    ],
+    "correct": 3,
+    "explanation": "(D) irrational number. √0.4 = √40/10 = √10/5, and 10 is not a perfect square.",
+    "source": "2025, Paper 30/6/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "Which of the following cannot be the unit digit of 8ⁿ, where n is a natural number ?",
+    "options": [
+      "4",
+      "2",
+      "0",
+      "6"
+    ],
+    "correct": 2,
+    "explanation": "(C) 0. The units digits of successive powers of 8 repeat in the order 8, 4, 2, 6.",
+    "source": "2025, Paper 30/6/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : For any two prime numbers p and q, their HCF is 1 and LCM is p + q. Reason (R) : For any two natural numbers, HCF × LCM = product of numbers.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 3,
+    "explanation": "(D) A is false and R is true. For 2 and 3, LCM = 6 ≠ 5, while HCF × LCM = 1 × 6 = 2 × 3.",
+    "source": "2025, Paper 30/6/1, Q. 19, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : For two prime numbers x and y (x < y), HCF(x, y) = x and LCM(x, y) = y. Reason (R) : HCF(x, y) ≤ LCM(x, y), where x, y are any two natural numbers.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 3,
+    "explanation": "(D) A is false and R is true. Distinct primes have HCF 1 and LCM xy, and an HCF divides the LCM.",
+    "source": "2025, Paper 30/6/2, Q. 19, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : For two odd prime numbers x and y, (x ≠ y), LCM(2x, 4y) = 4xy Reason (R) : LCM(x, y) is a multiple of HCF(x, y).",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 1,
+    "explanation": "(B) Both are true. The LCM uses the highest prime powers 2², x and y. R alone does not give them.",
+    "source": "2025, Paper 30/6/3, Q. 20, 1 mark"
+  },
+  {
+    "text": "If two positive integers p and q can be expressed as p = 18 a²b⁴ and q = 20 a³b², where a and b are prime numbers, then LCM (p, q) is :",
+    "options": [
+      "2 a²b²",
+      "180 a²b²",
+      "12 a²b²",
+      "180 a³b⁴"
+    ],
+    "correct": 3,
+    "explanation": "(d) 180a³b⁴ if a and b are distinct primes other than 2, 3 and 5. Take the highest power of each prime.\nSource note. The restrictions are missing. For a = 3, b = 7, the highest power of 3 is 3⁴, but (d) contains 3⁵.",
+    "source": "2024, Paper 30/1/1, Q. 5, 1 mark"
+  },
+  {
+    "text": "If the HCF (2520, 6600) = 40 and LCM (2520, 6600) = 252 × k, then the value of k is",
+    "options": [
+      "1650",
+      "1600",
+      "165",
+      "1625"
+    ],
+    "correct": -1,
+    "explanation": "No correct option. HCF(2520, 6600) = 120, so the LCM is 138600 and k = 138600 ÷ 252 = 550.\nSource note. The printed HCF of 40 is incorrect. Substituting 40 gives (A) 1650, which fails the LCM check.",
+    "source": "2024, Paper 30/2/1, Q. 5, 1 mark"
+  },
+  {
+    "text": "If a = 2² × 3ˣ, b = 2² × 3 × 5, c = 2² × 3 × 7 and LCM (a, b, c) = 3780, then x is equal to",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correct": 2,
+    "explanation": "(C) 3. Since 3780 = 2² × 3³ × 5 × 7 and b and c each have only one factor 3, x = 3.",
+    "source": "2024, Paper 30/3/1, Q. 5, 1 mark"
+  },
+  {
+    "text": "Given HCF (2520, 6600) = 40, LCM (2520, 6600) = 252 × k, then the value of k is :",
+    "options": [
+      "1650",
+      "1600",
+      "165",
+      "1625"
+    ],
+    "correct": -1,
+    "explanation": "No correct option. HCF(2520, 6600) = 2³ × 3 × 5 = 120, giving k = (2520 × 6600) ÷ (120 × 252) = 550.\nSource note. Using the incorrect printed HCF of 40 would give (A) 1650. The actual LCM is 138600.",
+    "source": "2024, Paper 30/3/1, Q. 13, 1 mark"
+  },
+  {
+    "text": "A pair of irrational numbers whose product is a rational number is :",
+    "options": [
+      "(√16, √4)",
+      "(√5, √2)",
+      "(√3, √27)",
+      "(√36, √2)"
+    ],
+    "correct": 2,
+    "explanation": "(C) (√3, √27). Both numbers are irrational and their product is √81 = 9.",
+    "source": "2024, Paper 30/3/1, Q. 14, 1 mark"
+  },
+  {
+    "text": "The smallest irrational number by which √20 should be multiplied so as to get a rational number, is :",
+    "options": [
+      "√20",
+      "√2",
+      "5",
+      "√5"
+    ],
+    "correct": 3,
+    "explanation": "(D) √5 is the smallest qualifying choice listed. √20 × √5 = √100 = 10.\nSource note. There is no smallest positive irrational multiplier without the options. Halving any valid multiplier gives another.",
+    "source": "2024, Paper 30/3/3, Q. 15, 1 mark"
+  },
+  {
+    "text": "The HCF of two numbers 65 and 104 is 13. If LCM of 65 and 104 is 40x, then the value of x is :",
+    "options": [
+      "5",
+      "13",
+      "40",
+      "8"
+    ],
+    "correct": 1,
+    "explanation": "(B) 13. The LCM is (65 × 104) ÷ 13 = 520, so x = 520 ÷ 40 = 13.",
+    "source": "2024, Paper 30/4/1, Q. 2, 1 mark"
+  },
+  {
+    "text": "If 3825 = 3ˣ × 5y × 17z, then the value of x + y − 2z is :",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2,
+    "explanation": "(C) 2. From 3825 = 3² × 5² × 17, we get x + y − 2z = 2 + 2 − 2 = 2.",
+    "source": "2024, Paper 30/4/2, Q. 16, 1 mark"
+  },
+  {
+    "text": "The greatest number which divides 281 and 1249, leaving remainder 5 and 7 respectively, is :",
+    "options": [
+      "23",
+      "276",
+      "138",
+      "69"
+    ],
+    "correct": 2,
+    "explanation": "(C) 138. HCF(281 − 5, 1249 − 7) = HCF(276, 1242) = 138.",
+    "source": "2024, Paper 30/5/1, Q. 10, 1 mark"
+  },
+  {
+    "text": "The LCM of three numbers 28, 44, 132 is :",
+    "options": [
+      "258",
+      "231",
+      "462",
+      "924"
+    ],
+    "correct": 3,
+    "explanation": "(D) 924. The highest prime powers in 28, 44 and 132 give 2² × 3 × 7 × 11 = 924.",
+    "source": "2024, Paper 30/5/1, Q. 13, 1 mark"
+  },
+  {
+    "text": "If the product of two co-prime numbers is 553, then their HCF is :",
+    "options": [
+      "1",
+      "553",
+      "7",
+      "79"
+    ],
+    "correct": 0,
+    "explanation": "(A) 1. By definition, co-prime numbers have no common positive factor other than 1.",
+    "source": "2024, Paper 30/5/1, Q. 14, 1 mark"
+  },
+  {
+    "text": "If the prime factorisation of 2520 is 2³ × 3ᵃ × b × 7, then the value of a + 2b is :",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "7"
+    ],
+    "correct": 0,
+    "explanation": "(A) 12. From 2520 = 2³ × 3² × 5 × 7, we get a + 2b = 2 + 2 × 5 = 12.",
+    "source": "2024, Paper 30/5/2, Q. 12, 1 mark"
+  },
+  {
+    "text": "The LCM of the smallest prime number and the smallest odd composite number is :",
+    "options": [
+      "10",
+      "6",
+      "9",
+      "18"
+    ],
+    "correct": 3,
+    "explanation": "(D) 18. The smallest prime is 2 and the smallest odd composite is 9. Their LCM is 18.",
+    "source": "2024, Paper 30/5/3, Q. 1, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : The perimeter of ΔABC is a rational number. Reason (R) : The sum of the squares of two rational numbers is always rational.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true but Reason (R) is false.",
+      "Assertion (A) is false but Reason (R) is true."
+    ],
+    "correct": 3,
+    "explanation": "(D) A is false and R is true. AC² = 2² + 3² = 13 cm², so the perimeter is (5 + √13) cm. Rational squares have a rational sum.",
+    "source": "2023, Paper 30/1/1, Q. 20, 1 mark"
+  },
+  {
+    "text": "If ‘p’ and ‘q’ are natural numbers and ‘p’ is the multiple of ‘q’, then what is the HCF of ‘p’ and ‘q’ ?",
+    "options": [
+      "pq",
+      "p",
+      "q",
+      "p + q"
+    ],
+    "correct": 2,
+    "explanation": "(c) q. Since q divides p, q is the greatest positive integer dividing both numbers.",
+    "source": "2023, Paper 30/2/1, Q. 4, 1 mark"
+  },
+  {
+    "text": "If ‘n’ is a natural number, then which of the following numbers end with zero ?",
+    "options": [
+      "(3 × 2)ⁿ",
+      "(2 × 5)ⁿ",
+      "(6 × 2)ⁿ",
+      "(5 × 3)ⁿ"
+    ],
+    "correct": 1,
+    "explanation": "(b) (2 × 5)ⁿ. Only this base contains both 2 and 5, making every positive power a multiple of 10.",
+    "source": "2023, Paper 30/2/3, Q. 1, 1 mark"
+  },
+  {
+    "text": "The ratio of HCF to LCM of the least composite number and the least prime number is :",
+    "options": [
+      "1:2",
+      "2:1",
+      "1:1",
+      "1:3"
+    ],
+    "correct": 0,
+    "explanation": "(a) 1:2. The numbers are 4 and 2, so HCF : LCM = 2 : 4 = 1 : 2.",
+    "source": "2023, Paper 30/4/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "Assertion (A) : The number 5ⁿ cannot end with the digit 0, where n is a natural number. Reason (R): Prime factorisation of 5 has only two factors, 1 and 5.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correct": 2,
+    "explanation": "(c) on a literal reading. 5ⁿ has no factor 2. The only prime factor of 5 is 5, since 1 is not prime.\nSource note. If “prime factorisation” was intended to mean “positive factors”, 1 and 5 are the two factors. On that reading (a) is defensible.",
+    "source": "2023, Paper 30/5/1, Q. 20, 1 mark"
+  },
+  {
+    "text": "If p² = 32/50, then p is a/an",
+    "options": [
+      "whole number",
+      "integer",
+      "rational number",
+      "irrational number"
+    ],
+    "correct": 2,
+    "explanation": "(C) rational number. Since p² = 32/50 = 16/25, both possible values p = ±4/5 are rational.",
+    "source": "2023, Paper 30/6/1, Q. 1, 1 mark"
+  },
+  {
+    "text": "The LCM of smallest 2-digit number and smallest composite number is",
+    "options": [
+      "12",
+      "4",
+      "20",
+      "40"
+    ],
+    "correct": 2,
+    "explanation": "(C) 20. The smallest two-digit number is 10 and the smallest composite is 4, so their LCM is 2² × 5 = 20.",
+    "source": "2023, Paper 30/6/2, Q. 6, 1 mark"
+  },
+  {
+    "text": "Find the length of the plank that can be used to measure the lengths 4 m 20 cm and 5 m 4 cm exactly, in the least time.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Convert to centimetres. 4 m 20 cm = 420 cm and 5 m 4 cm = 504 cm. The longest exact measure needs the fewest placements, so use the HCF. 420 = 2² × 3 × 5 × 7 and 504 = 2³ × 3² × 7. HCF = 2² × 3 × 7 = 84. The plank must be 84 cm long, giving 5 and 6 placements.",
+    "source": "2026, Paper 30/3/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "Prove that 2 + 3 √5 is an irrational number given that √5 is irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √5 is irrational, we must prove that 2 + 3√5 is irrational. Assume r = 2 + 3√5 is rational. Then 3√5 = r − 2, so √5 = (r − 2)/3. The quotient is rational, contradicting the given fact. Hence 2 + 3√5 is irrational.",
+    "source": "2026, Paper 30/4/1, Q. 24 (a) OR, 2 marks"
+  },
+  {
+    "text": "If the HCF of 210 and 55 is expressed as 210 × 5 + 55m, then find the value of m.",
+    "options": [],
+    "correct": -1,
+    "explanation": "210 = 2 × 3 × 5 × 7 and 55 = 5 × 11, so their HCF is 5. 5 = 210 × 5 + 55m = 1050 + 55m. 55m = 5 − 1050 = −1045, so m = −1045 ÷ 55 = −19. Check by substitution. 1050 + 55(−19) = 1050 − 1045 = 5.",
+    "source": "2026, Paper 30/4/1, Q. 24 (b) OR, 2 marks"
+  },
+  {
+    "text": "Prove that 2 − 5√3 is an irrational number given that √3 is irrational.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √3 is irrational, suppose r = 2 − 5√3 is rational. Rearranging gives 5√3 = 2 − r and √3 = (2 − r)/5. This would make √3 rational, a contradiction. Therefore 2 − 5√3 is irrational.",
+    "source": "2026, Paper 30/5/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "Prove that 4 − 2√5 is an irrational number given that √5 is irrational.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √5 is irrational, suppose r = 4 − 2√5 is rational. Then 2√5 = 4 − r, so √5 = (4 − r)/2 would be rational. This contradicts the given fact. Therefore 4 − 2√5 is irrational.",
+    "source": "2026, Paper 30/5/2, Q. 23, 2 marks"
+  },
+  {
+    "text": "Prove that 14 − 2√3 is an irrational number, given that √3 is irrational.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √3 is irrational, suppose r = 14 − 2√3 is rational. Then 2√3 = 14 − r and √3 = (14 − r)/2, a rational number. This is a contradiction. Hence 14 − 2√3 is irrational.",
+    "source": "2026, Paper 30/5/3, Q. 25, 2 marks"
+  },
+  {
+    "text": "Find the smallest number which is divisible by both 644 and 462.",
+    "options": [],
+    "correct": -1,
+    "explanation": "The smallest positive common multiple is the LCM. 644 = 2² × 7 × 23 and 462 = 2 × 3 × 7 × 11. LCM = 2² × 3 × 7 × 11 × 23 = 21,252. Check by division. 21,252 ÷ 644 = 33 and 21,252 ÷ 462 = 46.",
+    "source": "2025, Paper 30/3/1, Q. 23 (a) OR, 2 marks"
+  },
+  {
+    "text": "Two numbers are in the ratio 4 : 5 and their HCF is 11. Find the LCM of these numbers.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Since 4 and 5 are co-prime, their common multiplier is the HCF, 11. The numbers are 4 × 11 = 44 and 5 × 11 = 55. LCM = (44 × 55) ÷ 11 = 44 × 5 = 220.",
+    "source": "2025, Paper 30/3/1, Q. 23 (b) OR, 2 marks"
+  },
+  {
+    "text": "Prove that 5 − 2√3 is an irrational number. It is given that √3 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √3 is irrational, suppose r = 5 − 2√3 is rational. Then 2√3 = 5 − r, so √3 = (5 − r)/2 would be rational. This contradicts the given fact. Hence 5 − 2√3 is irrational.",
+    "source": "2024, Paper 30/1/1, Q. 25 (A) OR, 2 marks"
+  },
+  {
+    "text": "Show that the number 5×11×17+3×11 is a composite number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Take 11 as the common factor. 5 × 11 × 17 + 3 × 11 = 11(5 × 17 + 3) = 11(85 + 3) = 11 × 88 = 968. Both factors exceed 1. Therefore the number is composite.",
+    "source": "2024, Paper 30/1/1, Q. 25 (B) OR, 2 marks"
+  },
+  {
+    "text": "Can the number (15)ⁿ, n being a natural number, end with the digit 0 ? Give reasons.",
+    "options": [],
+    "correct": -1,
+    "explanation": "No. Ending in 0 requires divisibility by 10 = 2 × 5. For every natural number n, 15ⁿ = (3 × 5)ⁿ = 3ⁿ × 5ⁿ. By uniqueness of prime factorisation, the factor 2 is absent, so 15ⁿ cannot end in 0.",
+    "source": "2024, Paper 30/2/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "Explain why 7 × 11 × 13 + 13 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 are composite numbers.",
+    "options": [],
+    "correct": -1,
+    "explanation": "7 × 11 × 13 + 13 = 13(7 × 11 + 1) = 13 × 78 = 1014. 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 = 5(7 × 6 × 4 × 3 × 2 × 1 + 1) = 5(1008 + 1) = 5 × 1009 = 5045. Each number is a product of two integers greater than 1. Both are composite.",
+    "source": "2024, Paper 30/2/2, Q. 23, 2 marks"
+  },
+  {
+    "text": "Can the number 8ⁿ, n being a natural number, end with the digit 0 ? Give reasons.",
+    "options": [],
+    "correct": -1,
+    "explanation": "No. A number ending in 0 must have both 2 and 5 as prime factors. For every positive integer n, 8ⁿ = (2³)ⁿ = 2³ⁿ. Its only prime factor is 2. Thus it cannot be divisible by 10 or end in 0.",
+    "source": "2024, Paper 30/2/3, Q. 25, 2 marks"
+  },
+  {
+    "text": "Three bells toll at intervals of 9, 12 and 15 minutes respectively. If they start tolling together, after what time will they next toll together ?",
+    "options": [],
+    "correct": -1,
+    "explanation": "The first common interval is the LCM of the three intervals. 9 = 3², 12 = 2² × 3 and 15 = 3 × 5. LCM = 2² × 3² × 5 = 180 minutes = 3 hours. The bells next toll together after 3 hours.",
+    "source": "2024, Paper 30/4/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "In a school, there are two sections of class X. There are 40 students in the first section and 48 students in the second section. Determine the minimum number of books required for their class library so that they can be distributed equally among students of both sections.",
+    "options": [],
+    "correct": -1,
+    "explanation": "For equal distribution in either section separately, the total must be a multiple of 40 and 48. 40 = 2³ × 5 and 48 = 2⁴ × 3. LCM = 2⁴ × 3 × 5 = 240 books. Each student gets 6 books in the first section or 5 in the second.\nSource note. If “both sections” means one joint distribution, the minimum is 40 + 48 = 88 books, one per student.",
+    "source": "2024, Paper 30/4/2, Q. 23, 2 marks"
+  },
+  {
+    "text": "Find the greatest number which divides 85 and 72 leaving remainders 1 and 2 respectively.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Subtract the remainders. 85 − 1 = 84 and 72 − 2 = 70. 84 = 2² × 3 × 7 and 70 = 2 × 5 × 7, so HCF = 2 × 7 = 14. The greatest divisor is 14. Indeed, 85 = 14 × 6 + 1 and 72 = 14 × 5 + 2.",
+    "source": "2023, Paper 30/1/1, Q. 24, 2 marks"
+  },
+  {
+    "text": "Find the least number which when divided by 12, 16 and 24 leaves remainder 7 in each case.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Let N be the number. Then N − 7 is a common multiple of 12, 16 and 24. 12 = 2² × 3, 16 = 2⁴ and 24 = 2³ × 3. Their LCM is 2⁴ × 3 = 48. With positive quotients, the least number is 48 + 7 = 55. The quotients are 4, 3 and 2.\nSource note. As printed, zero quotients are allowed. Then the least non-negative answer is 7 itself.",
+    "source": "2023, Paper 30/1/2, Q. 21, 2 marks"
+  },
+  {
+    "text": "Prove that 2 + √3 is an irrational number, given that √3 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √3 is irrational, suppose r = 2 + √3 is rational. Subtracting 2 gives √3 = r − 2. A difference of rational numbers is rational. This contradicts the given fact. Hence 2 + √3 is irrational.",
+    "source": "2023, Paper 30/2/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "Prove that 4ⁿ can never end with digit 0, where n is a natural number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "A final digit of 0 requires 10 = 2 × 5 to divide the number. For every natural number n, 4ⁿ = (2²)ⁿ = 2²ⁿ. Its only prime factor is 2. The required factor 5 is absent. Therefore 4ⁿ can never end in 0.",
+    "source": "2023, Paper 30/2/2, Q. 25, 2 marks"
+  },
+  {
+    "text": "Prove that 6 − √7 is irrational number, given that √7 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given that √7 is irrational, suppose r = 6 − √7 is rational. Then √7 = 6 − r would be rational, since both 6 and r are rational. This is a contradiction. Hence 6 − √7 is irrational.",
+    "source": "2023, Paper 30/2/3, Q. 25, 2 marks"
+  },
+  {
+    "text": "Two numbers are in the ratio 2 : 3 and their LCM is 180. What is the HCF of these numbers ?",
+    "options": [],
+    "correct": -1,
+    "explanation": "Write the numbers as 2h and 3h. Since 2 and 3 are co-prime, their HCF is h. LCM = (2h × 3h) ÷ h = 6h. Thus 6h = 180 and h = 30. The HCF is 30. The numbers 60 and 90 have LCM 180.",
+    "source": "2023, Paper 30/4/1, Q. 21, 2 marks"
+  },
+  {
+    "text": "Using prime factorisation, find HCF and LCM of 96 and 120.",
+    "options": [],
+    "correct": -1,
+    "explanation": "96 = 2⁵ × 3 and 120 = 2³ × 3 × 5. HCF = 2³ × 3 = 24. LCM = 2⁵ × 3 × 5 = 480. Check by multiplication. 24 × 480 = 11,520 = 96 × 120.",
+    "source": "2023, Paper 30/5/1, Q. 23, 2 marks"
+  },
+  {
+    "text": "Find the greatest 3-digit number which is divisible by 18, 24 and 36.",
+    "options": [],
+    "correct": -1,
+    "explanation": "18 = 2 × 3², 24 = 2³ × 3 and 36 = 2² × 3². LCM = 2³ × 3² = 72. The largest three-digit number is 999. 999 = 72 × 13 + 63. Thus the required number is 72 × 13 = 936. The next multiple is 1008.",
+    "source": "2023, Paper 30/5/3, Q. 21, 2 marks"
+  },
+  {
+    "text": "Show that 6ⁿ can not end with digit 0 for any natural number ‘n’.",
+    "options": [],
+    "correct": -1,
+    "explanation": "If a number ends in 0, it must have 2 and 5 as prime factors. For every natural number n, 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ. The prime factor 5 is absent. Thus 10 cannot divide 6ⁿ, which can never end in 0.",
+    "source": "2023, Paper 30/6/1, Q. 21 (A) OR, 2 marks"
+  },
+  {
+    "text": "Find the HCF and LCM of 72 and 120.",
+    "options": [],
+    "correct": -1,
+    "explanation": "72 = 2³ × 3² and 120 = 2³ × 3 × 5. HCF = 2³ × 3 = 24. LCM = 2³ × 3² × 5 = 360. Check by multiplication. 24 × 360 = 8640 = 72 × 120.",
+    "source": "2023, Paper 30/6/1, Q. 21 (B) OR, 2 marks"
+  },
+  {
+    "text": "Find the LCM and HCF of 72 and 120.",
+    "options": [],
+    "correct": -1,
+    "explanation": "72 = 2³ × 3² and 120 = 2³ × 3 × 5. LCM = 2³ × 3² × 5 = 360. HCF = 2³ × 3 = 24. Check by multiplication. 360 × 24 = 8640 = 72 × 120.",
+    "source": "2023, Paper 30/6/2, Q. 23 (B) OR, 2 marks"
+  },
+  {
+    "text": "Prove that √3 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n3 is a prime number. A rational number can be written as a fraction in lowest terms.\nTo prove\n√3 is irrational.\nProof by contradiction\n1. Suppose √3 is rational. Choose positive integers a and b with HCF(a, b) = 1.\n√3 = a/b, where b ≠ 0.\n2. Square both sides and clear the denominator.\n(√3)² = ( a/b)²\n3 = a²/b²\n3b² = a²\nThus 3 divides a². A prime dividing a square divides its base, by unique prime factorisation.\n3. Hence 3 divides a. Write a = 3k for some positive integer k. Substitute in a² = 3b².\n(3k)² = 3b²\n9k² = 3b²\nb² = (9 ÷ 3)k²\nb² = 3k²\n4. Thus 3 divides b². Since 3 is prime, it also divides b.\nBoth a and b have a common factor 3 greater than 1. This contradicts HCF(a, b) = 1.\nConclusion\nThe assumption that √3 is rational is false. Therefore √3 is irrational.",
+    "source": "2026, Paper 30/1/1, Q. 26, 3 marks"
+  },
+  {
+    "text": "Prove that √2 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n2 is a prime number. A rational number can be written as a fraction in lowest terms.\nTo prove\n√2 is irrational.\nProof by contradiction\n1. Suppose √2 is rational. Choose positive integers a and b with HCF(a, b) = 1.\n√2 = a/b, where b ≠ 0.\n2. Square both sides and clear the denominator.\n(√2)² = ( a/b)²\n2 = a²/b²\n2b² = a²\nThus 2 divides a². A prime dividing a square divides its base, by unique prime factorisation.\n3. Hence 2 divides a. Write a = 2k for some positive integer k. Substitute in a² = 2b².\n(2k)² = 2b²\n4k² = 2b²\nb² = (4 ÷ 2)k²\nb² = 2k²\n4. Thus 2 divides b². Since 2 is prime, it also divides b.\nBoth a and b have a common factor 2 greater than 1. This contradicts HCF(a, b) = 1.\nConclusion\nThe assumption that √2 is rational is false. Therefore √2 is irrational.",
+    "source": "2026, Paper 30/1/2, Q. 26, 3 marks"
+  },
+  {
+    "text": "Prove that √5 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n5 is a prime number. A rational number can be written as a fraction in lowest terms.\nTo prove\n√5 is irrational.\nProof by contradiction\n1. Suppose √5 is rational. Choose positive integers a and b with HCF(a, b) = 1.\n√5 = a/b, where b ≠ 0.\n2. Square both sides and clear the denominator.\n(√5)² = ( a/b)²\n5 = a²/b²\n5b² = a²\nThus 5 divides a². A prime dividing a square divides its base, by unique prime factorisation.\n3. Hence 5 divides a. Write a = 5k for some positive integer k. Substitute in a² = 5b².\n(5k)² = 5b²\n25k² = 5b²\nb² = (25 ÷ 5)k²\nb² = 5k²\n4. Thus 5 divides b². Since 5 is prime, it also divides b.\nBoth a and b have a common factor 5 greater than 1. This contradicts HCF(a, b) = 1.\nConclusion\nThe assumption that √5 is rational is false. Therefore √5 is irrational.",
+    "source": "2026, Paper 30/2/1, Q. 26, 3 marks"
+  },
+  {
+    "text": "Find the greatest number less than 10,000 which is exactly divisible by 48, 60 and 65.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThe divisors are 48, 60 and 65. Find the greatest common multiple below 10,000.\n1 Find the least common multiple\nEvery common multiple is a multiple of the LCM. Use the highest power of each prime.\n48 = 16 × 3\n= 2⁴ × 3\n60 = 4 × 15\n= 2² × 3 × 5\n65 = 5 × 13\nLCM = 2⁴ × 3 × 5 × 13\n= 16 × 3 × 5 × 13\n= 48 × 5 × 13\n= 240 × 13\n= 3120\n2 Locate the final multiple below the limit\nThe greatest integer permitted is 10,000 − 1 = 9999.\n9999 = 3120 × 3 + 639\nSince 0 ≤ 639 < 3120, the largest possible multiplier is 3.\n3120 × 3 = 9360\n3120 × 4 = 12,480, which exceeds the limit.\n3 Check divisibility\n9360 ÷ 48 = 195\n9360 ÷ 60 = 156\n9360 ÷ 65 = 144\nConclusion\nThe greatest number less than 10,000 divisible by all three numbers is 9360.",
+    "source": "2026, Paper 30/4/1, Q. 31, 3 marks"
+  },
+  {
+    "text": "A trader has three different types of oils of volume 870 l, 812 l and 638 l. Find the least number of containers of equal size required to store all the oil without getting mixed.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThe three volumes are 870 L, 812 L and 638 L. Find the fewest equal-sized containers, keeping the oils separate and filling each container completely.\nSource note. The HCF method assumes full containers. If partial filling is allowed, three containers of 870 L each suffice, one for each oil.\n1 Determine the largest common capacity\nThe capacity must divide each volume exactly. The greatest such capacity gives the fewest containers, so take the HCF using the smallest common prime powers.\n870 = 2 × 435\n= 2 × 3 × 145\n= 2 × 3 × 5 × 29\n812 = 4 × 203\n= 2² × 7 × 29\n638 = 2 × 319\n= 2 × 11 × 29\nHCF = 2 × 29\n= 58\nEach container holds 58 L.\n2 Count the containers\nNumber of containers = volume of that oil ÷ capacity of one container.\nFor 870 L, the number is 870 ÷ 58 = 15.\nFor 812 L, the number is 812 ÷ 58 = 14.\nFor 638 L, the number is 638 ÷ 58 = 11.\nTotal = 15 + 14 + 11\n= 29 + 11\n= 40\n3 Check the total volume\n40 × 58 = 2320 L\n870 + 812 + 638 = 1682 + 638 = 2320 L\nConclusion\nThe trader needs 40 full containers of 58 L each, allocated as 15, 14 and 11.",
+    "source": "2026, Paper 30/4/2, Q. 26, 3 marks"
+  },
+  {
+    "text": "Find the greatest number which divides 764 and 1198, leaving remainders 8 and 10 respectively.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThe numbers 764 and 1198 leave remainders 8 and 10 respectively. Find the greatest possible divisor d.\n1 Remove the remainders\nDividend = divisor × quotient + remainder. Therefore d must divide both differences, and d must exceed 10.\n764 − 8 = 756\n1198 − 10 = 1188\n2 Find the HCF of the differences\n756 = 4 × 189\n= 2² × 27 × 7\n= 2² × 3³ × 7\n1188 = 4 × 297\n= 2² × 27 × 11\n= 2² × 3³ × 11\nTake the lowest powers of the common primes 2 and 3.\nHCF = 2² × 3³\n= 4 × 27\n= 108\n3 Verify the remainders\n108 × 7 + 8 = 756 + 8 = 764\n108 × 11 + 10 = 1188 + 10 = 1198\nBoth remainders are non-negative and less than 108.\nConclusion\nThe greatest possible divisor is 108.",
+    "source": "2026, Paper 30/4/3, Q. 28, 3 marks"
+  },
+  {
+    "text": "The dimensions of a window are 156 cm × 216 cm. Arjun wants to put grill on the window creating complete squares of maximum size. Determine the side length of the square and hence find the number of squares formed.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nA window measures 156 cm × 216 cm. Find the side of the largest equal squares that tile the window exactly, then count the squares.\n1 Determine the side length\nEach side of a square must divide both dimensions exactly. The greatest possible side is therefore their HCF.\n156 = 4 × 39\n= 2² × 3 × 13\n216 = 8 × 27\n= 2³ × 3³\nUse the smallest power of each common prime.\nHCF = 2² × 3\n= 4 × 3\n= 12\nThe maximum side length is 12 cm.\n2 Count rows and columns\nNumber along the 156 cm side = 156 ÷ 12 = 13\nNumber along the 216 cm side = 216 ÷ 12 = 18\nTotal squares = rows × columns\n= 13 × 18\n= 234\n3 Check by area\nArea of one square = 12 × 12 = 144 cm²\nArea of 234 squares = 234 × 144 = 33,696 cm²\nWindow area = 156 × 216 = 33,696 cm²\nConclusion\nThe grill forms 234 complete squares, each of side 12 cm.",
+    "source": "2026, Paper 30/5/1, Q. 31, 3 marks"
+  },
+  {
+    "text": "Prove that 1/√5 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n5 is prime and √5 is non-zero.\nTo prove\n1/√5 is irrational.\nProof by contradiction\n1. Suppose 1/√5 is rational. Write it in lowest terms as a/b, where a and b are positive integers and HCF(a,\nb) = 1.\n1/√5 = a/b\n2. Multiply by b√5 and square both sides.\nb = a√5\nb² = (a√5)²\nb² = 5a²\nThus 5 divides b². Since 5 is prime, it must divide b by unique prime factorisation.\n3. Write b = 5k for a positive integer k and substitute.\n(5k)² = 5a²\n25k² = 5a²\na² = (25 ÷ 5)k²\na² = 5k²\n4. Hence 5 divides a² and therefore divides a.\nNow 5 divides both a and b. This contradicts our choice of a and b in lowest terms.\nConclusion\nThe original assumption is false. Therefore 1/√5 is irrational.",
+    "source": "2025, Paper 30/1/1, Q. 29, 3 marks"
+  },
+  {
+    "text": "Three sets of Physics, Chemistry and Mathematics books have to be stacked in such a way that all the books are stored subject-wise and the height of each stack is the same. The number of Physics books is 144, the number of Chemistry books is 180 and the number of Mathematics books is 192. Assuming that the books are of same thickness, determine the number of stacks of Physics, Chemistry and Mathematics books.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThere are 144 Physics, 180 Chemistry and 192 Mathematics books of equal thickness. Each stack contains one subject. Find the number of equal-height stacks for each subject.\nSource note. Equal height alone does not specify a unique answer. First take the greatest possible height, which gives the fewest stacks.\n1 Find the largest number of books per stack\nEqual thickness and equal height imply the same number of books in every stack. This number must divide all three totals.\n144 = 16 × 9 = 2⁴ × 3²\n180 = 4 × 45 = 2² × 3² × 5\n192 = 64 × 3 = 2⁶ × 3\nHCF = 2² × 3\n= 4 × 3\n= 12 books per stack\n2 Divide each subject total by 12\nPhysics stacks = 144 ÷ 12 = 12\nChemistry stacks = 180 ÷ 12 = 15\nMathematics stacks = 192 ÷ 12 = 16\nTotal = 12 + 15 + 16 = 43 stacks\nCheck the total number of books.\n43 × 12 = 516 = 144 + 180 + 192\n3 Account for the missing condition\nEvery positive divisor of 12 is an admissible stack size. For example, 6 books per stack give 144 ÷ 6 = 24, 180 ÷ 6 = 30 and 192 ÷ 6 = 32 stacks.\nConclusion\nWith maximum height, the respective counts are 12, 15 and 16. Without that condition, any common stack size of 1, 2, 3, 4, 6 or 12 books works.",
+    "source": "2025, Paper 30/1/2, Q. 27, 3 marks"
+  },
+  {
+    "text": "Prove that (5√3 + 2/3) is an irrational number given that √3 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n√3 is irrational.\nTo prove\n5√3 + 2/3 is irrational.\nProof by contradiction\n1. Suppose the expression is rational. Then it equals u/v for some integers u and v, where v ≠ 0.\n5√3 + 2/3 = u/v\n2. Multiply both sides by 3v, which is non-zero.\n3v × 5√3 + 3v × (2/3) = 3v × (u/v)\n15v√3 + 2v = 3u\n3. Subtract 2v from both sides.\n15v√3 = 3u − 2v\n4. Divide both sides by 15v.\n√3 = (3u−2v)/(15v) The numerator 3u − 2v is an integer. The denominator 15v is a non-zero integer.\nTheir quotient is rational by definition. This contradicts the given irrationality of √3.\nConclusion\nThe assumption is false. Hence 5√3 + 2/3 is irrational.",
+    "source": "2025, Paper 30/3/1, Q. 27, 3 marks"
+  },
+  {
+    "text": "Prove that (4√2 + 5/3) is an irrational number given that √2 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n√2 is irrational.\nTo prove\n4√2 + 5/3 is irrational.\nProof by contradiction\n1. Suppose the expression is rational. Then it equals u/v for some integers u and v, where v ≠ 0.\n4√2 + 5/3 = u/v\n2. Multiply both sides by 3v, which is non-zero.\n3v × 4√2 + 3v × (5/3) = 3v × (u/v)\n12v√2 + 5v = 3u\n3. Subtract 5v from both sides.\n12v√2 = 3u − 5v\n4. Divide both sides by 12v.\n√2 = (3u−5v)/(12v) The numerator 3u − 5v is an integer. The denominator 12v is a non-zero integer.\nTheir quotient is rational by definition. This contradicts the given irrationality of √2.\nConclusion\nThe assumption is false. Hence 4√2 + 5/3 is irrational.",
+    "source": "2025, Paper 30/3/2, Q. 26, 3 marks"
+  },
+  {
+    "text": "Let x and y be two distinct prime numbers and p = x² y³, q = xy⁴, r = x⁵ y². Find the HCF and LCM of p, q and r. Further check if HCF (p, q, r) × LCM (p, q, r) = p × q × r or not.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nx and y are distinct primes. For p = x²y³, q = xy⁴ and r = x⁵y², find the HCF and LCM. Test whether their product equals pqr.\n1 Use the exponents in each prime factorisation\nThe powers of x have exponents 2, 1 and 5. The powers of y have exponents 3, 4 and 2.\nFor the HCF, select the smallest exponent of each prime.\nHCF = x¹ × y²\n= xy²\nFor the LCM, select the greatest exponent of each prime.\nLCM = x⁵ × y⁴\n= x⁵y⁴\n2 Multiply the HCF and LCM\nHCF × LCM = (xy²)(x⁵y⁴)\n= x1+5y2+4\n= x⁶y⁶\n3 Multiply the three given numbers\np × q × r = (x²y³)(xy⁴)(x⁵y²)\n= x2+1+5y3+4+2\n= x⁸y⁹\nThe extra factor is x²y³, greater than 1 because x and y are primes.\nConclusion\nHCF = xy² and LCM = x⁵y⁴. Here HCF × LCM ≠ p × q × r. The two-number identity does not extend to this triple.",
+    "source": "2025, Paper 30/4/1, Q. 26 (B) OR, 3 marks"
+  },
+  {
+    "text": "State true or false for each of the following statements and justify in each case : (i) 2 × 3 × 5 × 7 + 7 is a composite number. (ii) 2 × 3 × 5 × 7 + 1 is a composite number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nTest both statements. A composite number has a factor other than 1 and itself.\n1 Test the first statement\n2 × 3 × 5 × 7 + 7\n= 7(2 × 3 × 5 + 1)\n= 7(6 × 5 + 1)\n= 7(30 + 1)\n= 7 × 31\n= 217\nThe factors 7 and 31 are both greater than 1. Statement (i) is true.\n2 Test the second statement\n2 × 3 × 5 × 7 + 1 = 6 × 5 × 7 + 1\n= 30 × 7 + 1\n= 210 + 1\n= 211\nIf 211 were composite, at least one prime divisor would be at most √211. Otherwise the product of two factors would exceed 211.\n14² = 196 < 211 < 225 = 15². Check each prime below 15.\n211 = 2 × 105 + 1\n211 = 3 × 70 + 1\n211 = 5 × 42 + 1\n211 = 7 × 30 + 1\n211 = 11 × 19 + 2\n211 = 13 × 16 + 3\nEvery remainder is non-zero. Hence 211 is prime.\nConclusion\n(i) True. The number 217 is composite. (ii) False. The number 211 is prime.",
+    "source": "2025, Paper 30/5/1, Q. 26 (b) OR, 3 marks"
+  },
+  {
+    "text": "Let p, q and r be three distinct prime numbers. Check whether p · q · r + q is a composite number or not. Further, give an example for 3 distinct primes p, q, r such that (i) p · q · r + 1 is a composite number. (ii) p · q · r + 1 is a prime number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\np, q and r are distinct primes. Determine whether pqr + q is composite and give examples of both possible outcomes for pqr + 1.\n1 Test pqr + q\nTake q as a common factor.\npqr + q = q(pr + 1)\nSince q is prime, q > 1. Also p and r exceed 1, so pr + 1 > 1.\nThe number is a product of two integers greater than 1. Thus pqr + q is composite.\n2 Example for (i) with a composite result\nChoose p = 3, q = 5 and r = 7. These are distinct primes.\npqr + 1 = 3 × 5 × 7 + 1\n= 15 × 7 + 1\n= 105 + 1\n= 106\n= 2 × 53\nBoth factors exceed 1, so 106 is composite.\n3 Example for (ii) with a prime result\nChoose p = 2, q = 3 and r = 5. These are distinct primes.\npqr + 1 = 2 × 3 × 5 + 1\n= 6 × 5 + 1\n= 30 + 1\n= 31\nSince 5² < 31 < 6², a composite 31 would have a prime factor among 2, 3 and 5.\n31 = 2 × 15 + 1\n31 = 3 × 10 + 1\n31 = 5 × 6 + 1\nNone divides 31. Hence 31 is prime.\nConclusion\npqr + q is always composite. For pqr + 1, the examples give (i) 106 and (ii) 31.",
+    "source": "2025, Paper 30/6/1, Q. 26 (b) OR, 3 marks"
+  },
+  {
+    "text": "In a teachers' workshop, the number of teachers teaching French, Hindi and English are 48, 80 and 144 respectively. Find the minimum number of rooms required if in each room the same number of teachers are seated and all of them are of the same subject.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThere are 48 French, 80 Hindi and 144 English teachers. Every room must have the same number of teachers, all teaching one subject. Find the fewest rooms.\n1 Find the maximum occupancy\nTo minimise the rooms, maximise the number per room. This number must divide each subject total, so it is the HCF.\n48 = 16 × 3\n= 2⁴ × 3\n80 = 16 × 5\n= 2⁴ × 5\n144 = 16 × 9\n= 2⁴ × 3²\nThe only common prime is 2. Its least exponent is 4.\nHCF = 2⁴ = 16 teachers per room\n2 Count rooms for each subject\nRooms needed = number of teachers ÷ teachers per room.\nFrench rooms = 48 ÷ 16 = 3\nHindi rooms = 80 ÷ 16 = 5\nEnglish rooms = 144 ÷ 16 = 9\nTotal rooms = 3 + 5 + 9\n= 8 + 9\n= 17\n3 Check capacity\n17 × 16 = 272 teachers\n48 + 80 + 144 = 128 + 144 = 272 teachers\nConclusion\nThe minimum is 17 rooms, with 16 teachers of one subject in each room.",
+    "source": "2024, Paper 30/1/1, Q. 27, 3 marks"
+  },
+  {
+    "text": "Prove that (2−√3)/5 is an irrational number, given that √3 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n√3 is irrational.\nTo prove\n(2−√3)/5 is irrational.\nProof by contradiction\n1. Assume that (2−√3)/5 is rational.\nThere must be integers a and b with b ≠ 0 such that\n(2−√3)/5 = a/b.\n2. Multiply both sides by 5b to clear the denominators.\nb(2 − √3) = 5a\n2b − b√3 = 5a\n3. Add b√3 to both sides, then subtract 5a.\n2b = 5a + b√3\n2b − 5a = b√3\n4. Divide by b, which is non-zero.\n√3 = (2b−5a)/b The numerator 2b − 5a is an integer and the denominator b is a non-zero integer. Their quotient is rational.\nThis makes √3 rational, contradicting the given fact.\nConclusion\nThe assumption is false. Therefore (2−√3)/5 is irrational.",
+    "source": "2024, Paper 30/4/1, Q. 30, 3 marks"
+  },
+  {
+    "text": "Prove that (√2 + √3)² is an irrational number, given that √6 is an irrational number.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given\n√6 is irrational.\nTo prove\n(√2 + √3)² is irrational.\nProof by contradiction\n1. Use the identity (a + b)² = a² + 2ab + b² with a = √2 and b = √3.\n(√2 + √3)² = (√2)² + 2 × √2 × √3 + (√3)²\n= 2 + 2√6 + 3\n= 5 + 2√6\nThe middle term uses √2 × √3 = √6 because both radicands are positive.\n2. Assume that this square is rational. Write it as u/v with integers u and v, v ≠ 0.\n5 + 2√6 = u/v\n3. Multiply by v and isolate the radical.\n5v + 2v√6 = u\n2v√6 = u − 5v\n√6 = (u−5v)/(2v) The numerator is an integer and the denominator is a non-zero integer. This would make √6 rational, contradicting the given fact.\nConclusion\nThe square (√2 + √3)² is irrational.",
+    "source": "2024, Paper 30/5/1, Q. 26 (b) OR, 3 marks"
+  },
+  {
+    "text": "Find by prime factorisation the LCM of the numbers 18180 and 7575. Also, find the HCF of the two numbers.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThe numbers are 18180 and 7575. Find their LCM and HCF by prime factorisation.\n1 Factorise each number\n18180 = 2 × 9090\n= 2² × 4545\n= 2² × 3 × 1515\n= 2² × 3² × 505\n= 2² × 3² × 5 × 101\n7575 = 3 × 2525\n= 3 × 5 × 505\n= 3 × 5² × 101\n101 is prime because none of 2, 3, 5 and 7 divides it, and 11² > 101.\n2 Select the highest powers for the LCM\nLCM = 2² × 3² × 5² × 101\n= 4 × 9 × 25 × 101\n= 36 × 25 × 101\n= 900 × 101\n= 90,900\n3 Select the lowest common powers for the HCF\nHCF = 3 × 5 × 101\n= 15 × 101\n= 1515\n4 Verify using the two-number product identity\n1515 × 90,900 = 137,713,500\n18,180 × 7575 = 137,713,500\nConclusion\nThe LCM is 90,900 and the HCF is 1515.",
+    "source": "2023, Paper 30/2/1, Q. 26 (a) OR, 3 marks"
+  },
+  {
+    "text": "Three bells ring at intervals of 6, 12 and 18 minutes. If all the three bells rang at 6 a.m., when will they ring together again ?",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThe bells ring every 6, 12 and 18 minutes. They rang together at 6 a.m. Find the next time when all three ring together.\n1 Find the least common interval\nA common ringing time must be a multiple of each interval. The next one occurs after the LCM of the three intervals.\n6 = 2 × 3\n12 = 4 × 3 = 2² × 3\n18 = 2 × 9 = 2 × 3²\nUse the greatest power of each prime.\nLCM = 2² × 3²\n= 4 × 9\n= 36 minutes\n2 Add the interval to the starting time\nStarting time = 6:00 a.m.\nNext time = 6:00 a.m. + 36 minutes\n= 6:36 a.m.\n3 Check each bell\n36 ÷ 6 = 6 intervals\n36 ÷ 12 = 3 intervals\n36 ÷ 18 = 2 intervals\nEach quotient is a whole number. The LCM ensures there is no earlier positive common interval.\nConclusion\nAll three bells will ring together again at 6:36 a.m.",
+    "source": "2023, Paper 30/2/1, Q. 26 (b) OR, 3 marks"
+  },
+  {
+    "text": "The traffic lights at three different road crossings change after every 48 seconds, 72 seconds and 108 seconds respectively. If they change simultaneously at 7 a.m., at what time will they change together next ?",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nThree traffic lights change every 48, 72 and 108 seconds. All changed at 7 a.m. Find their next simultaneous change.\n1 Find the least common interval\nThe elapsed time must be divisible by all three intervals. The first positive such time is their LCM.\n48 = 16 × 3\n= 2⁴ × 3\n72 = 8 × 9\n= 2³ × 3²\n108 = 4 × 27\n= 2² × 3³\nSelect the highest power of each prime.\nLCM = 2⁴ × 3³\n= 16 × 27\n= 432 seconds\n2 Convert the interval and add it to 7 a.m.\n1 minute = 60 seconds\n432 = 7 × 60 + 12\n432 seconds = 7 minutes 12 seconds\nNext time = 7:00:00 a.m. + 7 minutes 12 seconds\n= 7:07:12 a.m.\n3 Check each light\n432 ÷ 48 = 9 intervals\n432 ÷ 72 = 6 intervals\n432 ÷ 108 = 4 intervals\nConclusion\nThe traffic lights will next change together at 7:07:12 a.m.",
+    "source": "2023, Paper 30/5/1, Q. 26 (b) OR, 3 marks"
+  },
+  {
+    "text": "Find the HCF and LCM of 26, 65 and 117, using prime factorisation.",
+    "options": [],
+    "correct": -1,
+    "explanation": "Given and required\nFind the HCF and LCM of 26, 65 and 117 using prime factorisation.\n1 Express each number as a product of primes\n26 = 2 × 13\n65 = 5 × 13\n117 = 3 × 39\n= 3 × 3 × 13\n= 3² × 13\n2 Find the HCF\nOnly 13 occurs in all three numbers. Its lowest exponent is 1.\nHCF = 13¹ = 13\nCheck the quotients.\n26 ÷ 13 = 2\n65 ÷ 13 = 5\n117 ÷ 13 = 9\nNo prime divides all of 2, 5 and 9, so the common factor cannot be increased.\n3 Find the LCM\nTake the greatest exponent of each prime appearing in any factorisation.\nLCM = 2 × 3² × 5 × 13\n= 2 × 9 × 5 × 13\n= 18 × 5 × 13\n= 90 × 13\n= 1170\nCheck divisibility.\n1170 ÷ 26 = 45\n1170 ÷ 65 = 18\n1170 ÷ 117 = 10\nConclusion\nThe HCF is 13 and the LCM is 1170.",
+    "source": "2023, Paper 30/6/1, Q. 27 (A) OR, 3 marks"
+  },
+  {
+    "text": "Teaching Mathematics through activities is a powerful approach that enhances students’ understanding and engagement. Keeping this in mind, Ms. Mukta planned a prime number game for class 5 students. She announces the number 2 in her class and asked the first student to multiply it by a prime number and then pass it to second student. Second student also multiplied it by a prime number and passed it to third student. In this way by multiplying to a prime number, the last student got 173250. Now, Mukta asked some questions as given below to the students : (i) What is the least prime number used by students ? [1] (ii) (a) How many students are in the class ? [2] OR (b) What is the highest prime number used by students ? [2] (iii) Which prime number has been used maximum times ? [1]",
+    "options": [],
+    "correct": -1,
+    "explanation": "Prime factors contributed by the students\nThe teacher supplied the initial 2. Divide it out before counting the students’ prime factors.\n173250 ÷ 2 = 86625\n86625 = 3 × 28875\n= 3² × 9625\n= 3² × 5 × 1925\n= 3² × 5² × 385\n= 3² × 5³ × 77\n= 3² × 5³ × 7 × 11\n(i) Least prime used by students · 1 mark\nThe student factors are 3, 3, 5, 5, 5, 7 and 11. The least is 3. The teacher supplied the only 2.\n(ii) (a) Number of students · 2 marks\nEach student contributes one prime factor. Counting repetitions gives 2 + 3 + 1 + 1 = 7 students.\nThis counts seven participants, assuming that each student in the class took one turn.\n(ii) (b) OR · Highest prime used · 2 marks\nAfter dividing out 3² × 5³ = 9 × 125 = 1125, we have 86625 ÷ 1125 = 77 = 7 × 11.\nThe greatest prime among 3, 5, 7 and 11 is 11.\n(iii) Most frequent prime · 1 mark\nThe largest exponent is 3, attached to 5. Hence 5 was used three times.\nCheck\n2 × 9 × 125 × 7 × 11 = 2250 × 77 = 173250.",
+    "source": "2024, Paper 30/3/1, Q. 38, 4 marks"
+  }
+]

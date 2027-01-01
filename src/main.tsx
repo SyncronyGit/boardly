@@ -188,9 +188,7 @@ function App() {
     }
   };
   const currentChapter = byId(
-    ["chapter", "extra", "cases", "maxx"].includes(page)
-      ? id
-      : prefs.chapterId,
+    ["chapter", "extra", "cases", "maxx"].includes(page) ? id : prefs.chapterId,
   );
   const casePractice =
     page === "cases" &&
@@ -544,7 +542,9 @@ function App() {
                   <a
                     href={
                       page === "maxx"
-                        ? active ? hash : "#/maxx/" + first.id
+                        ? active
+                          ? hash
+                          : "#/maxx/" + first.id
                         : "#/"
                     }
                     key={subject}

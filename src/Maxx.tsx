@@ -3,7 +3,7 @@ import { CircleCheck, CircleX, Clock3 } from "lucide-react";
 import type { Selection } from "./Chapters";
 import { Bar } from "./ui";
 import { byId } from "./content";
-import examples from "./content/maxx/realNumbersPreview.json";
+import items from "./content/maxx/realNumbers.json";
 
 type TabsProps = Pick<Selection, "current"> & {
   directory: boolean;
@@ -13,7 +13,10 @@ type TabsProps = Pick<Selection, "current"> & {
 
 export function SubjectTabs({ current, directory, active, choose }: TabsProps) {
   return (
-    <nav className="segments subjectTabs" aria-label={current.subject + " practice"}>
+    <nav
+      className="segments subjectTabs"
+      aria-label={current.subject + " practice"}
+    >
       <a
         className="button"
         href={directory ? "#/subjects/" + current.book : "#/"}
@@ -41,11 +44,13 @@ export function Maxx(props: Selection & { directory: boolean }) {
       {props.current.subject === chapter.subject ? (
         <section className="stack">
           <div>
-            <small>{chapter.subject} · Chapter {chapter.number}</small>
+            <small>
+              {chapter.subject} · Chapter {chapter.number}
+            </small>
             <h2>{chapter.title}</h2>
           </div>
-          <p>Preview only · Try these sample MCQs while the full set is being added.</p>
-          <Quiz items={examples} />
+          <p>54 MCQs · 48 written questions including a case study</p>
+          <Quiz items={items} />
         </section>
       ) : (
         <section className="panel empty">
@@ -59,6 +64,7 @@ export function Maxx(props: Selection & { directory: boolean }) {
 }
 
 type MCQ = {
+  source: string;
   text: string;
   options: string[];
   correct: number;
@@ -72,6 +78,9 @@ function Quiz({ items }: { items: MCQ[] }) {
   const choice = answers[index];
   const answered = Object.keys(answers).length;
   const score = items.filter((q, i) => answers[i] === q.correct).length;
+  const total = items.filter((q) => q.correct >= 0).length;
+  const graded = question.correct >= 0;
+  const written = !question.options.length;
   const done = answered === items.length;
   const letter = "ABCD"[question.correct];
 
@@ -79,18 +88,48 @@ function Quiz({ items }: { items: MCQ[] }) {
     <div className="stack">
       <div>
         <div className="line mb-2">
-          <small>Question {index + 1} of {items.length}</small>
-          <small>{answered} answered</small>
+          <select
+            aria-label="Question"
+            value={index}
+            onChange={(e) => jump(Number(e.target.value))}
+          >
+            {items.map((q, i) => (
+              <option key={i} value={i}>
+                Q{i + 1} ·{" "}
+                {q.options.length
+                  ? "MCQ"
+                  : i === 101
+                    ? "Case study"
+                    : "Written"}
+              </option>
+            ))}
+          </select>
+          <small>
+            {answered} / {items.length} reviewed
+          </small>
         </div>
         <Bar value={(answered / items.length) * 100} />
       </div>
+      <small>
+        {question.source} · MCQ score {score} / {total}
+      </small>
       <h3 className="boardText" id="maxx-prompt" aria-live="polite">
         {question.text}
       </h3>
+      {written && (
+        <button
+          className="button"
+          aria-expanded={choice !== undefined}
+          onClick={() => setAnswers({ ...answers, [index]: 0 })}
+          disabled={choice !== undefined}
+        >
+          Show worked solution
+        </button>
+      )}
       <div className="choices" role="group" aria-labelledby="maxx-prompt">
         {question.options.map((text, i) => {
           const right = choice !== undefined && i === question.correct;
-          const wrong = choice === i && !right;
+          const wrong = graded && choice === i && !right;
           return (
             <button
               key={i}
@@ -113,15 +152,29 @@ function Quiz({ items }: { items: MCQ[] }) {
         {choice !== undefined && (
           <div className="answer">
             <strong>
-              {choice === question.correct ? "Correct!" : "The correct answer is " + letter + "."}
+              {written
+                ? "Worked solution"
+                : !graded
+                  ? "Unscored · See source note"
+                  : choice === question.correct
+                    ? "Correct!"
+                    : "The correct answer is " + letter + "."}
             </strong>{" "}
             {question.explanation}
-            {done && <strong className="block mt-2">Score · {score} / {items.length}</strong>}
+            {done && (
+              <strong className="block mt-2">
+                MCQ score · {score} / {total}
+              </strong>
+            )}
           </div>
         )}
       </div>
       <div className="line">
-        <button className="button" disabled={index === 0} onClick={() => jump(index - 1)}>
+        <button
+          className="button"
+          disabled={index === 0}
+          onClick={() => jump(index - 1)}
+        >
           Previous
         </button>
         {index + 1 < items.length ? (
@@ -135,13 +188,17 @@ function Quiz({ items }: { items: MCQ[] }) {
         ) : (
           <button
             className="button primary"
-            disabled={!done}
+
             onClick={() => {
+              if (!done) {
+                jump(items.findIndex((_, i) => answers[i] === undefined));
+                return;
+              }
               setAnswers({});
               jump(0);
             }}
           >
-            Try again
+            {done ? "Try again" : "First skipped"}
           </button>
         )}
       </div>
