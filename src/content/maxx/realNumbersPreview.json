@@ -1,0 +1,35 @@
+[
+  {
+    "text": "Two ribbons measure 84 cm and 60 cm. What is the greatest length of equal pieces that can be cut from both ribbons without any waste?",
+    "options": [
+      "6 cm",
+      "12 cm",
+      "24 cm",
+      "420 cm"
+    ],
+    "correct": 1,
+    "explanation": "The greatest length is the HCF of 84 and 60. Since 84 = 12 × 7 and 60 = 12 × 5, and 7 and 5 have no common factor greater than 1, each piece measures 12 cm."
+  },
+  {
+    "text": "Which of these numbers is irrational?",
+    "options": [
+      "√49",
+      "√2 × √8",
+      "3 + 2√2",
+      "0.125"
+    ],
+    "correct": 2,
+    "explanation": "If 3 + 2√2 were rational, subtracting 3 and dividing by 2 would make √2 rational. The other three numbers equal 7, 4 and 1/8."
+  },
+  {
+    "text": "Two positive integers have HCF 6 and LCM 180. If one integer is 30, what is the other?",
+    "options": [
+      "36",
+      "60",
+      "90",
+      "150"
+    ],
+    "correct": 0,
+    "explanation": "The product of the integers equals their HCF times their LCM. The missing integer is (6 × 180) ÷ 30 = 36."
+  }
+]

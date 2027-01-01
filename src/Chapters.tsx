@@ -65,6 +65,7 @@ import {
   questions,
   type Chapter,
 } from "./content";
+import { SubjectTabs } from "./Maxx";
 import { Bar, Empty } from "./ui";
 import type { Attempt, Question } from "./engine";
 export type Start = (
@@ -232,6 +233,7 @@ export function ChapterList({
   const list = active ? findChapters(query!) : group(current);
   return (
     <section className="catalog">
+      <SubjectTabs current={current} directory={!preview} />
       <div className="line chapterHead">
         {preview ? (
           <div className="libraryTitle">
