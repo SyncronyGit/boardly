@@ -24,7 +24,13 @@ import {
   subtitle,
   type Chapter,
 } from "./content";
-import { interleaveExtras, tally, type Question, type Attempt } from "./engine";
+import {
+  answered,
+  interleaveExtras,
+  tally,
+  type Question,
+  type Attempt,
+} from "./engine";
 import { details, date } from "./stats";
 import { ChapterList, type Start, type Selection } from "./Chapters";
 import { asset, go, Modal } from "./ui";
@@ -324,7 +330,7 @@ export function Dashboard({
         for (const q of a.items)
           if (
             q.chapterId === current.id &&
-            a.answers[q.id]?.trim() &&
+            answered(a, q) &&
             !lastSeen.has(q.id)
           )
             lastSeen.set(q.id, a.submitted!);

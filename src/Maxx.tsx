@@ -1,3 +1,5 @@
+import { PhotoInput, PhotoReview } from "./Photos";
+
 import { useState } from "react";
 import { CircleCheck, CircleX, Clock3 } from "lucide-react";
 import type { Selection } from "./Chapters";
@@ -74,6 +76,7 @@ type MCQ = {
 function Quiz({ items }: { items: MCQ[] }) {
   const [index, jump] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [pages, savePages] = useState<Record<number, Blob[]>>({});
   const question = items[index];
   const choice = answers[index];
   const answered = Object.keys(answers).length;
@@ -116,6 +119,25 @@ function Quiz({ items }: { items: MCQ[] }) {
       <h3 className="boardText" id="maxx-prompt" aria-live="polite">
         {question.text}
       </h3>
+      {written && (
+        <div key={index} className="grid gap-2">
+          <PhotoInput
+            pages={pages[index]}
+            change={(p) =>
+              savePages((previous) => ({ ...previous, [index]: p }))
+            }
+          />
+          {pages[index]?.length ? (
+            <>
+              <small>These photos leave the quiz when you exit.</small>
+              <PhotoReview
+                question={"Mathematics: " + question.text}
+                pages={pages[index]}
+              />
+            </>
+          ) : null}
+        </div>
+      )}
       {written && (
         <button
           className="button"

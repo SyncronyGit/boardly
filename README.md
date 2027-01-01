@@ -51,13 +51,17 @@ Open **Revision** from Quick practice or the study menu.
 
 ## Written answers
 
+Use **Camera** or **Add photo** to answer on paper, with optional typed notes. Attach up to three pages per written question. Label case parts, choose the right OR option, and check previews for names and faces. Camera access starts on request and ends when the viewfinder closes. Boardly resizes photos, strips camera metadata and saves JPEG copies with local attempts. Maxx keeps photos only during the current quiz.
+
+After submission, **Upload photos for ChatGPT** creates private copies on Supabase and adds 15-minute signed links to the evaluation prompt. Anyone with those links can read the pages until expiry. The links can appear in browser history, copied prompts and ChatGPT. The cleanup job removes expired uploads independently of your local history. Clearing Boardly cannot delete copies already saved elsewhere. To avoid the temporary upload or if ChatGPT cannot read a link, save each page from its preview and attach it directly in ChatGPT. Mock exams and Maxx offer feedback separately from their usual scoring.
+
 AI scoring is an estimate. The prompt omits the marking scheme and diagrams. After submission, preview each batch and choose **Evaluate with ChatGPT** or enter marks locally. The outgoing URL may be stored in browser history. Remove personal details from your answers. ChatGPT may require sign-in, limit usage or ignore the URL prompt. If needed, copy the prompt or download it and send it yourself.
 
 The first time you choose **Evaluate with ChatGPT**, Boardly explains what is shared and how to save marks. Choose **Open ChatGPT** to continue. Boardly remembers this choice in this browser. Closing the guide keeps it available for next time.
 
 Boardly asks ChatGPT to give the B1 code first, include a return link and offer to explain the marks. Paste each code into its matching batch on the results page or use Progress. You can also open the return link in the same browser profile on the same device. The app checks the original attempt, batch, question order, marks and duplicate imports locally. Practice marks are unverified. Review them before importing. Half marks are allowed.
 
-No account is needed for Boardly. Browser storage is local to this origin. Clearing it removes your history. Use **Settings → Export progress** to save a private JSON backup. **Restore progress** previews the file before merging missing attempts, bookmarks and notes. Existing records and preferences take priority. Archived attempts stay in the export. Keep backups private because they include answers and personal notes. No analytics or paid services are configured.
+No account is needed for Boardly. Browser storage is local to this origin. Clearing it removes your history. Use **Settings → Export progress** to save a private JSON backup. **Restore progress** previews the file before merging missing attempts, bookmarks and notes. Existing records and preferences take priority. Archived attempts stay in the export. Keep backups private because they include photos, typed answers and personal notes. No analytics or paid services are configured.
 
 ## Development
 
@@ -83,3 +87,12 @@ and yes, this is vibecoded with gpt, sorry.
 Keep official papers and textbooks outside the repository. See [PROJECT.md](PROJECT.md) for decisions and [CHANGELOG.md](CHANGELOG.md) for release notes.
 
 The MIT licence covers project code. CBSE retains rights to its exam content. Bundled fonts and libraries have [separate notices](public/third-party-notices.txt).
+
+
+### Photo service
+
+The Pages build uses the dedicated Boardly Supabase project. Only the public anonymous key belongs in the client. The private bucket has no anonymous access policies. The JWT-verified Edge Function accepts a new JPEG up to 1 MiB from the Pages origin and assigns a random object name. The anonymous key and origin check do not identify users. A shared reservation limit of 120 pages per UTC hour bounds uploads. Manual attachment remains available when the limit is reached.
+
+The SQL migration under `supabase/migrations` installs the bucket, quota and minute-by-minute cleanup schedule. It invokes the function only when objects are older than 16 minutes. The function deletes through the Storage API and retries on the next scheduled run if objects remain. When moving to another project, update the project URL and anonymous key in the migration and `src/photoFiles.ts`, set the allowed origin in the function and deploy `answer-photos` with JWT verification enabled. Never add a service role key to the site.
+
+Run `node tests/photos-browser.mjs` to test capture, file selection, reload, upload failure, prompts and backup restore using a simulated camera and mocked network responses. Localhost uses the manual fallback outside these tests.

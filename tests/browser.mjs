@@ -78,6 +78,7 @@ try {
     await subjectNav.getByRole("link", { name: "Maths" }).click();
     await p.getByRole("heading", { name: "Real Numbers" }).waitFor();
     await check(p, "maxx");
+    assert.equal(await p.getByRole("button", { name: "Camera" }).count(), 0);
     const options = p.locator(".choices button");
     assert.equal(await options.count(), 4);
     await options.nth(1).click();
@@ -93,6 +94,7 @@ try {
     await p.getByText(/Unscored/).waitFor();
     await p.getByText(/MCQ score 1 \/ 49/).waitFor();
     await jumpTo(102);
+    await p.getByRole("button", { name: "Camera" }).waitFor();
     await click("Show worked solution");
     await p.getByText(/Prime factors contributed/).waitFor();
     await check(p, "maxx-feedback");
@@ -389,6 +391,7 @@ try {
     await click("Check answer");
     await p.getByText("Correct!", { exact: true }).waitFor();
     await check(p, "mcq");
+    assert.equal(await p.getByRole("button", { name: "Camera" }).count(), 0);
     await click("Submit");
     await click("Submit answers");
     await p.getByText(/1 \/ 1 · 100%/).waitFor();

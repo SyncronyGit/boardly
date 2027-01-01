@@ -15,6 +15,7 @@ import type { Start } from "./Chapters";
 import type { Attempt } from "./engine";
 import { day } from "./stats";
 import { Empty } from "./ui";
+import { Pages } from "./Photos";
 import { CaseSheet } from "./Cases";
 import { Paper, PrintedQuestion } from "./Paper";
 import {
@@ -331,15 +332,23 @@ function Notebook({
                   </small>
                   {q.context && <blockquote>{q.context}</blockquote>}
                   {q.parts ? (
-                    <CaseSheet q={q} draft={a.cases?.[q.id]} />
+                    <CaseSheet
+                      q={q}
+                      draft={a.cases?.[q.id]}
+                      hasPhotos={!!a.photos?.[q.id]?.length}
+                    />
                   ) : (
                     <>
                       <PrintedQuestion q={q} review />
                       <p className="answer">
-                        {a.answers[q.id]?.trim() || "Unanswered"}
+                        {a.answers[q.id]?.trim() ||
+                          (a.photos?.[q.id]?.length
+                            ? "Photo answer"
+                            : "Unanswered")}
                       </p>
                     </>
                   )}
+                  <Pages pages={a.photos?.[q.id]} />
                   <Paper q={q} review />
                   {!q.reference && notebookExplanations[q.id] && (
                     <p>{notebookExplanations[q.id]}</p>

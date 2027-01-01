@@ -2086,3 +2086,30 @@ textarea {
   font-weight: 420;
   font-size: 0.8125rem;
 }
+
+.photoPage {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 4px;
+}
+.photoThumb {
+  display: grid;
+  gap: 4px;
+  padding: 4px;
+  font-size: .85rem;
+}
+.photoThumb img {
+  width: 76px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.photoFull {
+  width: 100%;
+  max-height: 60dvh;
+  object-fit: contain;
+}
