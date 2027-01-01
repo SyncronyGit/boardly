@@ -286,3 +286,30 @@ test("photo-only answers stay pending in isolated batches and preserve signed li
     1.5,
   );
 });
+
+test("B1 imports tolerate ChatGPT formatting, matching full replies and explicit maxima", () => {
+  const link = base + "#/results?code=" + encodeURIComponent(code);
+  const formatted = code
+    .replace("b:1.5,c:3", "b: 1.5, c: 3")
+    .replaceAll("-", "‑");
+  for (const reply of [
+    "**" + formatted + "**",
+    "Code: `" + code + "`",
+    "```text\n" + code + "\n```",
+    code +
+      "\n[Return to website with results](" +
+      link +
+      ")\nWould you like feedback?",
+    link + "&utm_source=chatgpt.com",
+    code.replace("b:1.5,c:3", "b:1.5/2,c:3/3"),
+  ])
+    assert.deepEqual(importMarks(a, reply), importMarks(a, code));
+  for (const bad of [
+    link + "&code=" + code,
+    code + "\n[Return](" + link.replace("1.5", "0") + ")",
+    code.replace("1.5", "1.5/3"),
+    code.replace("1.5", "1.5/2/2"),
+    code.replace("1.5", "2.5/2"),
+  ])
+    assert.throws(() => importMarks(a, bad));
+});

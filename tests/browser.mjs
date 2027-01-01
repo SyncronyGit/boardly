@@ -501,7 +501,7 @@ try {
     const batches = multi.locator(".batch");
     const codes = (
       await batches
-        .locator("textarea")
+        .locator('textarea[aria-label="Prompt"]')
         .evaluateAll((nodes) => nodes.map((node) => node.value))
     ).map((prompt) => prompt.match(/^B1\..+$/m)[0].replaceAll("SCORE", "1"));
     const first = batches.first();

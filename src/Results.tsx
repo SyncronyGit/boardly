@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import {
   evaluationLink,
+  correctionPrompt,
   makeCode,
   parseCode,
   promptFor,
@@ -44,6 +45,7 @@ function CopyText({ text, label }: { text: string; label: string }) {
   const [status, set] = useState("");
   return (
     <button
+      type="button"
       className="button ghost"
       onClick={() =>
         navigator.clipboard
@@ -61,10 +63,12 @@ function CopyText({ text, label }: { text: string; label: string }) {
 export function ImportCode({
   id,
   batchIndex,
+  repair,
   refresh,
 }: {
   id?: string;
   batchIndex?: number;
+  repair?: string;
   refresh: () => Promise<void>;
 }) {
   const [input, set] = useState("");
@@ -98,16 +102,28 @@ export function ImportCode({
       <label>
         Result code or return link
         {batchIndex !== undefined && ` for batch ${batchIndex + 1}`}
-        <input
+        <textarea
+          rows={2}
+          autoCapitalize="none"
+          spellCheck={false}
           value={input}
           onChange={(e) => {
             set(e.target.value);
             fail("");
           }}
-          placeholder="Paste a B1 code or link"
+          placeholder="Paste a B1 code, return link or reply"
         />
       </label>
       {error && <p role="alert">{error}</p>}
+      {error && repair && (
+        <div className="grid gap-2">
+          <small>
+            If ChatGPT changed the code, paste this request into the same chat
+            to reformat the marks.
+          </small>
+          <CopyText label="Copy correction request" text={repair} />
+        </div>
+      )}
       <button disabled={!input.trim()} className="button primary self-start">
         Import marks
       </button>
@@ -296,7 +312,12 @@ function Batch({
             ? `Paste B1 code for batch ${i + 1}`
             : "Paste a result code"}
         </summary>
-        <ImportCode id={a.id} batchIndex={i} refresh={refresh} />
+        <ImportCode
+          id={a.id}
+          batchIndex={i}
+          refresh={refresh}
+          repair={correctionPrompt(a, i)}
+        />
       </details>
       <details>
         <summary>Enter marks manually</summary>
