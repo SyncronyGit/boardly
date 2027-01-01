@@ -1,5 +1,5 @@
 import { Restore } from "./Restore";
-import { defaults } from "./backup";
+import { defaults, exportAttempts } from "./backup";
 import { Revision, revisionTitle } from "./Revision";
 import { Cases, MapsLink } from "./Cases";
 declare const __VERSION__: string;
@@ -348,8 +348,8 @@ function App() {
             <p>
               Drafts, marks, notes and bookmarks live in this browser. Clearing
               site data removes them. Only active questions count toward
-              progress. Your download includes written answers and archived
-              attempts from earlier versions. Keep it private.
+              progress. Your download includes answer photos, typed answers and
+              archived attempts from earlier versions. Keep it private.
             </p>
             <div className="flex gap-3 flex-wrap">
               <button
@@ -363,7 +363,7 @@ function App() {
                         [
                           JSON.stringify({
                             version: 1,
-                            attempts: await all(true),
+                            attempts: await exportAttempts(await all(true)),
                             prefs,
                           }),
                         ],
@@ -417,6 +417,14 @@ function App() {
               exercises. The archive contains original practice, with suggested
               answers. Use Practice to choose a chapter, timer, exam year and
               marks. Resume any draft from Progress.
+            </p>
+            <h3>Can I photograph my working?</h3>
+            <p>
+              Use Camera or Add photo for up to three pages per written answer.
+              Label case parts and leave out personal details. After submission,
+              Upload photos for ChatGPT creates 15-minute links. Anyone with a
+              link can view that page. If ChatGPT cannot read it, save the photo
+              from its preview and attach it directly.
             </p>
             <h3>How do I mark written work?</h3>
             <p>

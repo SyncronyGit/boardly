@@ -1,3 +1,4 @@
+import { PhotoInput } from "./Photos";
 import { CaseSheet } from "./Cases";
 import { caseAnswer } from "./engine";
 import { Paper, PrintedQuestion } from "./Paper";
@@ -17,7 +18,13 @@ import {
   Play,
   X,
 } from "lucide-react";
-import { answered, explanation, submit, type Attempt } from "./engine";
+import {
+  acceptsPhotos,
+  answered,
+  explanation,
+  submit,
+  type Attempt,
+} from "./engine";
 import { duration } from "./stats";
 import { Bar, Modal, go, toggle } from "./ui";
 import { save } from "./store";
@@ -138,7 +145,13 @@ export function Study({
   }
   useEffect(() => {
     function key(e: KeyboardEvent) {
-      if (pause || confirm || !e.altKey) return;
+      if (
+        pause ||
+        confirm ||
+        document.querySelector("dialog[open]") ||
+        !e.altKey
+      )
+        return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
         e.preventDefault();
         move(a.index + (e.key === "ArrowRight" ? 1 : -1));
@@ -254,7 +267,9 @@ export function Study({
             {mock && (
               <p>
                 Use the linked paper above. Label each part and any option you
-                chose. For work on paper, type “On paper”.
+                chose.{" "}
+                {acceptsPhotos(a, q) &&
+                  "You can photograph your work for self-marking."}
               </p>
             )}
             {q.options ? (
@@ -314,6 +329,18 @@ export function Study({
               </div>
             )}
           </>
+        )}
+        {acceptsPhotos(a, q) && !expired && !pause && (
+          <PhotoInput
+            pages={a.photos?.[q.id]}
+            caseStudy={!!q.parts}
+            change={(pages) => {
+              const photos = { ...latest.current.photos };
+              if (pages.length) photos[q.id] = pages;
+              else delete photos[q.id];
+              update({ photos });
+            }}
+          />
         )}
         {checked && (
           <div className="feedback" role="status">

@@ -261,3 +261,28 @@ test("only the first submission earns XP, repeats keep streaks alive", () => {
   assert.equal(details([on(-2)]).streak, 0);
   assert.equal(details([draft]).xp, 0);
 });
+
+test("photo-only answers stay pending in isolated batches and preserve signed links", () => {
+  const attempt = newAttempt("Images", items);
+  attempt.photos = { a: [new Blob()], b: [new Blob(), new Blob()] };
+  attempt.answers = { c: "Next answer" };
+  const result = submit(attempt, base);
+  assert.deepEqual(result.batches, [["b"], ["c"]]);
+  assert.equal(result.scores.a.value, 0);
+  assert.equal(tally(result).pending, 2);
+  const manual = promptFor(result, 0, base);
+  assert.match(manual, /Wait for the student/);
+  const links = [
+    "https://example.org/a.jpg?t=x%2F&k=2",
+    "https://example.org/b.jpg?t=y",
+  ];
+  const prompt = promptFor(result, 0, base, links);
+  assert.ok(prompt.includes(links.join(" ")));
+  assert.equal(new URL(chatLink(prompt)).searchParams.get("q"), prompt);
+  assert.doesNotMatch(promptFor(result, 1, base), /photo page|a.jpg/);
+  assert.equal(
+    importMarks(result, makeCode(result, 0, { b: "1.5" }), "AI-assisted").scores
+      .b.value,
+    1.5,
+  );
+});

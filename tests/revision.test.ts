@@ -201,3 +201,36 @@ test("restore keeps both branches of a case draft and archived attempts", async 
   assert.deepEqual(data.attempts[1].cases, a.cases);
   await assert.rejects(parseBackup(backup.replace("option) B", "option) A")));
 });
+
+test("photo answers round-trip in local backups and reject unsafe imports", async () => {
+  const attempt = newAttempt("Images", [q]);
+  const jpg = new Blob([new Uint8Array([255, 216, 255, 224, 255, 217])], {
+    type: "image/jpeg",
+  });
+  attempt.photos = { [q.id]: [jpg] };
+  const result = submit(attempt, base);
+  const backup = (photos: unknown) =>
+    JSON.stringify({
+      version: 1,
+      prefs: defaults,
+      attempts: [{ ...result, photos }],
+    });
+  const saved = await parseBackup(
+    backup({ [q.id]: ["data:image/jpeg;base64,/9j/4P/Z"] }),
+  );
+  assert.deepEqual(
+    await saved.attempts[0].photos?.[q.id][0].arrayBuffer(),
+    await jpg.arrayBuffer(),
+  );
+  await assert.rejects(
+    parseBackup(backup({ [q.id]: ["https://example.org/answer.jpg"] })),
+  );
+  await assert.rejects(
+    parseBackup(backup({ other: ["data:image/jpeg;base64,/9j/4P/Z"] })),
+  );
+  await assert.rejects(
+    parseBackup(
+      backup({ [q.id]: Array(4).fill("data:image/jpeg;base64,/9j/4P/Z") }),
+    ),
+  );
+});

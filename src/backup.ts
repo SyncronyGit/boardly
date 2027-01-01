@@ -1,5 +1,12 @@
+import { maxBytes, maxPages } from "./photoFiles.ts";
 import { chapters, questions } from "./content/index.ts";
-import { answered, caseAnswer, type Attempt, type Question } from "./engine.ts";
+import {
+  acceptsPhotos,
+  answered,
+  caseAnswer,
+  type Attempt,
+  type Question,
+} from "./engine.ts";
 import { mockPaper, papers } from "./mock.ts";
 
 export const defaults = {
@@ -184,6 +191,7 @@ export async function parseBackup(text: string): Promise<Backup> {
         !ids.has(a.id),
     );
     ids.add(a.id);
+
     valid(
       Array.isArray(a.items) &&
         a.items.length &&
@@ -193,6 +201,7 @@ export async function parseBackup(text: string): Promise<Backup> {
       a.activity === undefined ||
         ["mock", "daily", "revision"].includes(a.activity),
     );
+    restorePhotos(a);
     if (a.activity === "mock") {
       const plan = papers.find((p) => p.subject === a.items[0].subject);
       valid(plan);
@@ -244,6 +253,16 @@ export async function parseBackup(text: string): Promise<Backup> {
       });
     }
     checkAttempt(a);
+    if (a.photos)
+      valid(
+        Object.keys(a.photos).every((id) =>
+          a.items.some((q) => q.id === id && acceptsPhotos(a, q)),
+        ) &&
+          a.batches.every(
+            (batch) =>
+              batch.length === 1 || batch.every((id) => !a.photos?.[id]),
+          ),
+      );
   }
   return { attempts, prefs };
 }
@@ -258,4 +277,59 @@ export function mergePreferences(
     saved: [...new Set([...current.saved, ...backup.saved])],
     notes: { ...backup.notes, ...current.notes },
   };
+}
+
+// IndexedDB stores blobs directly. Convert only when making a portable backup.
+export async function exportAttempts(attempts: Attempt[]) {
+  return Promise.all(
+    attempts.map(async (a) => {
+      if (!a.photos) return a;
+      const photos: Record<string, string[]> = {};
+      for (const [id, pages] of Object.entries(a.photos)) {
+        photos[id] = await Promise.all(
+          pages.map(
+            (page) =>
+              new Promise<string>((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(String(reader.result));
+                reader.onerror = () => reject(reader.error);
+                reader.readAsDataURL(page);
+              }),
+          ),
+        );
+      }
+      return { ...a, photos };
+    }),
+  );
+}
+
+function restorePhotos(a: Attempt) {
+  if (a.photos === undefined) return;
+  valid(object(a.photos));
+  for (const [id, pages] of Object.entries(a.photos)) {
+    valid(a.items.some((q) => q.id === id && !q.options));
+    valid(Array.isArray(pages) && integer(pages.length, 1, maxPages));
+    a.photos[id] = pages.map((value: unknown) => {
+      const prefix = "data:image/jpeg;base64,";
+      valid(
+        typeof value === "string" &&
+          value.startsWith(prefix) &&
+          value.length < maxBytes * 1.34,
+      );
+      let data;
+      try {
+        data = atob(value.slice(prefix.length));
+      } catch {
+        valid(false);
+      }
+      valid(
+        data.length <= maxBytes &&
+          data.startsWith("\xff\xd8\xff") &&
+          data.endsWith("\xff\xd9"),
+      );
+      return new Blob([Uint8Array.from(data, (c) => c.charCodeAt(0))], {
+        type: "image/jpeg",
+      });
+    });
+  }
 }

@@ -1,3 +1,4 @@
+import { Pages, PhotoReview, usePhotoLinks } from "./Photos";
 import { CaseSheet } from "./Cases";
 import { Paper, PrintedQuestion } from "./Paper";
 import { useState } from "react";
@@ -200,16 +201,18 @@ function Batch({
   a,
   i,
   refresh,
-  showGuide,
+  onGuide,
 }: {
   a: Attempt;
   i: number;
-  showGuide?: (prompt: string) => void;
+  onGuide?: () => void;
   refresh: () => Promise<void>;
 }) {
   const [values, set] = useState<Record<string, string>>({});
   const [error, fail] = useState("");
+  const [guide, showGuide] = useState(false);
   const ids = a.batches[i];
+  const photos = usePhotoLinks(a.photos?.[ids[0]]);
   async function apply() {
     try {
       await receive(makeCode(a, i, values), true);
@@ -234,7 +237,7 @@ function Batch({
       </details>
     );
   }
-  const prompt = promptFor(a, i, location.href);
+  const prompt = promptFor(a, i, location.href, photos.urls);
   const url = evaluationLink(prompt);
   return (
     <div className="batch">
@@ -246,6 +249,14 @@ function Batch({
             .join(", ")}
         </h3>
       )}
+      {guide && onGuide && (
+        <EvaluationGuide
+          prompt={prompt}
+          close={() => showGuide(false)}
+          onContinue={onGuide}
+        />
+      )}
+      {photos.controls}
       <PromptPreview prompt={prompt} />
       {!url && (
         <p>
@@ -253,25 +264,32 @@ function Batch({
           paste it or attach the file in ChatGPT.
         </p>
       )}
-      <div className="evaluationActions">
-        <a
-          className="button primary"
-          href={url ?? "https://chatgpt.com/"}
-          target="_blank"
-          rel="noreferrer"
-          aria-haspopup={showGuide ? "dialog" : undefined}
-          onClick={(e) => {
-            if (showGuide) {
-              e.preventDefault();
-              showGuide(prompt);
-            }
-          }}
-        >
-          {url ? "Evaluate with ChatGPT" : "Open ChatGPT"} <ExternalLink />
-        </a>
-        <CopyText label="Copy prompt" text={prompt} />
-        <PromptFile prompt={prompt} />
-      </div>
+      {!photos.busy && (
+        <div className="evaluationActions">
+          <a
+            className="button primary"
+            href={url ?? "https://chatgpt.com/"}
+            target="_blank"
+            rel="noreferrer"
+            aria-haspopup={onGuide ? "dialog" : undefined}
+            onClick={(e) => {
+              if (onGuide) {
+                e.preventDefault();
+                showGuide(true);
+              }
+            }}
+          >
+            {photos.controls && !photos.urls
+              ? "Attach manually in ChatGPT"
+              : url
+                ? "Evaluate with ChatGPT"
+                : "Open ChatGPT"}{" "}
+            <ExternalLink />
+          </a>
+          <CopyText label="Copy prompt" text={prompt} />
+          <PromptFile prompt={prompt} />
+        </div>
+      )}
       <details>
         <summary>
           {a.batches.length > 1
@@ -294,6 +312,7 @@ function Batch({
             return (
               <div key={id} className="manualMark">
                 <strong>{q.text}</strong>
+                <Pages pages={a.photos?.[q.id]} />
                 <Paper q={q} review />
                 <label>
                   Marks for Q{a.items.indexOf(q) + 1}
@@ -338,7 +357,7 @@ export function Results({
   saved: string[];
 }) {
   const mock = a.activity === "mock";
-  const [guide, showGuide] = useState<string>();
+
   const { total, earned, pending, percent } = tally(a);
   const missed = a.items.filter((q) => a.scores[q.id]?.value < q.marks);
   return (
@@ -447,20 +466,13 @@ export function Results({
               a={a}
               i={i}
               refresh={refresh}
-              showGuide={evaluationIntroSeen ? undefined : showGuide}
+              onGuide={evaluationIntroSeen ? undefined : onContinue}
             />
           ))}
           <small>
             Open the return link in this browser or paste the B1 code. AI and
             manual marks are unverified and can only be saved once per batch.
           </small>
-          {guide && (
-            <EvaluationGuide
-              prompt={guide}
-              close={() => showGuide(undefined)}
-              onContinue={onContinue}
-            />
-          )}
         </section>
       )}
       <h2>Answer review</h2>
@@ -510,16 +522,28 @@ export function Results({
           </div>
           {q.context && <blockquote>{q.context}</blockquote>}
           {q.parts ? (
-            <CaseSheet q={q} draft={a.cases?.[q.id]} />
+            <CaseSheet
+              q={q}
+              draft={a.cases?.[q.id]}
+              hasPhotos={!!a.photos?.[q.id]?.length}
+            />
           ) : (
             <>
               <PrintedQuestion q={q} review />
               <p className="answer">
-                {a.answers[q.id]?.trim() || "Unanswered"}
+                {a.answers[q.id]?.trim() ||
+                  (a.photos?.[q.id]?.length ? "Photo answer" : "Unanswered")}
               </p>
             </>
           )}
 
+          <Pages pages={a.photos?.[q.id]} />
+          {mock && a.photos?.[q.id]?.length ? (
+            <PhotoReview
+              pages={a.photos[q.id]}
+              question={`CBSE ${q.subject}, ${q.book}, ${q.text}. The question is in a separate paper. Ask for it if missing before reviewing. Typed answer: ${a.answers[q.id] ?? ""}`}
+            />
+          ) : null}
           <Paper q={q} review />
           {mock && !a.scores[q.id] && (
             <MockMark a={a} index={i} refresh={refresh} />

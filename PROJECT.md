@@ -28,7 +28,7 @@ A student should be able to finish a written question, see why they lost a mark,
 - Deploy the static build to GitHub Pages through Actions after checks pass. Configure the Vite base for /boardly/ and use hash routes so refreshing a nested screen still loads the app. Build return links from the running app's origin and base path. Test the subpath and a root deployment.
 - Separate versioned JSON content, grading and practice rules, browser storage, evaluation import and UI. Validate IDs, references, marks, question types and provenance at build time. Store the question version and marking scheme used for each attempt.
 - Use IndexedDB for drafts, attempts and progress. Keep small preferences in localStorage. Offer export and restore before students depend on long-term history. Clearing browser data can erase work. Keep storage behind a small interface so a future Supabase sync layer can be added.
-- No login, paid API or backend for the prototype. Public static files expose answer keys, so scores are for practice.
+- No login or paid AI API. Supabase handles only optional, temporary answer photos. Attempts and marks stay local. Public static files expose answer keys, so scores are for practice.
 
 ## Evaluation acceptance criteria
 

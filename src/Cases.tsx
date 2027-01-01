@@ -59,11 +59,13 @@ export function CaseSheet({
   draft = {},
   edit,
   disabled,
+  hasPhotos,
 }: {
   q: Question;
   draft?: CaseDraft;
   edit?: (d: CaseDraft) => void;
   disabled?: boolean;
+  hasPhotos?: boolean;
 }) {
   const H = edit ? "h2" : "h3";
   return (
@@ -126,7 +128,10 @@ export function CaseSheet({
                 />
               </label>
             ) : (
-              <p className="answer">{part[key].trim() || "Unanswered"}</p>
+              <p className="answer">
+                {part[key].trim() ||
+                  (hasPhotos ? "See attached pages" : "Unanswered")}
+              </p>
             )}
           </section>
         );
