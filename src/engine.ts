@@ -316,6 +316,45 @@ export function parseCode(input: string) {
     pairs: match[3].split(","),
   };
 }
+// A batch number can be repaired only when the entire ordered ID list matches.
+// Never move marks between questions or save a correction without review.
+export class BatchMismatch extends Error {
+  suggestion?: string;
+  target: number;
+  constructor(a: Attempt, index: number, pairs: string[], target: number) {
+    const expected = a.batches[index]?.join(", ") ?? "no saved questions";
+    const received = pairs.map((pair) => pair.split(":")[0]).join(", ");
+    super(
+      "Batch " +
+        (index + 1) +
+        " expects " +
+        expected +
+        ". The code contains " +
+        received +
+        ". " +
+        (target >= 0
+          ? "These IDs match batch " +
+            (target + 1) +
+            ". Check the question and marks before importing."
+          : "Check the original evaluation prompt. Do not transfer marks between questions."),
+    );
+    this.target = target;
+    if (target >= 0) this.suggestion = prefix(a, target) + pairs.join(",");
+  }
+}
+export function checkBatch(a: Attempt, index: number, pairs: string[]) {
+  const matches = (ids: string[]) =>
+    ids.length === pairs.length &&
+    ids.every((id, i) => pairs[i].split(":")[0] === id);
+  if (a.batches[index] && matches(a.batches[index])) return;
+  const targets = a.batches.flatMap((ids, i) => (matches(ids) ? [i] : []));
+  throw new BatchMismatch(
+    a,
+    index,
+    pairs,
+    targets.length === 1 ? targets[0] : -1,
+  );
+}
 export function importMarks(
   a: Attempt,
   code: string,
@@ -325,8 +364,8 @@ export function importMarks(
   if (a.activity === "mock" && via !== "Manual")
     throw Error("Use the marking scheme to mark mock exams.");
   const batch = a.batches[index];
-  if (!a.submitted || id !== a.id || !batch || batch.length !== pairs.length)
-    throw Error("The attempt or number of questions does not match.");
+  if (!a.submitted || id !== a.id) throw Error("The attempt does not match.");
+  checkBatch(a, index, pairs);
   const scores = { ...a.scores };
   batch.forEach((qid, j) => {
     const [key, mark, ...extra] = pairs[j].split(":");

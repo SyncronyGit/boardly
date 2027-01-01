@@ -16,6 +16,8 @@ import {
 import {
   evaluationLink,
   correctionPrompt,
+  BatchMismatch,
+  checkBatch,
   makeCode,
   parseCode,
   promptFor,
@@ -61,23 +63,28 @@ function CopyText({ text, label }: { text: string; label: string }) {
   );
 }
 export function ImportCode({
-  id,
+  initial = "",
+  attempt,
   batchIndex,
   repair,
   refresh,
 }: {
-  id?: string;
+  initial?: string;
+  attempt?: Attempt;
   batchIndex?: number;
   repair?: string;
   refresh: () => Promise<void>;
 }) {
-  const [input, set] = useState("");
+  const [input, set] = useState(initial);
   const [error, fail] = useState("");
+  const [mismatch, suggest] = useState<BatchMismatch>();
   async function load() {
+    suggest(undefined);
     try {
       const parsed = parseCode(input);
-      if (id && parsed.id !== id)
+      if (attempt && parsed.id !== attempt.id)
         throw Error("The code belongs to a different attempt.");
+      if (attempt) checkBatch(attempt, parsed.index, parsed.pairs);
       if (batchIndex !== undefined && parsed.index !== batchIndex)
         throw Error(
           `This code is for batch ${parsed.index + 1}. Paste the code for batch ${batchIndex + 1} here.`,
@@ -88,6 +95,7 @@ export function ImportCode({
       set("");
       fail("");
     } catch (e) {
+      if (e instanceof BatchMismatch) suggest(e);
       fail((e as Error).message);
     }
   }
@@ -108,6 +116,7 @@ export function ImportCode({
           spellCheck={false}
           value={input}
           onChange={(e) => {
+            suggest(undefined);
             set(e.target.value);
             fail("");
           }}
@@ -115,14 +124,39 @@ export function ImportCode({
         />
       </label>
       {error && <p role="alert">{error}</p>}
-      {error && repair && (
+      {mismatch?.suggestion ? (
         <div className="grid gap-2">
-          <small>
-            If ChatGPT changed the code, paste this request into the same chat
-            to reformat the marks.
-          </small>
-          <CopyText label="Copy correction request" text={repair} />
+          <code>{mismatch.suggestion}</code>
+          {batchIndex === undefined || batchIndex === mismatch.target ? (
+            <button
+              type="button"
+              className="button ghost"
+              onClick={() => {
+                set(mismatch.suggestion!);
+                suggest(undefined);
+                fail("");
+              }}
+            >
+              Use batch {mismatch.target + 1} code for review
+            </button>
+          ) : (
+            <CopyText
+              label={"Copy code for batch " + (mismatch.target + 1)}
+              text={mismatch.suggestion}
+            />
+          )}
         </div>
+      ) : (
+        error &&
+        repair && (
+          <div className="grid gap-2">
+            <small>
+              If ChatGPT changed the code, paste this request into the same chat
+              to reformat the marks.
+            </small>
+            <CopyText label="Copy correction request" text={repair} />
+          </div>
+        )
       )}
       <button disabled={!input.trim()} className="button primary self-start">
         Import marks
@@ -272,6 +306,9 @@ function Batch({
           onContinue={onGuide}
         />
       )}
+      <small>
+        Batch {i + 1} · {ids.join(", ")}
+      </small>
       {photos.controls}
       <PromptPreview prompt={prompt} />
       {!url && (
@@ -313,7 +350,7 @@ function Batch({
             : "Paste a result code"}
         </summary>
         <ImportCode
-          id={a.id}
+          attempt={a}
           batchIndex={i}
           refresh={refresh}
           repair={correctionPrompt(a, i)}

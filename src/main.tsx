@@ -1,3 +1,4 @@
+import { BatchMismatch } from "./engine";
 import { Restore } from "./Restore";
 import { defaults, exportAttempts } from "./backup";
 import { Revision, revisionTitle } from "./Revision";
@@ -87,7 +88,7 @@ function App() {
   const [menu, open] = useState(false);
   const [confirm, reset] = useState(false);
   const [failure, fail] = useState("");
-  const [invalid, problem] = useState("");
+  const [invalid, problem] = useState<Error>();
   const [importing, wait] = useState(false);
   const [starting, lock] = useState(false);
   const today = details(attempts || []);
@@ -160,7 +161,7 @@ function App() {
   useEffect(() => {
     document.title = title + " · Boardly";
     window.scrollTo(0, 0);
-    problem("");
+    problem(undefined);
     if (page === "results" && hash.includes("?")) {
       wait(true);
       receive(hash)
@@ -168,7 +169,7 @@ function App() {
           await refresh();
           location.replace("#/results/" + a.id);
         })
-        .catch((e) => problem(e.message))
+        .catch((e) => problem(e))
         .finally(() => wait(false));
     }
   }, [hash]);
@@ -299,9 +300,18 @@ function App() {
           <div className="panel pad stack">
             <Back path="progress" title="Progress" />
             <p role="alert">
-              {invalid || "This attempt is unavailable in this browser."}
+              {invalid?.message ||
+                "This attempt is unavailable in this browser."}
             </p>
-            <ImportCode refresh={refresh} />
+            <ImportCode
+              key={hash}
+              initial={
+                invalid instanceof BatchMismatch
+                  ? invalid.suggestion
+                  : undefined
+              }
+              refresh={refresh}
+            />
           </div>
         );
       case "settings":
