@@ -195,13 +195,17 @@ svg {
   background: var(--subtle);
   margin-top: 8px;
 }
-.segments button {
+.segments :is(button, a) {
   flex: 1;
   padding: 8px;
   border: 0;
   background: transparent;
   color: var(--muted);
 }
+.subjectTabs {
+  margin: 0 0 20px;
+}
+.segments [aria-current="page"],
 .segments [aria-pressed="true"] {
   color: var(--ink);
   background: var(--paper);

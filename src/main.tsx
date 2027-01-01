@@ -26,6 +26,7 @@ import {
   Dumbbell,
   NotebookPen,
 } from "lucide-react";
+import { Maxx } from "./Maxx";
 import { Dashboard } from "./Dashboard";
 import { Bookmarks, Subjects, type Start } from "./Chapters";
 import { Practice } from "./Practice";
@@ -97,6 +98,7 @@ function App() {
     nav.find(([p]) => page === p)?.[1] ||
     (
       {
+        maxx: "Boardly Maxx",
         xp: "XP statistics",
         extra: "Practice",
         chapter: "Practice",
@@ -186,9 +188,7 @@ function App() {
     }
   };
   const currentChapter = byId(
-    page === "chapter" || page === "extra" || page === "cases"
-      ? id
-      : prefs.chapterId,
+    ["chapter", "extra", "cases", "maxx"].includes(page) ? id : prefs.chapterId,
   );
   const casePractice =
     page === "cases" &&
@@ -257,6 +257,14 @@ function App() {
             </div>
           );
         return <Practice key={hash} {...selection} start={start} full />;
+      case "maxx":
+        return (
+          <Maxx
+            current={currentChapter}
+            directory={hash.endsWith("?directory")}
+            choose={selection.choose}
+          />
+        );
       case "subjects":
         return (
           <Subjects
@@ -528,17 +536,21 @@ function App() {
             <nav className="subjects" aria-label="Subjects">
               {subjects.map((subject) => {
                 const active = currentChapter.subject === subject;
+                const first = chapters.find((c) => c.subject === subject)!;
                 const Icon = subjectIcons[subject] ?? BookOpen;
                 return (
                   <a
-                    href="#/"
+                    href={
+                      page === "maxx"
+                        ? active
+                          ? hash
+                          : "#/maxx/" + first.id
+                        : "#/"
+                    }
                     key={subject}
                     aria-current={active ? "true" : undefined}
                     onClick={() => {
-                      if (!active)
-                        selection.choose(
-                          chapters.find((c) => c.subject === subject)!,
-                        );
+                      if (!active) selection.choose(first);
                       else if (page) selection.choose(currentChapter);
                     }}
                   >

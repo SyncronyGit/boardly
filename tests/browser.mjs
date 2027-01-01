@@ -63,6 +63,42 @@ try {
     await p.goto(root);
     await p.getByText("Quick quiz", { exact: true }).waitFor();
     await check(p, "dashboard");
+    const maxx = p.getByRole("link", { name: "Boardly Maxx", exact: true });
+    const chaptersTab = p.getByRole("link", { name: "Chapters", exact: true });
+    const subjectNav = p.getByRole("navigation", { name: "Subjects" });
+    await maxx.click();
+    for (const name of ["Social Science", "Science", "English", "AI"]) {
+      await subjectNav.getByRole("link", { name, exact: true }).click();
+      await p.getByRole("heading", { name: "Coming soon" }).waitFor();
+      await p
+        .getByText("Boardly Maxx for " + name, { exact: name !== "AI" })
+        .waitFor();
+      assert.equal(await p.locator(".choices button").count(), 0);
+    }
+    await subjectNav.getByRole("link", { name: "Maths" }).click();
+    await p.getByRole("heading", { name: "Real Numbers" }).waitFor();
+    await check(p, "maxx");
+    const options = p.locator(".choices button");
+    assert.equal(await options.count(), 4);
+    await options.nth(1).click();
+    await p.getByText("The correct answer is A.").waitFor();
+    await click("Next");
+    await options.first().click();
+    await click("Previous");
+    assert.equal(await options.nth(1).getAttribute("aria-pressed"), "true");
+    const jumpTo = (n) =>
+      p.getByLabel("Question", { exact: true }).selectOption(String(n - 1));
+    await jumpTo(15);
+    await options.first().click();
+    await p.getByText(/Unscored/).waitFor();
+    await p.getByText(/MCQ score 1 \/ 49/).waitFor();
+    await jumpTo(102);
+    await click("Show worked solution");
+    await p.getByText(/Prime factors contributed/).waitFor();
+    await check(p, "maxx-feedback");
+    await subjectNav.getByRole("link", { name: "Social Science" }).click();
+    await chaptersTab.click();
+    await p.getByText("Quick quiz", { exact: true }).waitFor();
     await click("Next preview");
     await p.locator(".pager output").getByText("2 / 6").waitFor();
     await click("Full question");
@@ -221,6 +257,10 @@ try {
     await p.getByRole("link", { name: /Geography/ }).waitFor();
     await check(p, "directory");
     await p.getByRole("link", { name: /Geography/ }).click();
+    await maxx.click();
+    await p.getByRole("heading", { name: "Coming soon" }).waitFor();
+    await chaptersTab.click();
+    await p.waitForURL("**/#/subjects/Geography");
     await p.getByText(/Resources and Development/).click();
     await p.getByText("Start practice").click();
     await click("Save and exit");
