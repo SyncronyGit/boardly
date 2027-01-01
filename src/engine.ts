@@ -177,6 +177,15 @@ export function evaluationLink(prompt: string) {
   return url.length <= 5200 ? url : null;
 }
 const prefix = (a: Attempt, i: number) => "B1." + a.id + "." + (i + 1) + ".";
+function codeTemplate(a: Attempt, i: number) {
+  return prefix(a, i) + a.batches[i].map((id) => id + ":SCORE").join(",");
+}
+export function correctionPrompt(a: Attempt, i: number) {
+  return (
+    "Reformat the marks you already gave for this batch. Reply with this one line only, replacing each SCORE with its numeric mark in half-mark steps. Keep all IDs and punctuation exactly as shown. Do not use fractions or invent missing marks.\n" +
+    codeTemplate(a, i)
+  );
+}
 export function photoInstructions(count: number, urls?: string[]) {
   if (!count) return "";
   return [
@@ -230,7 +239,7 @@ export function promptFor(
       studentAnswer: a.answers[id] ?? "",
     };
   });
-  const code = prefix(a, i) + data.map(({ id }) => id + ":SCORE").join(",");
+  const code = codeTemplate(a, i);
   const url = new URL(base);
   url.search = "";
   url.hash = "/results?code=" + code;
@@ -247,25 +256,65 @@ export function promptFor(
     ...(pages?.length
       ? ["Only after reading all pages, follow these output instructions:"]
       : []),
-    'Replace every SCORE in both templates with the corresponding numeric mark. Preserve IDs, order and punctuation. Reply with only the completed B1 code on the first line as plain text, the matching clickable Markdown return link on the next line, then ask "Would you like the reasoning behind these marks?" Stop there.',
+    'Replace every SCORE in both templates with the corresponding numeric mark. Copy the templates exactly. Change only SCORE to a number such as 1.5. Never include /max, units or Markdown in the code. Reply with only the completed B1 code on the first line as plain text, the matching clickable Markdown return link on the next line, then ask "Would you like the reasoning behind these marks?" Stop there.',
     "Only if the student asks, explain the estimated marks per ID, correct and missing points, deductions and corrections. Include model answers, total, percentage and concise advice.",
     code,
     "[Return to website with results](" + url.href + ")",
     JSON.stringify(data),
   ].join("\n");
 }
+// A copied ChatGPT reply can contain the same result twice (text and link).
+// Never pick a winner when they disagree. Check the saved batch separately.
 export function parseCode(input: string) {
-  let text = input.trim();
-  if (text.includes("#/results?")) {
-    const params = new URLSearchParams(text.split("#/results?")[1]);
-    if (params.size !== 1) throw Error("Expected one result code.");
-    text = params.get("code") || "";
+  const codes = new Set<string>();
+  const invalid = "Invalid code. Copy the entire B1 line or return link.";
+  for (const raw of input.split(/\r?\n/)) {
+    let line = raw.replace(/[\u200b\u200e\u200f\ufeff]/g, "").trim();
+    if (!/B1\.|#\/results\?/i.test(line)) continue;
+    line = line
+      .replace(/^>\s*/, "")
+      .replace(/^[*`]+|[*`]+$/g, "")
+      .trim();
+    const link = line.match(/^\[[^\]]*\]\(([^()]+)\)$/);
+    if (link) line = link[1];
+    if (line.includes("#/results?")) {
+      const [base, query, ...extra] = line.split("#/results?");
+      const params = new URLSearchParams(query);
+      if (
+        extra.length ||
+        (base && !/^https?:\/\/\S+$/i.test(base)) ||
+        params.getAll("code").length !== 1 ||
+        [...params.keys()].some(
+          (key) => key !== "code" && !key.startsWith("utm_"),
+        )
+      )
+        throw Error("Expected one result code.");
+      line = params.get("code")!;
+    }
+    const code = line
+      .trim()
+      .replace(/^(?:B1 code|Result code|Code):\s*/i, "")
+      .replace(/^[*`]+|[*`]+$/g, "")
+      .replace(/[\u2010-\u2014\u2212]/g, "-")
+      .replace(/\s*([.:,\/])\s*/g, "$1")
+      .replace(/\.$/, "");
+    codes.add(code);
   }
-  const m = /^B1\.([a-f0-9-]{36})\.([1-9]\d{0,3})\.([A-Za-z0-9:,.-]+)$/.exec(
-    text,
-  );
-  if (!m) throw Error("Invalid code. Copy the entire B1 code or return URL.");
-  return { id: m[1], index: Number(m[2]) - 1, pairs: m[3].split(",") };
+  if (codes.size > 1)
+    throw Error(
+      "The results disagree. Check the marks and paste just one B1 line.",
+    );
+  const [code] = codes;
+  const match =
+    /^B1\.([a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12})\.([1-9]\d{0,3})\.([A-Za-z0-9:,./-]+)$/i.exec(
+      code ?? "",
+    );
+  if (!match) throw Error(invalid);
+  return {
+    id: match[1].toLowerCase(),
+    index: Number(match[2]) - 1,
+    pairs: match[3].split(","),
+  };
 }
 export function importMarks(
   a: Attempt,
@@ -280,11 +329,16 @@ export function importMarks(
     throw Error("The attempt or number of questions does not match.");
   const scores = { ...a.scores };
   batch.forEach((qid, j) => {
-    const [key, score, ...extra] = pairs[j].split(":");
+    const [key, mark, ...extra] = pairs[j].split(":");
     const q = a.items.find((q) => q.id === qid);
     if (extra.length || key !== qid || !q || q.options)
       throw Error("Question IDs or order do not match.");
     if (scores[qid]) throw Error("These marks were already saved.");
+    const [score, maximum, ...rest] = (mark ?? "").split("/");
+    if (rest.length || (maximum !== undefined && maximum !== String(q.marks)))
+      throw Error(
+        "The maximum mark does not match " + qid + ". Check the B1 code.",
+      );
     if (
       !score ||
       !/^(0|[1-9]\d?)(\.[05])?$/.test(score) ||

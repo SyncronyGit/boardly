@@ -61,6 +61,8 @@ try {
     await click("Upload photos for ChatGPT");
     await p.getByText(/Photo links ready/).waitFor();
     assert.match(await prompt.inputValue(), /test.jpg\?token=example&v=2/);
+    const message = await prompt.inputValue();
+    const code = message.match(/^B1\..+$/m)[0].replace("SCORE", "1.5");
     const link = p.locator(".batch a.primary");
     const url = new URL(await link.getAttribute("href"));
     if (url.search)
@@ -86,13 +88,11 @@ try {
     await click("Delete everything");
     await p.waitForURL("**/#/");
     await p.goto(settings);
-    await p
-      .locator("input[type=file]")
-      .setInputFiles({
-        name: "answer.json",
-        mimeType: "application/json",
-        buffer,
-      });
+    await p.locator("input[type=file]").setInputFiles({
+      name: "answer.json",
+      mimeType: "application/json",
+      buffer,
+    });
     await click("Merge backup");
     await p.getByText(/Added 1 of 1 attempts/).waitFor();
     await p.goto(results);
@@ -105,6 +105,25 @@ try {
           return img.naturalWidth > 0;
         }),
     );
+    await p.getByText("Paste a result code").click();
+    const box = p.getByLabel(/Result code or return link/);
+    await box.fill(code.replace("1.5", "99"));
+    await click("Import marks");
+    await p.getByText(/half-mark steps/).waitFor();
+    await p.getByRole("button", { name: "Copy correction request" }).waitFor();
+    await box.fill(
+      "**" +
+        code +
+        "**\n[Return to website with results](" +
+        results.split("#")[0] +
+        "#/results?code=" +
+        encodeURIComponent(code) +
+        ")\nWould you like feedback?",
+    );
+    await click("Import marks");
+    await p.getByText(/Written marks saved/).waitFor();
+    await p.reload();
+    await p.getByText(/Written marks saved/).waitFor();
     await p.close();
     console.log("Passed photo answers", width);
   }
